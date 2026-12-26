@@ -1,0 +1,6 @@
+{
+  "transport": "stdio",
+  "command": "/absolute/path/to/python3",
+  "args": ["/absolute/path/to/bg-writing-offline/scripts/mcp_server.py"],
+  "env": {}
+}

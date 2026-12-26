@@ -1,0 +1,122 @@
+[
+  {
+    "title": "01 · Три отправни точки / portal",
+    "coverage": "3 reference destinations",
+    "detail": "Трите поискани страници имат местни авторски бележки: начало, предговор, т. 131. Това не са запазени страници. / Offline companion notes, not snapshots.",
+    "url": "https://beron.mon.bg/"
+  },
+  {
+    "title": "02 · Как е построен речникът / preface",
+    "coverage": "overview only",
+    "detail": "Произход и обхват: home, preface. Редакционният предговор и оригиналната навигация не са включени.",
+    "url": "https://beron.mon.bg/rechnik/0"
+  },
+  {
+    "title": "03 · Букви и знаци / alphabet",
+    "coverage": "selected notes",
+    "detail": "alphabet, soft и accent разглеждат азбука, ь и ѝ; няма пълен набор от буквени таблици.",
+    "url": "https://beron.mon.bg/rechnik/15"
+  },
+  {
+    "title": "04 · Принципи на писане / orthographic principles",
+    "coverage": "online pointer",
+    "detail": "За морфологичен, фонетичен, синтактичен и исторически принцип виж първоизточника. Няма локална глава.",
+    "url": "https://beron.mon.bg/rechnik/99"
+  },
+  {
+    "title": "05 · Гласни и съгласни / phonological spelling",
+    "coverage": "selected notes",
+    "detail": "yat, soft, prep. Не са покрити всички редувания, изпадания и удвоявания.",
+    "url": "https://beron.mon.bg/rechnik/120"
+  },
+  {
+    "title": "06 · Форми и синтактична функция / grammar",
+    "coverage": "selected notes",
+    "detail": "article, predicate, count, owner, whom, polite. Проверява се конкретна конструкция, не цялостна граматика.",
+    "url": "https://beron.mon.bg/rechnik/281"
+  },
+  {
+    "title": "07 · Предаване на собствени имена / names",
+    "coverage": "selected notes",
+    "detail": "sound-name, translit. Няма пълни съответствия за отделните езици.",
+    "url": "https://beron.mon.bg/rechnik/588"
+  },
+  {
+    "title": "08 · Главни букви / capitalization",
+    "coverage": "selected notes",
+    "detail": "lang, people, polite-letter и casing. Не са обхванати всички институции и исторически имена.",
+    "url": "https://beron.mon.bg/rechnik/818"
+  },
+  {
+    "title": "09 · Слято, с дефис или отделно / compounds",
+    "coverage": "selected notes",
+    "detail": "degree, negative, colors. За рядка или лексикализирана сложна дума търси речникова статия.",
+    "url": "https://beron.mon.bg/rechnik/1213"
+  },
+  {
+    "title": "10 · Пренасяне / line breaks",
+    "coverage": "online pointer",
+    "detail": "Примерна официална страница за пренасяне при й между гласна и съгласна; не е местно ръководство по сричкопренасяне.",
+    "url": "https://beron.mon.bg/rechnik/1758"
+  },
+  {
+    "title": "11 · Съкращения / abbreviations",
+    "coverage": "selected note",
+    "detail": "abbrev; на сайта има отделни предписания за различни видове съкращения.",
+    "url": "https://beron.mon.bg/rechnik/1831"
+  },
+  {
+    "title": "12 · Запетая и граници / clauses",
+    "coverage": "selected notes",
+    "detail": "list, coord, clauses, da, indirect, address, paired, repeat и semicolon. Не предполагай, че са обхванати всички сложни изречения.",
+    "url": "https://beron.mon.bg/rechnik/1936"
+  },
+  {
+    "title": "13 · Графични знаци / typography",
+    "coverage": "selected notes",
+    "detail": "quote, elision, accent, abbrev; точният контекст решава дали знакът е нужен.",
+    "url": "https://beron.mon.bg/rechnik/96"
+  },
+  {
+    "title": "14 · Пунктуационни комбинации / paired signs",
+    "coverage": "selected notes",
+    "detail": "parenthesis и question-exclaim. За кавички с други крайни знаци виж и официалния раздел.",
+    "url": "https://beron.mon.bg/rechnik/3647"
+  },
+  {
+    "title": "15 · Реплики и думи на разказвача / direct speech",
+    "coverage": "section 131: practical coverage, original examples",
+    "detail": "turn, tag, interrupt, action покриват смяна на говорител, въведение, авторово пояснение, прекъсване, отделно действие и възможност за цитиране.",
+    "url": "https://beron.mon.bg/rechnik/3520"
+  },
+  {
+    "title": "16 · Мисли и сценично слово / fiction",
+    "coverage": "selected notes",
+    "detail": "thought и stage. Не всички видове ремарки и сценични указания са разгледани.",
+    "url": "https://beron.mon.bg/rechnik/3566"
+  },
+  {
+    "title": "17 · Цитиране и библиография / scholarly writing",
+    "coverage": "selected notes",
+    "detail": "citation и bibliography; тук няма пълно ръководство за библиографско описание.",
+    "url": "https://beron.mon.bg/rechnik/3476"
+  },
+  {
+    "title": "18 · Оформление на задачи / tests",
+    "coverage": "online pointer",
+    "detail": "Официална страница за задачи с избираем отговор. Няма местна глава.",
+    "url": "https://beron.mon.bg/rechnik/3608"
+  },
+  {
+    "title": "19 · Словник, правоговор, форми / official dictionary & audio",
+    "coverage": "official data not included",
+    "detail": "БЕРОН има официални словоформи, видове словоизменение, правоговор и други бележки. Локалният словник е от Wiktionary/UniMorph, няма аудио и не възпроизвежда официалните парадигми.",
+    "url": "https://beron.mon.bg/beron"
+  },
+  {
+    "title": "20 · Въпрос на деня / daily Q&A",
+    "coverage": "online pointer",
+    "detail": "Динамичната рубрика на началната страница не е архивирана и не се обновява автоматично.",
+    "url": "https://beron.mon.bg/"
+  }
+]

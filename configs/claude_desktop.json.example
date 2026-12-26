@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bg-writing-offline": {
+      "command": "/absolute/path/to/python3",
+      "args": ["/absolute/path/to/bg-writing-offline/scripts/mcp_server.py"]
+    }
+  }
+}

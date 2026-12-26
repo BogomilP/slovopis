@@ -1,0 +1,23 @@
+# Local interpreter/build artefacts
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+build/
+dist/
+*.zip
+*.bundle
+# Source downloads and configuration may be large or user-specific
+source-downloads/
+.local/
+.env
+.env.*
+*.local.json
+*.local.toml
+imported-files/
+# data/private.js is a tracked EMPTY template; actual imports are ignored.
+data/private.local.js
+
+# Imported documents never belong in release history
+data/private.local.js

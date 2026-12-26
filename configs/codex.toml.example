@@ -1,0 +1,7 @@
+# Merge this table into the active Codex configuration (often ~/.codex/config.toml).
+# Replace both placeholders. On Windows use literal single-quoted TOML paths.
+[mcp_servers.bg_writing_offline]
+command = "/absolute/path/to/python3"
+args = ["/absolute/path/to/bg-writing-offline/scripts/mcp_server.py"]
+startup_timeout_sec = 20
+# Optional: append "--include-private" only if you intend to expose imports to the connected client.

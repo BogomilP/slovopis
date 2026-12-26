@@ -1,0 +1,12 @@
+# Notices
+The original program code in this project (including its offline adapters, tests and build scripts) is offered under the MIT license below. Original editorial notes and newly authored examples in this kit may be reused under CC BY 4.0 (credit: *Offline Writing Desk — original editorial notes*, 2026; https://creativecommons.org/licenses/by/4.0/). No right is asserted in linguistic facts.
+
+**This does not relicense third-party data.** Wiktionary via Kaikki, its derivatives including the reverse-definition index and the Wiktionary part of lexical shards: CC BY-SA 4.0. UniMorph Bulgarian and its portion of the lexical shards: CC BY-SA 3.0. Preserve original attributions and both notices with combined indexes/exports. See references/SOURCES.md and licenses/. Official БЕРОН content is not included or licensed here. A web link is provenance, not permission to redistribute that source. No endorsement. Owner imports retain their own terms and are excluded from Git.
+
+MIT License — Copyright (c) 2026 Offline Writing Desk contributors.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: the above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+The artwork in assets/writing-desk.svg is an original illustration supplied with the editorial notes under CC BY 4.0. Embedded fonts are excluded from the project’s software/artwork licenses. The embedded DejaVu fonts in the PDF use the Bitstream Vera license, with DejaVu changes in the public domain. See licenses/DejaVu-notice.txt. No standalone binary fonts are shipped.

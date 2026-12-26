@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 315" role="img" aria-labelledby="title desc">
+<title id="title">Писмен български • Offline Writing Desk</title>
+<desc id="desc">An editorial-green masthead with a cream notebook, Bulgarian quotation marks and a dialogue dash. A bilingual offline reference for people and agents.</desc>
+<defs><pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#71998b" stroke-width="1" opacity=".15"/></pattern></defs>
+<rect width="1200" height="315" rx="20" fill="#153d37"/><rect width="1200" height="315" rx="20" fill="url(#grid)"/><rect x="0" y="0" width="12" height="315" fill="#e1ae57"/>
+<g fill="#f3c477" font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold" font-size="16" letter-spacing="3.3"><text x="54" y="53">SLOVOPIS   /   OFFLINE FIELD GUIDE</text></g>
+<text x="50" y="137" fill="#fff9ea" font-family="Georgia,DejaVu Serif,serif" font-size="72" font-weight="bold">Писмен български.</text>
+<text x="54" y="185" fill="#e3ece1" font-family="DejaVu Sans,Arial,sans-serif" font-size="25">A writing desk for people and agents.</text>
+<path d="M54 217H667" stroke="#8ba99d" opacity=".6"/><g fill="#f6e5c7" font-size="17" font-family="DejaVu Sans,Arial,sans-serif"><text x="54" y="253">Пунктуация</text><text x="187" y="253" fill="#e1ae57">/</text><text x="216" y="253">Словоформи</text><text x="360" y="253" fill="#e1ae57">/</text><text x="388" y="253">Думи по смисъл</text></g>
+<g transform="translate(833,18) rotate(-5 140 138)"><rect x="34" y="18" width="255" height="258" rx="11" fill="#0c2825" opacity=".8"/><rect x="19" y="8" width="254" height="258" rx="9" fill="#dab66e"/><rect x="9" width="254" height="258" rx="8" fill="#fff6de"/><path d="M43 0v258" stroke="#dfcfac" stroke-width="2"/><g fill="none" stroke="#ded6bc" stroke-width="2"><path d="M61 176h170m-170 24h147m-147 24h163"/></g><text x="60" y="132" fill="#175346" font-family="Georgia,DejaVu Serif,serif" font-size="100" font-weight="bold">„А“</text><path d="M61 157h48" stroke="#aa7435" stroke-width="5"/><path d="M205 0h27v46l-13-9-14 9z" fill="#aa592e"/></g>
+</svg>
