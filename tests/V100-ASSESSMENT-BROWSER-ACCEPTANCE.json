@@ -1,0 +1,340 @@
+{
+  "cases": [
+    {
+      "query": "gram-article-soft",
+      "assessment": {
+        "schema_version": 1,
+        "selection": "exact_reference",
+        "recommended_action": "inspect_exact_reference",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "gram-article-soft",
+            "match_basis": "exact_card_id",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/300",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "article",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/281",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "soft",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/66",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+      },
+      "rendered_status": "Точно посочена справка, не решение за твоя текст. Провери контекста и източника.",
+      "passed": true
+    },
+    {
+      "query": "3080",
+      "assessment": {
+        "schema_version": 1,
+        "selection": "exact_reference",
+        "recommended_action": "inspect_exact_reference",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "formatting-map",
+            "match_basis": "exact_section_or_url",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/3080",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "map-25",
+            "match_basis": "exact_section_or_url",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/3080",
+            "independent_note": false,
+            "online_pointer_only": true,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+      },
+      "rendered_status": "Точно посочена справка, не решение за твоя текст. Провери контекста и източника.",
+      "passed": true
+    },
+    {
+      "query": "https://beron.mon.bg/rechnik/3520",
+      "assessment": {
+        "schema_version": 1,
+        "selection": "exact_reference",
+        "recommended_action": "inspect_exact_reference",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "dialog-comma-choice",
+            "match_basis": "exact_section_or_url",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/3520",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "dialog-new-thought",
+            "match_basis": "exact_section_or_url",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/3520",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "dialog-action-diagnostic",
+            "match_basis": "exact_section_or_url",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/3520",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+      },
+      "rendered_status": "Точно посочена справка, не решение за твоя текст. Провери контекста и източника.",
+      "passed": true
+    },
+    {
+      "query": "how do I put punctuation when people speak in a novel",
+      "assessment": {
+        "schema_version": 1,
+        "selection": "inferred_candidates",
+        "recommended_action": "inspect_candidates_confirm_context",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "turn",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/3520",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "interrupt",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/3520",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "formatting-map",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/3080",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+      },
+      "rendered_status": "Възможни бележки. Провери контекста и сравни източниците; няма автоматична правописна присъда.",
+      "passed": true
+    },
+    {
+      "query": "zqxvzzqvv zqxvzzqvv",
+      "assessment": {
+        "schema_version": 1,
+        "selection": "no_candidates",
+        "recommended_action": "abstain_request_context",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+      },
+      "rendered_status": "Няма подкрепено съвпадение. Дай конкретен пример или контекст.",
+      "passed": true
+    },
+    {
+      "query": "syntax-v060-arguments-adjuncts",
+      "assessment": {
+        "schema_version": 1,
+        "selection": "exact_reference",
+        "recommended_action": "inspect_exact_reference",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "syntax-v060-arguments-adjuncts",
+            "match_basis": "exact_card_id",
+            "source_kind": "other_source_pointer",
+            "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=10",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": true
+          },
+          {
+            "id": "punct-v080-question-indirect-vs-main",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/2881",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "syntax-v060-implicit-object",
+            "match_basis": "lexical_cues",
+            "source_kind": "other_source_pointer",
+            "source_url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": true
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+      },
+      "rendered_status": "Точно посочена справка, не решение за твоя текст. Провери контекста и източника.",
+      "passed": true
+    },
+    {
+      "query": "syntax-v060-share-recipient",
+      "assessment": {
+        "schema_version": 1,
+        "selection": "exact_reference",
+        "recommended_action": "inspect_exact_reference",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "syntax-v060-share-recipient",
+            "match_basis": "exact_card_id",
+            "source_kind": "ibe_language_pointer",
+            "source_url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "punct-v080-question-indirect-vs-main",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/2881",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "match_basis": "lexical_cues",
+            "source_kind": "other_source_pointer",
+            "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": true
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+      },
+      "rendered_status": "Точно посочена справка, не решение за твоя текст. Провери контекста и източника.",
+      "passed": true
+    },
+    {
+      "query": "Кога да избера друга форма?",
+      "assessment": {
+        "schema_version": 1,
+        "selection": "inferred_candidates",
+        "recommended_action": "inspect_candidates_confirm_context",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "article",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/281",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "predicate",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/331",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "orth-principle-phonetic",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/107",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+      },
+      "rendered_status": "Възможни бележки. Провери контекста и сравни източниците; няма автоматична правописна присъда.",
+      "passed": true
+    }
+  ],
+  "network_requests": 0,
+  "javascript_errors": 0,
+  "narrow_px": 384,
+  "tested_sha256": {
+    "START.html": "2e5a00e68a70914f82089d163fe8a2de23dd2b6251aa727f0f2aa01a1abc6b57",
+    "scripts/intent.py": "27f43c31c2aeb7b368306c8294fee05f5e8d871ed4d0170dbdf4f54446cbbbba",
+    "scripts/intent-web.js": "9008e915ca5411805dbec32385ac1ab6dbf7ecb6ad8c90e239f3e130dc6478f4",
+    "data/intent.js": "9c0b7505cffc72781664cc9bbd9a0d595ebb9c037d7d8e24f7b3cdd32f60d2f1"
+  }
+}

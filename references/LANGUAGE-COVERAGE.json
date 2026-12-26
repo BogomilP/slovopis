@@ -71,10 +71,16 @@
         "orth-v070-abbrev-number-context",
         "orth-v070-abbrev-lexical-type",
         "usage-v090-month-abbreviation",
-        "usage-v090-acronym-derived-word"
+        "usage-v090-acronym-derived-word",
+        "orth-v100-plural-ing",
+        "orth-v100-break-own-name",
+        "orth-v100-break-initialism",
+        "orth-v100-abbrev-contraction",
+        "orth-v100-kafyav-no-yat",
+        "orth-v100-yuriskonsult-morpheme"
       ],
-      "count": 67,
-      "new_card_count": 15,
+      "count": 73,
+      "new_card_count": 21,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/15",
         "https://beron.mon.bg/rechnik/22",
@@ -129,7 +135,13 @@
         "https://beron.mon.bg/rechnik/1896/",
         "https://beron.mon.bg/rechnik/1898",
         "https://ibl.bas.bg/pishi_pravilno/ima-li-ofitsialno-pravilo-za-sakrateni-imena-na-mesetsite-na-balgarski/",
-        "https://ibl.bas.bg/pishi_pravilno/kak-se-pishat-dumite-obrazuvani-ot-abreviaturi/"
+        "https://ibl.bas.bg/pishi_pravilno/kak-se-pishat-dumite-obrazuvani-ot-abreviaturi/",
+        "https://ibl.bas.bg/pishi_pravilno/postinzi-za-buldotsi/",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2680",
+        "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=27",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/323",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/332",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/426"
       ],
       "areas": [
         {
@@ -498,6 +510,39 @@
             "usage-v090-acronym-derived-word"
           ],
           "count": 2
+        },
+        {
+          "label": "Правопис: трудни изключения и пренасяне · 0.10",
+          "new_card_ids": [
+            "orth-v100-plural-ing",
+            "orth-v100-break-own-name",
+            "orth-v100-break-initialism",
+            "orth-v100-abbrev-contraction",
+            "orth-v100-kafyav-no-yat",
+            "orth-v100-yuriskonsult-morpheme"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/postinzi-za-buldotsi/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2680",
+            "https://beron.mon.bg/rechnik/1910",
+            "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=27",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/323",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/332",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/426"
+          ],
+          "gaps": [
+            "Selected exact spelling, abbreviation and hyphenation cases, not an exhaustive orthographic dictionary or official hyphenation engine."
+          ],
+          "card_ids": [
+            "orth-v100-plural-ing",
+            "orth-v100-break-own-name",
+            "orth-v100-break-initialism",
+            "orth-v100-abbrev-contraction",
+            "orth-v100-kafyav-no-yat",
+            "orth-v100-yuriskonsult-morpheme"
+          ],
+          "count": 6
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -614,10 +659,18 @@
         "syntax-v060-relative-reference",
         "syntax-v060-indirect-question",
         "usage-v090-leave-gender-register",
-        "usage-v090-female-consonant-vocative"
+        "usage-v090-female-consonant-vocative",
+        "gram-v100-vocative-masc-endings",
+        "gram-v100-vocative-fem-suffix",
+        "gram-v100-count-day-exception",
+        "gram-v100-count-son-exception",
+        "gram-v100-leaf-paper-plural",
+        "gram-v100-count-data",
+        "gram-v100-fixed-nickname-article",
+        "gram-v100-article-productive-name"
       ],
-      "count": 110,
-      "new_card_count": 60,
+      "count": 118,
+      "new_card_count": 68,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/288",
         "https://beron.mon.bg/rechnik/300",
@@ -725,7 +778,14 @@
         "https://ibl.bas.bg/wp-content/uploads/2021/06/29_HKrasteva_Sbornik_tom_2.pdf#page=4",
         "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=23",
         "https://ibl.bas.bg/pishi_pravilno/molba-za-otpusk-ili-molba-za-otpuska/",
-        "https://beron.mon.bg/rechnik/448"
+        "https://beron.mon.bg/rechnik/448",
+        "https://ibl.bas.bg/pishi_pravilno/zdraveyte-petre/",
+        "https://ibl.bas.bg/pishi_pravilno/zdravey-radke/",
+        "https://ibl.bas.bg/pishi_pravilno/za-dve-izklyutcheniya-pri-broynata-forma/",
+        "https://ibl.bas.bg/pishi_pravilno/na-kakvo-pishat-utchenitsite-v-na-rabotni-listove-ili-na-rabotni-listi/",
+        "https://ibl.bas.bg/pishi_pravilno/kolko-sa-na-broy-litchnite-danni/",
+        "https://ibl.bas.bg/pishi_pravilno/za-dva-osobeni-slutchaya-na-tchlenuvane/",
+        "https://ibl.bas.bg/pishi_pravilno/slutchai-na-kolebanie-pri-tchlenuvaneto-na-nyakoi-sobstveni-imena/"
       ],
       "areas": [
         {
@@ -1319,6 +1379,43 @@
             "usage-v090-female-consonant-vocative"
           ],
           "count": 2
+        },
+        {
+          "label": "Звателни форми, бройни изключения и членувани имена · 0.10",
+          "new_card_ids": [
+            "gram-v100-vocative-masc-endings",
+            "gram-v100-vocative-fem-suffix",
+            "gram-v100-count-day-exception",
+            "gram-v100-count-son-exception",
+            "gram-v100-leaf-paper-plural",
+            "gram-v100-count-data",
+            "gram-v100-fixed-nickname-article",
+            "gram-v100-article-productive-name"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/zdraveyte-petre/",
+            "https://ibl.bas.bg/pishi_pravilno/zdravey-radke/",
+            "https://ibl.bas.bg/pishi_pravilno/za-dve-izklyutcheniya-pri-broynata-forma/",
+            "https://ibl.bas.bg/pishi_pravilno/na-kakvo-pishat-utchenitsite-v-na-rabotni-listove-ili-na-rabotni-listi/",
+            "https://ibl.bas.bg/pishi_pravilno/kolko-sa-na-broy-litchnite-danni/",
+            "https://ibl.bas.bg/pishi_pravilno/za-dva-osobeni-slutchaya-na-tchlenuvane/",
+            "https://ibl.bas.bg/pishi_pravilno/slutchai-na-kolebanie-pri-tchlenuvaneto-na-nyakoi-sobstveni-imena/"
+          ],
+          "gaps": [
+            "Selected count, plural, vocative and article exceptions; not an exhaustive inflection or usage list."
+          ],
+          "card_ids": [
+            "gram-v100-vocative-masc-endings",
+            "gram-v100-vocative-fem-suffix",
+            "gram-v100-count-day-exception",
+            "gram-v100-count-son-exception",
+            "gram-v100-leaf-paper-plural",
+            "gram-v100-count-data",
+            "gram-v100-fixed-nickname-article",
+            "gram-v100-article-productive-name"
+          ],
+          "count": 8
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -1421,10 +1518,15 @@
         "punct-v080-quote-question-mid-clause",
         "punct-v080-date-partial-range",
         "punct-v080-question-indirect-vs-main",
-        "punct-v080-exclaim-predicate-interjection"
+        "punct-v080-exclaim-predicate-interjection",
+        "punct-v100-dash-institution-branch",
+        "punct-v100-kakto-i-coordination",
+        "punct-v100-molya-predicate-address",
+        "punct-v100-ellipsis-after-abbreviation",
+        "punct-v100-no-quotes-numeric-name"
       ],
-      "count": 96,
-      "new_card_count": 14,
+      "count": 101,
+      "new_card_count": 19,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/1944",
         "https://beron.mon.bg/rechnik/1947",
@@ -1501,7 +1603,12 @@
         "https://beron.mon.bg/rechnik/3709",
         "https://beron.mon.bg/rechnik/2409",
         "https://beron.mon.bg/rechnik/2632",
-        "https://beron.mon.bg/rechnik/2714"
+        "https://beron.mon.bg/rechnik/2714",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-utochneniya-doplnitelni-svedeniya-ili-poyasneniya-2/1869",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-ednorodni-chasti-izbroyavane-sotnositelni-syuzi-4/2352",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-ednorodni-chasti-izbroyavane-sotnositelni-syuzi-4/1868",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1936",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/schetavane-na-punktuatsionni-i-nepunktuatsionni-znatsi-v-teksta-3/2158"
       ],
       "areas": [
         {
@@ -1959,6 +2066,39 @@
             "punct-v080-exclaim-predicate-interjection"
           ],
           "count": 7
+        },
+        {
+          "label": "Уточнения, съюзи, моля, кавички и многоточие · 0.10",
+          "new_card_ids": [
+            "punct-v100-dash-institution-branch",
+            "punct-v100-kakto-i-coordination",
+            "punct-v100-molya-predicate-address",
+            "punct-v100-ellipsis-after-abbreviation",
+            "punct-v100-no-quotes-numeric-name"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-utochneniya-doplnitelni-svedeniya-ili-poyasneniya-2/1869",
+            "https://beron.mon.bg/rechnik/2522",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-ednorodni-chasti-izbroyavane-sotnositelni-syuzi-4/2352",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-ednorodni-chasti-izbroyavane-sotnositelni-syuzi-4/1868",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1936",
+            "https://beron.mon.bg/rechnik/2029",
+            "https://beron.mon.bg/rechnik/2130",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/schetavane-na-punktuatsionni-i-nepunktuatsionni-znatsi-v-teksta-3/2158",
+            "https://beron.mon.bg/rechnik/2760"
+          ],
+          "gaps": [
+            "Selected context-dependent boundaries and combined signs; no general automatic punctuation validator."
+          ],
+          "card_ids": [
+            "punct-v100-dash-institution-branch",
+            "punct-v100-kakto-i-coordination",
+            "punct-v100-molya-predicate-address",
+            "punct-v100-ellipsis-after-abbreviation",
+            "punct-v100-no-quotes-numeric-name"
+          ],
+          "count": 5
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -2010,10 +2150,19 @@
         "cap-v090-religious-sacred-name",
         "cap-v090-divine-idiom",
         "cap-v090-field-degree-context",
-        "cap-v090-formal-title-address"
+        "cap-v090-formal-title-address",
+        "cap-v100-expanded-era-name",
+        "cap-v100-symbolic-common-noun",
+        "cap-v100-courtly-titulature",
+        "cap-v100-municipality-territory-body",
+        "cap-v100-department-label",
+        "cap-v100-greetings-named-event",
+        "cap-v100-saint-name-context",
+        "cap-v100-numbered-document-name",
+        "cap-v100-document-title-vs-description"
       ],
-      "count": 45,
-      "new_card_count": 21,
+      "count": 54,
+      "new_card_count": 30,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/821",
         "https://beron.mon.bg/rechnik/901",
@@ -2064,7 +2213,18 @@
         "https://beron.mon.bg/rechnik/1036",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1315",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
-        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/2162"
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/2162",
+        "https://beron.mon.bg/rechnik/1079",
+        "https://beron.mon.bg/rechnik/1163",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-administrativni-edinitsi-institutsii-organizatsii-trgovski-obekti-10/354",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-administrativni-edinitsi-institutsii-organizatsii-trgovski-obekti-10/677",
+        "https://ibl.bas.bg/pishi_pravilno/tchestito-zavarshvane/",
+        "https://ibl.bas.bg/pishi_pravilno/za-pravopisa-na-prilagatelnoto-sveti/",
+        "https://beron.mon.bg/rechnik/1183",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/1831",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/1597",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/1260",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/2527"
       ],
       "areas": [
         {
@@ -2325,6 +2485,50 @@
             "cap-v090-formal-title-address"
           ],
           "count": 4
+        },
+        {
+          "label": "Контекстни имена, документи и стилистика · 0.10",
+          "new_card_ids": [
+            "cap-v100-expanded-era-name",
+            "cap-v100-symbolic-common-noun",
+            "cap-v100-courtly-titulature",
+            "cap-v100-municipality-territory-body",
+            "cap-v100-department-label",
+            "cap-v100-greetings-named-event",
+            "cap-v100-saint-name-context",
+            "cap-v100-numbered-document-name",
+            "cap-v100-document-title-vs-description"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/1079",
+            "https://beron.mon.bg/rechnik/1163",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-administrativni-edinitsi-institutsii-organizatsii-trgovski-obekti-10/354",
+            "https://beron.mon.bg/rechnik/901",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-administrativni-edinitsi-institutsii-organizatsii-trgovski-obekti-10/677",
+            "https://ibl.bas.bg/pishi_pravilno/tchestito-zavarshvane/",
+            "https://ibl.bas.bg/pishi_pravilno/za-pravopisa-na-prilagatelnoto-sveti/",
+            "https://beron.mon.bg/rechnik/1183",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/1831",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/1597",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/1260",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/2527"
+          ],
+          "gaps": [
+            "Selected contextual writing and honorific examples; exact institutional/official names and every possible stylistic case require source verification."
+          ],
+          "card_ids": [
+            "cap-v100-expanded-era-name",
+            "cap-v100-symbolic-common-noun",
+            "cap-v100-courtly-titulature",
+            "cap-v100-municipality-territory-body",
+            "cap-v100-department-label",
+            "cap-v100-greetings-named-event",
+            "cap-v100-saint-name-context",
+            "cap-v100-numbered-document-name",
+            "cap-v100-document-title-vs-description"
+          ],
+          "count": 9
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -2376,10 +2580,20 @@
         "comp-v080-toku-fixed-adverb",
         "comp-v080-other-day",
         "comp-v080-sound-interjection",
-        "comp-v080-traditional-foreign-spelling"
+        "comp-v080-traditional-foreign-spelling",
+        "comp-v100-shared-ending-omission",
+        "comp-v100-degree-nonadjective",
+        "comp-v100-negative-participle-function",
+        "comp-v100-nedo-prefix",
+        "comp-v100-repeated-adjective-agreement",
+        "comp-v100-job-title-phrase",
+        "comp-v100-numeric-inflection",
+        "comp-v100-latin-inflection",
+        "comp-v100-creative-phrase-hyphen",
+        "comp-v100-color-modifier-scope"
       ],
-      "count": 45,
-      "new_card_count": 18,
+      "count": 55,
+      "new_card_count": 28,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/1213",
         "https://beron.mon.bg/rechnik/1227",
@@ -2423,7 +2637,18 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/1176",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1090",
         "https://beron.mon.bg/rechnik/1564",
-        "https://beron.mon.bg/rechnik/1644"
+        "https://beron.mon.bg/rechnik/1644",
+        "https://beron.mon.bg/rechnik/1648",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/otritsatelna-chastitsa-ne-9/1752",
+        "https://beron.mon.bg/rechnik/1524",
+        "https://beron.mon.bg/rechnik/1592",
+        "https://beron.mon.bg/rechnik/2964",
+        "https://beron.mon.bg/rechnik/2853",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/294",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/725",
+        "https://beron.mon.bg/rechnik/1274",
+        "https://beron.mon.bg/rechnik/2999",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-i-prichastiya-svetlosin-cherno-byal-25-metrov-mnogoobeshchavashch-1/2607"
       ],
       "areas": [
         {
@@ -2678,6 +2903,55 @@
             "comp-v080-traditional-foreign-spelling"
           ],
           "count": 2
+        },
+        {
+          "label": "Сложни думи, частици, числови и графични съчетания · 0.10",
+          "new_card_ids": [
+            "comp-v100-shared-ending-omission",
+            "comp-v100-degree-nonadjective",
+            "comp-v100-negative-participle-function",
+            "comp-v100-nedo-prefix",
+            "comp-v100-repeated-adjective-agreement",
+            "comp-v100-job-title-phrase",
+            "comp-v100-numeric-inflection",
+            "comp-v100-latin-inflection",
+            "comp-v100-creative-phrase-hyphen",
+            "comp-v100-color-modifier-scope"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/1648",
+            "https://beron.mon.bg/rechnik/1661",
+            "https://beron.mon.bg/rechnik/1689",
+            "https://beron.mon.bg/rechnik/1706",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/otritsatelna-chastitsa-ne-9/1752",
+            "https://beron.mon.bg/rechnik/1524",
+            "https://beron.mon.bg/rechnik/1592",
+            "https://beron.mon.bg/rechnik/2964",
+            "https://beron.mon.bg/rechnik/2853",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/294",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/725",
+            "https://beron.mon.bg/rechnik/1274",
+            "https://beron.mon.bg/rechnik/2999",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-i-prichastiya-svetlosin-cherno-byal-25-metrov-mnogoobeshchavashch-1/2607",
+            "https://beron.mon.bg/rechnik/1511"
+          ],
+          "gaps": [
+            "Selected distinct word-boundary and graphic patterns; lexicalized exceptions remain incomplete."
+          ],
+          "card_ids": [
+            "comp-v100-shared-ending-omission",
+            "comp-v100-degree-nonadjective",
+            "comp-v100-negative-participle-function",
+            "comp-v100-nedo-prefix",
+            "comp-v100-repeated-adjective-agreement",
+            "comp-v100-job-title-phrase",
+            "comp-v100-numeric-inflection",
+            "comp-v100-latin-inflection",
+            "comp-v100-creative-phrase-hyphen",
+            "comp-v100-color-modifier-scope"
+          ],
+          "count": 10
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -3384,9 +3658,15 @@
         "orth-v070-abbrev-number-context",
         "orth-v070-abbrev-lexical-type",
         "usage-v090-month-abbreviation",
-        "usage-v090-acronym-derived-word"
+        "usage-v090-acronym-derived-word",
+        "orth-v100-plural-ing",
+        "orth-v100-break-own-name",
+        "orth-v100-break-initialism",
+        "orth-v100-abbrev-contraction",
+        "orth-v100-kafyav-no-yat",
+        "orth-v100-yuriskonsult-morpheme"
       ],
-      "count": 67,
+      "count": 73,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "grammar": {
@@ -3501,9 +3781,17 @@
         "syntax-v060-relative-reference",
         "syntax-v060-indirect-question",
         "usage-v090-leave-gender-register",
-        "usage-v090-female-consonant-vocative"
+        "usage-v090-female-consonant-vocative",
+        "gram-v100-vocative-masc-endings",
+        "gram-v100-vocative-fem-suffix",
+        "gram-v100-count-day-exception",
+        "gram-v100-count-son-exception",
+        "gram-v100-leaf-paper-plural",
+        "gram-v100-count-data",
+        "gram-v100-fixed-nickname-article",
+        "gram-v100-article-productive-name"
       ],
-      "count": 110,
+      "count": 118,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "punctuation": {
@@ -3604,9 +3892,14 @@
         "punct-v080-quote-question-mid-clause",
         "punct-v080-date-partial-range",
         "punct-v080-question-indirect-vs-main",
-        "punct-v080-exclaim-predicate-interjection"
+        "punct-v080-exclaim-predicate-interjection",
+        "punct-v100-dash-institution-branch",
+        "punct-v100-kakto-i-coordination",
+        "punct-v100-molya-predicate-address",
+        "punct-v100-ellipsis-after-abbreviation",
+        "punct-v100-no-quotes-numeric-name"
       ],
-      "count": 96,
+      "count": 101,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "1936": {
@@ -3707,9 +4000,14 @@
         "punct-v080-quote-question-mid-clause",
         "punct-v080-date-partial-range",
         "punct-v080-question-indirect-vs-main",
-        "punct-v080-exclaim-predicate-interjection"
+        "punct-v080-exclaim-predicate-interjection",
+        "punct-v100-dash-institution-branch",
+        "punct-v100-kakto-i-coordination",
+        "punct-v100-molya-predicate-address",
+        "punct-v100-ellipsis-after-abbreviation",
+        "punct-v100-no-quotes-numeric-name"
       ],
-      "count": 96,
+      "count": 101,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "capitalization": {
@@ -3759,9 +4057,18 @@
         "cap-v090-religious-sacred-name",
         "cap-v090-divine-idiom",
         "cap-v090-field-degree-context",
-        "cap-v090-formal-title-address"
+        "cap-v090-formal-title-address",
+        "cap-v100-expanded-era-name",
+        "cap-v100-symbolic-common-noun",
+        "cap-v100-courtly-titulature",
+        "cap-v100-municipality-territory-body",
+        "cap-v100-department-label",
+        "cap-v100-greetings-named-event",
+        "cap-v100-saint-name-context",
+        "cap-v100-numbered-document-name",
+        "cap-v100-document-title-vs-description"
       ],
-      "count": 45,
+      "count": 54,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "818": {
@@ -3811,9 +4118,18 @@
         "cap-v090-religious-sacred-name",
         "cap-v090-divine-idiom",
         "cap-v090-field-degree-context",
-        "cap-v090-formal-title-address"
+        "cap-v090-formal-title-address",
+        "cap-v100-expanded-era-name",
+        "cap-v100-symbolic-common-noun",
+        "cap-v100-courtly-titulature",
+        "cap-v100-municipality-territory-body",
+        "cap-v100-department-label",
+        "cap-v100-greetings-named-event",
+        "cap-v100-saint-name-context",
+        "cap-v100-numbered-document-name",
+        "cap-v100-document-title-vs-description"
       ],
-      "count": 45,
+      "count": 54,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "compounds": {
@@ -3863,9 +4179,19 @@
         "comp-v080-toku-fixed-adverb",
         "comp-v080-other-day",
         "comp-v080-sound-interjection",
-        "comp-v080-traditional-foreign-spelling"
+        "comp-v080-traditional-foreign-spelling",
+        "comp-v100-shared-ending-omission",
+        "comp-v100-degree-nonadjective",
+        "comp-v100-negative-participle-function",
+        "comp-v100-nedo-prefix",
+        "comp-v100-repeated-adjective-agreement",
+        "comp-v100-job-title-phrase",
+        "comp-v100-numeric-inflection",
+        "comp-v100-latin-inflection",
+        "comp-v100-creative-phrase-hyphen",
+        "comp-v100-color-modifier-scope"
       ],
-      "count": 45,
+      "count": 55,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "1213": {
@@ -3915,9 +4241,19 @@
         "comp-v080-toku-fixed-adverb",
         "comp-v080-other-day",
         "comp-v080-sound-interjection",
-        "comp-v080-traditional-foreign-spelling"
+        "comp-v080-traditional-foreign-spelling",
+        "comp-v100-shared-ending-omission",
+        "comp-v100-degree-nonadjective",
+        "comp-v100-negative-participle-function",
+        "comp-v100-nedo-prefix",
+        "comp-v100-repeated-adjective-agreement",
+        "comp-v100-job-title-phrase",
+        "comp-v100-numeric-inflection",
+        "comp-v100-latin-inflection",
+        "comp-v100-creative-phrase-hyphen",
+        "comp-v100-color-modifier-scope"
       ],
-      "count": 45,
+      "count": 55,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "names": {
@@ -4138,5 +4474,5 @@
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     }
   },
-  "unique_new_card_count": 158
+  "unique_new_card_count": 196
 }

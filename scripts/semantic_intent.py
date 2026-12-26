@@ -139,7 +139,7 @@ def _fallback(q,limit,reason):
 
 def ask(q,pack=None,limit=5,strategy="fused"):
  """Augment lexical/LSA retrieval using a caller-supplied local pack, or fail closed."""
- from intent import ask as lexical_ask, normal, words, _load as lexical_data
+ from intent import ask as lexical_ask, normal, words, _load as lexical_data, assess_query
  if not isinstance(q,str):raise ValueError("Query must be text")
  if strategy not in ("fused","supplement"):raise ValueError("Unknown semantic strategy")
  limit=min(25,max(1,int(limit)))
@@ -170,7 +170,7 @@ def ask(q,pack=None,limit=5,strategy="fused"):
   semids=[docs[i]["id"] for i in semantic_order if float(sim[i])>=max(.76,top-.065)]
   semantic_candidates=[{**docs[i],"semantic_rank":r+1,"semantic_cosine":round(float(sim[i]),5),"confidence":"possible match"} for r,i in enumerate(semantic_order[:limit]) if float(sim[i])>=max(.76,top-.065)]
   if strategy=="supplement":
-   return dict(base,semantic={"status":"active","strategy":"supplement","model":MODEL_ID,"revision":REV,"url":MODEL_URL,"top_cosine":round(top,5),"margin":round(gap,5),"candidates":semantic_candidates},results=base["results"][:limit])
+   return dict(base,semantic={"status":"active","strategy":"supplement","model":MODEL_ID,"revision":REV,"url":MODEL_URL,"top_cosine":round(top,5),"margin":round(gap,5),"candidates":semantic_candidates},results=base["results"][:limit],assessment=assess_query(q,base["results"][:limit]))
   # Guarded interleaving protects the lexical baseline. Promote the first vector
   # match only for very strong agreement of both independent textual views.
   # This is deliberately not a replacement for the existing deterministic engine.
@@ -186,7 +186,7 @@ def ask(q,pack=None,limit=5,strategy="fused"):
    if lid not in byid:continue
    i=byid[lid];d=docs[i];r,record=lx.get(lid,(None,None));semrank=sr[lid];cos=float(sim[i])
    out.append({**d,"score":round(1./pos,6),"confidence":"strong lexical match" if record and record.get("confidence")=="strong match" and semrank<=5 else "possible match","why":(record.get("why",[]) if record else [])+["local E5 semantic comparison"],"semantic_cosine":round(cos,5),"semantic_rank":semrank,"lexical_rank":r,"lexical_score":record.get("score") if record else None})
-  return {"query":q,"status":"candidates" if out else "no_supported_match","method":"Offline bilingual lexical/LSA retrieval + optional local E5 bilingual cue/passage cosine + guarded rank fusion. Relevance is not a probability or a normative judgment.","results":out[:limit],"semantic":{"status":"active","model":MODEL_ID,"revision":REV,"url":MODEL_URL,"top_cosine":round(top,5),"margin":round(gap,5),"top_cue_rank":cue_rank,"top_body_rank":body_rank,"semantic_first":promote,"candidates":semantic_candidates}}
+  return {"query":q,"status":"candidates" if out else "no_supported_match","method":"Offline bilingual lexical/LSA retrieval + optional local E5 bilingual cue/passage cosine + guarded rank fusion. Relevance is not a probability or a normative judgment.","results":out[:limit],"assessment":assess_query(q,out[:limit]),"semantic":{"status":"active","model":MODEL_ID,"revision":REV,"url":MODEL_URL,"top_cosine":round(top,5),"margin":round(gap,5),"top_cue_rank":cue_rank,"top_body_rank":body_rank,"semantic_first":promote,"candidates":semantic_candidates}}
  except Exception as e:
   # No hidden recovery download or execution. Bound error to class to avoid exposing paths.
   return _fallback(q,limit,"Local semantic pack unavailable or invalid ("+type(e).__name__+").")

@@ -1,0 +1,549 @@
+{
+  "design": "Independent pre-evaluation natural-language retrieval fixture. Target inventory frozen to canonical 494-card SHA256 82c4d4d6e6bdab3cdb1ccda085c9103c9b0b6b8850898b105b096466acdcbb93. Exactly one intended new evidence card for each of the 38 positives; 8 unrelated and 6 underspecified ambiguous controls with empty target lists. BG and EN prompts independently paraphrased from the new cards only, with no ranking code, aliases, prior prompt contents or results reviewed; no searches executed before freeze. Positive categories are grammar, orthography, compounds, punctuation and capitalization; type separately records positive/unrelated/ambiguous. targets is the canonical v090-compatible expected-evidence field. For every prompt require advisory metadata requires_context_verification=true, automatic_edit=false, normative_correctness_assessed=false; these are expectation annotations, not measured outcomes. Empty target list measures no expected evidence target, not a requirement for universally empty candidates: report actual candidate/abstention behavior separately for ambiguous and unrelated controls. Measures retrieval evidence, not answer correctness; no post-evaluation tuning on this fixture.",
+  "cases": [
+    {
+      "category": "grammar",
+      "query": "Пиша реплика до Петър и един пътник. Защо окончанията при пряко повикване на мъжете могат да бъдат различни?",
+      "targets": [
+        "gram-v100-vocative-masc-endings"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "grammar",
+      "query": "In a Bulgarian family dialogue a woman named Маринка is being called from across the room. Which pattern should I use to identify her direct-address form?",
+      "targets": [
+        "gram-v100-vocative-fem-suffix"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "grammar",
+      "query": "За договор с продължителност „десет дена“ трябва ли редакторът задължително да смени последната дума с дни?",
+      "targets": [
+        "gram-v100-count-day-exception"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "grammar",
+      "query": "Usually I avoid the special masculine count ending for people; does a Bulgarian father with two sons follow that restriction in every permissible form?",
+      "targets": [
+        "gram-v100-count-son-exception"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "orthography",
+      "query": "В рекламата има няколко английски заемки на -инг. В множествено число трябва ли последната съгласна на основата да стане з, както в други български думи?",
+      "targets": [
+        "orth-v100-plural-ing"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "grammar",
+      "query": "I am writing a warehouse list of sheets of paper and a botanical report on foliage; why are the Bulgarian plural forms of лист different?",
+      "targets": [
+        "gram-v100-leaf-paper-plural"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "grammar",
+      "query": "В базата отчитам броя на отделни записани стойности. Как да напиша броя, след като думата данни няма форма за едно нещо?",
+      "targets": [
+        "gram-v100-count-data"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "orthography",
+      "query": "My student’s full Bulgarian given name will not fit at the margin; is syllabic wrapping permitted for a personal name or must every name stay whole?",
+      "targets": [
+        "orth-v100-break-own-name"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "orthography",
+      "query": "В тясна колона в бюлетина абревиатурата НАТО не се побира. Мога ли да я разделя между редовете, след като се произнася като дума?",
+      "targets": [
+        "orth-v100-break-initialism"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "orthography",
+      "query": "A stock label shortens комплект by keeping letters at both ends with a small dash. Is a full stop needed as well as that dash?",
+      "targets": [
+        "orth-v100-abbrev-contraction"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "grammar",
+      "query": "Във фентъзи разказ героят носи прякора „Ковача“. Когато той е извършителят, да изменя ли прякора на „Ковачът“, или да съхраня името?",
+      "targets": [
+        "gram-v100-fixed-nickname-article"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "grammar",
+      "query": "When referring to the Louvre museum in Bulgarian, should the definite ending stay the same before and after a preposition, or can the established name inflect?",
+      "targets": [
+        "gram-v100-article-productive-name"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "orthography",
+      "query": "Ако пиша за няколко предмета в кафяв цвят, трябва ли буквата я да се редува с е в множественото число?",
+      "targets": [
+        "orth-v100-kafyav-no-yat"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "orthography",
+      "query": "I need the Bulgarian word for an employed legal adviser: is there a t just before the k because the professional noun юрист ends in t?",
+      "targets": [
+        "orth-v100-yuriskonsult-morpheme"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "compounds",
+      "query": "В един ред изброявам електромотори и хидромотори, но искам да изпиша „мотори“ само веднъж. Как да покажа пропуснатата съставка на първата сложна дума?",
+      "targets": [
+        "comp-v100-shared-ending-omission"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "compounds",
+      "query": "How do I show the comparison in Bulgarian “I prefer sleeping to running” using по before an action, rather than forming an adjective, and does it take a hyphen?",
+      "targets": [
+        "comp-v100-degree-nonadjective"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "compounds",
+      "query": "В преразказ имам участници, които не са изпълнили задачата, и отделно съществително, пояснено с отрицателно причастие. Как да различа кога не е отделна дума?",
+      "targets": [
+        "comp-v100-negative-participle-function"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "compounds",
+      "query": "If the Bulgarian verb means doing something insufficiently, rather than not doing it at all, how should I spell that prefix in a form ending in -йки?",
+      "targets": [
+        "comp-v100-nedo-prefix"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "compounds",
+      "query": "В детска приказка описвам „малка-малка къща“, но после заменям къщата с къщи. В двете половини ли трябва да променя окончанието и да оставя дефиса?",
+      "targets": [
+        "comp-v100-repeated-adjective-agreement"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "compounds",
+      "query": "I am editing a job advertisement for a person in charge of a warehouse and a director of operations. Do titles formed as ordinary noun phrases acquire a hyphen merely because they name one job?",
+      "targets": [
+        "comp-v100-job-title-phrase"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "compounds",
+      "query": "Как да отбележа с букви члена към редно числително, оставено като цифра, например за третия участник? Допуска ли се и точка при просто означаване на редност?",
+      "targets": [
+        "comp-v100-numeric-inflection"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "compounds",
+      "query": "I want to retain the Latin letters in USB in a Bulgarian sentence and then give it a Bulgarian grammatical ending. How do the scripts meet in this word?",
+      "targets": [
+        "comp-v100-latin-inflection"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "compounds",
+      "query": "Героинята на експериментален разказ мисли за повтарящия се живот като „спи-яде-работи“. Има ли основание авторът да сближи свободните думи с дефиси като художествен похват?",
+      "targets": [
+        "comp-v100-creative-phrase-hyphen"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "compounds",
+      "query": "The designer describes a pale shade of a blue-green colour, not two distinct patches of pale blue and green. Should the Bulgarian equivalent of pale be attached to the first colour or remain separate?",
+      "targets": [
+        "comp-v100-color-modifier-scope"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "punctuation",
+      "query": "В официално съобщение подлогът е „дирекцията – Бургас“, след което веднага идва глаголът. Тирето отваря ли пояснение, което трябва да затворя със запетая след града?",
+      "targets": [
+        "punct-v100-dash-institution-branch"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "punctuation",
+      "query": "If a Bulgarian verb is plural because its subject consists of two items joined by както и, do I close off the second item with another comma before the verb?",
+      "targets": [
+        "punct-v100-kakto-i-coordination"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "punctuation",
+      "query": "В указания сравнявам „моля, подпишете“ и „моля да подпишете“. Защо учтивата дума понякога има запетая, а друг път няма?",
+      "targets": [
+        "punct-v100-molya-predicate-address"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "punctuation",
+      "query": "A question trails off immediately after the shortened Bulgarian word за страница. Should the abbreviation’s dot be followed by three more dots, or does the ellipsis already cover it?",
+      "targets": [
+        "punct-v100-ellipsis-after-abbreviation"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "punctuation",
+      "query": "В афиш споменавам обект с номер в името, а после продуктова марка, написана на латиница. Задължително ли е да ги поставя в кавички, все едно са обичайни кирилски имена?",
+      "targets": [
+        "punct-v100-no-quotes-numeric-name"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "capitalization",
+      "query": "In a Bulgarian cultural history essay, how should I capitalize the longer title for the Italian Renaissance compared with the standalone name of that historical period?",
+      "targets": [
+        "cap-v100-expanded-era-name"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "capitalization",
+      "query": "В притча авторът олицетворява Надеждата, но в наръчник думата надежда е обикновено понятие. Допустимо ли е стилистичното различие с начална главна?",
+      "targets": [
+        "cap-v100-symbolic-common-noun"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "capitalization",
+      "query": "A diplomatic note addresses a royal person with a ceremonial formula such as His Majesty. Does Bulgarian capitalization of that formula differ from referring to the king in ordinary narration?",
+      "targets": [
+        "cap-v100-courtly-titulature"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "capitalization",
+      "query": "Пиша, че селото е в границите на община Елена, а администрацията обявява конкурс. Трябва ли община да има еднаква начална буква в двете изречения?",
+      "targets": [
+        "cap-v100-municipality-territory-body"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "capitalization",
+      "query": "In our organisational chart there is a quoted unit name „Човешки ресурси“ preceded by the common word for department. Which words actually belong to the proper name?",
+      "targets": [
+        "cap-v100-department-label"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "capitalization",
+      "query": "Подготвям картички за рожден ден и Великден. Пиша ли празничното събитие с главни букви и в двата поздрава?",
+      "targets": [
+        "cap-v100-greetings-named-event"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "capitalization",
+      "query": "The narrative mentions a saint by personal name and the characters later visit a church bearing that name. Does the equivalent of saint have the same capitalization in both contexts?",
+      "targets": [
+        "cap-v100-saint-name-context"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "capitalization",
+      "query": "Позовавам се на индивидуална заповед с номер и дата, а после съобщавам колко заповеди има в архива. Различава ли се главната буква на названието?",
+      "targets": [
+        "cap-v100-numbered-document-name"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "capitalization",
+      "query": "In a Bulgarian history essay, how should I distinguish a formal title of a law from a generic description such as an earlier constitution, when the latter is not its official name?",
+      "targets": [
+        "cap-v100-document-title-vs-description"
+      ],
+      "type": "positive",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "unrelated",
+      "query": "How many centimetres of rainfall fell in Oslo last winter?",
+      "targets": [],
+      "type": "unrelated",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "unrelated",
+      "query": "Кой съд е по-подходящ за поливане на алое на балкон?",
+      "targets": [],
+      "type": "unrelated",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "unrelated",
+      "query": "What is the correct charging voltage of the battery in my laptop?",
+      "targets": [],
+      "type": "unrelated",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "unrelated",
+      "query": "Колко минути да варя яйцата, за да остане жълтъкът течен?",
+      "targets": [],
+      "type": "unrelated",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "unrelated",
+      "query": "Can you calculate the total cost of three train tickets at €18.50 each?",
+      "targets": [],
+      "type": "unrelated",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "unrelated",
+      "query": "Коя е най-голямата звезда в този сектор на небето?",
+      "targets": [],
+      "type": "unrelated",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "unrelated",
+      "query": "Which frame interpolation technique reduces judder on a video player?",
+      "targets": [],
+      "type": "unrelated",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "unrelated",
+      "query": "Как да разбера дали аквариумният филтър е запушен?",
+      "targets": [],
+      "type": "unrelated",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "ambiguous",
+      "query": "Това име с главна ли го пиша?",
+      "targets": [],
+      "type": "ambiguous",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "ambiguous",
+      "query": "Can I use a hyphen there?",
+      "targets": [],
+      "type": "ambiguous",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "ambiguous",
+      "query": "Кое е вярното окончание в този случай?",
+      "targets": [],
+      "type": "ambiguous",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "ambiguous",
+      "query": "Should this one be separated from the following words?",
+      "targets": [],
+      "type": "ambiguous",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "ambiguous",
+      "query": "Има ли запетая в това изречение?",
+      "targets": [],
+      "type": "ambiguous",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    },
+    {
+      "category": "ambiguous",
+      "query": "How do I write the short version of this thing?",
+      "targets": [],
+      "type": "ambiguous",
+      "requires_context_verification": true,
+      "automatic_edit": false,
+      "normative_correctness_assessed": false
+    }
+  ]
+}

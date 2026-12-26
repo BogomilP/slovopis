@@ -1,0 +1,4953 @@
+{
+  "checks": [
+    {
+      "name": "Ask by idea default",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START connect-src none CSP",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon navigation present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All frozen deterministic queries match browser",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All frozen advisory assessments match Python and live DOM data attributes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All scopes equal CLI and expected count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "3080 starts with overview",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All eight coverage group views agree with CLI areas, exact IDs and source URLs",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Usage coverage exact alias is three areas and nineteen cards",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Supporting URL exact section and visible reference",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Supporting URL exact ask selects linked card and agrees with CLI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Descriptive research label ask",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Descriptive research label rules",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Consultation remains distinct",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START narrow layout",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon connect-src none CSP",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Morphology browser distinguishes both licenses",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "EuroVoc separately labeled source, not IATE",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "IATE separately labeled historical source, not EuroVoc",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All eleven modes + four missing-word probes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon narrow layout",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Zero HTTP(S) requests",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero JS errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero failed resources",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "scope_results": {
+    "3080": {
+      "expected_count": 73,
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    },
+    "https://beron.mon.bg/rechnik/3080": {
+      "expected_count": 73,
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    },
+    "3520": {
+      "expected_count": 9,
+      "cli": 9,
+      "browser": 9,
+      "parity": true
+    },
+    "https://beron.mon.bg/rechnik/3520": {
+      "expected_count": 9,
+      "cli": 9,
+      "browser": 9,
+      "parity": true
+    },
+    "1936": {
+      "expected_count": 101,
+      "cli": 101,
+      "browser": 101,
+      "parity": true
+    },
+    "https://beron.mon.bg/rechnik/1936": {
+      "expected_count": 101,
+      "cli": 101,
+      "browser": 101,
+      "parity": true
+    },
+    "orthography": {
+      "expected_count": 73,
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    },
+    "grammar": {
+      "expected_count": 118,
+      "cli": 118,
+      "browser": 118,
+      "parity": true
+    },
+    "punctuation": {
+      "expected_count": 101,
+      "cli": 101,
+      "browser": 101,
+      "parity": true
+    },
+    "capitalization": {
+      "expected_count": 54,
+      "cli": 54,
+      "browser": 54,
+      "parity": true
+    },
+    "compounds": {
+      "expected_count": 55,
+      "cli": 55,
+      "browser": 55,
+      "parity": true
+    },
+    "names": {
+      "expected_count": 24,
+      "cli": 24,
+      "browser": 24,
+      "parity": true
+    },
+    "formatting": {
+      "expected_count": 73,
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    },
+    "usage": {
+      "expected_count": 19,
+      "cli": 19,
+      "browser": 19,
+      "parity": true
+    }
+  },
+  "case_parity": [
+    {
+      "query": "Пиша реплика до Петър и един пътник. Защо окончанията при пряко повикване на мъжете могат да бъдат различни?",
+      "browser": [
+        "usage-v050-tact",
+        "syntax-v060-reply-object",
+        "gram-agree-unit",
+        "gram-v050-shared-modifier-nearest",
+        "cap-v090-formal-title-address"
+      ],
+      "deterministic_cli": [
+        "usage-v050-tact",
+        "syntax-v060-reply-object",
+        "gram-agree-unit",
+        "gram-v050-shared-modifier-nearest",
+        "cap-v090-formal-title-address"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "In a Bulgarian family dialogue a woman named Маринка is being called from across the room. Which pattern should I use to identify her direct-address form?",
+      "browser": [
+        "address",
+        "gram-vocative-title",
+        "polite",
+        "usage-v090-female-consonant-vocative",
+        "cap-v090-formal-title-address"
+      ],
+      "deterministic_cli": [
+        "address",
+        "gram-vocative-title",
+        "polite",
+        "usage-v090-female-consonant-vocative",
+        "cap-v090-formal-title-address"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "За договор с продължителност „десет дена“ трябва ли редакторът задължително да смени последната дума с дни?",
+      "browser": [
+        "gram-v100-count-day-exception",
+        "gram-count-person-object",
+        "syntax-v060-delay-measure",
+        "punct-numeric-unit",
+        "names-original-identity"
+      ],
+      "deterministic_cli": [
+        "gram-v100-count-day-exception",
+        "gram-count-person-object",
+        "syntax-v060-delay-measure",
+        "punct-numeric-unit",
+        "names-original-identity"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Usually I avoid the special masculine count ending for people; does a Bulgarian father with two sons follow that restriction in every permissible form?",
+      "browser": [
+        "gram-count-person",
+        "count",
+        "article",
+        "gram-article-hard",
+        "gram-count-person-object"
+      ],
+      "deterministic_cli": [
+        "gram-count-person",
+        "count",
+        "article",
+        "gram-article-hard",
+        "gram-count-person-object"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В рекламата има няколко английски заемки на -инг. В множествено число трябва ли последната съгласна на основата да стане з, както в други български думи?",
+      "browser": [
+        "orth-v100-plural-ing",
+        "cap-title-multiword",
+        "comp-v080-multiword-numeral-adjective",
+        "lang",
+        "gram-plural-double-i"
+      ],
+      "deterministic_cli": [
+        "orth-v100-plural-ing",
+        "cap-title-multiword",
+        "comp-v080-multiword-numeral-adjective",
+        "lang",
+        "gram-plural-double-i"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I am writing a warehouse list of sheets of paper and a botanical report on foliage; why are the Bulgarian plural forms of лист different?",
+      "browser": [
+        "gram-v100-leaf-paper-plural",
+        "comp-v080-historical-adverb",
+        "yat",
+        "count",
+        "usage-v050-mail-plural"
+      ],
+      "deterministic_cli": [
+        "gram-v100-leaf-paper-plural",
+        "comp-v080-historical-adverb",
+        "yat",
+        "count",
+        "usage-v050-mail-plural"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В базата отчитам броя на отделни записани стойности. Как да напиша броя, след като думата данни няма форма за едно нещо?",
+      "browser": [
+        "count",
+        "gram-v100-count-data",
+        "punct-dash-range",
+        "gram-plural-double-i",
+        "usage-v050-cappuccino-plural"
+      ],
+      "deterministic_cli": [
+        "count",
+        "gram-v100-count-data",
+        "punct-dash-range",
+        "gram-plural-double-i",
+        "usage-v050-cappuccino-plural"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "My student’s full Bulgarian given name will not fit at the margin; is syllabic wrapping permitted for a personal name or must every name stay whole?",
+      "browser": [
+        "predicate",
+        "gram-article-copula",
+        "cap-v070-compound-possessive",
+        "orth-break-dzh-dz",
+        "sound-name"
+      ],
+      "deterministic_cli": [
+        "predicate",
+        "gram-article-copula",
+        "cap-v070-compound-possessive",
+        "orth-break-dzh-dz",
+        "sound-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В тясна колона в бюлетина абревиатурата НАТО не се побира. Мога ли да я разделя между редовете, след като се произнася като дума?",
+      "browser": [
+        "orth-v100-break-initialism",
+        "usage-v050-initial-gender",
+        "punct-hyphen-vs-dash",
+        "layout-table-cell",
+        "orth-v070-break-prefix-vowel"
+      ],
+      "deterministic_cli": [
+        "orth-v100-break-initialism",
+        "usage-v050-initial-gender",
+        "punct-hyphen-vs-dash",
+        "layout-table-cell",
+        "orth-v070-break-prefix-vowel"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "A stock label shortens комплект by keeping letters at both ends with a small dash. Is a full stop needed as well as that dash?",
+      "browser": [
+        "predicate",
+        "cap-v070-foreign-particles-position",
+        "parenthesis",
+        "gram-article-copula",
+        "orth-v100-abbrev-contraction"
+      ],
+      "deterministic_cli": [
+        "predicate",
+        "cap-v070-foreign-particles-position",
+        "parenthesis",
+        "gram-article-copula",
+        "orth-v100-abbrev-contraction"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Във фентъзи разказ героят носи прякора „Ковача“. Когато той е извършителят, да изменя ли прякора на „Ковачът“, или да съхраня името?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "When referring to the Louvre museum in Bulgarian, should the definite ending stay the same before and after a preposition, or can the established name inflect?",
+      "browser": [
+        "name-v090-latin-institution-translation",
+        "gram-count-person-object",
+        "name-v090-established-translation",
+        "name-v090-bulgarski-variant",
+        "name-v090-foreign-service-words-spacing"
+      ],
+      "deterministic_cli": [
+        "name-v090-latin-institution-translation",
+        "gram-count-person-object",
+        "name-v090-established-translation",
+        "name-v090-bulgarski-variant",
+        "name-v090-foreign-service-words-spacing"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Ако пиша за няколко предмета в кафяв цвят, трябва ли буквата я да се редува с е в множественото число?",
+      "browser": [
+        "orth-v100-kafyav-no-yat",
+        "count",
+        "gram-count-ending",
+        "gram-agree-separate",
+        "orth-yat-derived-exception"
+      ],
+      "deterministic_cli": [
+        "orth-v100-kafyav-no-yat",
+        "count",
+        "gram-count-ending",
+        "gram-agree-separate",
+        "orth-yat-derived-exception"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I need the Bulgarian word for an employed legal adviser: is there a t just before the k because the professional noun юрист ends in t?",
+      "browser": [
+        "orth-v100-yuriskonsult-morpheme",
+        "coord",
+        "comp-v080-reverse-adjective-base",
+        "article",
+        "predicate"
+      ],
+      "deterministic_cli": [
+        "orth-v100-yuriskonsult-morpheme",
+        "coord",
+        "comp-v080-reverse-adjective-base",
+        "article",
+        "predicate"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В един ред изброявам електромотори и хидромотори, но искам да изпиша „мотори“ само веднъж. Как да покажа пропуснатата съставка на първата сложна дума?",
+      "browser": [
+        "compound-overview",
+        "comp-v100-shared-ending-omission",
+        "map-09",
+        "compound-sub-noun",
+        "list"
+      ],
+      "deterministic_cli": [
+        "compound-overview",
+        "comp-v100-shared-ending-omission",
+        "map-09",
+        "compound-sub-noun",
+        "list"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "How do I show the comparison in Bulgarian “I prefer sleeping to running” using по before an action, rather than forming an adjective, and does it take a hyphen?",
+      "browser": [
+        "degree",
+        "compound-degree-emphasis",
+        "comp-v080-shape-letter-adjective",
+        "usage-v050-comparison-conjunction",
+        "comp-v100-repeated-adjective-agreement"
+      ],
+      "deterministic_cli": [
+        "degree",
+        "compound-degree-emphasis",
+        "comp-v080-shape-letter-adjective",
+        "usage-v050-comparison-conjunction",
+        "comp-v100-repeated-adjective-agreement"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В преразказ имам участници, които не са изпълнили задачата, и отделно съществително, пояснено с отрицателно причастие. Как да различа кога не е отделна дума?",
+      "browser": [
+        "negative",
+        "comp-v100-job-title-phrase",
+        "compound-not-adjective",
+        "gram-v050-participles-imperfect-aorist",
+        "comp-v100-negative-participle-function"
+      ],
+      "deterministic_cli": [
+        "negative",
+        "comp-v100-job-title-phrase",
+        "compound-not-adjective",
+        "gram-v050-participles-imperfect-aorist",
+        "comp-v100-negative-participle-function"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "If the Bulgarian verb means doing something insufficiently, rather than not doing it at all, how should I spell that prefix in a form ending in -йки?",
+      "browser": [
+        "gram-verb-me",
+        "comp-v100-nedo-prefix",
+        "article",
+        "layout-list-long-items",
+        "negative"
+      ],
+      "deterministic_cli": [
+        "gram-verb-me",
+        "comp-v100-nedo-prefix",
+        "article",
+        "layout-list-long-items",
+        "negative"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В детска приказка описвам „малка-малка къща“, но после заменям къщата с къщи. В двете половини ли трябва да променя окончанието и да оставя дефиса?",
+      "browser": [
+        "cap-v070-double-personal-name",
+        "gram-v100-article-productive-name",
+        "gram-article-proper",
+        "yat",
+        "gram-count-adjective"
+      ],
+      "deterministic_cli": [
+        "cap-v070-double-personal-name",
+        "gram-v100-article-productive-name",
+        "gram-article-proper",
+        "yat",
+        "gram-count-adjective"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "I am editing a job advertisement for a person in charge of a warehouse and a director of operations. Do titles formed as ordinary noun phrases acquire a hyphen merely because they name one job?",
+      "browser": [
+        "comp-v100-job-title-phrase",
+        "compound-noun-head-first",
+        "cap-roles-character-names",
+        "comp-v080-imperative-noun",
+        "orth-v100-break-own-name"
+      ],
+      "deterministic_cli": [
+        "comp-v100-job-title-phrase",
+        "compound-noun-head-first",
+        "cap-roles-character-names",
+        "comp-v080-imperative-noun",
+        "orth-v100-break-own-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Как да отбележа с букви члена към редно числително, оставено като цифра, например за третия участник? Допуска ли се и точка при просто означаване на редност?",
+      "browser": [
+        "comp-v100-numeric-inflection",
+        "cap-v070-ordinal-form-of-name",
+        "punct-numeric-ordinal",
+        "punct-numeric-dates",
+        "names-foreign-soft-ending"
+      ],
+      "deterministic_cli": [
+        "comp-v100-numeric-inflection",
+        "cap-v070-ordinal-form-of-name",
+        "punct-numeric-ordinal",
+        "punct-numeric-dates",
+        "names-foreign-soft-ending"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I want to retain the Latin letters in USB in a Bulgarian sentence and then give it a Bulgarian grammatical ending. How do the scripts meet in this word?",
+      "browser": [
+        "alphabet",
+        "interrupt",
+        "article",
+        "name-v090-ia-position",
+        "orth-abbrev-latin-initial"
+      ],
+      "deterministic_cli": [
+        "alphabet",
+        "interrupt",
+        "article",
+        "name-v090-ia-position",
+        "orth-abbrev-latin-initial"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Героинята на експериментален разказ мисли за повтарящия се живот като „спи-яде-работи“. Има ли основание авторът да сближи свободните думи с дефиси като художествен похват?",
+      "browser": [
+        "comp-v100-creative-phrase-hyphen",
+        "repeat",
+        "cap-v100-symbolic-common-noun",
+        "name-v090-foreign-service-words-spacing",
+        "comp-v080-sound-interjection"
+      ],
+      "deterministic_cli": [
+        "comp-v100-creative-phrase-hyphen",
+        "repeat",
+        "cap-v100-symbolic-common-noun",
+        "name-v090-foreign-service-words-spacing",
+        "comp-v080-sound-interjection"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "The designer describes a pale shade of a blue-green colour, not two distinct patches of pale blue and green. Should the Bulgarian equivalent of pale be attached to the first colour or remain separate?",
+      "browser": [
+        "colors",
+        "comp-v100-color-modifier-scope",
+        "compound-not-adjective",
+        "comp-v080-adverb-range",
+        "compound-equal-adj"
+      ],
+      "deterministic_cli": [
+        "colors",
+        "comp-v100-color-modifier-scope",
+        "compound-not-adjective",
+        "comp-v080-adverb-range",
+        "compound-equal-adj"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В официално съобщение подлогът е „дирекцията – Бургас“, след което веднага идва глаголът. Тирето отваря ли пояснение, което трябва да затворя със запетая след града?",
+      "browser": [
+        "punct-comma-parenthetical-function",
+        "punct-v100-dash-institution-branch",
+        "punct-comma-relative-object",
+        "punct-comma-detached-adjective",
+        "punct-comma-relative-clause"
+      ],
+      "deterministic_cli": [
+        "punct-comma-parenthetical-function",
+        "punct-v100-dash-institution-branch",
+        "punct-comma-relative-object",
+        "punct-comma-detached-adjective",
+        "punct-comma-relative-clause"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "If a Bulgarian verb is plural because its subject consists of two items joined by както и, do I close off the second item with another comma before the verb?",
+      "browser": [
+        "coord",
+        "punct-v100-kakto-i-coordination",
+        "list",
+        "da",
+        "tag"
+      ],
+      "deterministic_cli": [
+        "coord",
+        "punct-v100-kakto-i-coordination",
+        "list",
+        "da",
+        "tag"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В указания сравнявам „моля, подпишете“ и „моля да подпишете“. Защо учтивата дума понякога има запетая, а друг път няма?",
+      "browser": [
+        "punct-comma-adversative",
+        "da",
+        "punct-comma-only-when",
+        "punct-comma-da-in-middle",
+        "punct-v100-molya-predicate-address"
+      ],
+      "deterministic_cli": [
+        "punct-comma-adversative",
+        "da",
+        "punct-comma-only-when",
+        "punct-comma-da-in-middle",
+        "punct-v100-molya-predicate-address"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "A question trails off immediately after the shortened Bulgarian word за страница. Should the abbreviation’s dot be followed by three more dots, or does the ellipsis already cover it?",
+      "browser": [
+        "punct-v100-ellipsis-after-abbreviation",
+        "abbrev",
+        "orth-abbrev-units",
+        "orth-abbrev-short",
+        "orth-abbrev-latin-initial"
+      ],
+      "deterministic_cli": [
+        "punct-v100-ellipsis-after-abbreviation",
+        "abbrev",
+        "orth-abbrev-units",
+        "orth-abbrev-short",
+        "orth-abbrev-latin-initial"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В афиш споменавам обект с номер в името, а после продуктова марка, написана на латиница. Задължително ли е да ги поставя в кавички, все едно са обичайни кирилски имена?",
+      "browser": [
+        "punct-quotes-names",
+        "punct-v100-no-quotes-numeric-name",
+        "name-v090-ia-position",
+        "cap-v070-product-instance",
+        "name-v090-latin-geo-common-word"
+      ],
+      "deterministic_cli": [
+        "punct-quotes-names",
+        "punct-v100-no-quotes-numeric-name",
+        "name-v090-ia-position",
+        "cap-v070-product-instance",
+        "name-v090-latin-geo-common-word"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "In a Bulgarian cultural history essay, how should I capitalize the longer title for the Italian Renaissance compared with the standalone name of that historical period?",
+      "browser": [
+        "cap-v090-period-versus-style",
+        "layout-heading-period",
+        "cap-common-or-name",
+        "layout-heading-multiple",
+        "cap-v100-expanded-era-name"
+      ],
+      "deterministic_cli": [
+        "cap-v090-period-versus-style",
+        "layout-heading-period",
+        "cap-common-or-name",
+        "layout-heading-multiple",
+        "cap-v100-expanded-era-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В притча авторът олицетворява Надеждата, но в наръчник думата надежда е обикновено понятие. Допустимо ли е стилистичното различие с начална главна?",
+      "browser": [
+        "cap-v100-symbolic-common-noun",
+        "cap-geopolitical",
+        "polite-letter",
+        "punct-v080-colon-list-optional",
+        "name-v090-bulgarski-variant"
+      ],
+      "deterministic_cli": [
+        "cap-v100-symbolic-common-noun",
+        "cap-geopolitical",
+        "polite-letter",
+        "punct-v080-colon-list-optional",
+        "name-v090-bulgarski-variant"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "A diplomatic note addresses a royal person with a ceremonial formula such as His Majesty. Does Bulgarian capitalization of that formula differ from referring to the king in ordinary narration?",
+      "browser": [
+        "cap-v100-courtly-titulature",
+        "usage-v090-diplomatic-adjectives",
+        "cap-v100-greetings-named-event",
+        "cap-v100-saint-name-context",
+        "thought"
+      ],
+      "deterministic_cli": [
+        "cap-v100-courtly-titulature",
+        "usage-v090-diplomatic-adjectives",
+        "cap-v100-greetings-named-event",
+        "cap-v100-saint-name-context",
+        "thought"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Пиша, че селото е в границите на община Елена, а администрацията обявява конкурс. Трябва ли община да има еднаква начална буква в двете изречения?",
+      "browser": [
+        "cap-v100-municipality-territory-body",
+        "orth-double-prefix",
+        "punct-v080-quote-two-sentences-interruption",
+        "compound-sub-noun",
+        "punct-comma-asyndetic"
+      ],
+      "deterministic_cli": [
+        "cap-v100-municipality-territory-body",
+        "orth-double-prefix",
+        "punct-v080-quote-two-sentences-interruption",
+        "compound-sub-noun",
+        "punct-comma-asyndetic"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "In our organisational chart there is a quoted unit name „Човешки ресурси“ preceded by the common word for department. Which words actually belong to the proper name?",
+      "browser": [
+        "cap-v100-department-label",
+        "cap-common-or-name",
+        "punct-quotes-names",
+        "name-v090-latin-geo-common-word",
+        "cap-v070-lexicalized-acronym"
+      ],
+      "deterministic_cli": [
+        "cap-v100-department-label",
+        "cap-common-or-name",
+        "punct-quotes-names",
+        "name-v090-latin-geo-common-word",
+        "cap-v070-lexicalized-acronym"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Подготвям картички за рожден ден и Великден. Пиша ли празничното събитие с главни букви и в двата поздрава?",
+      "browser": [
+        "cap-v100-greetings-named-event",
+        "cap-holiday-calendar",
+        "cap-calendar-dates",
+        "cap-title-multiword",
+        "cap-v070-foreign-original-casing"
+      ],
+      "deterministic_cli": [
+        "cap-v100-greetings-named-event",
+        "cap-holiday-calendar",
+        "cap-calendar-dates",
+        "cap-title-multiword",
+        "cap-v070-foreign-original-casing"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "The narrative mentions a saint by personal name and the characters later visit a church bearing that name. Does the equivalent of saint have the same capitalization in both contexts?",
+      "browser": [
+        "cap-v100-saint-name-context",
+        "cap-common-or-name",
+        "cap-v070-appended-common-name",
+        "cap-v070-name-plural-versus-type",
+        "cap-v070-compound-possessive"
+      ],
+      "deterministic_cli": [
+        "cap-v100-saint-name-context",
+        "cap-common-or-name",
+        "cap-v070-appended-common-name",
+        "cap-v070-name-plural-versus-type",
+        "cap-v070-compound-possessive"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Позовавам се на индивидуална заповед с номер и дата, а после съобщавам колко заповеди има в архива. Различава ли се главната буква на названието?",
+      "browser": [
+        "cap-v100-numbered-document-name",
+        "cap-common-or-name",
+        "cap-v070-ordinal-form-of-name",
+        "cap-v100-expanded-era-name",
+        "syntax-v060-share-recipient"
+      ],
+      "deterministic_cli": [
+        "cap-v100-numbered-document-name",
+        "cap-common-or-name",
+        "cap-v070-ordinal-form-of-name",
+        "cap-v100-expanded-era-name",
+        "syntax-v060-share-recipient"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "In a Bulgarian history essay, how should I distinguish a formal title of a law from a generic description such as an earlier constitution, when the latter is not its official name?",
+      "browser": [
+        "cap-v100-document-title-vs-description",
+        "cap-common-or-name",
+        "cap-v100-numbered-document-name",
+        "cap-v090-formal-title-address",
+        "casing"
+      ],
+      "deterministic_cli": [
+        "cap-v100-document-title-vs-description",
+        "cap-common-or-name",
+        "cap-v100-numbered-document-name",
+        "cap-v090-formal-title-address",
+        "casing"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "How many centimetres of rainfall fell in Oslo last winter?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Кой съд е по-подходящ за поливане на алое на балкон?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "What is the correct charging voltage of the battery in my laptop?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Колко минути да варя яйцата, за да остане жълтъкът течен?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Can you calculate the total cost of three train tickets at €18.50 each?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Коя е най-голямата звезда в този сектор на небето?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Which frame interpolation technique reduces judder on a video player?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Как да разбера дали аквариумният филтър е запушен?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Това име с главна ли го пиша?",
+      "browser": [
+        "cap-v090-field-degree-context",
+        "casing",
+        "lang",
+        "cap-v070-appended-common-name",
+        "cap-v070-double-personal-name"
+      ],
+      "deterministic_cli": [
+        "cap-v090-field-degree-context",
+        "casing",
+        "lang",
+        "cap-v070-appended-common-name",
+        "cap-v070-double-personal-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Can I use a hyphen there?",
+      "browser": [
+        "comp-v100-shared-ending-omission",
+        "map-09",
+        "comp-v100-creative-phrase-hyphen",
+        "comp-v080-shape-letter-adjective",
+        "comp-v100-repeated-adjective-agreement"
+      ],
+      "deterministic_cli": [
+        "comp-v100-shared-ending-omission",
+        "map-09",
+        "comp-v100-creative-phrase-hyphen",
+        "comp-v080-shape-letter-adjective",
+        "comp-v100-repeated-adjective-agreement"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Кое е вярното окончание в този случай?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Should this one be separated from the following words?",
+      "browser": [
+        "compound-common-phrase",
+        "comp-v080-multiword-numeral-adjective",
+        "usage-v090-acronym-derived-word",
+        "orth-yat-next-vowel",
+        "comp-v080-borrowed-bound-versus-free"
+      ],
+      "deterministic_cli": [
+        "compound-common-phrase",
+        "comp-v080-multiword-numeral-adjective",
+        "usage-v090-acronym-derived-word",
+        "orth-yat-next-vowel",
+        "comp-v080-borrowed-bound-versus-free"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Има ли запетая в това изречение?",
+      "browser": [
+        "coord",
+        "clauses",
+        "punct-v080-dash-demonstrative-da",
+        "punct-comma-da-in-middle",
+        "punct-semicolon-clause"
+      ],
+      "deterministic_cli": [
+        "coord",
+        "clauses",
+        "punct-v080-dash-demonstrative-da",
+        "punct-comma-da-in-middle",
+        "punct-semicolon-clause"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "How do I write the short version of this thing?",
+      "browser": [
+        "article",
+        "usage-v090-leave-gender-register",
+        "gram-v100-fixed-nickname-article",
+        "accent",
+        "gram-article-short-prep"
+      ],
+      "deterministic_cli": [
+        "article",
+        "usage-v090-leave-gender-register",
+        "gram-v100-fixed-nickname-article",
+        "accent",
+        "gram-article-short-prep"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Two Bulgarian atlases give different names for the same overseas island group, one a translation and one sounding like the Spanish original. Can both be legitimate, rather than one simply being an error?",
+      "browser": [
+        "name-v090-foreign-service-words-spacing",
+        "cap-v070-foreign-original-casing",
+        "punct-comma-adversative",
+        "name-v090-foreign-plural-geography",
+        "names-translation-or-script"
+      ],
+      "deterministic_cli": [
+        "name-v090-foreign-service-words-spacing",
+        "cap-v070-foreign-original-casing",
+        "punct-comma-adversative",
+        "name-v090-foreign-plural-geography",
+        "names-translation-or-script"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Пиша литературно есе за руски писател, чиято фамилия в оригинал завършва на -ский. Последното й пренася ли се в българския разказ?",
+      "browser": [
+        "name-v090-russian-surname-ending",
+        "format-cite-alpha",
+        "gram-v050-whose-agreement",
+        "names-foreign-double",
+        "format-cite-secondary"
+      ],
+      "deterministic_cli": [
+        "name-v090-russian-surname-ending",
+        "format-cite-alpha",
+        "gram-v050-whose-agreement",
+        "names-foreign-double",
+        "format-cite-secondary"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Why do certain ancient Greek or Roman names in Bulgarian texts use ав/ев rather than the two vowel sounds I expect from their Latin letter group?",
+      "browser": [
+        "name-v090-classical-au-eu",
+        "names-latin-law",
+        "orth-v070-letter-shch",
+        "names-original-identity",
+        "orth-v070-letter-yu"
+      ],
+      "deterministic_cli": [
+        "name-v090-classical-au-eu",
+        "names-latin-law",
+        "orth-v070-letter-shch",
+        "names-original-identity",
+        "orth-v070-letter-yu"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Английската фамилия на персонажа е McCarthy, с втора главна буква. При предаване на кирилица трябва ли да запазя тази вътрешна главна?",
+      "browser": [
+        "name-v090-mac-surname",
+        "cap-v070-appended-common-name",
+        "cap-v070-double-personal-name",
+        "cap-v090-formal-title-address",
+        "cap-v070-compound-possessive"
+      ],
+      "deterministic_cli": [
+        "name-v090-mac-surname",
+        "cap-v070-appended-common-name",
+        "cap-v070-double-personal-name",
+        "cap-v090-formal-title-address",
+        "cap-v070-compound-possessive"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I'm writing a Bulgarian text about an English-named business ending in apostrophe-s, but also mention a person named O’Neill. Are those apostrophes treated differently when the names are written in Cyrillic?",
+      "browser": [
+        "name-v090-english-possessive-apostrophe",
+        "lang",
+        "paired",
+        "cap-v070-foreign-original-casing",
+        "cap-o-apostrophe"
+      ],
+      "deterministic_cli": [
+        "name-v090-english-possessive-apostrophe",
+        "lang",
+        "paired",
+        "cap-v070-foreign-original-casing",
+        "cap-o-apostrophe"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Пренасям френско име на град, в което предлогът е ограден от два дефиса. Трябва ли дефисите да останат, след като името вече е на кирилица?",
+      "browser": [
+        "name-v090-foreign-service-words-spacing",
+        "cap-v070-double-personal-name",
+        "comp-v100-latin-inflection",
+        "orth-foreign-double",
+        "cap-derived-place"
+      ],
+      "deterministic_cli": [
+        "name-v090-foreign-service-words-spacing",
+        "cap-v070-double-personal-name",
+        "comp-v100-latin-inflection",
+        "orth-foreign-double",
+        "cap-derived-place"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "The original name of a mountain range is plural. How should I handle its plural ending in the established Bulgarian geographical form instead of copying the foreign suffix mechanically?",
+      "browser": [
+        "name-v090-foreign-plural-geography",
+        "name-v090-latin-geo-common-word",
+        "cap-v070-foreign-original-casing",
+        "name-v090-established-translation",
+        "name-v090-foreign-service-words-spacing"
+      ],
+      "deterministic_cli": [
+        "name-v090-foreign-plural-geography",
+        "name-v090-latin-geo-common-word",
+        "cap-v070-foreign-original-casing",
+        "name-v090-established-translation",
+        "name-v090-foreign-service-words-spacing"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Трябва да изпиша български планински топоним на латиница за табела, а името му включва думата „планина“. Превежда ли се тази част като mountain, ако самата тя е част от официалното име?",
+      "browser": [
+        "name-v090-latin-geo-common-word",
+        "names-latin-law",
+        "names-original-identity",
+        "name-v090-bulgarski-variant",
+        "name-v090-ia-position"
+      ],
+      "deterministic_cli": [
+        "name-v090-latin-geo-common-word",
+        "names-latin-law",
+        "names-original-identity",
+        "name-v090-bulgarski-variant",
+        "name-v090-ia-position"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "For a tourism brochure in English, should I transliterate a Bulgarian museum’s full official name letter by letter in the same way I do the city where it is located?",
+      "browser": [
+        "name-v090-latin-institution-translation",
+        "names-original-identity",
+        "predicate",
+        "name-v090-english-possessive-apostrophe",
+        "names-latin-law"
+      ],
+      "deterministic_cli": [
+        "name-v090-latin-institution-translation",
+        "names-original-identity",
+        "predicate",
+        "name-v090-english-possessive-apostrophe",
+        "names-latin-law"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В учебника обозначавам конкретния исторически период Романтизъм, а в следващия абзац описвам романтизма като художествен похват на съвременен автор. Еднакво ли е главното начало?",
+      "browser": [
+        "cap-v090-period-versus-style",
+        "cap-v100-symbolic-common-noun",
+        "cap-history",
+        "cap-v100-expanded-era-name",
+        "cap-v070-geological-time"
+      ],
+      "deterministic_cli": [
+        "cap-v090-period-versus-style",
+        "cap-v100-symbolic-common-noun",
+        "cap-history",
+        "cap-v100-expanded-era-name",
+        "cap-v070-geological-time"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "If a Bulgarian geographical area's name ends in -ско, how do I distinguish its capitalization from the neuter adjective describing a product from the same region?",
+      "browser": [
+        "cap-v090-derived-region-name",
+        "cap-common-or-name",
+        "cap-v070-compound-possessive",
+        "name-v090-latin-geo-common-word",
+        "sound-name"
+      ],
+      "deterministic_cli": [
+        "cap-v090-derived-region-name",
+        "cap-common-or-name",
+        "cap-v070-compound-possessive",
+        "name-v090-latin-geo-common-word",
+        "sound-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Обяснявам на ученик какво темпо да свири и споменавам „алегро“ в средата на изречението. Трябва ли думата да е с главна буква като название на музикален термин?",
+      "browser": [
+        "cap-v090-music-terms",
+        "cap-common-or-name",
+        "cap-v100-expanded-era-name",
+        "cap-v070-geological-time",
+        "cap-v100-numbered-document-name"
+      ],
+      "deterministic_cli": [
+        "cap-v090-music-terms",
+        "cap-common-or-name",
+        "cap-v100-expanded-era-name",
+        "cap-v070-geological-time",
+        "cap-v100-numbered-document-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "In a Bulgarian article about religions, I name both the people following a religion and a particular sacred book. Are those the same capitalization category?",
+      "browser": [
+        "cap-common-or-name",
+        "cap-v090-religious-sacred-name",
+        "gram-v050-one-of-relative",
+        "cap-v070-settlement-name-person",
+        "cap-v100-saint-name-context"
+      ],
+      "deterministic_cli": [
+        "cap-common-or-name",
+        "cap-v090-religious-sacred-name",
+        "gram-v050-one-of-relative",
+        "cap-v070-settlement-name-person",
+        "cap-v100-saint-name-context"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Един герой възкликва „за бога, стига!“, а друг се моли и говори за Божията воля. Защо първата дума може да е с малка буква, а другата не?",
+      "browser": [
+        "turn",
+        "cap-v090-divine-idiom",
+        "cap-v090-music-terms",
+        "cap-roles-character-names",
+        "stage-manner"
+      ],
+      "deterministic_cli": [
+        "turn",
+        "cap-v090-divine-idiom",
+        "cap-v090-music-terms",
+        "cap-roles-character-names",
+        "stage-manner"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "In the Bulgarian résumé, the degree is put inside quotes and the program is an officially named specialization. Does each label begin with a capital?",
+      "browser": [
+        "cap-v090-field-degree-context",
+        "punct-quotes-names",
+        "cap-common-or-name",
+        "semicolon",
+        "casing"
+      ],
+      "deterministic_cli": [
+        "cap-v090-field-degree-context",
+        "punct-quotes-names",
+        "cap-common-or-name",
+        "semicolon",
+        "casing"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Обръщам се писмено към лекар по звание, без фамилия, а в друг вариант след същото звание посочвам името му. Променя ли това главната буква?",
+      "browser": [
+        "cap-v070-appended-common-name",
+        "cap-v090-formal-title-address",
+        "address",
+        "cap-v070-double-personal-name",
+        "name-v090-mac-surname"
+      ],
+      "deterministic_cli": [
+        "cap-v070-appended-common-name",
+        "cap-v090-formal-title-address",
+        "address",
+        "cap-v070-double-personal-name",
+        "name-v090-mac-surname"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "For the word български within a Bulgarian proper name on a Latin-script sign, is a U sometimes permitted for that central letter even though normal transliteration uses A?",
+      "browser": [
+        "names-latin-law",
+        "name-v090-bulgarski-variant",
+        "name-v090-classical-au-eu",
+        "name-v090-ia-position",
+        "cap-common-or-name"
+      ],
+      "deterministic_cli": [
+        "names-latin-law",
+        "name-v090-bulgarski-variant",
+        "name-v090-classical-au-eu",
+        "name-v090-ia-position",
+        "cap-common-or-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "При транслитерация на имена като „Дияна“ и „Мария“ кога съчетанието ия става iya, а кога без буквата y?",
+      "browser": [
+        "names-latin-law",
+        "name-v090-ia-position",
+        "name-v090-foreign-service-words-spacing",
+        "names-original-identity",
+        "gram-vocative-fem-a"
+      ],
+      "deterministic_cli": [
+        "names-latin-law",
+        "name-v090-ia-position",
+        "name-v090-foreign-service-words-spacing",
+        "names-original-identity",
+        "gram-vocative-fem-a"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I am writing a Bulgarian report with one paragraph about somebody’s conduct and another about money entering the organization’s account. Which of the very similar words beginning постъп- belongs in each?",
+      "browser": [
+        "semicolon",
+        "punct-v100-dash-institution-branch",
+        "syntax-v060-signal-address",
+        "indirect",
+        "map-31"
+      ],
+      "deterministic_cli": [
+        "semicolon",
+        "punct-v100-dash-institution-branch",
+        "syntax-v060-signal-address",
+        "indirect",
+        "map-31"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Фирмата организира поредица от рекламни инициативи. Колебая се между „кампания“ и „компания“ и за фирмата, и за инициативата; кое къде е?",
+      "browser": [
+        "usage-v090-campaign-company",
+        "punct-dash-summary",
+        "punct-comma-da-chain-list",
+        "gram-verb-aspect",
+        "orth-v070-break-y-between-vowels"
+      ],
+      "deterministic_cli": [
+        "usage-v090-campaign-company",
+        "punct-dash-summary",
+        "punct-comma-da-chain-list",
+        "gram-verb-aspect",
+        "orth-v070-break-y-between-vowels"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "In a historical novel I refer to an unconventional artist, the artists’ social scene, and a Central European geographical region. The Bulgarian words all sound like bohem—how are they distinguished?",
+      "browser": [
+        "usage-v090-bohem",
+        "cap-v090-period-versus-style",
+        "name-v090-latin-geo-common-word",
+        "cap-v100-symbolic-common-noun",
+        "cap-writing-emphasis"
+      ],
+      "deterministic_cli": [
+        "usage-v090-bohem",
+        "cap-v090-period-versus-style",
+        "name-v090-latin-geo-common-word",
+        "cap-v100-symbolic-common-noun",
+        "cap-writing-emphasis"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Трябва ми дума за усвоените от кандидата знания, а не за хората, които познава покрай работата си. Познания или познанства?",
+      "browser": [
+        "usage-v090-knowledge-acquaintance",
+        "gram-v050-one-of-relative",
+        "compound-common-phrase",
+        "punct-comma-relative-clause",
+        "usage-v090-expertise-ambiguity"
+      ],
+      "deterministic_cli": [
+        "usage-v090-knowledge-acquaintance",
+        "gram-v050-one-of-relative",
+        "compound-common-phrase",
+        "punct-comma-relative-clause",
+        "usage-v090-expertise-ambiguity"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "My weather station is being tested for measurement accuracy, not used to forecast tomorrow. Is the proper Bulgarian adjective метрологичен or метеорологичен for the testing?",
+      "browser": [
+        "usage-v090-metrology-weather",
+        "comp-v080-multiword-numeral-adjective",
+        "name-v090-bulgarski-variant",
+        "test-stem",
+        "map-18"
+      ],
+      "deterministic_cli": [
+        "usage-v090-metrology-weather",
+        "comp-v080-multiword-numeral-adjective",
+        "name-v090-bulgarski-variant",
+        "test-stem",
+        "map-18"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Когато хваля автомобил за нисък разход на гориво, да използвам ли същото прилагателно, както за анализа на националното стопанство?",
+      "browser": [
+        "usage-v090-economical-economic",
+        "cap-v070-product-instance",
+        "paired",
+        "punct-v100-kakto-i-coordination",
+        "people"
+      ],
+      "deterministic_cli": [
+        "usage-v090-economical-economic",
+        "cap-v070-product-instance",
+        "paired",
+        "punct-v100-kakto-i-coordination",
+        "people"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I want to say a mediator speaks tactfully rather than say their work officially concerns a foreign embassy. In Bulgarian which form of diplomatic fits each meaning?",
+      "browser": [
+        "usage-v090-diplomatic-adjectives",
+        "semicolon",
+        "bibliography",
+        "turn",
+        "comp-v080-fused-adverb-noun-sense"
+      ],
+      "deterministic_cli": [
+        "usage-v090-diplomatic-adjectives",
+        "semicolon",
+        "bibliography",
+        "turn",
+        "comp-v080-fused-adverb-noun-sense"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Човек напуска една държава и живее постоянно в друга. Кое от близките названия показва гледната точка на страната, която го приема, вместо тази, която той напуска?",
+      "browser": [
+        "usage-v090-migration-perspective",
+        "tag",
+        "gram-v050-classifier-compound",
+        "cap-v070-spoken-initial-name",
+        "syntax-v060-relative-reference"
+      ],
+      "deterministic_cli": [
+        "usage-v090-migration-perspective",
+        "tag",
+        "gram-v050-classifier-compound",
+        "cap-v070-spoken-initial-name",
+        "syntax-v060-relative-reference"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "A disease cannot be cured and a handwritten mark cannot be erased. The two Bulgarian adjectives sound very close. How do I avoid mixing them up?",
+      "browser": [
+        "indirect",
+        "punct-v080-question-indirect-vs-main",
+        "colors",
+        "orth-break-single-vowel",
+        "compound-equal-adj"
+      ],
+      "deterministic_cli": [
+        "indirect",
+        "punct-v080-question-indirect-vs-main",
+        "colors",
+        "orth-break-single-vowel",
+        "compound-equal-adj"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Подготвям спортна хроника и обмислям дали състезателят отсреща е опонент или съперник. Има ли смислова разлика спрямо употребата в аргументиран спор?",
+      "browser": [
+        "usage-v090-opponent-contest",
+        "syntax-v060-delay-measure",
+        "comp-v100-creative-phrase-hyphen",
+        "comp-v080-reverse-adjective-base",
+        "syntax-v060-arguments-adjuncts"
+      ],
+      "deterministic_cli": [
+        "usage-v090-opponent-contest",
+        "syntax-v060-delay-measure",
+        "comp-v100-creative-phrase-hyphen",
+        "comp-v080-reverse-adjective-base",
+        "syntax-v060-arguments-adjuncts"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "English expertise in a project proposal means the team’s skill and experience, whereas the next section refers to a formal specialist examination of evidence. Is one Bulgarian word misleading here?",
+      "browser": [
+        "usage-v090-expertise-ambiguity",
+        "name-v090-english-possessive-apostrophe",
+        "casing",
+        "usage-v090-knowledge-acquaintance",
+        "cap-v070-letter-start"
+      ],
+      "deterministic_cli": [
+        "usage-v090-expertise-ambiguity",
+        "name-v090-english-possessive-apostrophe",
+        "casing",
+        "usage-v090-knowledge-acquaintance",
+        "cap-v070-letter-start"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Ако някой се справя добре с музиката, трябва ли да поправя едната форма „удава му се“ / „отдава му се“ като некнижовна?",
+      "browser": [
+        "usage-v090-udava-otdava",
+        "gram-v050-greeting-gender",
+        "syntax-v060-influence-case",
+        "syntax-v060-dative-accusative",
+        "syntax-v060-reply-object"
+      ],
+      "deterministic_cli": [
+        "usage-v090-udava-otdava",
+        "gram-v050-greeting-gender",
+        "syntax-v060-influence-case",
+        "syntax-v060-dative-accusative",
+        "syntax-v060-reply-object"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I am composing an official Bulgarian leave request. Is the colloquial feminine form acceptable there, and why might I correctly encounter the same written form after a preposition elsewhere?",
+      "browser": [
+        "usage-v090-leave-gender-register",
+        "comp-v080-historical-adverb",
+        "syntax-v060-nominalization-na",
+        "compound-adverb-fused",
+        "punct-v100-molya-predicate-address"
+      ],
+      "deterministic_cli": [
+        "usage-v090-leave-gender-register",
+        "comp-v080-historical-adverb",
+        "syntax-v060-nominalization-na",
+        "compound-adverb-fused",
+        "punct-v100-molya-predicate-address"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Обръщам се към жена, чието име е Рут и завършва на съгласна. Трябва ли да добавя специално окончание за пряко обръщение?",
+      "browser": [
+        "usage-v090-female-consonant-vocative",
+        "gram-v100-vocative-masc-endings",
+        "gram-vocative-fem-a",
+        "gram-vocative-masc",
+        "gram-vocative-role"
+      ],
+      "deterministic_cli": [
+        "usage-v090-female-consonant-vocative",
+        "gram-v100-vocative-masc-endings",
+        "gram-vocative-fem-a",
+        "gram-vocative-masc",
+        "gram-vocative-role"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "When writing Bulgarian dates in a compact paragraph, should a short month name be shortened if replacing its final letter by a dot saves no space?",
+      "browser": [
+        "cap-calendar-dates",
+        "abbrev",
+        "cap-v070-foreign-particles-position",
+        "usage-v090-month-abbreviation",
+        "cap-v070-letter-start"
+      ],
+      "deterministic_cli": [
+        "cap-calendar-dates",
+        "abbrev",
+        "cap-v070-foreign-particles-position",
+        "usage-v090-month-abbreviation",
+        "cap-v070-letter-start"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "От съкращение на организация образувам ново нарицателно за неин привърженик чрез наставка. Да оставя ли главните букви и дефис между абревиатурата и наставката?",
+      "browser": [
+        "punct-dash-range",
+        "punct-hyphen-vs-dash",
+        "cap-common-or-name",
+        "cap-short-institution",
+        "cap-title-multiword"
+      ],
+      "deterministic_cli": [
+        "punct-dash-range",
+        "punct-hyphen-vs-dash",
+        "cap-common-or-name",
+        "cap-short-institution",
+        "cap-title-multiword"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Колко градуса да настроя климатика през нощта?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Suggest a simple meal using chickpeas and tomatoes.",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Как да архивирам снимките от телефона си на външен диск?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Can I take my bike on an intercity train?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Направи кратък списък с подаръци за любител на астрономията.",
+      "browser": [
+        "layout-list-consistency",
+        "orth-principle-syntax",
+        "gram-v100-fixed-nickname-article",
+        "syntax-v060-experiencer-not-subject",
+        "bibliography"
+      ],
+      "deterministic_cli": [
+        "layout-list-consistency",
+        "orth-principle-syntax",
+        "gram-v100-fixed-nickname-article",
+        "syntax-v060-experiencer-not-subject",
+        "bibliography"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Estimate the electricity consumption of a 100 W appliance running all day.",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Това какво значи?",
+      "browser": [
+        "punct-comma-parenthetical-function"
+      ],
+      "deterministic_cli": [
+        "punct-comma-parenthetical-function"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Would that version be better?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Как да го оправя?",
+      "browser": [
+        "syntax-v060-dative-accusative",
+        "syntax-v060-reply-object",
+        "syntax-v060-double-object",
+        "syntax-v060-influence-case",
+        "thought"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-dative-accusative",
+        "syntax-v060-reply-object",
+        "syntax-v060-double-object",
+        "syntax-v060-influence-case",
+        "thought"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "When adapting new English tech vocabulary, can I sometimes write the two recognizable Bulgarian elements as separate words as well as a single word, or should I use a hyphen?",
+      "browser": [
+        "map-09",
+        "compound-overview",
+        "turn",
+        "comp-v080-multiword-numeral-adjective",
+        "coord"
+      ],
+      "deterministic_cli": [
+        "map-09",
+        "compound-overview",
+        "turn",
+        "comp-v080-multiword-numeral-adjective",
+        "coord"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "В инструкция за мебел трябва да опиша профил, който прилича на буквата Т. Как да свържа самата буква с останалата част от определението?",
+      "browser": [
+        "comp-v080-shape-letter-adjective",
+        "article",
+        "orth-v070-letter-yu",
+        "cap-v090-formal-title-address",
+        "orth-letter-sound"
+      ],
+      "deterministic_cli": [
+        "comp-v080-shape-letter-adjective",
+        "article",
+        "orth-v070-letter-yu",
+        "cap-v090-formal-title-address",
+        "orth-letter-sound"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I am writing a nickname-like noun formed from an order to do something followed by its object. Under what circumstances would this actually be one Bulgarian word rather than two?",
+      "browser": [
+        "comp-v080-imperative-noun",
+        "cap-v070-letter-start",
+        "comp-v080-fused-adverb-noun-sense",
+        "article",
+        "punct-v080-question-indirect-vs-main"
+      ],
+      "deterministic_cli": [
+        "comp-v080-imperative-noun",
+        "cap-v070-letter-start",
+        "comp-v080-fused-adverb-noun-sense",
+        "article",
+        "punct-v080-question-indirect-vs-main"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "The noun from my original phrase comes first in the adjective I made from it, even though it came second in the phrase. Does that inversion justify a joining dash in Bulgarian?",
+      "browser": [
+        "comp-v080-derived-adjective-hyphen",
+        "gram-article-adjective",
+        "degree",
+        "comp-v080-multiword-numeral-adjective",
+        "punct-v080-dash-demonstrative-da"
+      ],
+      "deterministic_cli": [
+        "comp-v080-derived-adjective-hyphen",
+        "gram-article-adjective",
+        "degree",
+        "comp-v080-multiword-numeral-adjective",
+        "punct-v080-dash-demonstrative-da"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "От название на професия или статут, което е написано с дефис, образувам прилагателно с наставка. Задължително ли е знакът да остане?",
+      "browser": [
+        "punct-dash-range",
+        "compound-equal-nouns",
+        "compound-equal-adj",
+        "punct-hyphen-vs-dash",
+        "comp-v100-job-title-phrase"
+      ],
+      "deterministic_cli": [
+        "punct-dash-range",
+        "compound-equal-nouns",
+        "compound-equal-adj",
+        "punct-hyphen-vs-dash",
+        "comp-v100-job-title-phrase"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Пиша с думи, че помещението е тридесет и пет метрово. Трябва ли „пет“ да залепя към следващата част или всичко да остане с интервали?",
+      "browser": [
+        "syntax-v060-delay-measure",
+        "gram-v050-personal-dushi",
+        "comp-v080-multiword-numeral-adjective",
+        "compound-cardinal-multi",
+        "comp-v100-shared-ending-omission"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-delay-measure",
+        "gram-v050-personal-dushi",
+        "comp-v080-multiword-numeral-adjective",
+        "compound-cardinal-multi",
+        "comp-v100-shared-ending-omission"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "I want to say something was checked from then until the present, emphasizing the start and end points. Do I weld the little prepositions onto the words in both halves?",
+      "browser": [
+        "interrupt",
+        "turn",
+        "comp-v080-adverb-range",
+        "comp-v080-multiword-numeral-adjective",
+        "map-10"
+      ],
+      "deterministic_cli": [
+        "interrupt",
+        "turn",
+        "comp-v080-adverb-range",
+        "comp-v080-multiword-numeral-adjective",
+        "map-10"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Is there a general way to tell when Bulgarian preposition plus a noun expresses the manner of doing something and becomes one word, as opposed to a literal phrase about that noun?",
+      "browser": [
+        "comp-v080-fused-adverb-noun-sense",
+        "predicate",
+        "compound-sub-noun",
+        "syntax-v060-nominalization-na",
+        "comp-v100-degree-nonadjective"
+      ],
+      "deterministic_cli": [
+        "comp-v080-fused-adverb-noun-sense",
+        "predicate",
+        "compound-sub-noun",
+        "syntax-v060-nominalization-na",
+        "comp-v100-degree-nonadjective"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В думата „вкъщи“ кога всъщност може да се отдели първата буква като предлог? Защо не мога свободно да употребя останалата част самостоятелно?",
+      "browser": [
+        "comp-v080-historical-adverb",
+        "syntax-v060-nominalization-na",
+        "comp-v080-indefinite-hyphen",
+        "comp-v100-nedo-prefix",
+        "compound-adj-adverb"
+      ],
+      "deterministic_cli": [
+        "comp-v080-historical-adverb",
+        "syntax-v060-nominalization-na",
+        "comp-v080-indefinite-hyphen",
+        "comp-v100-nedo-prefix",
+        "compound-adj-adverb"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "How do I write the Bulgarian placeholder meaning so-and-so when I do not want to identify the person, including that final tiny reflexive word?",
+      "browser": [
+        "comp-v080-indefinite-hyphen",
+        "comp-v080-fused-adverb-noun-sense",
+        "negative",
+        "syntax-v060-thank-person",
+        "article"
+      ],
+      "deterministic_cli": [
+        "comp-v080-indefinite-hyphen",
+        "comp-v080-fused-adverb-noun-sense",
+        "negative",
+        "syntax-v060-thank-person",
+        "article"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Как се изписва наречието, че нещо се е случило преди броени секунди: „току що“?",
+      "browser": [
+        "comp-v080-toku-fixed-adverb",
+        "comp-v080-reverse-adjective-base",
+        "cap-v070-double-personal-name",
+        "gram-vocative-soft",
+        "names-foreign-spanish"
+      ],
+      "deterministic_cli": [
+        "comp-v080-toku-fixed-adverb",
+        "comp-v080-reverse-adjective-base",
+        "cap-v070-double-personal-name",
+        "gram-vocative-soft",
+        "names-foreign-spanish"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "In my story the clock makes тик тик тик continuously, not three separate spoken comments. How can I join the repeated sound in Bulgarian typography?",
+      "browser": [
+        "action",
+        "comp-v080-sound-interjection",
+        "punct-v100-ellipsis-after-abbreviation",
+        "map-19",
+        "thought"
+      ],
+      "deterministic_cli": [
+        "action",
+        "comp-v080-sound-interjection",
+        "punct-v100-ellipsis-after-abbreviation",
+        "map-19",
+        "thought"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Latin phrases and English expressions get borrowed with very different spacing in Bulgarian. Is there one reliable rule based on the original phrase having two words?",
+      "browser": [
+        "map-09",
+        "comp-v080-traditional-foreign-spelling",
+        "compound-common-phrase",
+        "orth-v070-abbrev-latin-graphic",
+        "alphabet"
+      ],
+      "deterministic_cli": [
+        "map-09",
+        "comp-v080-traditional-foreign-spelling",
+        "compound-common-phrase",
+        "orth-v070-abbrev-latin-graphic",
+        "alphabet"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Когато казвам „онзи ден“ за случка от детството вместо за преди два дни, променя ли се правописът?",
+      "browser": [
+        "comp-v080-other-day",
+        "gram-v100-count-day-exception",
+        "gram-article-soft",
+        "cap-holiday-calendar",
+        "cap-v100-greetings-named-event"
+      ],
+      "deterministic_cli": [
+        "comp-v080-other-day",
+        "gram-v100-count-day-exception",
+        "gram-article-soft",
+        "cap-holiday-calendar",
+        "cap-v100-greetings-named-event"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "On a credits poster I put the role on one line and the performer’s name on the next line in a much larger type size. Do I still need the colon?",
+      "browser": [
+        "punct-v080-colon-credit-layout",
+        "cap-v070-letter-start",
+        "turn",
+        "orth-break-single-consonant",
+        "sound-name"
+      ],
+      "deterministic_cli": [
+        "punct-v080-colon-credit-layout",
+        "cap-v070-letter-start",
+        "turn",
+        "orth-break-single-consonant",
+        "sound-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Изреждам материалите направо след глагола в едно изречение, без „ето какво“ или друга обобщаваща част. Ако сложа двоеточие, грешно ли е? А ако го пропусна?",
+      "browser": [
+        "punct-dash-ellipsis",
+        "punct-v080-colon-list-optional",
+        "format-quote-intro",
+        "predicate",
+        "punct-v080-colon-embedded-quotation"
+      ],
+      "deterministic_cli": [
+        "punct-dash-ellipsis",
+        "punct-v080-colon-list-optional",
+        "format-quote-intro",
+        "predicate",
+        "punct-v080-colon-embedded-quotation"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Bulgarian reported speech: I wrote „той твърди, че“ followed by a few verbatim words in quotation marks. Is a colon warranted after the conjunction?",
+      "browser": [
+        "citation",
+        "format-quote-accuracy",
+        "turn",
+        "quote",
+        "tag"
+      ],
+      "deterministic_cli": [
+        "citation",
+        "format-quote-accuracy",
+        "turn",
+        "quote",
+        "tag"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В скобите слагам единствено английския термин за българското понятие, а не различен предмет. Подходящо ли е такова графично пояснение?",
+      "browser": [
+        "punct-v080-parentheses-legal-number",
+        "cap-v100-symbolic-common-noun",
+        "cap-geopolitical",
+        "orth-v100-yuriskonsult-morpheme",
+        "punct-v080-parenthesis-external-comma"
+      ],
+      "deterministic_cli": [
+        "punct-v080-parentheses-legal-number",
+        "cap-v100-symbolic-common-noun",
+        "cap-geopolitical",
+        "orth-v100-yuriskonsult-morpheme",
+        "punct-v080-parenthesis-external-comma"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Can I use brackets around a few letters at the beginning of a Bulgarian word to suggest two simultaneous opposite readings, without a space between the bracket and the rest of the word?",
+      "browser": [
+        "map-09",
+        "punct-v080-parenthesis-alternative-reading",
+        "parenthesis-internal-tone",
+        "orth-v100-abbrev-contraction",
+        "comp-v080-fused-adverb-noun-sense"
+      ],
+      "deterministic_cli": [
+        "map-09",
+        "punct-v080-parenthesis-alternative-reading",
+        "parenthesis-internal-tone",
+        "orth-v100-abbrev-contraction",
+        "comp-v080-fused-adverb-noun-sense"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "В скобите имам пояснение, а веднага след тях започва противопоставяне с „но“. Къде да поставя нужната запетая?",
+      "browser": [
+        "punct-comma-adversative",
+        "punct-v080-parenthesis-external-comma",
+        "punct-comma-da-in-middle",
+        "punct-comma-interrogative-middle",
+        "punct-comma-detached-adjective"
+      ],
+      "deterministic_cli": [
+        "punct-comma-adversative",
+        "punct-v080-parenthesis-external-comma",
+        "punct-comma-da-in-middle",
+        "punct-comma-interrogative-middle",
+        "punct-comma-detached-adjective"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "In a Bulgarian regulations document I see (3) standing just before the clause text. Does that number count as a parenthetical remark or is it structural numbering?",
+      "browser": [
+        "parenthesis",
+        "layout-numbered-section",
+        "bibliography",
+        "cap-v070-ordinal-form-of-name",
+        "count"
+      ],
+      "deterministic_cli": [
+        "parenthesis",
+        "layout-numbered-section",
+        "bibliography",
+        "cap-v070-ordinal-form-of-name",
+        "count"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Започнах уточнението по средата на изречението с дълго тире, за да го подчертая, а го затворих със запетая. Допустимо ли е да има два различни знака?",
+      "browser": [
+        "punct-comma-da-in-middle",
+        "punct-comma-adversative",
+        "punct-comma-only-when",
+        "da",
+        "punct-v080-dash-parenthetical-comma"
+      ],
+      "deterministic_cli": [
+        "punct-comma-da-in-middle",
+        "punct-comma-adversative",
+        "punct-comma-only-when",
+        "da",
+        "punct-v080-dash-parenthetical-comma"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Тази моя мечта да замина на експедиция все още е жива. Какви знаци може да оградят изречението с „да“, което уточнява съдържанието на мечтата?",
+      "browser": [
+        "parenthesis-citation",
+        "punct-comma-relative-clause",
+        "gram-owner-speaker",
+        "punct-v080-exclaim-predicate-interjection",
+        "quote-abbreviation"
+      ],
+      "deterministic_cli": [
+        "parenthesis-citation",
+        "punct-comma-relative-clause",
+        "gram-owner-speaker",
+        "punct-v080-exclaim-predicate-interjection",
+        "quote-abbreviation"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "I insert a narrator’s comment at the boundary between two complete sentences of the same quoted passage. How do I punctuate the comment and restart the next quoted sentence?",
+      "browser": [
+        "interrupt",
+        "punct-v080-quote-two-sentences-interruption",
+        "action",
+        "thought",
+        "punct-v080-parenthesis-external-comma"
+      ],
+      "deterministic_cli": [
+        "interrupt",
+        "punct-v080-quote-two-sentences-interruption",
+        "action",
+        "thought",
+        "punct-v080-parenthesis-external-comma"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Ако някой извика „Идваш ли?“, ще му махна с ръка. Запетаята отвън излишна ли е, след като вътре има въпросителна?",
+      "browser": [
+        "punct-comma-interrogative-preposed",
+        "punct-comma-interrogative-middle",
+        "indirect",
+        "parenthesis",
+        "parenthesis-internal-tone"
+      ],
+      "deterministic_cli": [
+        "punct-comma-interrogative-preposed",
+        "punct-comma-interrogative-middle",
+        "indirect",
+        "parenthesis",
+        "parenthesis-internal-tone"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Writing an abbreviated Bulgarian date interval where both endpoints share the same year, do I retain punctuation after the first month and can I indicate that month using Roman numerals?",
+      "browser": [
+        "punct-v080-date-partial-range",
+        "compound-adj-numeral",
+        "cap-calendar-dates",
+        "punct-numeric-dates",
+        "format-cite-author-year"
+      ],
+      "deterministic_cli": [
+        "punct-v080-date-partial-range",
+        "compound-adj-numeral",
+        "cap-calendar-dates",
+        "punct-numeric-dates",
+        "format-cite-author-year"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В диалога героят повтаря „Ти си взел ключовете“, с обичайния словоред на съобщение, но очаква другият да потвърди. С точка ли да завърша, щом няма въпросителна дума, или с въпросителна?",
+      "browser": [
+        "punct-v080-question-indirect-vs-main",
+        "turn",
+        "layout-list-intro",
+        "layout-heading-period",
+        "orth-ski-cluster"
+      ],
+      "deterministic_cli": [
+        "punct-v080-question-indirect-vs-main",
+        "turn",
+        "layout-list-intro",
+        "layout-heading-period",
+        "orth-ski-cluster"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Момчето бух! в преспата и потъна до кръста. След удивителния знак по средата на изречението малката буква проблем ли е?",
+      "browser": [
+        "punct-v080-exclaim-predicate-interjection",
+        "layout-heading-period",
+        "stage-middle-end",
+        "interrupt",
+        "cap-v070-appended-common-name"
+      ],
+      "deterministic_cli": [
+        "punct-v080-exclaim-predicate-interjection",
+        "layout-heading-period",
+        "stage-middle-end",
+        "interrupt",
+        "cap-v070-appended-common-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Какие города в Болгарии находятся на берегу Чёрного моря?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Please recommend an inexpensive replacement laptop charger.",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Колко вода е необходима за сваряване на една чаша ориз?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Design a three-day hiking route with scenic views.",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Може ли да ми съставиш дневен график за тренировки?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Does my printer support wireless scanning?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Can you make it more accurate?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Как се прави това?",
+      "browser": [
+        "cap-earth-or-ground",
+        "usage-v050-effective"
+      ],
+      "deterministic_cli": [
+        "cap-earth-or-ground",
+        "usage-v050-effective"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "I have two actual people sharing a first name in a novel, and later I use a famous person's name figuratively for a whole kind of character. Do both plurals retain the capital letter?",
+      "browser": [
+        "sound-name",
+        "cap-common-or-name",
+        "count",
+        "cap-v070-foreign-particles-position",
+        "cap-v090-divine-idiom"
+      ],
+      "deterministic_cli": [
+        "sound-name",
+        "cap-common-or-name",
+        "count",
+        "cap-v070-foreign-particles-position",
+        "cap-v090-divine-idiom"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Героинята носи измислено двойно лично име, Лея-Мила, а след него има отделна фамилия. Трябва ли втората половина на двойното име да започва като първата?",
+      "browser": [
+        "cap-v070-double-personal-name",
+        "address",
+        "orth-v070-abbrev-name-context",
+        "gram-vocative-unmarked",
+        "cap-v070-appended-common-name"
+      ],
+      "deterministic_cli": [
+        "cap-v070-double-personal-name",
+        "address",
+        "orth-v070-abbrev-name-context",
+        "gram-vocative-unmarked",
+        "cap-v070-appended-common-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "When I keep a foreign organisation's name phonetically rather than translating its meaning, should I use the original pattern of uppercase words or the normal Bulgarian capitalization for a translated title?",
+      "browser": [
+        "cap-v070-foreign-original-casing",
+        "cap-common-or-name",
+        "name-v090-foreign-service-words-spacing",
+        "name-v090-latin-institution-translation",
+        "name-v090-established-translation"
+      ],
+      "deterministic_cli": [
+        "cap-v070-foreign-original-casing",
+        "cap-common-or-name",
+        "name-v090-foreign-service-words-spacing",
+        "name-v090-latin-institution-translation",
+        "name-v090-established-translation"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В романа изписвам цялото име Марта ван Рон, а в следващото изречение се обръщам към нея само с фамилията и частицата пред нея. Променя ли се началната буква на ван?",
+      "browser": [
+        "cap-v070-foreign-particles-position",
+        "gram-vocative-title",
+        "gram-vocative-fem-a",
+        "gram-vocative-masc",
+        "cap-v070-double-personal-name"
+      ],
+      "deterministic_cli": [
+        "cap-v070-foreign-particles-position",
+        "gram-vocative-title",
+        "gram-vocative-fem-a",
+        "gram-vocative-masc",
+        "cap-v070-double-personal-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "The brand's actual name consists of the pronounced names of several alphabet letters, not the initials written directly. If I spell the letter names out in Bulgarian, do I capitalize only the first one?",
+      "browser": [
+        "cap-v070-spoken-initial-name",
+        "cap-common-or-name",
+        "translit",
+        "cap-v070-product-instance",
+        "lang"
+      ],
+      "deterministic_cli": [
+        "cap-v070-spoken-initial-name",
+        "cap-common-or-name",
+        "translit",
+        "cap-v070-product-instance",
+        "lang"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Пиша за село, в чийто официален топоним има военна длъжност, последвана от фамилия. Длъжността е обща дума в други изречения, но какво става в името на селището?",
+      "browser": [
+        "cap-v070-settlement-name-person",
+        "orth-v070-abbrev-geographic-context",
+        "cap-v090-formal-title-address",
+        "cap-roles-character-names",
+        "punct-comma-appositive"
+      ],
+      "deterministic_cli": [
+        "cap-v070-settlement-name-person",
+        "orth-v070-abbrev-geographic-context",
+        "cap-v090-formal-title-address",
+        "cap-roles-character-names",
+        "punct-comma-appositive"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "A geology textbook mentions rock formations from the Carboniferous, and English capitalizes the period's name. Is that the appropriate rule in ordinary Bulgarian scientific text?",
+      "browser": [
+        "formatting-map",
+        "cap-v070-geological-time",
+        "cap-common-or-name",
+        "name-v090-english-possessive-apostrophe",
+        "sound-name"
+      ],
+      "deterministic_cli": [
+        "formatting-map",
+        "cap-v070-geological-time",
+        "cap-common-or-name",
+        "name-v090-english-possessive-apostrophe",
+        "sound-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Фирмената марка се появява в първото изречение. В другото говоря за един отделен продукт, назован разговорно по марката. Винаги ли трябва да възпроизвеждам главната буква на фирмата?",
+      "browser": [
+        "cap-brand-generic",
+        "cap-v070-product-instance",
+        "turn",
+        "punct-v100-no-quotes-numeric-name",
+        "cap-v070-letter-start"
+      ],
+      "deterministic_cli": [
+        "cap-brand-generic",
+        "cap-v070-product-instance",
+        "turn",
+        "punct-v100-no-quotes-numeric-name",
+        "cap-v070-letter-start"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "A fictional father and son have identical names, so I append the equivalent of Junior to distinguish the son. Is the added descriptor capitalized as though it were a second actual given name?",
+      "browser": [
+        "cap-common-or-name",
+        "cap-v070-appended-common-name",
+        "name-v090-mac-surname",
+        "cap-v070-compound-possessive",
+        "cap-v070-double-personal-name"
+      ],
+      "deterministic_cli": [
+        "cap-common-or-name",
+        "cap-v070-appended-common-name",
+        "name-v090-mac-surname",
+        "cap-v070-compound-possessive",
+        "cap-v070-double-personal-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В устойчив образен израз употребявам прилагателно, образувано от името на митологичен герой. Изразът не означава, че предметът действително е негов. Пази ли се главната буква на името?",
+      "browser": [
+        "cap-v070-idiomatic-adjective",
+        "compound-not-adjective",
+        "negative",
+        "comp-v080-shape-letter-adjective",
+        "cap-v090-divine-idiom"
+      ],
+      "deterministic_cli": [
+        "cap-v070-idiomatic-adjective",
+        "compound-not-adjective",
+        "negative",
+        "comp-v080-shape-letter-adjective",
+        "cap-v090-divine-idiom"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "After a Bulgarian email salutation on its own line ending in a comma, I begin the message proper on the next line. Do I need the lowercase spelling that would normally follow a comma inside a sentence?",
+      "browser": [
+        "cap-v070-letter-start",
+        "address",
+        "tag",
+        "map-10",
+        "da"
+      ],
+      "deterministic_cli": [
+        "cap-v070-letter-start",
+        "address",
+        "tag",
+        "map-10",
+        "da"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В табелата на училище първата част от името е порядков номер. Ако заменя числото изписано с думи с арабска цифра, коя следваща дума трябва да започне с главна буква?",
+      "browser": [
+        "cap-title-multiword",
+        "cap-v070-ordinal-form-of-name",
+        "cap-short-institution",
+        "cap-v100-numbered-document-name",
+        "layout-numbered-section"
+      ],
+      "deterministic_cli": [
+        "cap-title-multiword",
+        "cap-v070-ordinal-form-of-name",
+        "cap-short-institution",
+        "cap-v100-numbered-document-name",
+        "layout-numbered-section"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "When the vowel sound u follows a softened consonant in Bulgarian, can I write two characters й and у instead of the single Cyrillic symbol suggested by my dictionary?",
+      "browser": [
+        "orth-v070-letter-yu",
+        "names-foreign-soft-ending",
+        "map-19",
+        "turn",
+        "orth-v070-break-no-syllable"
+      ],
+      "deterministic_cli": [
+        "orth-v070-letter-yu",
+        "names-foreign-soft-ending",
+        "map-19",
+        "turn",
+        "orth-v070-break-no-syllable"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Учениците броят буквите на дума изписана с щ, а те чуват последователно ш и т. При графичен анализ трябва ли да броят два знака?",
+      "browser": [
+        "names-foreign-shch",
+        "orth-v070-letter-shch",
+        "orth-ski-cluster",
+        "question-exclaim",
+        "orth-v070-letter-yu"
+      ],
+      "deterministic_cli": [
+        "names-foreign-shch",
+        "orth-v070-letter-shch",
+        "orth-ski-cluster",
+        "question-exclaim",
+        "orth-v070-letter-yu"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I see d and z adjacent in Cyrillic and sometimes they sound like one combined consonant. If those two letters instead meet at a genuine prefix/root boundary, are the two cases equivalent?",
+      "browser": [
+        "orth-v070-letter-dz",
+        "orth-v070-letter-shch",
+        "orth-double-prefix",
+        "orth-letter-dzh-boundary",
+        "prep"
+      ],
+      "deterministic_cli": [
+        "orth-v070-letter-dz",
+        "orth-v070-letter-shch",
+        "orth-double-prefix",
+        "orth-letter-dzh-boundary",
+        "prep"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "На края на печатния ред има граница след представка, а там е и единична съгласна между две гласни. Може ли да предпочета строежа на думата пред обичайното сричково делене?",
+      "browser": [
+        "orth-v070-break-prefix-vowel",
+        "orth-v070-break-y-between-vowels",
+        "orth-break-single-consonant",
+        "orth-v070-break-neighbor-vowels",
+        "orth-v070-break-no-syllable"
+      ],
+      "deterministic_cli": [
+        "orth-v070-break-prefix-vowel",
+        "orth-v070-break-y-between-vowels",
+        "orth-break-single-consonant",
+        "orth-v070-break-neighbor-vowels",
+        "orth-v070-break-no-syllable"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "The typesetter has room to leave either one or both identical neighbouring consonants on the first line. How do Bulgarian line-break rules treat the exact point where the doubled consonant occurs?",
+      "browser": [
+        "orth-v070-break-identical-consonants",
+        "map-10",
+        "orth-break-dzh-dz",
+        "orth-break-y",
+        "orth-v100-break-own-name"
+      ],
+      "deterministic_cli": [
+        "orth-v070-break-identical-consonants",
+        "map-10",
+        "orth-break-dzh-dz",
+        "orth-break-y",
+        "orth-v100-break-own-name"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Две гласни стоят непосредствено една до друга в средата на дълга дума. Ако точно там трябва да пренеса текста, мога ли да преместя и двете в началото на следващия ред?",
+      "browser": [
+        "orth-v070-break-neighbor-vowels",
+        "orth-break-single-consonant",
+        "orth-v070-break-y-between-vowels",
+        "orth-v100-break-own-name",
+        "orth-break-y"
+      ],
+      "deterministic_cli": [
+        "orth-v070-break-neighbor-vowels",
+        "orth-break-single-consonant",
+        "orth-v070-break-y-between-vowels",
+        "orth-v100-break-own-name",
+        "orth-break-y"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "In a Bulgarian word with the letter й enclosed by vowel letters on either side, which part should keep that letter when it wraps onto the next line?",
+      "browser": [
+        "map-10",
+        "orth-break-single-vowel",
+        "orth-break-y",
+        "cap-v070-letter-start",
+        "orth-v070-break-y-between-vowels"
+      ],
+      "deterministic_cli": [
+        "map-10",
+        "orth-break-single-vowel",
+        "orth-break-y",
+        "cap-v070-letter-start",
+        "orth-v070-break-y-between-vowels"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "В тясна колона ми остава място само за част от дума. Ако тя има една сричка, мога ли да отделя само първата съгласна и да продължа на следващия ред?",
+      "browser": [
+        "orth-break-y",
+        "orth-v070-break-y-between-vowels",
+        "orth-break-single-consonant",
+        "orth-v100-break-own-name",
+        "layout-table-cell"
+      ],
+      "deterministic_cli": [
+        "orth-break-y",
+        "orth-v070-break-y-between-vowels",
+        "orth-break-single-consonant",
+        "orth-v100-break-own-name",
+        "layout-table-cell"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I am keeping a conventional Latin abbreviated expression in a Bulgarian academic footnote. Should I substitute visually similar Cyrillic characters and force Bulgarian abbreviation punctuation onto it?",
+      "browser": [
+        "orth-v070-abbrev-latin-graphic",
+        "alphabet",
+        "cap-v090-formal-title-address",
+        "name-v090-classical-au-eu",
+        "orth-letter-sound"
+      ],
+      "deterministic_cli": [
+        "orth-v070-abbrev-latin-graphic",
+        "alphabet",
+        "cap-v090-formal-title-address",
+        "name-v090-classical-au-eu",
+        "orth-letter-sound"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В описанието на романа едно населено място е просто безименно селище, а след това в адрес е посочено точното му название. Подходящо ли е навсякъде да съкращавам думата град?",
+      "browser": [
+        "cap-v070-settlement-name-person",
+        "orth-v070-abbrev-geographic-context",
+        "name-v090-latin-institution-translation",
+        "orth-abbrev-short",
+        "people"
+      ],
+      "deterministic_cli": [
+        "cap-v070-settlement-name-person",
+        "orth-v070-abbrev-geographic-context",
+        "name-v090-latin-institution-translation",
+        "orth-abbrev-short",
+        "people"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "In Bulgarian running prose I have spelled the quantity out in words rather than using digits, but the following unit is shortened to a few letters. Is that abbreviation convention intended for this kind of quantity record?",
+      "browser": [
+        "abbrev",
+        "cap-v070-lexicalized-acronym",
+        "punct-comma-adversative",
+        "comp-v080-multiword-numeral-adjective",
+        "cap-v070-foreign-particles-position"
+      ],
+      "deterministic_cli": [
+        "abbrev",
+        "cap-v070-lexicalized-acronym",
+        "punct-comma-adversative",
+        "comp-v080-multiword-numeral-adjective",
+        "cap-v070-foreign-particles-position"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "How do I defrost frozen soup in a saucepan?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Колко често трябва да поливам кактус през зимата?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Which cable would charge this camera battery fastest?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Колко време се пътува с влак до морето?",
+      "browser": [
+        "usage-v050-comparison-conjunction",
+        "gram-article-short-prep",
+        "count",
+        "cap-title-multiword",
+        "comp-v080-other-day"
+      ],
+      "deterministic_cli": [
+        "usage-v050-comparison-conjunction",
+        "gram-article-short-prep",
+        "count",
+        "cap-title-multiword",
+        "comp-v080-other-day"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I told my sister a secret in the sense of sharing it with her. In Bulgarian, should споделих тайната use the same recipient construction as when I report a fact?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "В официално писмо описвам, че сме уведомили комисия за нередност. Редакторът предлага „сигнализирахме комисията“, но ако използвам сезирахме, възможно ли е различно свързване?",
+      "browser": [
+        "syntax-v060-signal-address",
+        "syntax-v060-implicit-object",
+        "home",
+        "usage-v050-comparison-conjunction",
+        "gram-count-person-object"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-signal-address",
+        "syntax-v060-implicit-object",
+        "home",
+        "usage-v050-comparison-conjunction",
+        "gram-count-person-object"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "A charity asks all its readers to donate; it is not contesting a court judgment. The draft uses апелирам immediately followed by the people it addresses. Is that the right construction?",
+      "browser": [
+        "syntax-v060-appeal-sense",
+        "cap-v070-letter-start",
+        "punct-v100-ellipsis-after-abbreviation",
+        "paired",
+        "punct-comma-only-when"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-appeal-sense",
+        "cap-v070-letter-start",
+        "punct-v100-ellipsis-after-abbreviation",
+        "paired",
+        "punct-comma-only-when"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В превод на роман пиша, че преживяното повлиява героинята. Коя кратка форма да избера, когато не повтарям името ѝ: я или ѝ?",
+      "browser": [
+        "syntax-v060-influence-case",
+        "syntax-v060-dative-accusative",
+        "syntax-v060-double-object",
+        "article",
+        "orth-v070-abbrev-lexical-type"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-influence-case",
+        "syntax-v060-dative-accusative",
+        "syntax-v060-double-object",
+        "article",
+        "orth-v070-abbrev-lexical-type"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I want to refer back to a journalist's query without saying the noun again. For the Bulgarian verb meaning to provide a reply, is the little pronoun equivalent to 'it' or 'to it'?",
+      "browser": [
+        "comp-v080-fused-adverb-noun-sense",
+        "comp-v100-degree-nonadjective",
+        "owner",
+        "syntax-v060-reply-object",
+        "accent"
+      ],
+      "deterministic_cli": [
+        "comp-v080-fused-adverb-noun-sense",
+        "comp-v100-degree-nonadjective",
+        "owner",
+        "syntax-v060-reply-object",
+        "accent"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Героят изпитва признателност към лекаря за грижата. В репликата му има „благодаря се“. Стандартна ли е частицата в такава употреба?",
+      "browser": [
+        "syntax-v060-thank-person",
+        "tag",
+        "syntax-v060-reply-object",
+        "syntax-v060-dative-accusative",
+        "cap-v070-product-instance"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-thank-person",
+        "tag",
+        "syntax-v060-reply-object",
+        "syntax-v060-dative-accusative",
+        "cap-v070-product-instance"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "An advert says a new comedy smiled its audience, using усмихна as if the audience were the direct object. How could I convey that it caused the audience's reaction in neutral Bulgarian?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Когато пояснявам какво точно съм искал да кажа, допустимо ли е „имах впредвид друго“?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "A report has a dense repetition of на after nouns formed from verbs. When the action noun has no definite article, can I sometimes leave out the connector before what the action concerns?",
+      "browser": [
+        "article",
+        "usage-v090-leave-gender-register",
+        "comp-v080-imperative-noun",
+        "predicate",
+        "gram-article-adjective"
+      ],
+      "deterministic_cli": [
+        "article",
+        "usage-v090-leave-gender-register",
+        "comp-v080-imperative-noun",
+        "predicate",
+        "gram-article-adjective"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Приятел ме пита дали вече съм в сградата, където дават филмите, а не дали ще ходя на прожекция. Избира ли се различен предлог за конкретното място?",
+      "browser": [
+        "syntax-v060-arguments-adjuncts",
+        "syntax-v060-location-activity",
+        "da",
+        "compound-adverb-fused",
+        "punct-v080-question-indirect-vs-main"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-arguments-adjuncts",
+        "syntax-v060-location-activity",
+        "da",
+        "compound-adverb-fused",
+        "punct-v080-question-indirect-vs-main"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Can I express an arrival thirty minutes later than planned either as закъснях половин час or using с before the duration? Is one mandatory?",
+      "browser": [
+        "syntax-v060-delay-measure",
+        "comp-v080-adverb-range",
+        "map-09",
+        "comp-v080-other-day",
+        "coord"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-delay-measure",
+        "comp-v080-adverb-range",
+        "map-09",
+        "comp-v080-other-day",
+        "coord"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Как да различа дали предложната група посочва участник, който се предполага от значението на сказуемото, или само описва обстановката? Достатъчно ли е да я махна и изречението да остане смислено?",
+      "browser": [
+        "syntax-v060-arguments-adjuncts",
+        "punct-v080-colon-embedded-quotation",
+        "format-quote-visual",
+        "syntax-v060-coordinated-subjects",
+        "compound-sub-noun"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-arguments-adjuncts",
+        "punct-v080-colon-embedded-quotation",
+        "format-quote-visual",
+        "syntax-v060-coordinated-subjects",
+        "compound-sub-noun"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "If someone answers simply 'Аз вече ядох', lacking a word for what was eaten, does that mean the verb cannot normally take a direct object?",
+      "browser": [
+        "syntax-v060-dative-accusative",
+        "syntax-v060-implicit-object",
+        "predicate",
+        "negative",
+        "comp-v080-imperative-noun"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-dative-accusative",
+        "syntax-v060-implicit-object",
+        "predicate",
+        "negative",
+        "comp-v080-imperative-noun"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Редактирам реплика „Ключовете ги оставих на рафта“. Трябва ли непременно да премахна краткото местоимение, защото предметът вече е назован?",
+      "browser": [
+        "syntax-v060-double-object",
+        "syntax-v060-relative-reference",
+        "gram-owner-nested",
+        "format-quote-mixed-signs",
+        "gram-v050-control-possessor"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-double-object",
+        "syntax-v060-relative-reference",
+        "gram-owner-nested",
+        "format-quote-mixed-signs",
+        "gram-v050-control-possessor"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I handed a male colleague a form and want to replace both the colleague and the form with little pronouns in Bulgarian. Which one corresponds to the recipient rather than to the thing?",
+      "browser": [
+        "predicate",
+        "repeat",
+        "syntax-v060-share-recipient",
+        "syntax-v060-dative-accusative",
+        "syntax-v060-thank-person"
+      ],
+      "deterministic_cli": [
+        "predicate",
+        "repeat",
+        "syntax-v060-share-recipient",
+        "syntax-v060-dative-accusative",
+        "syntax-v060-thank-person"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "В изречението „На пазачът му е студено“ човекът усеща състоянието, но това прави ли го подлог, и как се членува името?",
+      "browser": [
+        "gram-article-passive",
+        "article",
+        "gram-article-hard",
+        "syntax-v060-reply-object",
+        "gram-agree-with"
+      ],
+      "deterministic_cli": [
+        "gram-article-passive",
+        "article",
+        "gram-article-hard",
+        "syntax-v060-reply-object",
+        "gram-agree-with"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "The nurse and the doctor independently arrive at the meeting. In a Bulgarian sentence joining their names with и, should the verb agree only with the noun right beside it?",
+      "browser": [
+        "syntax-v060-coordinated-subjects",
+        "gram-v050-twoqual-one-two",
+        "predicate",
+        "interrupt",
+        "comp-v080-imperative-noun"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-coordinated-subjects",
+        "gram-v050-twoqual-one-two",
+        "predicate",
+        "interrupt",
+        "comp-v080-imperative-noun"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Сравнявам „Пътникът изглежда уморен“ и „Пътникът се върна уморен“. Прилагателното носи ли една и съща синтактична функция и в двете конструкции?",
+      "browser": [
+        "punct-comma-parenthetical-function",
+        "map-06",
+        "gram-v050-classifier-compound",
+        "gram-count-adjective",
+        "punct-comma-addendum"
+      ],
+      "deterministic_cli": [
+        "punct-comma-parenthetical-function",
+        "map-06",
+        "gram-v050-classifier-compound",
+        "gram-count-adjective",
+        "punct-comma-addendum"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "How do I distinguish a subordinate clause that states what somebody remembers from one that just explains why they went somewhere? I don't want to classify them from a conjunction alone.",
+      "browser": [
+        "clauses",
+        "coord",
+        "punct-v080-colon-embedded-quotation",
+        "da",
+        "orth-v100-yuriskonsult-morpheme"
+      ],
+      "deterministic_cli": [
+        "clauses",
+        "coord",
+        "punct-v080-colon-embedded-quotation",
+        "da",
+        "orth-v100-yuriskonsult-morpheme"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Написах „Срещнах сестрата на Мария, която участва в проекта“. Читателят не знае коя от двете жени имам предвид. Как да отстраня двусмислието в относителната връзка?",
+      "browser": [
+        "syntax-v060-relative-reference",
+        "syntax-v060-have-fixed",
+        "bibliography",
+        "gram-gerund-impersonal",
+        "comp-v080-multiword-numeral-adjective"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-relative-reference",
+        "syntax-v060-have-fixed",
+        "bibliography",
+        "gram-gerund-impersonal",
+        "comp-v080-multiword-numeral-adjective"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "The whole Bulgarian sentence is an account of somebody's asking whether the shop would be open, not my own question to the reader. Must I finish it with a question mark just because it contains дали?",
+      "browser": [
+        "indirect",
+        "punct-v080-question-indirect-vs-main",
+        "tag",
+        "owner",
+        "question-exclaim"
+      ],
+      "deterministic_cli": [
+        "indirect",
+        "punct-v080-question-indirect-vs-main",
+        "tag",
+        "owner",
+        "question-exclaim"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "How should I clean the dust from a laptop fan?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Какво количество брашно ми трябва за две пици?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Is the aquarium water too warm if the thermometer reads 29 degrees?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Кои плодове са подходящи за засаждане в градината през пролетта?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "If there are twenty-one thousand kilograms in Bulgarian text, does the number before хиляди follow the masculine form because kilogram is masculine?",
+      "browser": [
+        "gram-v050-thousand-gender",
+        "count",
+        "comp-v080-multiword-numeral-adjective",
+        "gram-count-ending",
+        "bibliography"
+      ],
+      "deterministic_cli": [
+        "gram-v050-thousand-gender",
+        "count",
+        "comp-v080-multiword-numeral-adjective",
+        "gram-count-ending",
+        "bibliography"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Пиша възрастта на брат ми като дума, не с цифра. Той навършва 31, но се колебая между един и една в сложното прилагателно.",
+      "browser": [
+        "compound-adj-numeral",
+        "compound-not-adjective",
+        "negative",
+        "compound-overview",
+        "map-09"
+      ],
+      "deterministic_cli": [
+        "compound-adj-numeral",
+        "compound-not-adjective",
+        "negative",
+        "compound-overview",
+        "map-09"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "My Bulgarian sentence refers to a definite group of exactly twenty-one participants. Where does the article belong inside the multiword number?",
+      "browser": [
+        "comp-v080-multiword-numeral-adjective",
+        "comp-v100-numeric-inflection",
+        "article",
+        "usage-v090-leave-gender-register",
+        "gram-v050-cardinal-definite"
+      ],
+      "deterministic_cli": [
+        "comp-v080-multiword-numeral-adjective",
+        "comp-v100-numeric-inflection",
+        "article",
+        "usage-v090-leave-gender-register",
+        "gram-v050-cardinal-definite"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В официално съобщение за брой загинали използвам думата души. Когато числото е пет, има ли специална форма за хора?",
+      "browser": [
+        "gram-count-person",
+        "gram-v050-personal-dushi",
+        "gram-count-person-object",
+        "cap-v070-name-plural-versus-type",
+        "count"
+      ],
+      "deterministic_cli": [
+        "gram-count-person",
+        "gram-v050-personal-dushi",
+        "gram-count-person-object",
+        "cap-v070-name-plural-versus-type",
+        "count"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Does the universal pronoun in the expression I informed everybody have an obligatory object ending in Bulgarian, like кого?",
+      "browser": [
+        "whom",
+        "gram-pronoun-person",
+        "gram-pronoun-thing",
+        "gram-v050-optional-universal-oblique",
+        "syntax-v060-double-object"
+      ],
+      "deterministic_cli": [
+        "whom",
+        "gram-pronoun-person",
+        "gram-pronoun-thing",
+        "gram-v050-optional-universal-oblique",
+        "syntax-v060-double-object"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Въпросът „има ли някой тук“: коя форма трябва, ако това е безлично съобщение за наличие, а не действие на човека?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "I have to refer to the supplier in a contract, which is a limited company, not its manager. Should the relative pronoun after the preposition be the personal object form?",
+      "browser": [
+        "gram-pronoun-person",
+        "whom",
+        "syntax-v060-signal-address",
+        "punct-v100-kakto-i-coordination",
+        "syntax-v060-double-object"
+      ],
+      "deterministic_cli": [
+        "gram-pronoun-person",
+        "whom",
+        "syntax-v060-signal-address",
+        "punct-v100-kakto-i-coordination",
+        "syntax-v060-double-object"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Помолих Петя да вземе чантата ... . Чантата е на Петя, не на мен. За кого се отнася възвратното притежателно в зависимата част?",
+      "browser": [
+        "gram-v050-control-possessor",
+        "syntax-v060-relative-reference",
+        "whom",
+        "name-v090-english-possessive-apostrophe",
+        "gram-v050-self-pronoun"
+      ],
+      "deterministic_cli": [
+        "gram-v050-control-possessor",
+        "syntax-v060-relative-reference",
+        "whom",
+        "name-v090-english-possessive-apostrophe",
+        "gram-v050-self-pronoun"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "The house is being painted, the brothers are hugging one another, and a child is washing his own hands. The same small Bulgarian marker occurs in all three but does it express the same function?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Две семейства имат една обща градина. В относителната връзка за градината родът и числото идват от семействата или от притежаваното?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "My two coordinated objects have different noun genders but are modified together by one adjective written before them. If I leave it singular, which noun controls the agreement?",
+      "browser": [
+        "polite",
+        "gram-agree-separate",
+        "punct-v100-kakto-i-coordination",
+        "colors",
+        "gram-polite-one-many"
+      ],
+      "deterministic_cli": [
+        "polite",
+        "gram-agree-separate",
+        "punct-v100-kakto-i-coordination",
+        "colors",
+        "gram-polite-one-many"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "На въпрос за Варна изписах „град Варна е известна“. Мога ли със същото окончание да пиша и ако махна град?",
+      "browser": [
+        "punct-v100-dash-institution-branch",
+        "people",
+        "orth-v070-abbrev-geographic-context",
+        "gram-v050-place-name-gender",
+        "cap-derived-place"
+      ],
+      "deterministic_cli": [
+        "punct-v100-dash-institution-branch",
+        "people",
+        "orth-v070-abbrev-geographic-context",
+        "gram-v050-place-name-gender",
+        "cap-derived-place"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "When I greet a guest in Bulgarian, they answer me ‘добре заварил’ or ‘добре заварила’. Is that ending chosen according to my gender or theirs?",
+      "browser": [
+        "gram-v050-greeting-gender",
+        "syntax-v060-reply-object",
+        "name-v090-ia-position",
+        "map-18",
+        "gram-plural-double-i"
+      ],
+      "deterministic_cli": [
+        "gram-v050-greeting-gender",
+        "syntax-v060-reply-object",
+        "name-v090-ia-position",
+        "map-18",
+        "gram-plural-double-i"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "За предупреждение към дете искам просто отрицателна повелителна форма за действие, което резултатът му е еднократен. Какъв вид на глагола е допустим?",
+      "browser": [
+        "gram-verb-aspect",
+        "gram-v050-negative-imperative",
+        "negative",
+        "comp-v080-imperative-noun",
+        "punct-v100-molya-predicate-address"
+      ],
+      "deterministic_cli": [
+        "gram-verb-aspect",
+        "gram-v050-negative-imperative",
+        "negative",
+        "comp-v080-imperative-noun",
+        "punct-v100-molya-predicate-address"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "A character corrects a sentence containing недей бързай. Is there supposed to be another small word between the two verbs?",
+      "browser": [
+        "interrupt",
+        "indirect",
+        "action",
+        "negative",
+        "comp-v080-fused-adverb-noun-sense"
+      ],
+      "deterministic_cli": [
+        "interrupt",
+        "indirect",
+        "action",
+        "negative",
+        "comp-v080-fused-adverb-noun-sense"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В предсказание за бъдещето мога да кажа ще съм, но редакторът insists on ще бъда. Кое е книжовно?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "I mailed the invitation to a client. Which Bulgarian word sounds like адресат and denotes me rather than the person receiving it?",
+      "browser": [
+        "whom",
+        "gram-pronoun-person",
+        "polite-letter",
+        "orth-v070-letter-shch",
+        "syntax-v060-share-recipient"
+      ],
+      "deterministic_cli": [
+        "whom",
+        "gram-pronoun-person",
+        "polite-letter",
+        "orth-v070-letter-shch",
+        "syntax-v060-share-recipient"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Рекламата изглежда впечатляващо, но не повишава продажбите. Как да опиша визуалното впечатление, без да твърдя че постига ефект?",
+      "browser": [
+        "usage-v050-effective",
+        "punct-comma-parenthetical-function",
+        "punct-v080-parenthesis-external-comma",
+        "syntax-v060-reply-object",
+        "paired"
+      ],
+      "deterministic_cli": [
+        "usage-v050-effective",
+        "punct-comma-parenthetical-function",
+        "punct-v080-parenthesis-external-comma",
+        "syntax-v060-reply-object",
+        "paired"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Which word describes tact and sensitivity to someone else's feelings, rather than a maneuver on the field? Тактически or the similar adjective?",
+      "browser": [
+        "usage-v050-tact",
+        "owner",
+        "cap-v090-field-degree-context",
+        "home",
+        "comp-v080-fused-adverb-noun-sense"
+      ],
+      "deterministic_cli": [
+        "usage-v050-tact",
+        "owner",
+        "cap-v090-field-degree-context",
+        "home",
+        "comp-v080-fused-adverb-noun-sense"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Говоря за редовни интервюта, които следя чрез абонамент и слушалки. Как да кажа много подкаст в множествено число?",
+      "browser": [
+        "gram-v100-count-data",
+        "orth-v100-plural-ing",
+        "polite",
+        "syntax-v060-coordinated-subjects",
+        "name-v090-foreign-plural-geography"
+      ],
+      "deterministic_cli": [
+        "gram-v100-count-data",
+        "orth-v100-plural-ing",
+        "polite",
+        "syntax-v060-coordinated-subjects",
+        "name-v090-foreign-plural-geography"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Can the actual spelling of the borrowed noun for a single recording studio reveal the ordinary Bulgarian plural?",
+      "browser": [
+        "usage-v050-studio-plural",
+        "comp-v080-imperative-noun",
+        "gram-count-approx-noun",
+        "orth-schwa-loan-noun",
+        "comp-v080-borrowed-bound-versus-free"
+      ],
+      "deterministic_cli": [
+        "usage-v050-studio-plural",
+        "comp-v080-imperative-noun",
+        "gram-count-approx-noun",
+        "orth-schwa-loan-noun",
+        "comp-v080-borrowed-bound-versus-free"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Пиша, че роботът отговаря на съобщения в сайта. Допустимо ли е „чат бот“ вместо една дума?",
+      "browser": [
+        "usage-v050-bot-compounds",
+        "name-v090-bulgarski-variant",
+        "punct-v080-colon-list-optional",
+        "action",
+        "gram-article-soft"
+      ],
+      "deterministic_cli": [
+        "usage-v050-bot-compounds",
+        "name-v090-bulgarski-variant",
+        "punct-v080-colon-list-optional",
+        "action",
+        "gram-article-soft"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I am just about to finish the assignment, not physically travelling along a road. Is the corresponding Bulgarian expression written as one word or two?",
+      "browser": [
+        "map-09",
+        "comp-v080-fused-adverb-noun-sense",
+        "name-v090-bulgarski-variant",
+        "cap-v070-lexicalized-acronym",
+        "negative"
+      ],
+      "deterministic_cli": [
+        "map-09",
+        "comp-v080-fused-adverb-noun-sense",
+        "name-v090-bulgarski-variant",
+        "cap-v070-lexicalized-acronym",
+        "negative"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Съкращението БНР съдържа букви от цяло словосъчетание. Когато описвам самото радио, по какво да определя рода на съгласувания глагол?",
+      "browser": [
+        "orth-abbrev-latin-initial",
+        "name-v090-latin-geo-common-word",
+        "usage-v050-initial-gender",
+        "gram-agree-unit",
+        "cap-v070-lexicalized-acronym"
+      ],
+      "deterministic_cli": [
+        "orth-abbrev-latin-initial",
+        "name-v090-latin-geo-common-word",
+        "usage-v050-initial-gender",
+        "gram-agree-unit",
+        "cap-v070-lexicalized-acronym"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "How do I charge my camera battery without damaging it?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Колко минути се пече замразена пица?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Where is the nearest supermarket with free parking?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Защо климатикът спира да духа топъл въздух през зимата?",
+      "browser": [
+        "gram-v050-participles-imperfect-aorist",
+        "orth-v100-kafyav-no-yat",
+        "layout-caption-number",
+        "layout-caption-text",
+        "footnote-parenthesis-scope"
+      ],
+      "deterministic_cli": [
+        "gram-v050-participles-imperfect-aorist",
+        "orth-v100-kafyav-no-yat",
+        "layout-caption-number",
+        "layout-caption-text",
+        "footnote-parenthesis-scope"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "От произношението на „говоря“ и „четат“ ми се струва, че краят на глагола е с ъ. На писане така ли е?",
+      "browser": [
+        "compound-not-verb",
+        "format-quote-intro",
+        "gram-v100-vocative-masc-endings",
+        "comp-v100-creative-phrase-hyphen",
+        "orth-letter-final-hard-sign"
+      ],
+      "deterministic_cli": [
+        "compound-not-verb",
+        "format-quote-intro",
+        "gram-v100-vocative-masc-endings",
+        "comp-v100-creative-phrase-hyphen",
+        "orth-letter-final-hard-sign"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "In connected Bulgarian speech an s in front of a voiced segment can sound like z. How do I decide whether that changes the written prefix?",
+      "browser": [
+        "prep",
+        "sound-name",
+        "map-19",
+        "turn",
+        "thought"
+      ],
+      "deterministic_cli": [
+        "prep",
+        "sound-name",
+        "map-19",
+        "turn",
+        "thought"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Защо в някои сродни думи пиша я, но при местене на ударението същото коренче вече е с е?",
+      "browser": [
+        "orth-yat-unstressed",
+        "yat",
+        "orth-yat-next-vowel",
+        "orth-letter-ya-glide",
+        "orth-yat-derived-exception"
+      ],
+      "deterministic_cli": [
+        "orth-yat-unstressed",
+        "yat",
+        "orth-yat-next-vowel",
+        "orth-letter-ya-glide",
+        "orth-yat-derived-exception"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Собствениците са няколко, но става дума за една тяхна кола. Да съгласувам ли относителното местоимение за притежание със собствениците?",
+      "browser": [
+        "orth-schwa-adjective",
+        "gram-v050-one-of-relative",
+        "owner",
+        "syntax-v060-relative-reference",
+        "name-v090-english-possessive-apostrophe"
+      ],
+      "deterministic_cli": [
+        "orth-schwa-adjective",
+        "gram-v050-one-of-relative",
+        "owner",
+        "syntax-v060-relative-reference",
+        "name-v090-english-possessive-apostrophe"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Казах на брат ми да остави обувките си отвън. Как разбирам дали „си“ тук се отнася до мен или до него?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "I want to say she handed it to him in one Bulgarian sentence. Which little pronoun represents the recipient and which the object?",
+      "browser": [
+        "whom",
+        "gram-pronoun-person",
+        "syntax-v060-dative-accusative",
+        "tag",
+        "syntax-v060-double-object"
+      ],
+      "deterministic_cli": [
+        "whom",
+        "gram-pronoun-person",
+        "syntax-v060-dative-accusative",
+        "tag",
+        "syntax-v060-double-object"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "My friend and I are going to see a film, not referring to any particular building. Which preposition do Bulgarians use for that activity?",
+      "browser": [
+        "syntax-v060-location-activity",
+        "whom",
+        "gram-pronoun-person",
+        "syntax-v060-signal-address",
+        "comp-v080-other-day"
+      ],
+      "deterministic_cli": [
+        "syntax-v060-location-activity",
+        "whom",
+        "gram-pronoun-person",
+        "syntax-v060-signal-address",
+        "comp-v080-other-day"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Той попита „Къде беше вчера?“ и аз искам това да стои като край на мое съобщително изречение. Точката ми остава ли след кавичките?",
+      "browser": [
+        "tag",
+        "quote-scope",
+        "punct-semicolon-clause",
+        "parenthesis-internal-tone",
+        "layout-heading-period"
+      ],
+      "deterministic_cli": [
+        "tag",
+        "quote-scope",
+        "punct-semicolon-clause",
+        "parenthesis-internal-tone",
+        "layout-heading-period"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Is the comma immediately before Bulgarian и sometimes necessary because a relative clause ends there?",
+      "browser": [
+        "coord",
+        "punct-comma-relative-clause",
+        "punct-comma-relative-object",
+        "clauses",
+        "punct-comma-only-when"
+      ],
+      "deterministic_cli": [
+        "coord",
+        "punct-comma-relative-clause",
+        "punct-comma-relative-object",
+        "clauses",
+        "punct-comma-only-when"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В скобите в края на изречението има възклицание от редактора. Основният текст е обикновено съобщение. Какви крайни знаци остават?",
+      "browser": [
+        "format-quote-period",
+        "parenthesis-citation",
+        "gram-count-person-object",
+        "parenthesis-internal-tone",
+        "punct-v080-parentheses-legal-number"
+      ],
+      "deterministic_cli": [
+        "format-quote-period",
+        "parenthesis-citation",
+        "gram-count-person-object",
+        "parenthesis-internal-tone",
+        "punct-v080-parentheses-legal-number"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Как да отбележа, че героинята започва да пита, но гласът ѝ затихва преди да довърши?",
+      "browser": [
+        "punct-v080-question-indirect-vs-main",
+        "names-foreign-soft-ending",
+        "accent",
+        "syntax-v060-dative-accusative",
+        "syntax-v060-influence-case"
+      ],
+      "deterministic_cli": [
+        "punct-v080-question-indirect-vs-main",
+        "names-foreign-soft-ending",
+        "accent",
+        "syntax-v060-dative-accusative",
+        "syntax-v060-influence-case"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "I only saw a passage from a nineteenth-century scholar reproduced in a recent article. How should my reference show which text I actually read?",
+      "browser": [
+        "bibliography",
+        "format-cite-author-year",
+        "whom",
+        "thought",
+        "paired"
+      ],
+      "deterministic_cli": [
+        "bibliography",
+        "format-cite-author-year",
+        "whom",
+        "thought",
+        "paired"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Цитирам две съседни стихчета в средата на абзац от рецензията, без нови редове. Как читателят да разбере къде е била границата между тях?",
+      "browser": [
+        "layout-paragraph-flow",
+        "layout-inline-heading",
+        "format-quote-poetry",
+        "orth-v070-break-neighbor-vowels",
+        "stage-middle-end"
+      ],
+      "deterministic_cli": [
+        "layout-paragraph-flow",
+        "layout-inline-heading",
+        "format-quote-poetry",
+        "orth-v070-break-neighbor-vowels",
+        "stage-middle-end"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Where does the superscript marker go if the note explains a single expression within quoted speech rather than identifying its whole source?",
+      "browser": [
+        "footnote-scope",
+        "dialog-quoted-in-prose",
+        "cap-v100-department-label",
+        "punct-comma-parenthetical-function",
+        "quote-abbreviation"
+      ],
+      "deterministic_cli": [
+        "footnote-scope",
+        "dialog-quoted-in-prose",
+        "cap-v100-department-label",
+        "punct-comma-parenthetical-function",
+        "quote-abbreviation"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В таблицата първата колона е озаглавена „Приход“, втората „Разход“. Трябва ли да слагам точки в края на тези кратки обозначения?",
+      "browser": [
+        "layout-table-cell",
+        "punct-v100-ellipsis-after-abbreviation",
+        "compound-sub-noun",
+        "usage-v090-economical-economic",
+        "punct-slash-pairs"
+      ],
+      "deterministic_cli": [
+        "layout-table-cell",
+        "punct-v100-ellipsis-after-abbreviation",
+        "compound-sub-noun",
+        "usage-v090-economical-economic",
+        "punct-slash-pairs"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "How do I write a Bulgarian adjective meaning a twelve-minute session if the twelve is shown as digits rather than words?",
+      "browser": [
+        "compound-adj-numeral",
+        "comp-v080-multiword-numeral-adjective",
+        "compound-adj-adverb",
+        "comp-v080-fused-adverb-noun-sense",
+        "comp-v100-numeric-inflection"
+      ],
+      "deterministic_cli": [
+        "compound-adj-numeral",
+        "comp-v080-multiword-numeral-adjective",
+        "compound-adj-adverb",
+        "comp-v080-fused-adverb-noun-sense",
+        "comp-v100-numeric-inflection"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "В названието на една длъжност вече има дефис, а сега слагам още една дума отпред, че човекът е временно заместник. Три части с два дефиса ли стават?",
+      "browser": [
+        "compound-third-word",
+        "compound-noun-head-first",
+        "cap-v070-double-personal-name",
+        "comp-v100-job-title-phrase",
+        "punct-comma-appositive"
+      ],
+      "deterministic_cli": [
+        "compound-third-word",
+        "compound-noun-head-first",
+        "cap-v070-double-personal-name",
+        "comp-v100-job-title-phrase",
+        "punct-comma-appositive"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Изпуснах автобуса и вследствие на това закъснях. Сравнявам го с „мисля за това отдавна“. Защо двете форми не са изписани еднакво?",
+      "browser": [
+        "usage-v090-udava-otdava",
+        "syntax-v060-delay-measure",
+        "comp-v100-repeated-adjective-agreement",
+        "cap-v070-spoken-initial-name",
+        "thought"
+      ],
+      "deterministic_cli": [
+        "usage-v090-udava-otdava",
+        "syntax-v060-delay-measure",
+        "comp-v100-repeated-adjective-agreement",
+        "cap-v070-spoken-initial-name",
+        "thought"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Do I lowercase the short connecting particle inside a foreign surname when I refer to the owner by their full name rather than starting with the particle?",
+      "browser": [
+        "cap-v070-foreign-particles-position",
+        "cap-common-or-name",
+        "owner",
+        "gram-owner-nested",
+        "article"
+      ],
+      "deterministic_cli": [
+        "cap-v070-foreign-particles-position",
+        "cap-common-or-name",
+        "owner",
+        "gram-owner-nested",
+        "article"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Името на село съдържа старо военно звание, последвано от име на човек. Трябва ли званието да запази малката буква, както обикновено в изречение?",
+      "browser": [
+        "cap-v070-settlement-name-person",
+        "cap-v070-appended-common-name",
+        "cap-v090-formal-title-address",
+        "punct-dash-expansion-da",
+        "orth-v070-abbrev-geographic-context"
+      ],
+      "deterministic_cli": [
+        "cap-v070-settlement-name-person",
+        "cap-v070-appended-common-name",
+        "cap-v090-formal-title-address",
+        "punct-dash-expansion-da",
+        "orth-v070-abbrev-geographic-context"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "A brand name has become a general expression for an individual machine in a character’s speech. How do I distinguish that from an official company name for capitalization?",
+      "browser": [
+        "sound-name",
+        "cap-common-or-name",
+        "cap-v070-spoken-initial-name",
+        "thought",
+        "cap-v070-product-instance"
+      ],
+      "deterministic_cli": [
+        "sound-name",
+        "cap-common-or-name",
+        "cap-v070-spoken-initial-name",
+        "thought",
+        "cap-v070-product-instance"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Искам да похваля дизайн, който изглежда впечатляващо, но не твърдя, че методът работи добре. Ефектен или ефективен?",
+      "browser": [
+        "usage-v050-effective",
+        "punct-comma-parenthetical-function",
+        "gram-v050-greeting-gender",
+        "syntax-v060-share-recipient",
+        "syntax-v060-reply-object"
+      ],
+      "deterministic_cli": [
+        "usage-v050-effective",
+        "punct-comma-parenthetical-function",
+        "gram-v050-greeting-gender",
+        "syntax-v060-share-recipient",
+        "syntax-v060-reply-object"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "Как да кажа, че изпращам пари от едната банкова сметка в друга, а в следващото изречение искам да посоча доводи в подкрепа на решението си?",
+      "browser": [
+        "orth-verb-root-k-g",
+        "usage-v090-action-receipt",
+        "usage-v050-address-circulation",
+        "usage-v050-prefix-transfer",
+        "predicate"
+      ],
+      "deterministic_cli": [
+        "orth-verb-root-k-g",
+        "usage-v090-action-receipt",
+        "usage-v050-address-circulation",
+        "usage-v050-prefix-transfer",
+        "predicate"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "In Bulgarian I have an acronym for a committee but do not know whether the following past participle should be neuter or masculine. What noun should I look for?",
+      "browser": [
+        "polite",
+        "article",
+        "indirect",
+        "paired",
+        "orth-schwa-participle"
+      ],
+      "deterministic_cli": [
+        "polite",
+        "article",
+        "indirect",
+        "paired",
+        "orth-schwa-participle"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "inspect_candidates_confirm_context"
+    },
+    {
+      "query": "How long should I leave lentils soaking before cooking them?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Колко килограма картофи ми трябват за вечеря за шестима?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Give me a simple Python function that adds two lists element by element.",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Направи кратък график за поливане на алое през зимата.",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Create a polite appointment reminder for tomorrow at noon.",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Измисли име на измислен космически кораб за настолна игра.",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "What is the difference between HDMI and DisplayPort?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Шаблон за седмичен бюджет за храна и транспорт.",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Can you fix this?",
+      "browser": [
+        "polite",
+        "polite-letter"
+      ],
+      "deterministic_cli": [
+        "polite",
+        "polite-letter"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "Това правилно ли е?",
+      "browser": [
+        "bibliography",
+        "orth-break-y"
+      ],
+      "deterministic_cli": [
+        "bibliography",
+        "orth-break-y"
+      ],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "inferred_candidates",
+      "action": "clarify_or_verify"
+    },
+    {
+      "query": "How am I supposed to do it?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    },
+    {
+      "query": "Може би по друг начин.",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true,
+      "assessment_parity": true,
+      "selection": "no_candidates",
+      "action": "abstain_request_context"
+    }
+  ],
+  "lexicon": [
+    {
+      "mode": "synonyms",
+      "query": "красив",
+      "needle": "красив",
+      "source_label": "GPL-2.0-only",
+      "count": 4,
+      "status": "4 резултата / results. Select the sense and register before replacing a word.",
+      "passed": true
+    },
+    {
+      "mode": "define",
+      "query": "остров",
+      "needle": "остров",
+      "source_label": "CC BY 3.0",
+      "count": 1,
+      "status": "1 резултата / results. Exact lexical and simple keyword search here; use the Python/MCP adapter for fuzzy Bulgarian concept lookup.",
+      "passed": true
+    },
+    {
+      "mode": "spelling",
+      "query": "книгите",
+      "needle": "книга",
+      "source_label": "GPL-2.0-only",
+      "count": 1,
+      "status": "1 резултата / results. Attestation or suffix evidence, not official spelling.",
+      "passed": true
+    },
+    {
+      "mode": "affix",
+      "query": "книга",
+      "needle": "книги",
+      "source_label": "GPL-2.0-only",
+      "count": 1,
+      "status": "1 резултата / results. Generated suffix forms, not complete labeled paradigms.",
+      "passed": true
+    },
+    {
+      "mode": "hyphen",
+      "query": "литература",
+      "needle": "–",
+      "source_label": "GPL-2.0-only",
+      "count": 4,
+      "status": "4 резултата / results. Candidate line breaks, not phonetic syllabification.",
+      "passed": true
+    },
+    {
+      "mode": "frequency",
+      "query": "книга",
+      "needle": "rank",
+      "source_label": "CC BY-SA 3.0",
+      "count": 1,
+      "status": "1 резултата / results. Historical subtitle usage, not literary norm or grammatical validity.",
+      "passed": true
+    },
+    {
+      "mode": "morphology",
+      "query": "КНИ́ГИТЕ",
+      "needle": "Ncfp-y",
+      "source_label": "CC BY-SA 4.0",
+      "count": 2,
+      "status": "2 резултата / results. Source-specific raw tags; see agent CLI for selected decoded features. Descriptive, not normative.",
+      "passed": true
+    },
+    {
+      "mode": "transliterate",
+      "query": "БЪЛГАРИЯ, София; Щъркел!",
+      "needle": "BULGARIA, Sofia; Shtarkel!",
+      "source_label": "Bulgarian Transliteration Act",
+      "count": 1,
+      "status": "1 резултата / results. Letters only; check exact identity and geographical context.",
+      "passed": true
+    },
+    {
+      "mode": "sense-context",
+      "query": "книга",
+      "needle": "10060130913",
+      "source_label": "BulSemCor • CC BY-SA 4.0",
+      "count": 10,
+      "status": "10 резултата / results. Filtered historical annotations; raw sense labels are not definitions or normative rulings.",
+      "passed": true
+    },
+    {
+      "mode": "terminology",
+      "query": "artificial intelligence",
+      "needle": "изкуствен интелект",
+      "source_label": "EuroVoc 4.24 • EU COM_REUSE",
+      "count": 2,
+      "status": "2 резултата / results. Controlled vocabulary with source-labeled preferred/alternative words; not a legal translation or general synonym dictionary.",
+      "passed": true
+    },
+    {
+      "mode": "iate-terms",
+      "query": "artificial intelligence",
+      "needle": "изкуствен интелект",
+      "source_label": "IATE historical 2019",
+      "count": 1,
+      "status": "1 резултата / results. Historical 2019 specialist terminology, raw source statuses and reliability; verify current legal terminology separately.",
+      "passed": true
+    },
+    {
+      "mode": "morphology",
+      "query": "zzqxv_unattested",
+      "needle": "",
+      "source_label": "",
+      "count": 0,
+      "status": "0 резултата / results. Source-specific raw tags; see agent CLI for selected decoded features. Descriptive, not normative. No match is inconclusive.",
+      "passed": true
+    },
+    {
+      "mode": "sense-context",
+      "query": "zzqxv_unattested",
+      "needle": "",
+      "source_label": "",
+      "count": 0,
+      "status": "0 резултата / results. Filtered historical annotations; raw sense labels are not definitions or normative rulings. No match is inconclusive.",
+      "passed": true
+    },
+    {
+      "mode": "terminology",
+      "query": "zzqxv_unattested",
+      "needle": "",
+      "source_label": "",
+      "count": 0,
+      "status": "0 резултата / results. Controlled vocabulary with source-labeled preferred/alternative words; not a legal translation or general synonym dictionary. No match is inconclusive.",
+      "passed": true
+    },
+    {
+      "mode": "iate-terms",
+      "query": "zzqxv_unattested",
+      "needle": "",
+      "source_label": "",
+      "count": 0,
+      "status": "0 резултата / results. Historical 2019 specialist terminology, raw source statuses and reliability; verify current legal terminology separately. No match is inconclusive.",
+      "passed": true
+    }
+  ],
+  "tested_sha256": {
+    "START.html": "2e5a00e68a70914f82089d163fe8a2de23dd2b6251aa727f0f2aa01a1abc6b57",
+    "Lexicon.html": "187be015f4c1be7ec636d346e6977383aaec68f752a3719ffa47b84d6386fe10",
+    "data/cards.js": "47417eab30cc6a3b55b7da2b73779b5906477ef152f38f60b37c6ad797dd9602",
+    "data/intent.js": "9c0b7505cffc72781664cc9bbd9a0d595ebb9c037d7d8e24f7b3cdd32f60d2f1",
+    "scripts/intent.py": "27f43c31c2aeb7b368306c8294fee05f5e8d871ed4d0170dbdf4f54446cbbbba",
+    "scripts/intent-web.js": "9008e915ca5411805dbec32385ac1ab6dbf7ecb6ad8c90e239f3e130dc6478f4",
+    "scripts/supplement-web.js": "3d7bda0e6be853fd77b96857eca2325f0ddfd74f76e364693ce6949b6b003fff"
+  },
+  "coverage_results": {
+    "orthography": {
+      "areas": 13,
+      "cards": 73,
+      "parity": true
+    },
+    "grammar": {
+      "areas": 19,
+      "cards": 118,
+      "parity": true
+    },
+    "punctuation": {
+      "areas": 12,
+      "cards": 103,
+      "parity": true
+    },
+    "capitalization": {
+      "areas": 9,
+      "cards": 54,
+      "parity": true
+    },
+    "compounds": {
+      "areas": 9,
+      "cards": 55,
+      "parity": true
+    },
+    "names": {
+      "areas": 4,
+      "cards": 24,
+      "parity": true
+    },
+    "formatting": {
+      "areas": 1,
+      "cards": 73,
+      "parity": true
+    },
+    "usage": {
+      "areas": 3,
+      "cards": 19,
+      "parity": true
+    }
+  },
+  "browser_version": "158.0.8127.0",
+  "assessment_parity": 247,
+  "browser_cli_parity": 247,
+  "functional_passed": 24
+}

@@ -5296,5 +5296,495 @@
     "supporting_urls": [
       "https://beron.mon.bg/rechnik/1910"
     ]
+  },
+  {
+    "id": "gram-v100-vocative-masc-endings",
+    "title": "Как се обръщам към мъж с име на съгласна?",
+    "en": "Masculine consonant-ending vocative patterns",
+    "group": "Обръщения",
+    "body": "При много мъжки имена и нарицателни на съгласна обръщението получава -е. При краища като -к, -х, -ч, -ж, -ш, -ц и наставка -ин обичайно се използва -о, но има наследени изключения с -е. В някои форми се изпуска вметнатото ъ. Моделът с -ю е отделен; при съмнение провери конкретното обръщение.",
+    "example": "Тодоре, остави ключа на масата. / Виж, пътнико, табелата вдясно.",
+    "tags": "звателна форма мъжко име съгласна обръщение -е -о вметнато ъ masculine vocative consonant ending",
+    "url": "https://ibl.bas.bg/pishi_pravilno/zdraveyte-petre/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v100-vocative-fem-suffix",
+    "title": "Женско име на -ка: каква е звателната форма?",
+    "en": "Feminine vocative with -ка/-ичка/-ица",
+    "group": "Обръщения",
+    "body": "При женски имена и нарицателни на -ка, -ичка и -ица обичайно се образува обръщение с окончание -е. Запази останалата основа. За някои нарицателни са утвърдени изключения с -о, като майко и учителко. Някои други женски имена имат различен модел или книжовната употреба предпочита основната форма. При лично обръщение съобрази и предпочитанието на човека.",
+    "example": "Еленке, запази ми място! / Певице, повтори припева!",
+    "tags": "женски имена -ка -ичка -ица звателна форма обръщение -е feminine vocative suffix",
+    "url": "https://ibl.bas.bg/pishi_pravilno/zdravey-radke/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v100-count-day-exception",
+    "title": "Дни или дена след числително?",
+    "en": "Day count-form alternative",
+    "group": "Бройна форма",
+    "body": "При посочен брой дни са книжовни както специалната бройна форма дена, така и обикновеното множествено число дни. Това е установено изключение и не означава, че бройната форма на произволно друго съществително е незадължителна.",
+    "example": "Отчетът е готов след седем дни. / Отчетът е готов след седем дена.",
+    "tags": "ден дни дена бройна форма дублет изключение count days",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-dve-izklyutcheniya-pri-broynata-forma/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v100-count-son-exception",
+    "title": "Синове или сина след числително за лица?",
+    "en": "Son as exception to person count rules",
+    "group": "Бройна форма",
+    "body": "Син назовава лице, но при определен брой книжовната норма допуска и сина, и синове. За другите названия на хора не пренасяй този изключителен модел без речникова проверка.",
+    "example": "В рода му има трима синове. / В рода му има трима сина.",
+    "tags": "син синове сина бройна форма лица дублет изключение sons",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-dve-izklyutcheniya-pri-broynata-forma/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "orth-v100-plural-ing",
+    "title": "Защо -инг запазва г в множествено число?",
+    "en": "English -ing borrowings retain г in plural",
+    "group": "Правопис / Вметнати гласни и групи",
+    "body": "При образуване на множествено число от английски заемки на -инг не прилагай старото редуване г → з, което се среща при други български съществителни. Запази г и провери подходящото окончание; извън тази група редуванията г/з, к/ц и х/с невинаги са еднакви.",
+    "example": "Треньорът планира два тренинга и ще води нови тренинги през май.",
+    "tags": "множествено число -инг английски заемки г з палатализация тренинги паркинги English loan plural consonant alternation",
+    "url": "https://ibl.bas.bg/pishi_pravilno/postinzi-za-buldotsi/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v100-leaf-paper-plural",
+    "title": "Листове, листа или листи според значението?",
+    "en": "Paper and plant leaf plural forms",
+    "group": "Граматика",
+    "body": "Когато говориш за хартия, множественото число на лист е листове. За растителния орган употребявай листа; възможна е и по-рядката книжовна форма листи. След числително мъжкото съществително лист има бройна форма листа, когато се броят конкретни единици.",
+    "example": "В папката има отпечатани листове. / Под липата лежат мокри листа. / За чертежа ми трябват три листа.",
+    "tags": "лист листове листа листи хартия растение множествено бройна форма plural lexical meaning",
+    "url": "https://ibl.bas.bg/pishi_pravilno/na-kakvo-pishat-utchenitsite-v-na-rabotni-listove-ili-na-rabotni-listi/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v100-count-data",
+    "title": "Как да преброя отделни сведения, без да пиша „две данни“?",
+    "en": "Counting elements of collective data nouns",
+    "group": "Бройна форма",
+    "body": "Данни е съществително само в множествено число, което тук представя сведенията като обща съвкупност. Ако трябва да посочиш число, назови броимата единица: полета, записи, показатели или категории според контекста. Не образувай единствено число по аналогия с обикновените броими имена.",
+    "example": "Формулярът изисква четири полета за контактни данни. / Системата пази десет записа с медицински данни.",
+    "tags": "данни лични сведения само множествено число броима единица записи полета data records pluralia tantum",
+    "url": "https://ibl.bas.bg/pishi_pravilno/kolko-sa-na-broy-litchnite-danni/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "orth-v100-break-own-name",
+    "title": "Може ли лично име да се пренесе на следващия ред?",
+    "en": "Ordinary line-breaking rules apply to proper names",
+    "group": "Правопис / Пренасяне и графика",
+    "body": "Самото качество на собствено име не забранява пренасянето. Ако оформлението го налага, намери допустима граница със същите графични ограничения като при другите думи. За формуляр или табелка може по дизайнерски съображения да предпочетеш името да остане цяло.",
+    "example": "Имената Николай и Валентин например позволяват пренос Ни-колай и Ва-лентин.",
+    "tags": "собствено име лично име пренасяне нов ред графично разделяне proper noun line break name",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2680",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "orth-v100-break-initialism",
+    "title": "Разделя ли се абревиатура, която се произнася като дума?",
+    "en": "Never divide initialisms across a line break",
+    "group": "Правопис / Пренасяне и графика",
+    "body": "Инициална абревиатура трябва да остане цяла при прехвърляне на следващ ред, дори да се произнася на повече от една сричка. Ако няма място, премести целия кратък запис. Не бъркай абревиатурата с вече лексикализирано нарицателно.",
+    "example": "В тесен текстов блок премести ЮНЕСКО цялото, вместо да го разделяш като Ю-НЕСКО.",
+    "tags": "абревиатура инициално съкращение пренасяне нов ред многосрично initialism acronym hyphenation",
+    "url": "https://beron.mon.bg/rechnik/1910",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=27"
+    ]
+  },
+  {
+    "id": "orth-v100-abbrev-contraction",
+    "title": "Защо при съкращение с последните букви няма точка?",
+    "en": "Contractions retaining beginning and ending letters",
+    "group": "Правопис / Съкращения и ударение",
+    "body": "Когато утвърденото графично съкращение запазва букви в началото и в края и отбелязва пропуска с дефис, не добавяй съкращаваща точка. Това е различен модел от съкращаване само до началото на думата.",
+    "example": "В склада остават 12 к-кт резервни ключове. / Виж стр. 34.",
+    "tags": "съкращение к-кт комплект дефис без точка начало край contraction abbreviation omitted middle",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/323",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v100-fixed-nickname-article",
+    "title": "Прякорът с кратък член остава ли така и като подлог?",
+    "en": "Fixed short article in nicknames",
+    "group": "Членуване",
+    "body": "При установен прякор или псевдоним в мъжки род, завършващ с кратката членна форма, пази самото име независимо от ролята му в изречението. Ако същата дума служи като обикновено нарицателно название, избери член според синтаксиса.",
+    "example": "Условен герой с прякор „Шивача“: Шивача отвори писмото. / Шивачът скъси ръкавите.",
+    "tags": "прякор псевдоним собствено име кратък член подлог членуване nickname fixed short article",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-dva-osobeni-slutchaya-na-tchlenuvane/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v100-article-productive-name",
+    "title": "Кога членът в име на известен обект се променя?",
+    "en": "Productively inflected articles in proper names",
+    "group": "Членуване",
+    "body": "Някои известни имена имат нечленувана речникова основа, но обичайно се срещат членувани. При употребата им като название на самия обект определяй пълния или краткия член от синтактичната им роля. При самостоятелен надпис с такава членувана форма избирай пълен член. Не прилагай това към прякори и географски имена, чийто кратък член е фиксиран.",
+    "example": "Лувърът разполага с големи изложбени зали. / Билетите за Лувъра са при мен. / Заглавие на пътеводител: Лувърът.",
+    "tags": "собствено име музей географски обект пълен кратък член заглавие нечленувана основа productive article proper name",
+    "url": "https://ibl.bas.bg/pishi_pravilno/slutchai-na-kolebanie-pri-tchlenuvaneto-na-nyakoi-sobstveni-imena/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "orth-v100-kafyav-no-yat",
+    "title": "Кафяви или кафеви?",
+    "en": "Unalternating я in кафяв",
+    "group": "Правопис / Я и гласни",
+    "body": "Не прилагай редуването я/е към всяка дума с буква я. При прилагателното кафяв гласната я остава в множественото число, така че формата с е не съответства на книжовния правопис.",
+    "example": "Купих кафяви кожени обувки за зимата.",
+    "tags": "кафяв кафяви кафеви я е променливо я изключение plural spelling",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/332",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "orth-v100-yuriskonsult-morpheme",
+    "title": "Юрисконсулт: защо не вмъкваме т?",
+    "en": "Distinguish юрис- from юрист in legal terms",
+    "group": "Правопис / Вметнати гласни и групи",
+    "body": "В думата юрисконсулт първата част не е цялото българско съществително юрист. Затова не добавяй т пред к по аналогия с названието на професията. Сходният строеж се вижда и в юрисдикция.",
+    "example": "Фирмата потърси юрисконсулт за проверка на договора.",
+    "tags": "юрисконсулт юристконсулт юрис- юрист юридически термин съгласна т morphology spelling",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/426",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "comp-v100-shared-ending-omission",
+    "title": "Общата втора основа е написана само веднъж",
+    "en": "Suspended hyphen for omitted common compound element",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Ако изброяваш сложни думи, които завършват с една и съща основа, можеш да оставиш в началните членове само различаващата част. Тогава непосредствено след нея остави дефис като сигнал, че читателят трябва да възстанови липсващото окончание на сложната дума. Последната дума се изписва в пълната си форма. Не прилагай този модел към свободни съчетания, споделящи самостоятелно съществително.",
+    "example": "Курсът включва микро- и макроикономика. / Обсъдихме три- и четиригодишни планове. / За свободно съчетание: учебни и спортни програми.",
+    "tags": "обща втора основа изпусната съставка скъсяване сложни думи микро макроикономика висящ дефис shared ending suspended hyphen compound coordination omission",
+    "url": "https://beron.mon.bg/rechnik/1648",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "comp-v100-degree-nonadjective",
+    "title": "Степенувам глагол или съществително: нужен ли е дефис?",
+    "en": "Comparative and superlative of verbs, nouns or prepositional phrases",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Когато сравнението се отнася до действие, съществително или цяла предложна група, не копирай графичната форма по- от сравнителното прилагателно. Остави частицата като отделна дума; за сравнението означи ударението върху по̀, за да се отличи от предлога по. Пред най в същата употреба също не поставяй дефис към следващата дума.",
+    "example": "По̀ обичам тишината, отколкото музиката в кафенето. Най обичам шума на дъжда. / По̀ към прозореца ще има светлина. Сравни: по-тихо, най-тихо.",
+    "tags": "по̀ обичам най обичам глагол съществително степенуване предлог ударение сравнителна превъзходна отделно comparative verb noun prepositional phrase stress",
+    "url": "https://beron.mon.bg/rechnik/1661",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "comp-v100-negative-participle-function",
+    "title": "Причастие с не като определение или като сказуемо?",
+    "en": "Negation of participles by grammatical function",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Разпознай вида и службата на причастието. При сегашно деятелно, минало свършено деятелно или страдателно причастие с ново отрицателно значение често се образува една дума. Ако миналото свършено деятелно причастие е част от глаголното сказуемо, отрицанието остава отделно. При деепричастие и минало несвършено деятелно причастие също не залепвай свободната отрицателна частица.",
+    "example": "Непрочелите указанията участници закъсняха. / Участниците не прочели указанията. / Не чувайки сигнала, водачът продължи.",
+    "tags": "не причастие непрочел не прочели деепричастие отрицание сказуемо определение negative participle predicate adjective gerund separate spelling",
+    "url": "https://beron.mon.bg/rechnik/1689",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1706"
+    ]
+  },
+  {
+    "id": "comp-v100-nedo-prefix",
+    "title": "Недо- в глагол и деепричастие не е свободно не",
+    "en": "Недо- prefix versus free negation in verbal forms",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Ако глаголът назовава недостатъчна степен или непълно извършено действие чрез представката недо-, запази правописа на основата и в производната глаголна форма. Това не е обикновено отрицание пред деепричастие. Когато смисълът е, че действието изобщо не се извършва, отдели отрицателната частица от самостоятелния глагол.",
+    "example": "Недооценявайки трудността, той избра прекалено кратък срок. / Не оценявайки предложението, комисията остави решението за следващото заседание.",
+    "tags": "недо представка недооценявайки недостатъчно действие не деепричастие недовиждам prefix partial insufficient action negation gerund",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/otritsatelna-chastitsa-ne-9/1752",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1706"
+    ]
+  },
+  {
+    "id": "comp-v100-repeated-adjective-agreement",
+    "title": "Повторено прилагателно: и двете форми ли се изменят?",
+    "en": "Hyphen and agreement in repeated emphatic adjectives",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "В художествено описание една усилена характеристика може да се предаде чрез повторено прилагателно, свързано с дефис. При този модел двете части пазят съгласуването с описваното име. Отделни реплики или две самостоятелни оценки със собствена пауза могат да имат друго пунктуационно оформление.",
+    "example": "Пред нас се издигаше висока-висока стена. / Зад нея се виждаха високи-високи дървета.",
+    "tags": "повторено прилагателно повторение усилване висока висока дефис съгласуване род число emphasis reduplicated adjective agreement gender number hyphen",
+    "url": "https://beron.mon.bg/rechnik/1524",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "comp-v100-job-title-phrase",
+    "title": "Длъжност от определение или причастие и съществително",
+    "en": "Separate spelling of multiword professional titles",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "При названия на длъжности като причастие с допълнение, определение с име или две самостоятелни именни съставки не поставяй дефис само защото названието се отнася до една професия. Разделното писане запазва границата между думите. Това е различно от установените сложни длъжностни названия с дефис, при които действа отделен модел.",
+    "example": "Търсят завеждащ лаборатория и директор финанси. / Сравни: свободната позиция за заместник-директор.",
+    "tags": "длъжност професия старши младши прилагателно причастие име словосъчетание отделно job title professional name separate words",
+    "url": "https://beron.mon.bg/rechnik/1592",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "comp-v100-numeric-inflection",
+    "title": "Цифра с член или окончание на редно числително",
+    "en": "Ordinal and definite endings attached to digits",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Когато оставяш числовата стойност като арабски цифри, но искаш да отбележиш частта от словоформата, която не се вижда в самата цифра, добави я след дефис. Първо произнеси пълната форма, за да не дублираш букви или да добавяш несъществуващ член. За означаване само на редност има и модел с точка след арабската цифра, без буквеното окончание.",
+    "example": "Тя завърши 7-и клас. Сравни: 7. клас. / 12-ият кандидат получи покана. / През 70-те години фабриката се разрасна.",
+    "tags": "арабски цифри числително редно членуване окончание 7-и 12-ият 70-те дефис ordinal number numeral inflection definite article digit suffix",
+    "url": "https://beron.mon.bg/rechnik/2964",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2853",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/294",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/725"
+    ]
+  },
+  {
+    "id": "comp-v100-latin-inflection",
+    "title": "Българско окончание след абревиатура на латиница",
+    "en": "Cyrillic suffix attached to a foreign-script abbreviation",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Когато запазваш буквено означение на латиница и прибавяш българско окончание или член към него, постави дефис на границата между графиките. Това е различно от самостоятелно съществително, което стои след абревиатурата, и от изцяло изписаната на кирилица утвърдена нарицателна дума. За документ с технически изисквания можеш да не изменяш идентификатора, а да добавиш опорно име.",
+    "example": "Отвори PDF-а от пощата. / Отвори PDF файла от пощата. / Сравни: дигиталният плейър.",
+    "tags": "латиница кирилица смесена графика абревиатура членуване окончание PDF-а PDF файл дефис mixed script acronym suffix Bulgarian article inflection",
+    "url": "https://beron.mon.bg/rechnik/2964",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1274"
+    ]
+  },
+  {
+    "id": "comp-v100-creative-phrase-hyphen",
+    "title": "Авторска фраза, събрана с дефиси",
+    "en": "Optional creative hyphenation of a free phrase",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Понякога авторът желае читателят да възприеме свободна поредица думи като една графично отделена идея. За такъв съзнателен стилистичен ход може да използва дефиси между думите. Това не превръща всеки подобен израз в установена речникова дума и не е основание да налагаш дефиси в неутрален текст.",
+    "example": "В дневника тя наричаше безкрайната въртележка от задачи своето ставам-работя-заспивам. / В обикновен разказ: Ставам, работя и заспивам.",
+    "tags": "авторска фраза художествен текст смислова графична цялост дефис творческо писане stylistic hyphen creative phrase lexicalization",
+    "url": "https://beron.mon.bg/rechnik/2999",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "comp-v100-color-modifier-scope",
+    "title": "Бледо пред двуцветно определение: кое точно се пояснява?",
+    "en": "Scope of a light or pale modifier before a colour compound",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "При описание на сложен цвят първо реши дали наречието характеризира целия вече назован двукомпонентен цвят, или е част само от едната цветова съставка. В първия случай наречието стои отделно; във втория може да принадлежи към слято изписана първа цветова основа. Дефисът между равноправните цветови части остава. При неясен смисъл раздели описанието на две по-прости характеристики.",
+    "example": "Поръчахме светло синьо-зелено стъкло (светъл синьо-зелен оттенък). / Сравни светлосиньо-зелен десен, ако имаме предвид светлосиньо и зелено като две цветови части.",
+    "tags": "цвят бледо светло тъмно сложен цвят наречие обхват синьо-зелен светлосиньо-зелен colour modifier scope compound adjective separate or fused",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-i-prichastiya-svetlosin-cherno-byal-25-metrov-mnogoobeshchavashch-1/2607",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1511"
+    ]
+  },
+  {
+    "id": "punct-v100-dash-institution-branch",
+    "title": "Наименование с тире пред града: защо няма затваряща запетая?",
+    "en": "No closing comma for a dash-separated branch identifier",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Разграничавай географско уточнение в самия идентификатор на организацията от вметнато пояснение към завършена изреченска част. Ако тирето само представя местното подразделение или местоположението като част от използваното название, знакът не отваря автоматично пунктуационна рамка. След града не добавяй запетая, освен ако строежът на останалото изречение сам я изисква.",
+    "example": "Окръжната прокуратура – Варна публикува съобщение. / Сравни: Клонът – единственият в района – отвори наесен.",
+    "tags": "тире град клон организация уточнение местоположение запетая затваряне наименование dash city branch organization identifier closing comma apposition",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-utochneniya-doplnitelni-svedeniya-ili-poyasneniya-2/1869",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2522"
+    ]
+  },
+  {
+    "id": "punct-v100-kakto-i-coordination",
+    "title": "След както и: нужна ли е втора запетая?",
+    "en": "Comma before as well as, not after coordinated subject/object",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато както и присъединява втори еднороден подлог или допълнение, запетаята отбелязва границата пред съюза, но не отделя целия втори член от останалата част. При подлози формата на сказуемото в множествено число е добър сигнал за равноправно съчетание. Ако фрагментът всъщност е обособено пояснение, анализът на границите е различен.",
+    "example": "Картата, както и приложените схеми са готови. / Представете декларацията, както и копията от документите до петък.",
+    "tags": "както и една запетая втора запетая еднородни подлози допълнения съгласуване as well as coordinating comma homogeneous subjects objects",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-ednorodni-chasti-izbroyavane-sotnositelni-syuzi-4/2352",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-ednorodni-chasti-izbroyavane-sotnositelni-syuzi-4/1868"
+    ]
+  },
+  {
+    "id": "punct-v100-molya-predicate-address",
+    "title": "Моля с повелителна форма и моля да: къде е запетаята?",
+    "en": "Comma with polite please versus the verb asking with да",
+    "group": "Пунктуация / Разширени граници",
+    "body": "В покана или указание моля може да служи като самостоятелно учтиво пояснение към повелителната форма; отдели го със запетая. Когато моля е глаголът, а следващото да-изречение назовава искането, не поставяй запетая само поради срещането на думата моля. Разликата е в граматичната функция, не в степента на учтивост.",
+    "example": "Моля, затворете вратата след себе си. / Моля да затворите вратата след себе си.",
+    "tags": "моля моля да запетая повелителна учтиво вметната дума сказуемо please comma polite request imperative da clause",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1936",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2029",
+      "https://beron.mon.bg/rechnik/2130"
+    ]
+  },
+  {
+    "id": "punct-v100-ellipsis-after-abbreviation",
+    "title": "Многоточие непосредствено след съкратена дума",
+    "en": "Ellipsis after an abbreviation uses three dots, not four",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Ако след графично съкращение, което обикновено има точка, следва многоточие, не добавяй още една точка пред трите точки. В този конкретен случай многоточието е достатъчно. Различавай недовършеното изказване от цитат или технически низ, който трябва да се запази точно.",
+    "example": "Търсехме къщата на ул... Нямаше табела. / Последната снимка е от 1998 г... Не помня точната дата.",
+    "tags": "многоточие съкращение точка три четири точки края изречение г. ул. ellipsis after abbreviation three dots not four punctuation",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/schetavane-na-punktuatsionni-i-nepunktuatsionni-znatsi-v-teksta-3/2158",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "punct-v100-no-quotes-numeric-name",
+    "title": "Име с цифра или чужда азбука в българско изречение",
+    "en": "Proper names with numerals or non-Cyrillic spellings omit quotation marks",
+    "group": "Пунктуация / Разширени граници",
+    "body": "При собствено име, в което са запазени латинска или друга некирилска графика, или в което участва цифра, не ограждай названието с кавички само защото следва дума за вида на обекта. Това е конкретно изключение от обичайното оформяне на кирилски имена като приложения. За човешка реплика, цитат или чужд текст с различна функция правилото за ограждане може да е друго.",
+    "example": "В магазина пристигнаха телефони Nokia. / Новият клуб с условно собствено название Клуб 17 приема заявки. / Сравни: хотел „Боровец“.",
+    "tags": "собствено име цифра латиница чужда графика кавички название марка приложение numeric proper name non Cyrillic brand no quotation marks",
+    "url": "https://beron.mon.bg/rechnik/2760",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "cap-v100-expanded-era-name",
+    "title": "Къде остава главната буква в разширено название на историческа епоха?",
+    "en": "Expanded historical period names and capital letters",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Когато установено еднословно име на културноисторическа епоха участва в по-дълго нейно собствено название, началната главна се мести върху първата съставка. Името на самата епоха стои с малка буква вътре в такова съчетание. Отделното собствено име на епохата запазва своята главна буква. При обикновено нарицателно значение няма основание за главна и без предходна дума.",
+    "example": "Докладът разглежда Немския романтизъм, а следващото занятие е посветено на Романтизма. Тук не става дума за романтизма на героя.",
+    "tags": "историческа епоха съставно название Българско възраждане Ранно средновековие романтизъм главна буква historical period name expanded capitalization",
+    "url": "https://beron.mon.bg/rechnik/1079",
+    "authority": "Original independently authored guidance anchored in the linked official БЕРОН rule; not the source text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "cap-v100-symbolic-common-noun",
+    "title": "Може ли автор да открои абстрактно понятие с главна буква?",
+    "en": "Stylistic capital for a significant abstract concept",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "В художествен или тържествен контекст начална главна може да маркира особена значимост на абстрактна категория, без думата да е обичайно собствено име. Това е смислово и стилистично решение за конкретния текст, не основание всяко използване на същата нарицателна дума да става с главна. При редакция пази съзнателно въведената символика, ако пасажът показва такава функция.",
+    "example": "В притчата Свободата е висшата цел на пътешественика. В описанието на договора участниците имат свобода на договаряне.",
+    "tags": "стилистична главна буква символика абстрактно понятие художествен текст personified abstract noun artistic stylistic capitalization",
+    "url": "https://beron.mon.bg/rechnik/1163",
+    "authority": "Original guidance on a recognized stylistic use of capitalization, grounded in the official rule; not a mandatory default on abstract nouns.",
+    "supporting_urls": []
+  },
+  {
+    "id": "cap-v100-courtly-titulature",
+    "title": "„Ваше Величество“ или обикновено название на титла?",
+    "en": "Ceremonial honorific formulas versus ordinary title nouns",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Установените протоколни формули на титулуване за монархически, висши държавни и църковни лица имат своето изписване с начални главни, дори когато формулата е вътре в изречението. Тази употреба трябва да се различава от повествователното назоваване на длъжност, сан или ранг. Не разпростирай протоколния модел към всяко споменаване на титла.",
+    "example": "Пратеникът връчи писмото на Негово Височество. По-късно князът покани делегацията на вечеря.",
+    "tags": "Ваше Величество Негово Височество титулуване протокол монарх църковен сан почетна формула royal honorific ceremonial address capitalization",
+    "url": "https://beron.mon.bg/rechnik/1163",
+    "authority": "Original independently authored guidance anchored in the linked official БЕРОН rule; not the source text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "cap-v100-municipality-territory-body",
+    "title": "Община: администрация или територия?",
+    "en": "Municipality as legal institution versus geographic territory",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Ако община означава административната територия, думата остава нарицателна, дори след нея да има име на населеното място. Изписването с главна е уместно, когато община е първата част на собственото име на институцията или юридическото лице. За спорен случай установи какво е референтът в изречението: територията или действащият административен орган.",
+    "example": "Селото се намира в община Троян. Община Троян обяви нова процедура.",
+    "tags": "община територия административно териториална единица институция юридическо лице municipality geographic area legal body capitalization",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-administrativni-edinitsi-institutsii-organizatsii-trgovski-obekti-10/354",
+    "authority": "Original case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/901"
+    ]
+  },
+  {
+    "id": "cap-v100-department-label",
+    "title": "Къде започва името в названието отдел „Логистика“?",
+    "en": "Department descriptor outside its quoted name",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Ако конкретното название на звено е отделено в кавички, общата дума пред него може да стои извън самото име. Тогава тя не носи начална главна само защото следва собственото название. Провери границите на реалното официално име: ако думата действително е неговата първа съставка, случаят е различен.",
+    "example": "Свържете се с отдел „Логистика“. Срещата ще се проведе следобед в отдела.",
+    "tags": "отдел звено наименование кавички собствено име нарицателно граници department designation quoted unit name lowercase",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-administrativni-edinitsi-institutsii-organizatsii-trgovski-obekti-10/677",
+    "authority": "Original case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/901"
+    ]
+  },
+  {
+    "id": "cap-v100-greetings-named-event",
+    "title": "Пожелание за празник или за лично събитие?",
+    "en": "Greeting capitalization for named holidays versus ordinary celebrations",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "В поздрав не се изписва всяка дума с главна заради тържествения тон. Ако събитието е обозначено чрез утвърденото си собствено име, пази регистъра на името. Рожден ден, лично постижение, първи учебен ден или описателно название на празник обаче не стават автоматично собствени имена.",
+    "example": "Честит имен ден, Мария! Честита Коледа, приятели! Пожелавам ви весели коледни празници.",
+    "tags": "поздрав честит честита рожден ден имен ден празник честитене главна буква поздравителна картичка birthday greeting named holiday capitalization",
+    "url": "https://ibl.bas.bg/pishi_pravilno/tchestito-zavarshvane/",
+    "authority": "Original case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/901"
+    ]
+  },
+  {
+    "id": "cap-v100-saint-name-context",
+    "title": "„свети“ пред име на светец или „Свети“ в собствено име?",
+    "en": "Saint adjective in ordinary religious reference versus named entities",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "При обозначаване на светец прилагателното пред личното име обичайно не е самостоятелна именна съставка и стои с малка. Когато същата дума започва установено собствено название, например на храм, запази началната главна на името. Различна е и употребата за Бог или Божията майка, при която действа стилистичното правило за главни букви.",
+    "example": "Разказаха за свети Георги. На другия ден посетиха храм „Свети Георги“. Запалиха свещ пред иконата.",
+    "tags": "свети светица св. светец храм църква име святост Богородица saint church proper name adjective capitalization",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-pravopisa-na-prilagatelnoto-sveti/",
+    "authority": "Original case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1183"
+    ]
+  },
+  {
+    "id": "cap-v100-numbered-document-name",
+    "title": "„Писмо №…“ или просто няколко писма с номера?",
+    "en": "Numbered individual administrative document versus collective description",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Когато цитираш наименование на конкретен административен документ с неговия идентификационен номер, началната дума на това название започва с главна. При обобщаващо описание на няколко писма, протокола или заповеди числата не превръщат общото название в собствено име. Разграничи действителното цитиране на отделния документ от описанията на вида и броя му.",
+    "example": "Получихме Писмо № 42 от 12 март. Архивът пази три писма с номера 42, 43 и 44. В справката се позоваваме на Заповед № 8 от 3 април.",
+    "tags": "писмо номер заповед протокол документ номер идентификатор цитиране административен документ главна буква numbered administrative document title",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/1831",
+    "authority": "Original case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/1597",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/1260"
+    ]
+  },
+  {
+    "id": "cap-v100-document-title-vs-description",
+    "title": "Заглавие на закон или описателно название на конституция?",
+    "en": "Legal document proper title versus descriptive reference",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "В свързан текст главната буква маркира установено название на конкретен закон или друг административен документ. Описателното съчетание, с което посочваш вида, датата или историческата поредност на документа, не става собствено име автоматично. Ако в описанието има независимо собствено име, неговият регистър се пази.",
+    "example": "Учениците сравниха Търновската конституция с по-късната конституция. Проверете точния текст на Закона за авторското право и сродните му права.",
+    "tags": "конституция закон кодекс правилник название документ собствено име описателен израз нормативен акт law constitution legal document title capitalization",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/2527",
+    "authority": "Original case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/901"
+    ]
   }
 ]

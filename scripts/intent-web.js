@@ -13,3 +13,22 @@ if(x.kind==='topic'&&!d.target_topics.includes(x.id))score*=.63;if(score<2.8)con
 let exactCount=qs.filter(t=>Object.hasOwn(fe,t)&&Object.hasOwn(x.weights,t)).length;
 r.push({...x,_exactCount:exactCount,_routed:!!routed.length||exact,why:terms.concat(routed.length?['domain context cues']:[]),score:Math.round(score*100)/100,confidence:exact||(exactCount>=2&&score>=10)||(routed.length&&score>=16)?'strong match':'possible match'})}
 r.sort((a,b)=>b.score-a.score||(a.id<b.id?-1:1));const domain=raw.some(t=>(d.domain_anchors||[]).some(c=>c.endsWith('*')?t.startsWith(c.slice(0,-1)):t===c));if(raw.length>=5&&!domain&&r.length&&!r[0]._routed&&r[0]._exactCount<2)return [];return r.slice(0,limit).map(({_exactCount,_routed,...x})=>x)}
+
+/* Advisory evidence metadata mirrors Python assess_query. No ranking changes. */
+function iAssess(q,results){
+ const strip=s=>String(s).replace(/\/+$/,'');const query=strip(iNorm(q));let exact=false;
+ const evidence=results.slice(0,3).map(x=>{
+  const refs=[x.url||'',...(x.supporting_urls||[])];let basis='lexical_cues';
+  if(query===x.id){basis='exact_card_id';exact=true}
+  else if(refs.some(u=>query&&(query===strip(u).toLowerCase()||(/^\d+$/.test(q.trim())&&strip(u)==='https://beron.mon.bg/rechnik/'+q.trim())))){basis='exact_section_or_url';exact=true}
+  else if(Object.hasOwn(x,'lexical_rank'))basis=x.lexical_rank==null?'semantic_only':'lexical_and_model';
+  const url=x.url||'';
+  const source=url.startsWith('https://beron.mon.bg/')?'official_beron_pointer':url.startsWith('https://ibl.bas.bg/pishi_pravilno/')||url.startsWith('https://ibl.bas.bg/ezikovispravki/')?'ibe_language_pointer':'other_source_pointer';
+  return {id:x.id,match_basis:basis,source_kind:source,source_url:url,independent_note:x.kind==='card',online_pointer_only:x.kind==='topic',official_text_bundled:false,descriptive_scope:(x.authority||'').toLowerCase().includes('descriptive')}
+ });
+ let selection,action;
+ if(!results.length){selection='no_candidates';action='abstain_request_context'}
+ else if(exact){selection='exact_reference';action='inspect_exact_reference'}
+ else{selection='inferred_candidates';let weak=!['strong match','strong lexical match'].includes(results[0].confidence)||evidence[0].match_basis==='semantic_only'||evidence[0].online_pointer_only;action=weak?'clarify_or_verify':'inspect_candidates_confirm_context'}
+ return {schema_version:1,selection:selection,recommended_action:action,requires_context_verification:true,normative_correctness_assessed:false,automatic_edit_authorized:false,evidence:evidence,note:'A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities.'};
+}

@@ -16,7 +16,7 @@ MAX_ITEM_BYTES = 10 * 1024
 MAX_LIMIT = 25
 
 CAPABILITIES = {
-    'bg_ask': ('ask', 'Find source-qualified normative or descriptive reference pointers and original notes ranked for natural-language Bulgarian/English writing questions. Start here for vague queries. Ranking is heuristic; verify citations. Optional local semantic candidates only if the server administrator configured a local pack at startup.', 'required'),
+    'bg_ask': ('ask', 'Find source-qualified normative or descriptive reference pointers and original notes ranked for natural-language Bulgarian/English writing questions. Start here for vague queries. Ranking is heuristic; inspect assessment metadata and confirm context before applying a rule. No automatic edit judgment. Optional local semantic candidates only if the server administrator configured a local pack at startup.', 'required'),
     'bg_meaning': ('meaning', 'Search Bulgarian lexicon entries by descriptive meaning using English or Bulgarian concepts and approximate sense evidence. Returns open, non-official descriptive evidence.', 'required'),
     'bg_rules': ('rules', 'Search original Bulgarian grammar, punctuation and spelling cards by keyword. A blank query lists cards. These are not official texts.', 'optional'),
     'bg_section': ('section', 'Browse thematic groups (orthography, grammar, punctuation, capitalization, compounds, names, formatting), known official БЕРОН section IDs, card IDs or exact reference URLs. Never requests a website.', 'required'),

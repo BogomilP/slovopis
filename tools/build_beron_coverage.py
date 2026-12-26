@@ -31,6 +31,12 @@ def run(root=ROOT):
 <h2>Препратки по широки области / Source citations by broad area</h2><p>Card citations and topic pointers are deduplicated by exact numeric source ID. Links open the official site only if you choose to go online. No individual uncited outline or source body is reproduced here.</p><div class="scroll"><table><thead><tr><th>Област / Area</th><th>All navigation IDs cited</th><th>Content-bearing IDs cited</th><th>Leaf IDs cited</th></tr></thead><tbody>%s</tbody></table></div>
 <h2>Отделен официален словник / Separate official lexicon</h2><p>БЕРОН reports about <strong>%s</strong> official word forms and <strong>%s</strong> inflection types in its <a href="%s">own project description</a>. These figures are not equivalent to counts from our open, independently licensed lexical sources. No official complete rule pages, lexicon export, audio archive, full inflection assignments, exception notes, or Q&amp;A are bundled here.</p>
 <h2>Граници / Limitations</h2><ul>%s</ul><footer>Source navigation: <a href="%s">official public index</a> · offline JSON query <code>python -B scripts/bgref.py beron-coverage</code> · MCP <code>bg_beron_coverage</code></footer></main></body></html>''' % (e(report['edition']),e(report['checked_utc']),fraction(n,total),meter(n,total),gain,e(previous),100*n/total if total else 0,fraction(m['cited_content_ids'],m['content_nodes']),fraction(m['cited_leaf_ids'],m['leaf_nodes']),e(cards),e(topics),''.join(rows),'{:,}'.format(scale['approximate_official_word_forms']),e(scale['reported_inflection_types']),e(scale['source']),absent,e(report['source']))
+    if report.get('incremental_delta'):
+        base_date=report['source_navigation_snapshot_checked_utc'][:10]
+        nnew=len(report['incremental_delta']['new_reference_ids'])
+        original='This is a dated, offline citation audit, not a live check or a reproduction of БЕРОН.'
+        detail=f'Inherited complete v{previous} navigation snapshot from {base_date}; {nnew} newly cited exact terminal rule references verified individually. The full navigation was not re-enumerated for this edition. This is citation breadth, not a live check or reproduction of БЕРОН.'
+        html=html.replace(original,e(detail))
     (Path(root)/'BERON-COVERAGE.html').write_text(html,encoding='utf-8')
 
 if __name__=='__main__':run()

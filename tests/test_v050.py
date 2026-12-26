@@ -14,7 +14,7 @@ class TestV050(unittest.TestCase):
         self.assertEqual({r['id'] for r in ranked[:3]},ids)
         self.assertTrue(all(q in [r['url'],*r.get('supporting_urls',[])] for r in ranked[:3]))
         self.assertEqual(len(cli('section','usage')),19)
-        self.assertEqual(len(cli('section','grammar')),110)
+        self.assertEqual(len(cli('section','grammar')),118)
     def test_explicit_coverage_limitation(self):
         rows=cli('coverage','usage')
         self.assertEqual(len(rows),3)
