@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "edition": "0.10.0",
-  "checked_utc": "2026-12-26T18:43:45.727018+00:00",
+  "edition": "0.11.0",
+  "checked_utc": "2026-12-26T19:06:13.169132+00:00",
   "source": "https://beron.mon.bg/rechnik/0",
   "source_response_sha256": "10f579db3c1058f6da82633a0c6b6480b0e872dffa191eca96f78084e85edce2",
-  "snapshot_note": "Incremental citation audit: inherits the complete v0.9 public navigation metadata snapshot (same date), verifies eight additional exact official rule-page IDs and their content-bearing terminal positions. No fresh full raw outline enumerated in v0.10; no source body or outline copied.",
+  "snapshot_note": "Cumulative citation audit: retains the complete v0.9 public navigation metadata snapshot, the archived v0.10 eight-terminal-reference increment, and verifies eleven additional exact terminal official rule-page IDs and one topic-pointer-to-card promotion in v0.11. No fresh full raw outline enumerated and no source body or outline copied.",
   "metrics": {
     "navigation_nodes": 339,
-    "cited_cards_ids": 242,
-    "cited_cards_or_topics_ids": 246,
+    "cited_cards_ids": 254,
+    "cited_cards_or_topics_ids": 257,
     "content_nodes": 321,
-    "cited_content_ids": 242,
+    "cited_content_ids": 253,
     "leaf_nodes": 266,
-    "cited_leaf_ids": 226
+    "cited_leaf_ids": 237
   },
   "baseline_0_6_0_metrics": {
     "navigation_nodes": 339,
@@ -24,12 +24,12 @@
     "cited_leaf_ids": 162
   },
   "baseline_audit_file": "references/BERON-COVERAGE-v060.json",
-  "original_card_count": 494,
+  "original_card_count": 530,
   "online_pointer_count": 31,
-  "cards_with_direct_beron_main_url": 367,
+  "cards_with_direct_beron_main_url": 377,
   "cited_cards_and_topic_ids_unmatched": 0,
   "input_sha256": {
-    "editorial-cards.json": "82c4d4d6e6bdab3cdb1ccda085c9103c9b0b6b8850898b105b096466acdcbb93",
+    "editorial-cards.json": "a9ddcbe027c2ffa7c1a8a91e1867c8dbc32043fb49aa864e83bc410337750caa",
     "TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e"
   },
   "official_data_offline": {
@@ -53,7 +53,7 @@
     "No complete official rule-page text or official lexicon export bundled; independent notes and source links are not official reproductions.",
     "Exact official spelling, inflections, type membership, exceptions, current Q&A and unique official pronunciation recordings remain separate, not bundled datasets.",
     "Citations and reference notes are not a license grant, official endorsement, linguistic correctness score, or claim to be up to date after this snapshot.",
-    "v0.10 citation counts use the same-day v0.9 complete public-navigation snapshot plus eight independently checked additional terminal references; the complete raw navigation was not re-enumerated for this edition."
+    "v0.11 cumulatively uses the complete public-navigation snapshot from v0.9, eight additional v0.10 terminal references, eleven additional v0.11 terminal references, and one existing topic pointer promoted to a direct card citation; no new full navigation enumeration."
   ],
   "items": [
     {
@@ -76,7 +76,7 @@
     {
       "root_id": 14,
       "navigation_nodes": 13,
-      "cited_cards_ids": 9,
+      "cited_cards_ids": 10,
       "cited_cards_or_topics_ids": 10,
       "content_nodes": 11,
       "cited_content_ids": 10,
@@ -161,36 +161,36 @@
     {
       "root_id": 818,
       "navigation_nodes": 62,
-      "cited_cards_ids": 44,
-      "cited_cards_or_topics_ids": 45,
+      "cited_cards_ids": 46,
+      "cited_cards_or_topics_ids": 47,
       "content_nodes": 61,
-      "cited_content_ids": 45,
+      "cited_content_ids": 47,
       "leaf_nodes": 52,
-      "cited_leaf_ids": 43,
+      "cited_leaf_ids": 45,
       "label_bg": "Главни и малки букви",
       "label_en": "Letter capitalization",
       "source_url": "https://beron.mon.bg/rechnik/818",
       "baseline_v060_cited_ids": 24,
-      "cited_id_change": 21,
-      "previous_cited_ids": 42,
-      "previous_delta": 3
+      "cited_id_change": 23,
+      "previous_cited_ids": 45,
+      "previous_delta": 2
     },
     {
       "root_id": 1213,
       "navigation_nodes": 65,
-      "cited_cards_ids": 37,
-      "cited_cards_or_topics_ids": 37,
+      "cited_cards_ids": 43,
+      "cited_cards_or_topics_ids": 43,
       "content_nodes": 59,
-      "cited_content_ids": 35,
+      "cited_content_ids": 41,
       "leaf_nodes": 48,
-      "cited_leaf_ids": 32,
+      "cited_leaf_ids": 38,
       "label_bg": "Сложни думи и разделно писане",
       "label_en": "Compound and separate writing",
       "source_url": "https://beron.mon.bg/rechnik/1213",
       "baseline_v060_cited_ids": 21,
-      "cited_id_change": 16,
-      "previous_cited_ids": 33,
-      "previous_delta": 4
+      "cited_id_change": 22,
+      "previous_cited_ids": 37,
+      "previous_delta": 6
     },
     {
       "root_id": 1737,
@@ -229,19 +229,19 @@
     {
       "root_id": 1936,
       "navigation_nodes": 78,
-      "cited_cards_ids": 52,
-      "cited_cards_or_topics_ids": 53,
+      "cited_cards_ids": 55,
+      "cited_cards_or_topics_ids": 56,
       "content_nodes": 76,
-      "cited_content_ids": 53,
+      "cited_content_ids": 56,
       "leaf_nodes": 61,
-      "cited_leaf_ids": 50,
+      "cited_leaf_ids": 53,
       "label_bg": "Пунктуация",
       "label_en": "Punctuation",
       "source_url": "https://beron.mon.bg/rechnik/1936",
       "baseline_v060_cited_ids": 40,
-      "cited_id_change": 13,
-      "previous_cited_ids": 52,
-      "previous_delta": 1
+      "cited_id_change": 16,
+      "previous_cited_ids": 53,
+      "previous_delta": 3
     },
     {
       "root_id": 3080,
@@ -268,85 +268,115 @@
     "unresolved_parent_chains": 0,
     "root_groups": 12,
     "structured_reference_ids_all_matched": true,
-    "method": "incremental_verified_delta_from_v090",
+    "method": "cumulative_verified_deltas_from_v090_v100",
     "inherited_full_navigation_snapshot": true,
-    "newly_verified_exact_source_ids": 8,
-    "source_response_sha256_is_baseline": true
+    "newly_verified_exact_source_ids": 11,
+    "source_response_sha256_is_baseline": true,
+    "promoted_pointer_ids": 1
   },
-  "previous_edition": "0.9.0",
+  "previous_edition": "0.10.0",
   "previous_metrics": {
     "navigation_nodes": 339,
-    "cited_cards_ids": 234,
-    "cited_cards_or_topics_ids": 238,
+    "cited_cards_ids": 242,
+    "cited_cards_or_topics_ids": 246,
     "content_nodes": 321,
-    "cited_content_ids": 234,
+    "cited_content_ids": 242,
     "leaf_nodes": 266,
-    "cited_leaf_ids": 218
+    "cited_leaf_ids": 226
   },
-  "previous_audit_file": "references/BERON-COVERAGE-v090.json",
+  "previous_audit_file": "references/BERON-COVERAGE-v100.json",
   "source_navigation_snapshot_checked_utc": "2026-12-26T18:19:43.882179+00:00",
   "incremental_delta": {
-    "previous_card_count": 456,
-    "previous_navigation_snapshot_utc": "2026-12-26T18:19:43.882179+00:00",
-    "previous_audit_sha256": "c66379d1b97a889dfa58e783b6fa6d65d036c6b79610a73c6c4be85b5e9abf16",
-    "method": "Prior complete public navigation counts and matched references retained from v0.9. Eight newly cited exact official pages verified through the public pages and their terminal topic positions in the public navigation; no full raw re-enumeration this edition.",
+    "previous_card_count": 494,
+    "previous_audit_checked_utc": "2026-12-26T18:43:45.727018+00:00",
+    "previous_audit_sha256": "e3ae1762b5a7a5dce25d20829871f004cdab8a18fb8e706f5a28832cf6abd024",
+    "method": "Cumulative exact incremental verification on v0.10 archive; original complete navigation baseline v0.9. Eleven newly cited terminal content IDs; existing topic-only pointer 96 promoted to card, direct-only gain. No new full enumeration.",
     "new_reference_ids": [
       {
-        "id": 1079,
+        "id": 1025,
         "root_id": 818,
-        "source_url": "https://beron.mon.bg/rechnik/1079",
+        "source_url": "https://beron.mon.bg/rechnik/1025",
         "content_node": true,
         "leaf_node": true
       },
       {
-        "id": 1163,
+        "id": 1100,
         "root_id": 818,
-        "source_url": "https://beron.mon.bg/rechnik/1163",
+        "source_url": "https://beron.mon.bg/rechnik/1100",
         "content_node": true,
         "leaf_node": true
       },
       {
-        "id": 1183,
-        "root_id": 818,
-        "source_url": "https://beron.mon.bg/rechnik/1183",
-        "content_node": true,
-        "leaf_node": true
-      },
-      {
-        "id": 1274,
+        "id": 1239,
         "root_id": 1213,
-        "source_url": "https://beron.mon.bg/rechnik/1274",
+        "source_url": "https://beron.mon.bg/rechnik/1239",
         "content_node": true,
         "leaf_node": true
       },
       {
-        "id": 1524,
+        "id": 1292,
         "root_id": 1213,
-        "source_url": "https://beron.mon.bg/rechnik/1524",
+        "source_url": "https://beron.mon.bg/rechnik/1292",
         "content_node": true,
         "leaf_node": true
       },
       {
-        "id": 1592,
+        "id": 1296,
         "root_id": 1213,
-        "source_url": "https://beron.mon.bg/rechnik/1592",
+        "source_url": "https://beron.mon.bg/rechnik/1296",
         "content_node": true,
         "leaf_node": true
       },
       {
-        "id": 1648,
+        "id": 1318,
         "root_id": 1213,
-        "source_url": "https://beron.mon.bg/rechnik/1648",
+        "source_url": "https://beron.mon.bg/rechnik/1318",
         "content_node": true,
         "leaf_node": true
       },
       {
-        "id": 2999,
+        "id": 1330,
+        "root_id": 1213,
+        "source_url": "https://beron.mon.bg/rechnik/1330",
+        "content_node": true,
+        "leaf_node": true
+      },
+      {
+        "id": 1596,
+        "root_id": 1213,
+        "source_url": "https://beron.mon.bg/rechnik/1596",
+        "content_node": true,
+        "leaf_node": true
+      },
+      {
+        "id": 2936,
         "root_id": 1936,
-        "source_url": "https://beron.mon.bg/rechnik/2999",
+        "source_url": "https://beron.mon.bg/rechnik/2936",
+        "content_node": true,
+        "leaf_node": true
+      },
+      {
+        "id": 2972,
+        "root_id": 1936,
+        "source_url": "https://beron.mon.bg/rechnik/2972",
+        "content_node": true,
+        "leaf_node": true
+      },
+      {
+        "id": 3063,
+        "root_id": 1936,
+        "source_url": "https://beron.mon.bg/rechnik/3063",
         "content_node": true,
         "leaf_node": true
       }
+    ],
+    "promoted_pointer_ids": [
+      {
+        "id": 96,
+        "root_id": 14,
+        "source_url": "https://beron.mon.bg/rechnik/96"
+      }
     ]
-  }
+  },
+  "full_navigation_baseline_edition": "0.9.0"
 }

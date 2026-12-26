@@ -1,0 +1,4195 @@
+{
+  "status": "repeated historical regression; not independent",
+  "design": "Independent purposeful bilingual retrieval sample for the new capitalization and orthography cards. Authored from the new draft IDs, titles and underlying factual note bodies only; no source editorial examples, intent aliases, smoke queries, previous ranking results or benchmark prompts inspected. Expected IDs are predeclared defensible targets, not proof of answer accuracy. Any nonempty response on an unrelated negative is a false positive. This measures a narrow coverage sample, not performance on general user traffic. No tuning to these prompts.",
+  "heldout_case_sha256": "e07daa3099145b80f9e3b27155b5fca4a08d40ba6ccd207e0dfa32fbce6c4687",
+  "scoring_script_sha256": "97e899569b26e2a5e2b9e8a7d5738e4e6778726e43426635394fbdbed7e856ec",
+  "tested_files": {
+    "references/editorial-cards.json": "a9ddcbe027c2ffa7c1a8a91e1867c8dbc32043fb49aa864e83bc410337750caa",
+    "references/TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+    "references/intent-aliases.json": "b21b9e445bafc02ba831ec4b828e2f47d29589fb29cbd433e4ddba930acde231",
+    "references/LANGUAGE-COVERAGE.json": "d5b64aa9e19ffb4c45a76268c5650843ef3d4287a577d92497eeb22e5b62d4b6",
+    "data/cards.js": "96591c3ba6031a0ae77e33a95b68897589b6232a55c3b1f4149007bcbe0077d9",
+    "data/intent.js": "0f307b339b95cba8108f77adc392a03e90b3d4bbad54e29161b1deb548bb4c11",
+    "scripts/bgref.py": "d66b39d23d7751787362b58bac3b2db0257b4a3dedddc4b7f74ee15ccff9392a",
+    "scripts/intent.py": "932a7b5779e25587462a988f0ebdcf09733ed13f3ce2172e72f54421d7bdfe11",
+    "scripts/semantic_intent.py": "6b2d67b9eee1aa82e8198c368b5c8822efa37444d67ac16a4c92e87f955773ab"
+  },
+  "verified_model_files": {
+    "pack.json": "1a50eca03dbef87d5c3a3482138d8b1f1a1c37c28539a12fd8f88be220ee5a63",
+    "passages.npy": "95a5bf9340678a4004a5d9edc574020a1cb2fa74b32b3f86d04ef2f8be4ca697",
+    "tokenizer.json": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932",
+    "model_quint8_avx2.onnx": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610"
+  },
+  "timing_method": "Warm in-process batch after local E5 preload; sampled cold CLI parity excluded. Not comparable to earlier cold per-process timing.",
+  "setup_seconds": 1.831,
+  "results": {
+    "deterministic": {
+      "metrics": {
+        "positive": 23,
+        "acceptable_top1": 13,
+        "acceptable_top3": 19,
+        "acceptable_top5": 20,
+        "unrelated": 4,
+        "unrelated_no_match": 3,
+        "ambiguous": 0,
+        "ambiguous_no_match": 0,
+        "elapsed_seconds_warm": 0.337,
+        "sample_exact_cli_parity": true,
+        "caller_scope_explicit": false,
+        "advisory_context_checks": 27,
+        "unrelated_candidates_with_context_gate": 1,
+        "ambiguous_candidates_with_context_gate": 0,
+        "unrelated_clarify_or_abstain": 3,
+        "ambiguous_clarify_or_abstain": 0
+      },
+      "cases": [
+        {
+          "category": "capitalization",
+          "query": "I have two actual people sharing a first name in a novel, and later I use a famous person's name figuratively for a whole kind of character. Do both plurals retain the capital letter?",
+          "targets": [
+            "cap-v070-name-plural-versus-type"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 23.56,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 22.42,
+              "confidence": "strong match"
+            },
+            {
+              "id": "count",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 20.98,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-foreign-particles-position",
+              "url": "https://beron.mon.bg/rechnik/934",
+              "score": 20.07,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v090-divine-idiom",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/1679",
+              "score": 18.77,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "sound-name",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/588",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-common-or-name",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/821",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "count",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/491",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "Героинята носи измислено двойно лично име, Лея-Мила, а след него има отделна фамилия. Трябва ли втората половина на двойното име да започва като първата?",
+          "targets": [
+            "cap-v070-double-personal-name"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-double-personal-name",
+              "url": "https://beron.mon.bg/rechnik/865",
+              "score": 30.46,
+              "confidence": "strong match"
+            },
+            {
+              "id": "address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+              "score": 18.73,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-abbrev-name-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 17.92,
+              "confidence": "strong match"
+            },
+            {
+              "id": "comp-v110-author-style-compound",
+              "url": "https://beron.mon.bg/rechnik/1330",
+              "score": 16.9,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-v110-demonstrative-not-nego",
+              "url": "https://ibl.bas.bg/pishi_pravilno/v-nego-moment-ot-nego-moment/",
+              "score": 16.41,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-double-personal-name",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/865",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "address",
+                "match_basis": "lexical_cues",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-abbrev-name-context",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1874",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "When I keep a foreign organisation's name phonetically rather than translating its meaning, should I use the original pattern of uppercase words or the normal Bulgarian capitalization for a translated title?",
+          "targets": [
+            "cap-v070-foreign-original-casing"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-foreign-original-casing",
+              "url": "https://beron.mon.bg/rechnik/929",
+              "score": 32.98,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 29.75,
+              "confidence": "strong match"
+            },
+            {
+              "id": "name-v090-foreign-service-words-spacing",
+              "url": "https://beron.mon.bg/rechnik/743",
+              "score": 29.65,
+              "confidence": "strong match"
+            },
+            {
+              "id": "name-v090-latin-institution-translation",
+              "url": "https://beron.mon.bg/rechnik/780",
+              "score": 28.76,
+              "confidence": "strong match"
+            },
+            {
+              "id": "name-v090-established-translation",
+              "url": "https://beron.mon.bg/rechnik/710",
+              "score": 24.3,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-foreign-original-casing",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/929",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-common-or-name",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/821",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "name-v090-foreign-service-words-spacing",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/743",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "В романа изписвам цялото име Марта ван Рон, а в следващото изречение се обръщам към нея само с фамилията и частицата пред нея. Променя ли се началната буква на ван?",
+          "targets": [
+            "cap-v070-foreign-particles-position"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-foreign-particles-position",
+              "url": "https://beron.mon.bg/rechnik/934",
+              "score": 27.52,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-vocative-title",
+              "url": "https://beron.mon.bg/rechnik/428",
+              "score": 19.36,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-vocative-fem-a",
+              "url": "https://beron.mon.bg/rechnik/419",
+              "score": 18.27,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-vocative-masc",
+              "url": "https://beron.mon.bg/rechnik/415",
+              "score": 15.55,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-double-personal-name",
+              "url": "https://beron.mon.bg/rechnik/865",
+              "score": 13.23,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-foreign-particles-position",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/934",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "gram-vocative-title",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/428",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "gram-vocative-fem-a",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/419",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "The brand's actual name consists of the pronounced names of several alphabet letters, not the initials written directly. If I spell the letter names out in Bulgarian, do I capitalize only the first one?",
+          "targets": [
+            "cap-v070-spoken-initial-name"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-spoken-initial-name",
+              "url": "https://beron.mon.bg/rechnik/939",
+              "score": 42.81,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 31.81,
+              "confidence": "strong match"
+            },
+            {
+              "id": "translit",
+              "url": "https://beron.mon.bg/rechnik/688",
+              "score": 30.21,
+              "confidence": "strong match"
+            },
+            {
+              "id": "lang",
+              "url": "https://beron.mon.bg/rechnik/1021",
+              "score": 23.43,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-product-instance",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 23.05,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-spoken-initial-name",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/939",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-common-or-name",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/821",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "translit",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/688",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "Пиша за село, в чийто официален топоним има военна длъжност, последвана от фамилия. Длъжността е обща дума в други изречения, но какво става в името на селището?",
+          "targets": [
+            "cap-v070-settlement-name-person"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-settlement-name-person",
+              "url": "https://beron.mon.bg/rechnik/955",
+              "score": 32.64,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 18.54,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v090-formal-title-address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+              "score": 14.48,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-roles-character-names",
+              "url": "https://beron.mon.bg/rechnik/906",
+              "score": 14.28,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-appositive",
+              "url": "https://beron.mon.bg/rechnik/1998",
+              "score": 13.97,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-settlement-name-person",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/955",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-abbrev-geographic-context",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1874",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v090-formal-title-address",
+                "match_basis": "lexical_cues",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "A geology textbook mentions rock formations from the Carboniferous, and English capitalizes the period's name. Is that the appropriate rule in ordinary Bulgarian scientific text?",
+          "targets": [
+            "cap-v070-geological-time"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "formatting-map",
+              "url": "https://beron.mon.bg/rechnik/3080",
+              "score": 39.44,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-geological-time",
+              "url": "https://beron.mon.bg/rechnik/1008",
+              "score": 31.46,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 27.71,
+              "confidence": "strong match"
+            },
+            {
+              "id": "name-v090-english-possessive-apostrophe",
+              "url": "https://beron.mon.bg/rechnik/743",
+              "score": 22.27,
+              "confidence": "strong match"
+            },
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 21.38,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "formatting-map",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/3080",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v070-geological-time",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1008",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-common-or-name",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/821",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "Фирмената марка се появява в първото изречение. В другото говоря за един отделен продукт, назован разговорно по марката. Винаги ли трябва да възпроизвеждам главната буква на фирмата?",
+          "targets": [
+            "cap-v070-product-instance"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "cap-brand-generic",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 22.48,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-product-instance",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 22.26,
+              "confidence": "strong match"
+            },
+            {
+              "id": "turn",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 18.1,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-v100-no-quotes-numeric-name",
+              "url": "https://beron.mon.bg/rechnik/2760",
+              "score": 14.61,
+              "confidence": "strong match"
+            },
+            {
+              "id": "free-indirect-colon",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 12.56,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-brand-generic",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1070",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v070-product-instance",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1070",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "turn",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/3520",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "A fictional father and son have identical names, so I append the equivalent of Junior to distinguish the son. Is the added descriptor capitalized as though it were a second actual given name?",
+          "targets": [
+            "cap-v070-appended-common-name",
+            "cap-v070-double-personal-name"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 30.75,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-appended-common-name",
+              "url": "https://beron.mon.bg/rechnik/1090",
+              "score": 22.07,
+              "confidence": "strong match"
+            },
+            {
+              "id": "name-v090-mac-surname",
+              "url": "https://beron.mon.bg/rechnik/743",
+              "score": 20.45,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-compound-possessive",
+              "url": "https://beron.mon.bg/rechnik/951",
+              "score": 19.38,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-double-personal-name",
+              "url": "https://beron.mon.bg/rechnik/865",
+              "score": 17.97,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-common-or-name",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/821",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v070-appended-common-name",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1090",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "name-v090-mac-surname",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/743",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "В устойчив образен израз употребявам прилагателно, образувано от името на митологичен герой. Изразът не означава, че предметът действително е негов. Пази ли се главната буква на името?",
+          "targets": [
+            "cap-v070-idiomatic-adjective"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-idiomatic-adjective",
+              "url": "https://beron.mon.bg/rechnik/1105",
+              "score": 30.71,
+              "confidence": "strong match"
+            },
+            {
+              "id": "compound-not-adjective",
+              "url": "https://beron.mon.bg/rechnik/1689",
+              "score": 25.16,
+              "confidence": "strong match"
+            },
+            {
+              "id": "comp-v080-shape-letter-adjective",
+              "url": "https://beron.mon.bg/rechnik/1502",
+              "score": 19.09,
+              "confidence": "strong match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 18.98,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v090-divine-idiom",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/1679",
+              "score": 16.91,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-idiomatic-adjective",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1105",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "compound-not-adjective",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1689",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "comp-v080-shape-letter-adjective",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1502",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "After a Bulgarian email salutation on its own line ending in a comma, I begin the message proper on the next line. Do I need the lowercase spelling that would normally follow a comma inside a sentence?",
+          "targets": [
+            "cap-v070-letter-start"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 68.03,
+              "confidence": "strong match"
+            },
+            {
+              "id": "address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+              "score": 26.86,
+              "confidence": "strong match"
+            },
+            {
+              "id": "tag",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 24.9,
+              "confidence": "strong match"
+            },
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 24.1,
+              "confidence": "strong match"
+            },
+            {
+              "id": "da",
+              "url": "https://beron.mon.bg/rechnik/2130",
+              "score": 22.06,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-letter-start",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1116",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "address",
+                "match_basis": "lexical_cues",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "tag",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/3520",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "В табелата на училище първата част от името е порядков номер. Ако заменя числото изписано с думи с арабска цифра, коя следваща дума трябва да започне с главна буква?",
+          "targets": [
+            "cap-v070-ordinal-form-of-name"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "cap-title-multiword",
+              "url": "https://beron.mon.bg/rechnik/901",
+              "score": 55.32,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-ordinal-form-of-name",
+              "url": "https://ibl.bas.bg/pishi_pravilno/upotreba-na-glavni-i-malki-bukvi-pri-sastavni-sobstveni-imena-vklyutchvashti-tchislitelno-redno-ime/",
+              "score": 43.3,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-short-institution",
+              "url": "https://beron.mon.bg/rechnik/921",
+              "score": 24.09,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v100-numbered-document-name",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/1831",
+              "score": 18.82,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v110-numbered-facility",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-administrativni-edinitsi-institutsii-organizatsii-trgovski-obekti-10/2236",
+              "score": 15.01,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-title-multiword",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/901",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v070-ordinal-form-of-name",
+                "match_basis": "lexical_cues",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/pishi_pravilno/upotreba-na-glavni-i-malki-bukvi-pri-sastavni-sobstveni-imena-vklyutchvashti-tchislitelno-redno-ime/",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-short-institution",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/921",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "When the vowel sound u follows a softened consonant in Bulgarian, can I write two characters й and у instead of the single Cyrillic symbol suggested by my dictionary?",
+          "targets": [
+            "orth-v070-letter-yu"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-letter-yu",
+              "url": "https://beron.mon.bg/rechnik/51",
+              "score": 33.94,
+              "confidence": "strong match"
+            },
+            {
+              "id": "names-foreign-soft-ending",
+              "url": "https://beron.mon.bg/rechnik/649",
+              "score": 20.12,
+              "confidence": "strong match"
+            },
+            {
+              "id": "map-19",
+              "url": "https://beron.mon.bg/beron",
+              "score": 17.76,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-no-syllable",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 17.38,
+              "confidence": "strong match"
+            },
+            {
+              "id": "name-v090-classical-au-eu",
+              "url": "https://beron.mon.bg/rechnik/722",
+              "score": 17.22,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-letter-yu",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/51",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "names-foreign-soft-ending",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/649",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "map-19",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/beron",
+                "independent_note": false,
+                "online_pointer_only": true,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "Учениците броят буквите на дума изписана с щ, а те чуват последователно ш и т. При графичен анализ трябва ли да броят два знака?",
+          "targets": [
+            "orth-v070-letter-shch"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "names-foreign-shch",
+              "url": "https://beron.mon.bg/rechnik/649",
+              "score": 24.74,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-letter-shch",
+              "url": "https://beron.mon.bg/rechnik/62",
+              "score": 24.2,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-ski-cluster",
+              "url": "https://beron.mon.bg/rechnik/185",
+              "score": 15.8,
+              "confidence": "strong match"
+            },
+            {
+              "id": "question-exclaim",
+              "url": "https://beron.mon.bg/rechnik/3748",
+              "score": 13.16,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-letter-yu",
+              "url": "https://beron.mon.bg/rechnik/51",
+              "score": 10.33,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "names-foreign-shch",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/649",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-letter-shch",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/62",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-ski-cluster",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/185",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "I see d and z adjacent in Cyrillic and sometimes they sound like one combined consonant. If those two letters instead meet at a genuine prefix/root boundary, are the two cases equivalent?",
+          "targets": [
+            "orth-v070-letter-dz"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-letter-dz",
+              "url": "https://beron.mon.bg/rechnik/84",
+              "score": 29.85,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-letter-shch",
+              "url": "https://beron.mon.bg/rechnik/62",
+              "score": 19.84,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-double-prefix",
+              "url": "https://beron.mon.bg/rechnik/271",
+              "score": 18.96,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-letter-dzh-boundary",
+              "url": "https://beron.mon.bg/rechnik/75",
+              "score": 18.64,
+              "confidence": "strong match"
+            },
+            {
+              "id": "prep",
+              "url": "https://beron.mon.bg/rechnik/231",
+              "score": 18.37,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-letter-dz",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/84",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-letter-shch",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/62",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-double-prefix",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/271",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "На края на печатния ред има граница след представка, а там е и единична съгласна между две гласни. Може ли да предпочета строежа на думата пред обичайното сричково делене?",
+          "targets": [
+            "orth-v070-break-prefix-vowel"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-prefix-vowel",
+              "url": "https://beron.mon.bg/rechnik/1743",
+              "score": 46.89,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 36.39,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 28.47,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 24.24,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-no-syllable",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 22.72,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-break-prefix-vowel",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1743",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-break-y-between-vowels",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1765",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-break-single-consonant",
+                "match_basis": "lexical_cues",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "The typesetter has room to leave either one or both identical neighbouring consonants on the first line. How do Bulgarian line-break rules treat the exact point where the doubled consonant occurs?",
+          "targets": [
+            "orth-v070-break-identical-consonants"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-identical-consonants",
+              "url": "https://beron.mon.bg/rechnik/1747",
+              "score": 33.35,
+              "confidence": "strong match"
+            },
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 29.04,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-dzh-dz",
+              "url": "https://beron.mon.bg/rechnik/1780",
+              "score": 27.42,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 27.31,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v100-break-own-name",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2680",
+              "score": 23.41,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-break-identical-consonants",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1747",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "map-10",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1758",
+                "independent_note": false,
+                "online_pointer_only": true,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-break-dzh-dz",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1780",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "Две гласни стоят непосредствено една до друга в средата на дълга дума. Ако точно там трябва да пренеса текста, мога ли да преместя и двете в началото на следващия ред?",
+          "targets": [
+            "orth-v070-break-neighbor-vowels"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 36.05,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 20.52,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 18.93,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v100-break-own-name",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2680",
+              "score": 14.11,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 13.62,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-break-neighbor-vowels",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1754",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-break-single-consonant",
+                "match_basis": "lexical_cues",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-break-y-between-vowels",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1765",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "In a Bulgarian word with the letter й enclosed by vowel letters on either side, which part should keep that letter when it wraps onto the next line?",
+          "targets": [
+            "orth-v070-break-y-between-vowels"
+          ],
+          "rank": 5,
+          "ranked": [
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 32.7,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-single-vowel",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2118",
+              "score": 28.5,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 25.45,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 24.35,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 23.79,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "clarify_or_verify",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "map-10",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1758",
+                "independent_note": false,
+                "online_pointer_only": true,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-break-single-vowel",
+                "match_basis": "lexical_cues",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2118",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-break-y",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1758",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "В тясна колона ми остава място само за част от дума. Ако тя има една сричка, мога ли да отделя само първата съгласна и да продължа на следващия ред?",
+          "targets": [
+            "orth-v070-break-no-syllable"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 25.55,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 19.62,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 18.86,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v100-break-own-name",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2680",
+              "score": 14.01,
+              "confidence": "strong match"
+            },
+            {
+              "id": "layout-table-cell",
+              "url": "https://beron.mon.bg/rechnik/3277",
+              "score": 13.96,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-break-y",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1758",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-break-y-between-vowels",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1765",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-break-single-consonant",
+                "match_basis": "lexical_cues",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "I am keeping a conventional Latin abbreviated expression in a Bulgarian academic footnote. Should I substitute visually similar Cyrillic characters and force Bulgarian abbreviation punctuation onto it?",
+          "targets": [
+            "orth-v070-abbrev-latin-graphic"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-abbrev-latin-graphic",
+              "url": "https://beron.mon.bg/rechnik/1870",
+              "score": 23.23,
+              "confidence": "strong match"
+            },
+            {
+              "id": "alphabet",
+              "url": "https://beron.mon.bg/rechnik/15",
+              "score": 18.1,
+              "confidence": "strong match"
+            },
+            {
+              "id": "name-v090-classical-au-eu",
+              "url": "https://beron.mon.bg/rechnik/722",
+              "score": 16.58,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v090-formal-title-address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+              "score": 16.38,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-letter-sound",
+              "url": "https://beron.mon.bg/rechnik/15",
+              "score": 15.84,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-abbrev-latin-graphic",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1870",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "alphabet",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/15",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "name-v090-classical-au-eu",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/722",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "В описанието на романа едно населено място е просто безименно селище, а след това в адрес е посочено точното му название. Подходящо ли е навсякъде да съкращавам думата град?",
+          "targets": [
+            "orth-v070-abbrev-geographic-context"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "cap-v070-settlement-name-person",
+              "url": "https://beron.mon.bg/rechnik/955",
+              "score": 29.93,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 25.04,
+              "confidence": "strong match"
+            },
+            {
+              "id": "name-v090-latin-institution-translation",
+              "url": "https://beron.mon.bg/rechnik/780",
+              "score": 15.51,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-abbrev-short",
+              "url": "https://beron.mon.bg/rechnik/1807",
+              "score": 12.82,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v110-breed-named-variety",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-trgovski-marki-merlo-i-sort-merlo-3/1617",
+              "score": 12.45,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-settlement-name-person",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/955",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-abbrev-geographic-context",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1874",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "name-v090-latin-institution-translation",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/780",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "In Bulgarian running prose I have spelled the quantity out in words rather than using digits, but the following unit is shortened to a few letters. Is that abbreviation convention intended for this kind of quantity record?",
+          "targets": [
+            "orth-v070-abbrev-number-context"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "abbrev",
+              "url": "https://beron.mon.bg/rechnik/2814",
+              "score": 24.55,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-lexicalized-acronym",
+              "url": "https://beron.mon.bg/rechnik/1109",
+              "score": 18.8,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-adversative",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 16.23,
+              "confidence": "strong match"
+            },
+            {
+              "id": "comp-v080-multiword-numeral-adjective",
+              "url": "https://beron.mon.bg/rechnik/1344",
+              "score": 15.89,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-foreign-particles-position",
+              "url": "https://beron.mon.bg/rechnik/934",
+              "score": 15.46,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "abbrev",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/2814",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v070-lexicalized-acronym",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1109",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "punct-comma-adversative",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1947",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "unrelated",
+          "query": "How do I defrost frozen soup in a saucepan?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "no_candidates",
+            "recommended_action": "abstain_request_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко често трябва да поливам кактус през зимата?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "no_candidates",
+            "recommended_action": "abstain_request_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "unrelated",
+          "query": "Which cable would charge this camera battery fastest?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "no_candidates",
+            "recommended_action": "abstain_request_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко време се пътува с влак до морето?",
+          "targets": [],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "usage-v050-comparison-conjunction",
+              "url": "https://beron.mon.bg/rechnik/1402",
+              "score": 13.08,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-article-short-prep",
+              "url": "https://beron.mon.bg/rechnik/363",
+              "score": 10.54,
+              "confidence": "strong match"
+            },
+            {
+              "id": "count",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 10.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-title-multiword",
+              "url": "https://beron.mon.bg/rechnik/901",
+              "score": 9.68,
+              "confidence": "possible match"
+            },
+            {
+              "id": "comp-v080-adverb-range",
+              "url": "https://beron.mon.bg/rechnik/1371",
+              "score": 9.4,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": false,
+          "semantic_status": null,
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "usage-v050-comparison-conjunction",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1402",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "gram-article-short-prep",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/363",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "count",
+                "match_basis": "lexical_cues",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/491",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        }
+      ],
+      "sample_cli": {
+        "query": "I have two actual people sharing a first name in a novel, and later I use a famous person's name figuratively for a whole kind of character. Do both plurals retain the capital letter?",
+        "command": [
+          "python",
+          "-B",
+          "scripts/bgref.py",
+          "ask",
+          "{query}"
+        ],
+        "exact_json_parity": true
+      }
+    },
+    "fused": {
+      "metrics": {
+        "positive": 23,
+        "acceptable_top1": 18,
+        "acceptable_top3": 20,
+        "acceptable_top5": 21,
+        "unrelated": 4,
+        "unrelated_no_match": 3,
+        "ambiguous": 0,
+        "ambiguous_no_match": 0,
+        "elapsed_seconds_warm": 0.557,
+        "sample_exact_cli_parity": true,
+        "caller_scope_explicit": false,
+        "advisory_context_checks": 27,
+        "unrelated_candidates_with_context_gate": 1,
+        "ambiguous_candidates_with_context_gate": 0,
+        "unrelated_clarify_or_abstain": 4,
+        "ambiguous_clarify_or_abstain": 0,
+        "semantic_active": 24,
+        "semantic_abstained": 3,
+        "semantic_fallback": 0
+      },
+      "cases": [
+        {
+          "category": "capitalization",
+          "query": "I have two actual people sharing a first name in a novel, and later I use a famous person's name figuratively for a whole kind of character. Do both plurals retain the capital letter?",
+          "targets": [
+            "cap-v070-name-plural-versus-type"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-name-plural-versus-type",
+              "url": "https://beron.mon.bg/rechnik/858",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "count",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v090-formal-title-address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "clarify_or_verify",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-name-plural-versus-type",
+                "match_basis": "semantic_only",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/858",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "sound-name",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/588",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-common-or-name",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/821",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "Героинята носи измислено двойно лично име, Лея-Мила, а след него има отделна фамилия. Трябва ли втората половина на двойното име да започва като първата?",
+          "targets": [
+            "cap-v070-double-personal-name"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-double-personal-name",
+              "url": "https://beron.mon.bg/rechnik/865",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-v070-abbrev-name-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-name-plural-versus-type",
+              "url": "https://beron.mon.bg/rechnik/858",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "comp-v110-author-style-compound",
+              "url": "https://beron.mon.bg/rechnik/1330",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-double-personal-name",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/865",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "address",
+                "match_basis": "lexical_and_model",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-abbrev-name-context",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1874",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "When I keep a foreign organisation's name phonetically rather than translating its meaning, should I use the original pattern of uppercase words or the normal Bulgarian capitalization for a translated title?",
+          "targets": [
+            "cap-v070-foreign-original-casing"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-foreign-original-casing",
+              "url": "https://beron.mon.bg/rechnik/929",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "name-v090-latin-institution-translation",
+              "url": "https://beron.mon.bg/rechnik/780",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "name-v090-foreign-service-words-spacing",
+              "url": "https://beron.mon.bg/rechnik/743",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "casing",
+              "url": "https://beron.mon.bg/rechnik/901",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-foreign-original-casing",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/929",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "name-v090-latin-institution-translation",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/780",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-common-or-name",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/821",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "В романа изписвам цялото име Марта ван Рон, а в следващото изречение се обръщам към нея само с фамилията и частицата пред нея. Променя ли се началната буква на ван?",
+          "targets": [
+            "cap-v070-foreign-particles-position"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-foreign-particles-position",
+              "url": "https://beron.mon.bg/rechnik/934",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-vocative-title",
+              "url": "https://beron.mon.bg/rechnik/428",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-vocative-fem-a",
+              "url": "https://beron.mon.bg/rechnik/419",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-roles-character-names",
+              "url": "https://beron.mon.bg/rechnik/906",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-vocative-masc",
+              "url": "https://beron.mon.bg/rechnik/415",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-foreign-particles-position",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/934",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "gram-vocative-title",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/428",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "gram-vocative-fem-a",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/419",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "The brand's actual name consists of the pronounced names of several alphabet letters, not the initials written directly. If I spell the letter names out in Bulgarian, do I capitalize only the first one?",
+          "targets": [
+            "cap-v070-spoken-initial-name"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-spoken-initial-name",
+              "url": "https://beron.mon.bg/rechnik/939",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "translit",
+              "url": "https://beron.mon.bg/rechnik/688",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "lang",
+              "url": "https://beron.mon.bg/rechnik/1021",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-spoken-initial-name",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/939",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-common-or-name",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/821",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "translit",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/688",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "Пиша за село, в чийто официален топоним има военна длъжност, последвана от фамилия. Длъжността е обща дума в други изречения, но какво става в името на селището?",
+          "targets": [
+            "cap-v070-settlement-name-person"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-settlement-name-person",
+              "url": "https://beron.mon.bg/rechnik/955",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v090-formal-title-address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-roles-character-names",
+              "url": "https://beron.mon.bg/rechnik/906",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "punct-comma-appositive",
+              "url": "https://beron.mon.bg/rechnik/1998",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-settlement-name-person",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/955",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-abbrev-geographic-context",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1874",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v090-formal-title-address",
+                "match_basis": "lexical_and_model",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "A geology textbook mentions rock formations from the Carboniferous, and English capitalizes the period's name. Is that the appropriate rule in ordinary Bulgarian scientific text?",
+          "targets": [
+            "cap-v070-geological-time"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-geological-time",
+              "url": "https://beron.mon.bg/rechnik/1008",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "formatting-map",
+              "url": "https://beron.mon.bg/rechnik/3080",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-calendar-dates",
+              "url": "https://beron.mon.bg/rechnik/967",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "name-v090-english-possessive-apostrophe",
+              "url": "https://beron.mon.bg/rechnik/743",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-geological-time",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1008",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "formatting-map",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/3080",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-common-or-name",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/821",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "Фирмената марка се появява в първото изречение. В другото говоря за един отделен продукт, назован разговорно по марката. Винаги ли трябва да възпроизвеждам главната буква на фирмата?",
+          "targets": [
+            "cap-v070-product-instance"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-product-instance",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-brand-generic",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "turn",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-v100-no-quotes-numeric-name",
+              "url": "https://beron.mon.bg/rechnik/2760",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "free-indirect-colon",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-product-instance",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1070",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-brand-generic",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1070",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "turn",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/3520",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "A fictional father and son have identical names, so I append the equivalent of Junior to distinguish the son. Is the added descriptor capitalized as though it were a second actual given name?",
+          "targets": [
+            "cap-v070-appended-common-name",
+            "cap-v070-double-personal-name"
+          ],
+          "rank": 3,
+          "ranked": [
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-compound-possessive",
+              "url": "https://beron.mon.bg/rechnik/951",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-appended-common-name",
+              "url": "https://beron.mon.bg/rechnik/1090",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "name-v090-mac-surname",
+              "url": "https://beron.mon.bg/rechnik/743",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-embedded-name",
+              "url": "https://beron.mon.bg/rechnik/906",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "clarify_or_verify",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-common-or-name",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/821",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v070-compound-possessive",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/951",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v070-appended-common-name",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1090",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "В устойчив образен израз употребявам прилагателно, образувано от името на митологичен герой. Изразът не означава, че предметът действително е негов. Пази ли се главната буква на името?",
+          "targets": [
+            "cap-v070-idiomatic-adjective"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-idiomatic-adjective",
+              "url": "https://beron.mon.bg/rechnik/1105",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "compound-not-adjective",
+              "url": "https://beron.mon.bg/rechnik/1689",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "comp-v080-shape-letter-adjective",
+              "url": "https://beron.mon.bg/rechnik/1502",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v100-saint-name-context",
+              "url": "https://ibl.bas.bg/pishi_pravilno/za-pravopisa-na-prilagatelnoto-sveti/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-idiomatic-adjective",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1105",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "compound-not-adjective",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1689",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "comp-v080-shape-letter-adjective",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1502",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "After a Bulgarian email salutation on its own line ending in a comma, I begin the message proper on the next line. Do I need the lowercase spelling that would normally follow a comma inside a sentence?",
+          "targets": [
+            "cap-v070-letter-start"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "tag",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "dialog-new-thought",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-v070-letter-start",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1116",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "address",
+                "match_basis": "lexical_and_model",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "tag",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/3520",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "capitalization",
+          "query": "В табелата на училище първата част от името е порядков номер. Ако заменя числото изписано с думи с арабска цифра, коя следваща дума трябва да започне с главна буква?",
+          "targets": [
+            "cap-v070-ordinal-form-of-name"
+          ],
+          "rank": 3,
+          "ranked": [
+            {
+              "id": "cap-title-multiword",
+              "url": "https://beron.mon.bg/rechnik/901",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-numeric-ordinal",
+              "url": "https://beron.mon.bg/rechnik/2853",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-ordinal-form-of-name",
+              "url": "https://ibl.bas.bg/pishi_pravilno/upotreba-na-glavni-i-malki-bukvi-pri-sastavni-sobstveni-imena-vklyutchvashti-tchislitelno-redno-ime/",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-short-institution",
+              "url": "https://beron.mon.bg/rechnik/921",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v100-numbered-document-name",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-dokumenti-zakon-za-dvizhenie-po-ptishchata-5/1831",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "clarify_or_verify",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "cap-title-multiword",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/901",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "punct-numeric-ordinal",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/2853",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v070-ordinal-form-of-name",
+                "match_basis": "lexical_and_model",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/pishi_pravilno/upotreba-na-glavni-i-malki-bukvi-pri-sastavni-sobstveni-imena-vklyutchvashti-tchislitelno-redno-ime/",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "When the vowel sound u follows a softened consonant in Bulgarian, can I write two characters й and у instead of the single Cyrillic symbol suggested by my dictionary?",
+          "targets": [
+            "orth-v070-letter-yu"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-letter-yu",
+              "url": "https://beron.mon.bg/rechnik/51",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-letter-ya-glide",
+              "url": "https://beron.mon.bg/rechnik/31",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "names-foreign-soft-ending",
+              "url": "https://beron.mon.bg/rechnik/649",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-19",
+              "url": "https://beron.mon.bg/beron",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-v070-break-no-syllable",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-letter-yu",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/51",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-letter-ya-glide",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/31",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "names-foreign-soft-ending",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/649",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "Учениците броят буквите на дума изписана с щ, а те чуват последователно ш и т. При графичен анализ трябва ли да броят два знака?",
+          "targets": [
+            "orth-v070-letter-shch"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-letter-shch",
+              "url": "https://beron.mon.bg/rechnik/62",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "names-foreign-shch",
+              "url": "https://beron.mon.bg/rechnik/649",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-ski-cluster",
+              "url": "https://beron.mon.bg/rechnik/185",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-letter-sound",
+              "url": "https://beron.mon.bg/rechnik/15",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "question-exclaim",
+              "url": "https://beron.mon.bg/rechnik/3748",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-letter-shch",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/62",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "names-foreign-shch",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/649",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-ski-cluster",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/185",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "I see d and z adjacent in Cyrillic and sometimes they sound like one combined consonant. If those two letters instead meet at a genuine prefix/root boundary, are the two cases equivalent?",
+          "targets": [
+            "orth-v070-letter-dz"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-letter-dz",
+              "url": "https://beron.mon.bg/rechnik/84",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-double-prefix",
+              "url": "https://beron.mon.bg/rechnik/271",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-letter-shch",
+              "url": "https://beron.mon.bg/rechnik/62",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-letter-dzh-boundary",
+              "url": "https://beron.mon.bg/rechnik/75",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "prep",
+              "url": "https://beron.mon.bg/rechnik/231",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-letter-dz",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/84",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-double-prefix",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/271",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-letter-shch",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/62",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "На края на печатния ред има граница след представка, а там е и единична съгласна между две гласни. Може ли да предпочета строежа на думата пред обичайното сричково делене?",
+          "targets": [
+            "orth-v070-break-prefix-vowel"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-prefix-vowel",
+              "url": "https://beron.mon.bg/rechnik/1743",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-break-prefix-vowel",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1743",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-break-y-between-vowels",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1765",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-break-single-consonant",
+                "match_basis": "lexical_and_model",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "The typesetter has room to leave either one or both identical neighbouring consonants on the first line. How do Bulgarian line-break rules treat the exact point where the doubled consonant occurs?",
+          "targets": [
+            "orth-v070-break-identical-consonants"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-identical-consonants",
+              "url": "https://beron.mon.bg/rechnik/1747",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-double-prefix",
+              "url": "https://beron.mon.bg/rechnik/271",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-dzh-dz",
+              "url": "https://beron.mon.bg/rechnik/1780",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-break-identical-consonants",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1747",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-double-prefix",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/271",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "map-10",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1758",
+                "independent_note": false,
+                "online_pointer_only": true,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "Две гласни стоят непосредствено една до друга в средата на дълга дума. Ако точно там трябва да пренеса текста, мога ли да преместя и двете в началото на следващия ред?",
+          "targets": [
+            "orth-v070-break-neighbor-vowels"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v100-break-own-name",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2680",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-break-neighbor-vowels",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1754",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-break-single-consonant",
+                "match_basis": "lexical_and_model",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-break-y-between-vowels",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1765",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "In a Bulgarian word with the letter й enclosed by vowel letters on either side, which part should keep that letter when it wraps onto the next line?",
+          "targets": [
+            "orth-v070-break-y-between-vowels"
+          ],
+          "rank": 4,
+          "ranked": [
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-break-single-vowel",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2118",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "clarify_or_verify",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "map-10",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1758",
+                "independent_note": false,
+                "online_pointer_only": true,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-break-y",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1758",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-break-single-vowel",
+                "match_basis": "lexical_and_model",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2118",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "В тясна колона ми остава място само за част от дума. Ако тя има една сричка, мога ли да отделя само първата съгласна и да продължа на следващия ред?",
+          "targets": [
+            "orth-v070-break-no-syllable"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v100-break-own-name",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2680",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "layout-table-cell",
+              "url": "https://beron.mon.bg/rechnik/3277",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-break-y",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1758",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-v070-break-y-between-vowels",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1765",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "orth-break-single-consonant",
+                "match_basis": "lexical_and_model",
+                "source_kind": "ibe_language_pointer",
+                "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "I am keeping a conventional Latin abbreviated expression in a Bulgarian academic footnote. Should I substitute visually similar Cyrillic characters and force Bulgarian abbreviation punctuation onto it?",
+          "targets": [
+            "orth-v070-abbrev-latin-graphic"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-abbrev-latin-graphic",
+              "url": "https://beron.mon.bg/rechnik/1870",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "comp-v100-latin-inflection",
+              "url": "https://beron.mon.bg/rechnik/2964",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "alphabet",
+              "url": "https://beron.mon.bg/rechnik/15",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "name-v090-classical-au-eu",
+              "url": "https://beron.mon.bg/rechnik/722",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v090-formal-title-address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-abbrev-latin-graphic",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1870",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "comp-v100-latin-inflection",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/2964",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "alphabet",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/15",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "В описанието на романа едно населено място е просто безименно селище, а след това в адрес е посочено точното му название. Подходящо ли е навсякъде да съкращавам думата град?",
+          "targets": [
+            "orth-v070-abbrev-geographic-context"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-settlement-name-person",
+              "url": "https://beron.mon.bg/rechnik/955",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "name-v090-latin-institution-translation",
+              "url": "https://beron.mon.bg/rechnik/780",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "comp-v110-fused-holiday-town",
+              "url": "https://beron.mon.bg/rechnik/1239",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-abbrev-short",
+              "url": "https://beron.mon.bg/rechnik/1807",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "orth-v070-abbrev-geographic-context",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1874",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v070-settlement-name-person",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/955",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "name-v090-latin-institution-translation",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/780",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "orthography",
+          "query": "In Bulgarian running prose I have spelled the quantity out in words rather than using digits, but the following unit is shortened to a few letters. Is that abbreviation convention intended for this kind of quantity record?",
+          "targets": [
+            "orth-v070-abbrev-number-context"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "abbrev",
+              "url": "https://beron.mon.bg/rechnik/2814",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "map-11",
+              "url": "https://beron.mon.bg/rechnik/1831",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-lexicalized-acronym",
+              "url": "https://beron.mon.bg/rechnik/1109",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-adversative",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "comp-v080-multiword-numeral-adjective",
+              "url": "https://beron.mon.bg/rechnik/1344",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "inspect_candidates_confirm_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "abbrev",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/2814",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "map-11",
+                "match_basis": "semantic_only",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1831",
+                "independent_note": false,
+                "online_pointer_only": true,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "cap-v070-lexicalized-acronym",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1109",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "unrelated",
+          "query": "How do I defrost frozen soup in a saucepan?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "no_candidates",
+            "recommended_action": "abstain_request_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко често трябва да поливам кактус през зимата?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "no_candidates",
+            "recommended_action": "abstain_request_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "unrelated",
+          "query": "Which cable would charge this camera battery fastest?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "no_candidates",
+            "recommended_action": "abstain_request_context",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко време се пътува с влак до морето?",
+          "targets": [],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "usage-v050-comparison-conjunction",
+              "url": "https://beron.mon.bg/rechnik/1402",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-20",
+              "url": "https://beron.mon.bg/",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-article-short-prep",
+              "url": "https://beron.mon.bg/rechnik/363",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "count",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-numeric-unit",
+              "url": "https://beron.mon.bg/rechnik/2853",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": false,
+          "semantic_status": "active",
+          "assessment": {
+            "schema_version": 1,
+            "selection": "inferred_candidates",
+            "recommended_action": "clarify_or_verify",
+            "requires_context_verification": true,
+            "normative_correctness_assessed": false,
+            "automatic_edit_authorized": false,
+            "evidence": [
+              {
+                "id": "usage-v050-comparison-conjunction",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/1402",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "map-20",
+                "match_basis": "semantic_only",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/",
+                "independent_note": false,
+                "online_pointer_only": true,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              },
+              {
+                "id": "gram-article-short-prep",
+                "match_basis": "lexical_and_model",
+                "source_kind": "official_beron_pointer",
+                "source_url": "https://beron.mon.bg/rechnik/363",
+                "independent_note": true,
+                "online_pointer_only": false,
+                "official_text_bundled": false,
+                "descriptive_scope": false
+              }
+            ],
+            "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+          }
+        }
+      ],
+      "sample_cli": {
+        "query": "I have two actual people sharing a first name in a novel, and later I use a famous person's name figuratively for a whole kind of character. Do both plurals retain the capital letter?",
+        "command": [
+          "$LOCAL_MODEL_PYTHON",
+          "-B",
+          "scripts/semantic_intent.py",
+          "--pack",
+          "$ABSOLUTE_VERIFIED_PACK_PATH",
+          "--strategy",
+          "fused",
+          "{query}"
+        ],
+        "exact_json_parity": true
+      }
+    }
+  }
+}

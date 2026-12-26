@@ -1,0 +1,31 @@
+{
+  "status": "Repeated exact compatibility check on unchanged v0.10 corpus; not a new held-out test. Scoped feature omitted from each query.",
+  "before_corpus_sha256": "82c4d4d6e6bdab3cdb1ccda085c9103c9b0b6b8850898b105b096466acdcbb93",
+  "before_index_sha256": "9c0b7505cffc72781664cc9bbd9a0d595ebb9c037d7d8e24f7b3cdd32f60d2f1",
+  "before_pack_vectors_sha256": "e931b3ce8b7b86cf63835da6d43819830cd03ed96141779614676d872caacc7e",
+  "implementation_sha256": {
+    "scripts/intent.py": "932a7b5779e25587462a988f0ebdcf09733ed13f3ce2172e72f54421d7bdfe11",
+    "scripts/semantic_intent.py": "6b2d67b9eee1aa82e8198c368b5c8822efa37444d67ac16a4c92e87f955773ab"
+  },
+  "old_reports_sha256": {
+    "V100-HELDOUT-RESULT.json": "c36f3fc521ee231ab5946f93ce79091c51b681359078c543f973bda565467ee5",
+    "V100-V090-REGRESSION.json": "7b6b75584ab5830af2e57642f018fdf45b012451cf553d247a2c34054093b705",
+    "V100-V080-REGRESSION.json": "83dab287ea65cbc2745701be6845f1654fd0599d2700c4a9429756f24d5a0fb4",
+    "V100-V070-REGRESSION.json": "a930c219aa0883bee95137a2d115c19e186839d3d6f3a637a99c562ed73d84be",
+    "V100-V060-REGRESSION.json": "85d7d3465cfff4713c0bd1f101febf3d3f2a91f86b2e2ae5ee9a79647a8def6c",
+    "V100-V050-REGRESSION.json": "aa3aba2663608bc1d143801acc23663af7e2a1f45ff0b25340f097c836daac2f",
+    "V100-DEV-CURRENT-RESULT.json": "a26955c884a73dd84983bf8ba95a99c11fff24a775c932775238694bcfba7ba7"
+  },
+  "modes": {
+    "deterministic": {
+      "queries": 247,
+      "exact_rank_score_confidence_and_assessment_matches": 247,
+      "differences": []
+    },
+    "fused": {
+      "queries": 247,
+      "exact_rank_score_confidence_and_assessment_matches": 247,
+      "differences": []
+    }
+  }
+}

@@ -59,8 +59,44 @@ def assess_query(q,results):
          'automatic_edit_authorized':False,'evidence':evidence,
          'note':'A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities.'}
 
-def ask(q,limit=5):
- d=_load(); raw=words(q);stop=set(d['stop']);qs=list(dict.fromkeys(t for t in words(q) if t not in stop));features=d['vocab'];vectors=d['latent'];D=d['documents'];iq=Counter();why={}
+SCOPE_GROUPS=('orthography','grammar','punctuation','capitalization','compounds','names','formatting','usage')
+
+@lru_cache(maxsize=1)
+def _scope_registry():
+ data=json.loads((ROOT/'references/LANGUAGE-COVERAGE.json').read_text(encoding='utf-8'))
+ groups=data['groups']
+ if set(groups)!=set(SCOPE_GROUPS):raise ValueError('Local intent scope registry differs from the supported groups.')
+ return groups
+
+def resolve_scope(q,scope,documents=None):
+ """Explicit local thematic constraint; never infer a topic from query text."""
+ if scope is None:return None,None
+ if not isinstance(scope,str) or scope not in SCOPE_GROUPS:
+  raise ValueError('scope must be one of the eight explicit thematic groups; omit it to search all notes and pointers.')
+ g=_scope_registry()[scope];ids=set(g['card_ids'])
+ docs=_load()['documents'] if documents is None else documents
+ allids={d['id'] for d in docs if d['kind']=='card'}
+ if len(ids)!=g['count'] or not ids or not ids<=allids:
+  raise ValueError('Local intent scope registry is invalid or stale.')
+ query=normal(q).rstrip('/')
+ exact={x['id'] for x in docs if query==x['id'] or any(query and (query==u.rstrip('/').lower() or (q.strip().isdigit() and u.rstrip('/')=='https://beron.mon.bg/rechnik/'+q.strip())) for u in [x.get('url',''),*x.get('supporting_urls',[])])}
+ outside=bool(exact and not exact&ids)
+ meta={'group':scope,'label':g['label'],'cards_in_scope':len(ids),'explicit_caller_choice':True,'online_topic_pointers_excluded':True,'exact_reference_outside_scope':outside,
+       'note':'Explicit restriction to original cards in the selected local group, not a normative decision or completeness claim. A miss in this scope does not imply absence from other groups or the official source.'}
+ return ids,meta
+
+def with_scope(result,meta):
+ if meta is not None:
+  result['scope']=meta
+  result['assessment']={**result['assessment'],'scope_restricted':True,'scope_group':meta['group'],
+   'scope_note':'Scope was explicitly selected by the caller. If no relevant evidence appears, remove the restriction or inspect an exact source outside this group; do not infer a spelling error or missing official rule.'}
+ return result
+
+def ask(q,limit=5,scope=None):
+ d=_load();allowed,scope_meta=resolve_scope(q,scope,d['documents']);method='Offline bilingual concept cues + fuzzy token search + 24-dimensional latent semantic ranking + explicit domain context cues. Scores are relevance, not probabilities.'
+ if scope_meta and scope_meta['exact_reference_outside_scope']:
+  return with_scope({'query':q,'status':'no_supported_match','method':method,'results':[],'assessment':assess_query(q,[])},scope_meta)
+ raw=words(q);stop=set(d['stop']);qs=list(dict.fromkeys(t for t in words(q) if t not in stop));features=d['vocab'];vectors=d['latent'];D=d['documents'];iq=Counter();why={}
  for t in qs:
   if t in features:cs=[(1.,t)]
   else:cs=sorted(((similarity(t,x),x) for x in features if len(t)>=4 and x[:1]==t[:1]),key=lambda v:(-v[0],v[1]))[:2]
@@ -72,6 +108,7 @@ def ask(q,limit=5):
  mag=math.sqrt(sum(v*v for v in qv)) or 1; qv=[v/mag for v in qv]
  out=[]
  for x in D:
+  if allowed is not None and x['id'] not in allowed:continue
   refs=[x['url'],*x.get('supporting_urls',[])]
   exact=normal(q)==x['id'] or any(normal(q).rstrip('/')==u.rstrip('/').lower() or (q.strip().isdigit() and u.rstrip('/')=='https://beron.mon.bg/rechnik/'+q.strip()) for u in refs)
   hits=[t for t in iq if t in x['weights']]; terms=list(dict.fromkeys(why[t] for t in hits));lex=sum(iq[t]*x['weights'][t]*features[t] for t in hits)
@@ -93,4 +130,4 @@ def ask(q,limit=5):
  domain=any((t.startswith(c[:-1]) if c.endswith('*') else t==c) for t in raw for c in d.get('domain_anchors',[]))
  if len(raw)>=5 and not domain and out and not out[0]['_routed'] and out[0]['_exact_count']<2:out=[]
  for o in out:o.pop('_exact_count');o.pop('_routed')
- return {'query':q,'status':'candidates' if out else 'no_supported_match','method':'Offline bilingual concept cues + fuzzy token search + 24-dimensional latent semantic ranking + explicit domain context cues. Scores are relevance, not probabilities.','results':out[:limit],'assessment':assess_query(q,out[:limit])}
+ return with_scope({'query':q,'status':'candidates' if out else 'no_supported_match','method':method,'results':out[:limit],'assessment':assess_query(q,out[:limit])},scope_meta)

@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.10.0
+# Versioned agent integration • v0.11.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -17,7 +17,7 @@ On Windows use the actual Python executable path; e.g., JSON `"C:\\Users\\me\\Ap
 
 | Tool | Purpose | Arguments |
 |---|---|---|
-| `bg_ask` | Ranked conceptual grammar/writing lookup across original notes and topic pointers; English and Bulgarian | `query` |
+| `bg_ask` | Ranked conceptual grammar/writing lookup; optional explicit local thematic scope | `query`, `scope` optional |
 | `bg_meaning` | Descriptive meaning / lexicon lookup | `query` |
 | `bg_rules` | Literal rule keyword search | `query` optional |
 | `bg_section` | Known card ID, section number or exact source URL | `query` |
@@ -106,13 +106,13 @@ For MCP call `bg_morphology` or `bg_transliterate` with the same `query` string.
 
 ### Optional enhanced intent search
 
-Once the separate verified E5 pack and local Python runtime are installed, the existing `bg_ask` tool can use it without changing the tool schema. Register the model-enabled interpreter and arguments `scripts/mcp_server.py --semantic-pack /absolute/local/pack --semantic-strategy fused`. This is explicit client startup configuration; no model download or installation occurs on query. Use `supplement` for lexical order with added semantic metadata. See [SEMANTIC-PACK.md](SEMANTIC-PACK.md). The base runtime does not need these packages.
+Once the separate verified E5 pack and local Python runtime are installed, the existing `bg_ask` tool can use it via the same tool. Register the model-enabled interpreter and arguments `scripts/mcp_server.py --semantic-pack /absolute/local/pack --semantic-strategy fused`. This is explicit client startup configuration; no model download or installation occurs on query. Use `supplement` for lexical order with added semantic metadata. See [SEMANTIC-PACK.md](SEMANTIC-PACK.md). The base runtime does not need these packages.
 
 ### Additional 0.5.0 examples
 
 - `bg_coverage {"query":"usage"}` returns the exact lexical usage group’s independently written areas and known limitations; `bg_section {"query":"usage"}` returns its 19 linked cards. Exact supporting-source URLs resolve alongside primary card URLs.
 - `bg_iate_terms {"query":"renewable energy"}`: historical 2019 bilingual literal terminology and raw reliability/status/type; each concept remains separate. Do not replace current official terminology automatically.
-- Existing `bg_ask` optional explicit model pack must match the current 0.10.0 canonical vectors; use the separately verified vector update to copy immutable old weights into a new versioned directory. Do not hot-swap another agent’s runtime.
+- Existing `bg_ask` optional explicit model pack must match the current 0.11.0 canonical vectors; use the separately verified vector update to copy immutable old weights into a new versioned directory. Do not hot-swap another agent’s runtime.
 
 ### Additional 0.6.0 valency example
 
@@ -143,3 +143,13 @@ Existing 22 read-only tool schemas remain. `bg_ask` and CLI `ask` add an `assess
 | `evidence` | Up to three top backend result IDs (before MCP pagination) with match basis (exact card/section URL, lexical cues, lexical+model or semantic-only), original source URL, source kind (official БЕРОН pointer, IBE consultation/article or other pointer), independent-note/topic-only and descriptive-scope flags. Source labeling is provenance, not a decision on authority or current correctness. |
 
 Example: `bg_ask {"query":"How do I name one numbered administrative letter?"}` returns possible cases, not a certified rewrite. Inspect exact references with `bg_section`, clarify ambiguous sentences, and preserve the original when unsure. Browser status and data attributes expose the same deterministic assessment; no browser model calls. All candidate rankings and prior interface names remain, and the optional model fallback remains explicit.
+
+
+### 0.11.0 explicit thematic restriction (optional)
+
+Call `bg_ask {"query":"Which article do I use when addressing someone directly?","scope":"grammar"}`. Equivalent CLI:
+```sh
+python3 scripts/bgref.py ask --scope grammar "Which article do I use when addressing someone directly?"
+python3 scripts/semantic_intent.py --pack "/absolute/local/verified/v110-pack" --scope grammar "Which article do I use when addressing someone directly?"
+```
+Only `bg_ask` accepts this optional field; the eight exact allowed values are `orthography`, `grammar`, `punctuation`, `capitalization`, `compounds`, `names`, `formatting`, `usage`. Do not guess or silently infer it. Omit it for the original unrestricted contract, including topic pointers. Scoped results contain `metadata.scope` (CLI top-level `scope`) with the chosen group, local count, explicit-choice marker and outside-scope flag; the assessment records the restriction. Ranking considers eligible cards only. Topic-map pointers are excluded, unknown scope values are invalid, and an exact reference that is outside the chosen group returns no candidates. Remove scope and try again if a scoped lookup misses; this is a search constraint, not a normative or coverage judgment. Unscoped default behavior keeps the original schema. The original source and context checks still apply to every candidate. 22 read-only tools remain; no new model or service required. The scope selector is also available on local browser Ask mode; the HTML never runs E5.

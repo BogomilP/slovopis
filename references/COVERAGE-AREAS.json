@@ -288,6 +288,19 @@
           "gaps": [
             "Selected exact spelling, abbreviation and hyphenation cases, not an exhaustive orthographic dictionary or official hyphenation engine."
           ]
+        },
+        {
+          "label": "Графични знаци и специфични словоформи · 0.11",
+          "new_card_ids": [
+            "orth-v110-nein-neyn",
+            "orth-v110-slash-abbrev",
+            "orth-v110-nonpunct-technical-symbol"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "Selected technical notation and two case-specific spellings; not a complete symbols standard or authoritative inflection list."
+          ]
         }
       ]
     },
@@ -730,6 +743,25 @@
           "gaps": [
             "Selected count, plural, vocative and article exceptions; not an exhaustive inflection or usage list."
           ]
+        },
+        {
+          "label": "Глаголни форми, местоимения, обръщение и съгласуване · 0.11",
+          "new_card_ids": [
+            "gram-v110-gerund-aspect",
+            "gram-v110-demonstrative-not-nego",
+            "gram-v110-institution-number",
+            "gram-v110-article-substantivized-uchen",
+            "gram-v110-article-direct-address",
+            "gram-v110-reflexive-short-speaker",
+            "gram-v110-interrogative-whose",
+            "gram-v110-imperfective-yavam",
+            "gram-v110-come-imperative"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "Selected compositional and lexical distinctions; not automatic syntactic parsing or comprehensive morphology."
+          ]
         }
       ]
     },
@@ -1066,6 +1098,27 @@
           "gaps": [
             "Selected context-dependent boundaries and combined signs; no general automatic punctuation validator."
           ]
+        },
+        {
+          "label": "Многоточие, звездички, дефис, сложни съюзни връзки и числов запис · 0.11",
+          "new_card_ids": [
+            "punct-v110-ellipsis-internal-space",
+            "punct-v110-syllabic-chant",
+            "punct-v110-star-masked-text",
+            "punct-v110-star-section-separator",
+            "punct-v110-kato-che-li-function",
+            "punct-v110-maybe-because-scope",
+            "punct-v110-purpose-intro-noun-clause",
+            "punct-v110-repeat-i-different-level",
+            "punct-v110-kakto-sledva",
+            "punct-v110-number-thousands-spacing",
+            "punct-v110-slash-fraction-versus-verse"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "Selected syntax and typographic choices with context; not a full transcription or automatic punctuation."
+          ]
         }
       ],
       "aggregate_section_ids": [
@@ -1295,6 +1348,22 @@
           "gaps": [
             "Selected contextual writing and honorific examples; exact institutional/official names and every possible stylistic case require source verification."
           ]
+        },
+        {
+          "label": "Имена на обекти, биологични и медицински термини, награди · 0.11",
+          "new_card_ids": [
+            "cap-v110-direction-suffix-location",
+            "cap-v110-numbered-facility",
+            "cap-v110-taxon-rank",
+            "cap-v110-breed-named-variety",
+            "cap-v110-award-name-quoted",
+            "cap-v110-geographic-medical-term"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "Consultation-specific examples and readily defensible narrow distinctions; verify exact official names and scientific conventions."
+          ]
         }
       ]
     },
@@ -1517,6 +1586,23 @@
           ],
           "gaps": [
             "Selected distinct word-boundary and graphic patterns; lexicalized exceptions remain incomplete."
+          ]
+        },
+        {
+          "label": "Празници, литературни имена, производни форми и частици · 0.11",
+          "new_card_ids": [
+            "comp-v110-fused-holiday-town",
+            "comp-v110-literary-name-common",
+            "comp-v110-suffix-chain",
+            "comp-v110-author-style-compound",
+            "comp-v110-negative-action-noun",
+            "comp-v110-svrakh-prefix",
+            "comp-v110-origin-from-elsewhere"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "Selected word-formation cases and established spellings; not every productive derivative or exception."
           ]
         }
       ]

@@ -131,21 +131,24 @@ def _load(pack):
  if v.dtype!=np.float32 or v.shape!=(len(docs),2,DIM) or not np.isfinite(v).all() or not np.allclose(np.linalg.norm(v,axis=2),1.,atol=.002):raise ValueError("Invalid passage vectors")
  return Encoder(pack),docs,v
 
-def _fallback(q,limit,reason):
+def _fallback(q,limit,reason,scope=None):
  from intent import ask
- ret=ask(q,limit)
+ ret=ask(q,limit,scope=scope)
  ret["semantic"]={"status":"fallback","reason":reason}
  return ret
 
-def ask(q,pack=None,limit=5,strategy="fused"):
+def ask(q,pack=None,limit=5,strategy="fused",scope=None):
  """Augment lexical/LSA retrieval using a caller-supplied local pack, or fail closed."""
- from intent import ask as lexical_ask, normal, words, _load as lexical_data, assess_query
+ from intent import ask as lexical_ask, normal, words, _load as lexical_data, assess_query, resolve_scope, with_scope
  if not isinstance(q,str):raise ValueError("Query must be text")
  if strategy not in ("fused","supplement"):raise ValueError("Unknown semantic strategy")
  limit=min(25,max(1,int(limit)))
- if not pack:return _fallback(q,limit,"No explicit local pack configured.")
- if len(q)>MAX_QUERY_CHARS:return _fallback(q,limit,"Query exceeds bounded semantic input; deterministic search applied.")
- base=lexical_ask(q,limit=max(25,limit))
+ if not pack:return _fallback(q,limit,"No explicit local pack configured.",scope=scope)
+ if len(q)>MAX_QUERY_CHARS:return _fallback(q,limit,"Query exceeds bounded semantic input; deterministic search applied.",scope=scope)
+ base=lexical_ask(q,limit=max(25,limit),scope=scope)
+ scope_meta=base.get('scope')
+ if scope_meta and scope_meta['exact_reference_outside_scope']:
+  return dict(base,semantic={'status':'not_needed','reason':'Exact reference outside explicitly selected local scope; model was not invoked.'})
  try:
   enc,docs,v=_load(str(local_dir(pack)))
   qv=enc.encode([q],"query: ")[0]
@@ -153,12 +156,14 @@ def ask(q,pack=None,limit=5,strategy="fused"):
   # Pool each of two views independently: compact bilingual cue and explanatory passage.
   s=np.matmul(v,qv)
   sim=(.43*s[:,0]+.57*s[:,1])
-  semantic_order=sorted(range(len(docs)),key=lambda i:(-float(sim[i]),docs[i]["id"]))
+  allowed,_=resolve_scope(q,scope,docs)
+  eligible=[i for i in range(len(docs)) if allowed is None or docs[i]["id"] in allowed]
+  semantic_order=sorted(eligible,key=lambda i:(-float(sim[i]),docs[i]["id"]))
   sr={docs[i]["id"]:r+1 for r,i in enumerate(semantic_order)}
   lx={c["id"]:(i+1,c) for i,c in enumerate(base["results"])}
   topidx=semantic_order[0];top=float(sim[topidx]);gap=top-float(sim[semantic_order[1]])
-  cue_rank=int(np.sum(s[:,0]>s[topidx,0]))+1
-  body_rank=int(np.sum(s[:,1]>s[topidx,1]))+1
+  cue_rank=int(np.sum(s[eligible,0]>s[topidx,0]))+1
+  body_rank=int(np.sum(s[eligible,1]>s[topidx,1]))+1
   # The independent lexical baseline can reject unrelated questions. An unanchored
   # semantic-only result must agree across both views and clear a conservative
   # development threshold. Scores are not calibrated probabilities.
@@ -170,7 +175,7 @@ def ask(q,pack=None,limit=5,strategy="fused"):
   semids=[docs[i]["id"] for i in semantic_order if float(sim[i])>=max(.76,top-.065)]
   semantic_candidates=[{**docs[i],"semantic_rank":r+1,"semantic_cosine":round(float(sim[i]),5),"confidence":"possible match"} for r,i in enumerate(semantic_order[:limit]) if float(sim[i])>=max(.76,top-.065)]
   if strategy=="supplement":
-   return dict(base,semantic={"status":"active","strategy":"supplement","model":MODEL_ID,"revision":REV,"url":MODEL_URL,"top_cosine":round(top,5),"margin":round(gap,5),"candidates":semantic_candidates},results=base["results"][:limit],assessment=assess_query(q,base["results"][:limit]))
+   return with_scope(dict(base,semantic={"status":"active","strategy":"supplement","model":MODEL_ID,"revision":REV,"url":MODEL_URL,"top_cosine":round(top,5),"margin":round(gap,5),"candidates":semantic_candidates},results=base["results"][:limit],assessment=assess_query(q,base["results"][:limit])),scope_meta)
   # Guarded interleaving protects the lexical baseline. Promote the first vector
   # match only for very strong agreement of both independent textual views.
   # This is deliberately not a replacement for the existing deterministic engine.
@@ -186,14 +191,15 @@ def ask(q,pack=None,limit=5,strategy="fused"):
    if lid not in byid:continue
    i=byid[lid];d=docs[i];r,record=lx.get(lid,(None,None));semrank=sr[lid];cos=float(sim[i])
    out.append({**d,"score":round(1./pos,6),"confidence":"strong lexical match" if record and record.get("confidence")=="strong match" and semrank<=5 else "possible match","why":(record.get("why",[]) if record else [])+["local E5 semantic comparison"],"semantic_cosine":round(cos,5),"semantic_rank":semrank,"lexical_rank":r,"lexical_score":record.get("score") if record else None})
-  return {"query":q,"status":"candidates" if out else "no_supported_match","method":"Offline bilingual lexical/LSA retrieval + optional local E5 bilingual cue/passage cosine + guarded rank fusion. Relevance is not a probability or a normative judgment.","results":out[:limit],"assessment":assess_query(q,out[:limit]),"semantic":{"status":"active","model":MODEL_ID,"revision":REV,"url":MODEL_URL,"top_cosine":round(top,5),"margin":round(gap,5),"top_cue_rank":cue_rank,"top_body_rank":body_rank,"semantic_first":promote,"candidates":semantic_candidates}}
+  return with_scope({"query":q,"status":"candidates" if out else "no_supported_match","method":"Offline bilingual lexical/LSA retrieval + optional local E5 bilingual cue/passage cosine + guarded rank fusion. Relevance is not a probability or a normative judgment.","results":out[:limit],"assessment":assess_query(q,out[:limit]),"semantic":{"status":"active","model":MODEL_ID,"revision":REV,"url":MODEL_URL,"top_cosine":round(top,5),"margin":round(gap,5),"top_cue_rank":cue_rank,"top_body_rank":body_rank,"semantic_first":promote,"candidates":semantic_candidates}},scope_meta)
  except Exception as e:
   # No hidden recovery download or execution. Bound error to class to avoid exposing paths.
-  return _fallback(q,limit,"Local semantic pack unavailable or invalid ("+type(e).__name__+").")
+  return _fallback(q,limit,"Local semantic pack unavailable or invalid ("+type(e).__name__+").",scope=scope)
 
 if __name__=="__main__":
  import argparse,sys
+ from intent import SCOPE_GROUPS
  if hasattr(sys.stdout,'reconfigure'):sys.stdout.reconfigure(encoding='utf-8')
- p=argparse.ArgumentParser(description=__doc__);p.add_argument("query");p.add_argument("--pack",help="absolute local optional semantic pack directory");p.add_argument("--limit",type=int,default=5);p.add_argument("--strategy",choices=["fused","supplement"],default="fused")
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument("query");p.add_argument("--pack",help="absolute local optional semantic pack directory");p.add_argument("--limit",type=int,default=5);p.add_argument("--scope",choices=SCOPE_GROUPS);p.add_argument("--strategy",choices=["fused","supplement"],default="fused")
  a=p.parse_args()
- print(json.dumps(ask(a.query,a.pack,a.limit,a.strategy),ensure_ascii=False,indent=2))
+ print(json.dumps(ask(a.query,a.pack,a.limit,a.strategy,scope=a.scope),ensure_ascii=False,indent=2))

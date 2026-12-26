@@ -73,44 +73,109 @@ def load_audit(root=ROOT):
         or len(combined_ids) != metrics['cited_cards_or_topics_ids'] + report['cited_cards_and_topic_ids_unmatched']
         or not 0 <= len(card_ids) - metrics['cited_cards_ids'] <= report['cited_cards_and_topic_ids_unmatched']):
         raise ValueError('Audit does not match structured references in the local corpus.')
-    # Incremental editions inherit a previously verified full navigation snapshot
-    # rather than claiming that a new full outline was fetched. Fail closed if
-    # the carried-forward snapshot or exact structured source delta disagrees.
-    delta = report.get('incremental_delta')
-    if delta is not None:
-        try:
-            n=delta['previous_card_count']
-            prevpath=report['previous_audit_file']
-            if type(n) is not int or not 0<n<len(cards) or not re.fullmatch(r'references/BERON-COVERAGE-v[0-9]+\.json',prevpath):
-                raise ValueError('invalid incremental baseline')
-            oldraw=(directory/Path(prevpath).name).read_bytes()
-            if hashlib.sha256(oldraw).hexdigest()!=delta['previous_audit_sha256']:
-                raise ValueError('incremental baseline checksum differs')
-            old=json.loads(oldraw)
-            if (old['edition']!=report['previous_edition'] or old['metrics']!=report['previous_metrics']
-                or old['original_card_count']!=n or old['checked_utc']!=delta['previous_navigation_snapshot_utc']
-                or old['source_response_sha256']!=report['source_response_sha256']):
-                raise ValueError('incremental baseline metadata differs')
-            oldcards=reference_ids(cards[:n]);oldcombined=oldcards|reference_ids(topics)
-            if len(oldcombined)!=old['metrics']['cited_cards_or_topics_ids'] or len(oldcards)!=old['metrics']['cited_cards_ids']:
-                raise ValueError('incremental baseline structured citations differ')
-            newrows=delta['new_reference_ids'];ids=set()
-            for item in newrows:
-                i=item['id'];rootid=item['root_id']
-                if (type(i) is not int or i in ids or rootid not in roots or item['source_url']!='https://beron.mon.bg/rechnik/'+str(i)
-                    or type(item['content_node']) is not bool or type(item['leaf_node']) is not bool):
-                    raise ValueError('invalid incremental source reference')
-                ids.add(i)
-            if ids!=combined_ids-oldcombined or card_ids-oldcards!=ids:
-                raise ValueError('incremental exact citation delta differs')
-            prior_groups={x['root_id']:x for x in old['items']}
-            for row in groups:
-                previous=prior_groups[row['root_id']]
-                added=[x for x in newrows if x['root_id']==row['root_id']]
-                gains={'cited_cards_ids':len(added),'cited_cards_or_topics_ids':len(added),
-                       'cited_content_ids':sum(x['content_node'] for x in added),'cited_leaf_ids':sum(x['leaf_node'] for x in added)}
-                if any(row[k]!=previous[k]+gains.get(k,0) for k in METRICS):
-                    raise ValueError('incremental group counts differ')
-        except (KeyError,TypeError,OSError) as exc:
-            raise ValueError('invalid incremental audit metadata') from exc
+    # Verify each archived link back to its original complete snapshot,
+    # including byte-identical canonical previous corpus prefixes.
+    if report.get('incremental_delta') is not None:
+        _validate_incremental(report, cards, topics, directory)
     return report
+
+
+def _validate_incremental(report, cards, topics, directory):
+    """Verify exact cumulative increments and return the full baseline edition/date."""
+    try:
+        metrics = report['metrics']
+        _counts(metrics)
+        groups = report['items']
+        roots = {x['root_id'] for x in groups}
+        if len(roots) != len(groups) or any(
+                type(x['root_id']) is not int or x['source_url'] != 'https://beron.mon.bg/rechnik/'+str(x['root_id'])
+                for x in groups):
+            raise ValueError('invalid incremental group roots')
+        for row in groups:
+            _counts(row)
+        if any(sum(row[k] for row in groups) != metrics[k] for k in METRICS):
+            raise ValueError('incremental group aggregate differs')
+        card_ids = reference_ids(cards)
+        combined_ids = card_ids | reference_ids(topics)
+        if (len(cards) != report['original_card_count'] or len(topics) != report['online_pointer_count']
+            or len(card_ids) != metrics['cited_cards_ids'] or len(combined_ids) != metrics['cited_cards_or_topics_ids']
+            or report['cited_cards_and_topic_ids_unmatched'] != 0
+            or sum(bool(URL.fullmatch(c.get('url',''))) for c in cards) != report['cards_with_direct_beron_main_url']):
+            raise ValueError('incremental archived corpus citations differ')
+        delta = report.get('incremental_delta')
+        if delta is None:
+            return report['edition'], report['checked_utc']
+        n = delta['previous_card_count']
+        prevpath = report['previous_audit_file']
+        if type(n) is not int or not 0 < n < len(cards) or not re.fullmatch(r'references/BERON-COVERAGE-v[0-9]+\.json',prevpath):
+            raise ValueError('invalid incremental baseline')
+        oldraw = (directory/Path(prevpath).name).read_bytes()
+        if hashlib.sha256(oldraw).hexdigest() != delta['previous_audit_sha256']:
+            raise ValueError('incremental baseline checksum differs')
+        old = json.loads(oldraw)
+        date = delta.get('previous_audit_checked_utc', delta.get('previous_navigation_snapshot_utc'))
+        if (old['edition'] != report['previous_edition'] or old['metrics'] != report['previous_metrics']
+            or old['original_card_count'] != n or old['checked_utc'] != date
+            or old['source_response_sha256'] != report['source_response_sha256']
+            or tuple(map(int,old['edition'].split('.'))) >= tuple(map(int,report['edition'].split('.')))):
+            raise ValueError('incremental baseline metadata differs')
+        old_prefix = (json.dumps(cards[:n],ensure_ascii=False,indent=2)+'\n').encode('utf-8')
+        if (hashlib.sha256(old_prefix).hexdigest() != old['input_sha256']['editorial-cards.json']
+            or old['input_sha256']['TOPICS.json'] != report['input_sha256']['TOPICS.json']):
+            raise ValueError('incremental previous corpus checksum differs')
+        oldcards = reference_ids(cards[:n])
+        oldcombined = oldcards | reference_ids(topics)
+        if len(oldcombined) != old['metrics']['cited_cards_or_topics_ids'] or len(oldcards) != old['metrics']['cited_cards_ids']:
+            raise ValueError('incremental baseline structured citations differ')
+
+        # Numeric IDs lie within their ordered root's navigation interval;
+        # verify root assignments before comparing root-specific gains.
+        def check_ref(item, seen):
+            i,rootid = item['id'],item['root_id']
+            if (type(i) is not int or i in seen or rootid not in roots or
+                rootid != max((k for k in roots if k <= i),default=None) or
+                item['source_url'] != 'https://beron.mon.bg/rechnik/'+str(i)):
+                raise ValueError('invalid incremental source reference')
+            seen.add(i)
+        newrows = delta['new_reference_ids']
+        ids = set()
+        for item in newrows:
+            check_ref(item,ids)
+            if type(item['content_node']) is not bool or type(item['leaf_node']) is not bool:
+                raise ValueError('invalid incremental source reference metadata')
+        promotions = delta.get('promoted_pointer_ids',[])
+        promoted_ids = set()
+        for item in promotions:
+            check_ref(item,promoted_ids)
+            if set(item)!= {'id','root_id','source_url'}:
+                raise ValueError('invalid incremental pointer promotion')
+        if (ids != combined_ids-oldcombined or promoted_ids != ((card_ids-oldcards)&oldcombined)
+            or (card_ids-oldcards) != (ids|promoted_ids) or ids&promoted_ids):
+            raise ValueError('incremental exact citation delta or pointer promotion differs')
+        prior_groups = {x['root_id']:x for x in old['items']}
+        if set(prior_groups) != roots:
+            raise ValueError('incremental group roots differ')
+        for row in groups:
+            previous = prior_groups[row['root_id']]
+            added = [x for x in newrows if x['root_id']==row['root_id']]
+            promoted = sum(x['root_id']==row['root_id'] for x in promotions)
+            gains = {'cited_cards_ids':len(added)+promoted,'cited_cards_or_topics_ids':len(added),
+                     'cited_content_ids':sum(x['content_node'] for x in added),'cited_leaf_ids':sum(x['leaf_node'] for x in added)}
+            if (row.get('previous_cited_ids') != previous['cited_cards_or_topics_ids']
+                or row.get('previous_delta') != len(added)
+                or any(row[k] != previous[k]+gains.get(k,0) for k in METRICS)):
+                raise ValueError('incremental group counts differ')
+        verification = report['navigation_snapshot_validation']
+        if (verification.get('newly_verified_exact_source_ids') != len(ids)
+            or verification.get('promoted_pointer_ids',0) != len(promoted_ids)
+            or verification.get('inherited_full_navigation_snapshot') is not True
+            or verification.get('source_response_sha256_is_baseline') is not True):
+            raise ValueError('incremental verification summary differs')
+        baseline_edition,baseline_date = _validate_incremental(old,cards[:n],topics,directory)
+        if (report.get('source_navigation_snapshot_checked_utc') != baseline_date
+            or (old.get('incremental_delta') is not None and report.get('full_navigation_baseline_edition') != baseline_edition)
+            or report.get('full_navigation_baseline_edition',baseline_edition) != baseline_edition):
+            raise ValueError('incremental full navigation baseline differs')
+        return baseline_edition,baseline_date
+    except (KeyError,TypeError,OSError) as exc:
+        raise ValueError('invalid incremental audit metadata') from exc

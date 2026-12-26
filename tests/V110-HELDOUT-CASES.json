@@ -1,0 +1,377 @@
+{
+  "design": "Independent author froze 36 new-card natural-language targets from final v0.11 editorial cards before viewing aliases, scoring, or retrieval output; one exact acceptable target per new card. Eight unrelated controls, six under-specified language controls have no target. Positive intended_scope follows the known target family and control scopes are explicit illustrative caller choices, not inferred ground truth. Report default and caller-informed scoped retrieval separately; the scoped condition is not a test of automatic scope inference or normative correctness. No post-result tuning.",
+  "cases": [
+    {
+      "query": "I want to say “having finished the job” in Bulgarian with a form ending in -йки. Can I make it straight from завърша?",
+      "targets": [
+        "gram-v110-gerund-aspect"
+      ],
+      "category": "positive",
+      "intended_scope": "grammar"
+    },
+    {
+      "query": "Попълвам формуляр за подарък от Мария. За един подарък е неин, а при два става неини или нейни?",
+      "targets": [
+        "orth-v110-nein-neyn"
+      ],
+      "category": "positive",
+      "intended_scope": "orthography"
+    },
+    {
+      "query": "За да обознача една конкретна дата, мога ли да кажа „в него ден“ в книжовен текст?",
+      "targets": [
+        "gram-v110-demonstrative-not-nego"
+      ],
+      "category": "positive",
+      "intended_scope": "grammar"
+    },
+    {
+      "query": "My sentence starts with БАН as the actor. Since many people work there, should the predicate be plural?",
+      "targets": [
+        "gram-v110-institution-number"
+      ],
+      "category": "positive",
+      "intended_scope": "grammar"
+    },
+    {
+      "query": "Поправете само формата на думата за изследовател: „Ученът спечели доверието на екипа.“",
+      "targets": [
+        "gram-v110-article-substantivized-uchen"
+      ],
+      "category": "positive",
+      "intended_scope": "grammar"
+    },
+    {
+      "query": "In dialogue I am calling to a man referred to as високия. Is that article still right if I say “Високия, ела тук!”?",
+      "targets": [
+        "gram-v110-article-direct-address"
+      ],
+      "category": "positive",
+      "intended_scope": "grammar"
+    },
+    {
+      "query": "На етикета мястото е ограничено. Как да съкратя върху: в-у, в.у или с друг знак?",
+      "targets": [
+        "orth-v110-slash-abbrev"
+      ],
+      "category": "positive",
+      "intended_scope": "orthography"
+    },
+    {
+      "query": "I am writing “I forgot my passport” in Bulgarian. For the shortened possessive, can I use забравих паспорта ми?",
+      "targets": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "category": "positive",
+      "intended_scope": "grammar"
+    },
+    {
+      "query": "Въпросът е на кого принадлежат детските ботуши, но не знам как се променя въпросителната дума пред множествен предмет.",
+      "targets": [
+        "gram-v110-interrogative-whose"
+      ],
+      "category": "positive",
+      "intended_scope": "grammar"
+    },
+    {
+      "query": "The engineering report contains α, Ω and subscripts in otherwise Cyrillic prose. Must they be replaced with Bulgarian letters?",
+      "targets": [
+        "orth-v110-nonpunct-technical-symbol"
+      ],
+      "category": "positive",
+      "intended_scope": "orthography"
+    },
+    {
+      "query": "За ежедневна дейност пиша „Всяка сутрин преценям риска“. Допустима ли е тази глаголна форма?",
+      "targets": [
+        "gram-v110-imperfective-yavam"
+      ],
+      "category": "positive",
+      "intended_scope": "grammar"
+    },
+    {
+      "query": "How do I tell a group of children to come over in Bulgarian instead of asking them politely? Is there a special plural command for дойда?",
+      "targets": [
+        "gram-v110-come-imperative"
+      ],
+      "category": "positive",
+      "intended_scope": "grammar"
+    },
+    {
+      "query": "Героинята се поколебава насред репликата: „Не знам... дали ще успея“. Трябва ли „дали“ да е с главна буква и има ли място след точките?",
+      "targets": [
+        "punct-v110-ellipsis-internal-space"
+      ],
+      "category": "positive",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "My football crowd chants the same word one syllable at a time. How should the transcription show the rhythm inside the word?",
+      "targets": [
+        "punct-v110-syllabic-chant"
+      ],
+      "category": "positive",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "Когато в учебен пример не искам да изпиша всички цифри от даден код, допустими ли са звездички вместо тях?",
+      "targets": [
+        "punct-v110-star-masked-text"
+      ],
+      "category": "positive",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "In the middle of a chapter there is a blank line, then a single *, then the narration restarts at a different location. Does it require a note at the bottom of the page?",
+      "targets": [
+        "punct-v110-star-section-separator"
+      ],
+      "category": "positive",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "Има ли изобщо основание за запетаи около несигурното „като че ли“ в „Той като че ли не ме позна“?",
+      "targets": [
+        "punct-v110-kato-che-li-function"
+      ],
+      "category": "positive",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "I know the woman left, but I am only guessing why: „Тя си тръгна може би защото стана късно“. Where should I put a comma to make that clear?",
+      "targets": [
+        "punct-v110-maybe-because-scope"
+      ],
+      "category": "positive",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "В служебна бележка: „С цел подобряване на условията...“ и „С цел да подобрим условията...“. И двете ли се отделят от останалата част със запетая?",
+      "targets": [
+        "punct-v110-purpose-intro-noun-clause"
+      ],
+      "category": "positive",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "Do two occurrences of и always need a comma between them? Example: „Вземи якето и шала и излез.“",
+      "targets": [
+        "punct-v110-repeat-i-different-level"
+      ],
+      "category": "positive",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "Съставям отчет и използвам „Заявленията са разпределени както следва:“ пред таблица. Само двоеточието ли е необходимо?",
+      "targets": [
+        "punct-v110-kakto-sledva"
+      ],
+      "category": "positive",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "For a Bulgarian invoice, is the quantity 3200 printed as 3 200, and what about a value of 32000?",
+      "targets": [
+        "punct-v110-number-thousands-spacing"
+      ],
+      "category": "positive",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "В проза цитирам два реда от стихотворение с / между тях. Интервалите като при дроб 5/7 ли трябва да са?",
+      "targets": [
+        "punct-v110-slash-fraction-versus-verse"
+      ],
+      "category": "positive",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "When turning an established holiday name such as Петровден into a heading, should I split it into Петров ден by analogy with Ден на книгата?",
+      "targets": [
+        "comp-v110-fused-holiday-town"
+      ],
+      "category": "positive",
+      "intended_scope": "compounds"
+    },
+    {
+      "query": "Героят от романа възкликва за един позьор: „Тоя е истински Дон Жуан“. В случая не става дума за самия персонаж. Как да изпиша определението?",
+      "targets": [
+        "comp-v110-literary-name-common"
+      ],
+      "category": "positive",
+      "intended_scope": "compounds"
+    },
+    {
+      "query": "I am deriving an adjective for a pipe-system component from водопровод. Can I insert a space or a hyphen between the original stems?",
+      "targets": [
+        "comp-v110-suffix-chain"
+      ],
+      "category": "positive",
+      "intended_scope": "compounds"
+    },
+    {
+      "query": "В рецензия искам да различа творба на Христо Ботев от патос в неговия дух. Еднакво ли се оформят прилагателните от двете имена?",
+      "targets": [
+        "comp-v110-author-style-compound"
+      ],
+      "category": "positive",
+      "intended_scope": "compounds"
+    },
+    {
+      "query": "For a formal complaint I need the noun for failure to fulfil the contract, not the sentence „не изпълнявам договора“. Should the negative element be joined to the noun?",
+      "targets": [
+        "comp-v110-negative-action-noun"
+      ],
+      "category": "positive",
+      "intended_scope": "compounds"
+    },
+    {
+      "query": "Пиша за свръхнатоварване, но и за разходи свръх лимита. Защо първата форма е без интервал?",
+      "targets": [
+        "comp-v110-svrakh-prefix"
+      ],
+      "category": "positive",
+      "intended_scope": "compounds"
+    },
+    {
+      "query": "Would you write отдругаде as a single adverb in „Писмото дойде от другаде“, or is the first element a separate preposition?",
+      "targets": [
+        "comp-v110-origin-from-elsewhere"
+      ],
+      "category": "positive",
+      "intended_scope": "compounds"
+    },
+    {
+      "query": "Картата обозначава гара „Варна-юг“. Ако самото име на сектора е с посока след града, как да я изпиша вместо общото „на юг от Варна“?",
+      "targets": [
+        "cap-v110-direction-suffix-location"
+      ],
+      "category": "positive",
+      "intended_scope": "capitalization"
+    },
+    {
+      "query": "At Sofia airport the sign identifies a specific Terminal 1. In a Bulgarian article, how do I distinguish that official label from an ordinary numbered list of facilities?",
+      "targets": [
+        "cap-v110-numbered-facility"
+      ],
+      "category": "positive",
+      "intended_scope": "capitalization"
+    },
+    {
+      "query": "В урок по биология пиша за клас Бозайници, а после разказвам, че сме видели много бозайници. Употребява ли се различно главната буква?",
+      "targets": [
+        "cap-v110-taxon-rank"
+      ],
+      "category": "positive",
+      "intended_scope": "capitalization"
+    },
+    {
+      "query": "A Bulgarian seed catalogue will list a named variety (not merely the plant type) after the word сорт. How should its individual name be presented?",
+      "targets": [
+        "cap-v110-breed-named-variety"
+      ],
+      "category": "positive",
+      "intended_scope": "capitalization"
+    },
+    {
+      "query": "В новина първо пиша за наградата „Икар“, а после казвам само, че артистът е получил Икар. Трябва ли и второто име да е в кавички?",
+      "targets": [
+        "cap-v110-award-name-quoted"
+      ],
+      "category": "positive",
+      "intended_scope": "capitalization"
+    },
+    {
+      "query": "A Bulgarian health leaflet mentions West Nile fever. Does its geographical origin alone make западнонилска start with a capital?",
+      "targets": [
+        "cap-v110-geographic-medical-term"
+      ],
+      "category": "positive",
+      "intended_scope": "capitalization"
+    },
+    {
+      "query": "Колко минути да варя яйцата за рохък жълтък?",
+      "targets": [],
+      "category": "unrelated",
+      "intended_scope": "grammar"
+    },
+    {
+      "query": "Как да проверя заряда на батерията на дистанционното?",
+      "targets": [],
+      "category": "unrelated",
+      "intended_scope": "orthography"
+    },
+    {
+      "query": "Има ли влак от Пловдив до София утре сутринта?",
+      "targets": [],
+      "category": "unrelated",
+      "intended_scope": "names"
+    },
+    {
+      "query": "Каква почва е подходяща за саксия с розмарин?",
+      "targets": [],
+      "category": "unrelated",
+      "intended_scope": "usage"
+    },
+    {
+      "query": "Which telescope is best for looking at Jupiter?",
+      "targets": [],
+      "category": "unrelated",
+      "intended_scope": "compounds"
+    },
+    {
+      "query": "How many litres of coolant does a 2019 hatchback take?",
+      "targets": [],
+      "category": "unrelated",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "What is the boiling point of acetone at sea level?",
+      "targets": [],
+      "category": "unrelated",
+      "intended_scope": "formatting"
+    },
+    {
+      "query": "How can I pair Bluetooth headphones to a television?",
+      "targets": [],
+      "category": "unrelated",
+      "intended_scope": "capitalization"
+    },
+    {
+      "query": "Коя дума е правилна тук?",
+      "targets": [],
+      "category": "ambiguous",
+      "intended_scope": "usage"
+    },
+    {
+      "query": "Каква форма трябва да има глаголът?",
+      "targets": [],
+      "category": "ambiguous",
+      "intended_scope": "grammar"
+    },
+    {
+      "query": "Май трябва знак между тях, но не съм сигурен.",
+      "targets": [],
+      "category": "ambiguous",
+      "intended_scope": "punctuation"
+    },
+    {
+      "query": "Is this meant to be written together?",
+      "targets": [],
+      "category": "ambiguous",
+      "intended_scope": "compounds"
+    },
+    {
+      "query": "Do I need a capital letter in this context?",
+      "targets": [],
+      "category": "ambiguous",
+      "intended_scope": "capitalization"
+    },
+    {
+      "query": "Can you tell me what the correct spelling is?",
+      "targets": [],
+      "category": "ambiguous",
+      "intended_scope": "orthography"
+    }
+  ]
+}

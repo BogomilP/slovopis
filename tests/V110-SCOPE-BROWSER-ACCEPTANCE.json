@@ -1,0 +1,444 @@
+{
+  "cases": [
+    {
+      "query": "When should I use a hyphen or dash in Bulgarian?",
+      "scope": "compounds",
+      "ids": [
+        "comp-v080-multiword-numeral-adjective",
+        "comp-v080-sound-interjection",
+        "compound-overview",
+        "comp-v080-derived-adjective-hyphen",
+        "comp-v080-toku-fixed-adverb"
+      ],
+      "assessment": {
+        "schema_version": 1,
+        "selection": "inferred_candidates",
+        "recommended_action": "inspect_candidates_confirm_context",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "comp-v080-multiword-numeral-adjective",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/1344",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "comp-v080-sound-interjection",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/1564",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "compound-overview",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/1213",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities.",
+        "scope_restricted": true,
+        "scope_group": "compounds",
+        "scope_note": "Scope was explicitly selected by the caller. If no relevant evidence appears, remove the restriction or inspect an exact source outside this group; do not infer a spelling error or missing official rule."
+      },
+      "scope_metadata": {
+        "group": "compounds",
+        "label": "Слято, с дефис или отделно · Compounds",
+        "cards_in_scope": 62,
+        "explicit_caller_choice": true,
+        "online_topic_pointers_excluded": true,
+        "exact_reference_outside_scope": false,
+        "note": "Explicit restriction to original cards in the selected local group, not a normative decision or completeness claim. A miss in this scope does not imply absence from other groups or the official source."
+      },
+      "passed": true
+    },
+    {
+      "query": "When should I use a hyphen or dash in Bulgarian?",
+      "scope": "punctuation",
+      "ids": [
+        "punct-hyphen-vs-dash",
+        "punct-v080-dash-parenthetical-comma",
+        "punct-v100-dash-institution-branch",
+        "punct-dash-range",
+        "punct-v080-quote-two-sentences-interruption"
+      ],
+      "assessment": {
+        "schema_version": 1,
+        "selection": "inferred_candidates",
+        "recommended_action": "inspect_candidates_confirm_context",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "punct-hyphen-vs-dash",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/2964",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "punct-v080-dash-parenthetical-comma",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/2565",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "punct-v100-dash-institution-branch",
+            "match_basis": "lexical_cues",
+            "source_kind": "ibe_language_pointer",
+            "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-utochneniya-doplnitelni-svedeniya-ili-poyasneniya-2/1869",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities.",
+        "scope_restricted": true,
+        "scope_group": "punctuation",
+        "scope_note": "Scope was explicitly selected by the caller. If no relevant evidence appears, remove the restriction or inspect an exact source outside this group; do not infer a spelling error or missing official rule."
+      },
+      "scope_metadata": {
+        "group": "punctuation",
+        "label": "Пунктуация · Punctuation",
+        "cards_in_scope": 112,
+        "explicit_caller_choice": true,
+        "online_topic_pointers_excluded": true,
+        "exact_reference_outside_scope": false,
+        "note": "Explicit restriction to original cards in the selected local group, not a normative decision or completeness claim. A miss in this scope does not imply absence from other groups or the official source."
+      },
+      "passed": true
+    },
+    {
+      "query": "gram-article-soft",
+      "scope": "grammar",
+      "ids": [
+        "gram-article-soft",
+        "article",
+        "gram-vocative-soft",
+        "usage-v090-leave-gender-register",
+        "gram-v100-fixed-nickname-article"
+      ],
+      "assessment": {
+        "schema_version": 1,
+        "selection": "exact_reference",
+        "recommended_action": "inspect_exact_reference",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "gram-article-soft",
+            "match_basis": "exact_card_id",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/300",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "article",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/281",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "gram-vocative-soft",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/424",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities.",
+        "scope_restricted": true,
+        "scope_group": "grammar",
+        "scope_note": "Scope was explicitly selected by the caller. If no relevant evidence appears, remove the restriction or inspect an exact source outside this group; do not infer a spelling error or missing official rule."
+      },
+      "scope_metadata": {
+        "group": "grammar",
+        "label": "Граматични форми и съгласуване · Grammar",
+        "cards_in_scope": 127,
+        "explicit_caller_choice": true,
+        "online_topic_pointers_excluded": true,
+        "exact_reference_outside_scope": false,
+        "note": "Explicit restriction to original cards in the selected local group, not a normative decision or completeness claim. A miss in this scope does not imply absence from other groups or the official source."
+      },
+      "passed": true
+    },
+    {
+      "query": "gram-article-soft",
+      "scope": "names",
+      "ids": [],
+      "assessment": {
+        "schema_version": 1,
+        "selection": "no_candidates",
+        "recommended_action": "abstain_request_context",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities.",
+        "scope_restricted": true,
+        "scope_group": "names",
+        "scope_note": "Scope was explicitly selected by the caller. If no relevant evidence appears, remove the restriction or inspect an exact source outside this group; do not infer a spelling error or missing official rule."
+      },
+      "scope_metadata": {
+        "group": "names",
+        "label": "Имена, превод и латиница · Names",
+        "cards_in_scope": 24,
+        "explicit_caller_choice": true,
+        "online_topic_pointers_excluded": true,
+        "exact_reference_outside_scope": true,
+        "note": "Explicit restriction to original cards in the selected local group, not a normative decision or completeness claim. A miss in this scope does not imply absence from other groups or the official source."
+      },
+      "passed": true
+    },
+    {
+      "query": "3080",
+      "scope": "formatting",
+      "ids": [
+        "formatting-map"
+      ],
+      "assessment": {
+        "schema_version": 1,
+        "selection": "exact_reference",
+        "recommended_action": "inspect_exact_reference",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "formatting-map",
+            "match_basis": "exact_section_or_url",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/3080",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities.",
+        "scope_restricted": true,
+        "scope_group": "formatting",
+        "scope_note": "Scope was explicitly selected by the caller. If no relevant evidence appears, remove the restriction or inspect an exact source outside this group; do not infer a spelling error or missing official rule."
+      },
+      "scope_metadata": {
+        "group": "formatting",
+        "label": "Оформяне на текст · Formatting",
+        "cards_in_scope": 73,
+        "explicit_caller_choice": true,
+        "online_topic_pointers_excluded": true,
+        "exact_reference_outside_scope": false,
+        "note": "Explicit restriction to original cards in the selected local group, not a normative decision or completeness claim. A miss in this scope does not imply absence from other groups or the official source."
+      },
+      "passed": true
+    },
+    {
+      "query": "3080",
+      "scope": "grammar",
+      "ids": [],
+      "assessment": {
+        "schema_version": 1,
+        "selection": "no_candidates",
+        "recommended_action": "abstain_request_context",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities.",
+        "scope_restricted": true,
+        "scope_group": "grammar",
+        "scope_note": "Scope was explicitly selected by the caller. If no relevant evidence appears, remove the restriction or inspect an exact source outside this group; do not infer a spelling error or missing official rule."
+      },
+      "scope_metadata": {
+        "group": "grammar",
+        "label": "Граматични форми и съгласуване · Grammar",
+        "cards_in_scope": 127,
+        "explicit_caller_choice": true,
+        "online_topic_pointers_excluded": true,
+        "exact_reference_outside_scope": true,
+        "note": "Explicit restriction to original cards in the selected local group, not a normative decision or completeness claim. A miss in this scope does not imply absence from other groups or the official source."
+      },
+      "passed": true
+    },
+    {
+      "query": "map-01",
+      "scope": "names",
+      "ids": [],
+      "assessment": {
+        "schema_version": 1,
+        "selection": "no_candidates",
+        "recommended_action": "abstain_request_context",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities.",
+        "scope_restricted": true,
+        "scope_group": "names",
+        "scope_note": "Scope was explicitly selected by the caller. If no relevant evidence appears, remove the restriction or inspect an exact source outside this group; do not infer a spelling error or missing official rule."
+      },
+      "scope_metadata": {
+        "group": "names",
+        "label": "Имена, превод и латиница · Names",
+        "cards_in_scope": 24,
+        "explicit_caller_choice": true,
+        "online_topic_pointers_excluded": true,
+        "exact_reference_outside_scope": true,
+        "note": "Explicit restriction to original cards in the selected local group, not a normative decision or completeness claim. A miss in this scope does not imply absence from other groups or the official source."
+      },
+      "passed": true
+    },
+    {
+      "query": "безконтекстен въпрос за дума",
+      "scope": "usage",
+      "ids": [],
+      "assessment": {
+        "schema_version": 1,
+        "selection": "no_candidates",
+        "recommended_action": "abstain_request_context",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities.",
+        "scope_restricted": true,
+        "scope_group": "usage",
+        "scope_note": "Scope was explicitly selected by the caller. If no relevant evidence appears, remove the restriction or inspect an exact source outside this group; do not infer a spelling error or missing official rule."
+      },
+      "scope_metadata": {
+        "group": "usage",
+        "label": "Лексикален избор и пароними · Lexical usage",
+        "cards_in_scope": 19,
+        "explicit_caller_choice": true,
+        "online_topic_pointers_excluded": true,
+        "exact_reference_outside_scope": false,
+        "note": "Explicit restriction to original cards in the selected local group, not a normative decision or completeness claim. A miss in this scope does not imply absence from other groups or the official source."
+      },
+      "passed": true
+    },
+    {
+      "query": "zqxvzzqvv zqxvzzqvv",
+      "scope": "orthography",
+      "ids": [],
+      "assessment": {
+        "schema_version": 1,
+        "selection": "no_candidates",
+        "recommended_action": "abstain_request_context",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities.",
+        "scope_restricted": true,
+        "scope_group": "orthography",
+        "scope_note": "Scope was explicitly selected by the caller. If no relevant evidence appears, remove the restriction or inspect an exact source outside this group; do not infer a spelling error or missing official rule."
+      },
+      "scope_metadata": {
+        "group": "orthography",
+        "label": "Правопис · Orthography",
+        "cards_in_scope": 76,
+        "explicit_caller_choice": true,
+        "online_topic_pointers_excluded": true,
+        "exact_reference_outside_scope": false,
+        "note": "Explicit restriction to original cards in the selected local group, not a normative decision or completeness claim. A miss in this scope does not imply absence from other groups or the official source."
+      },
+      "passed": true
+    },
+    {
+      "query": "punctuation when someone speaks",
+      "scope": null,
+      "ids": [
+        "turn",
+        "quote",
+        "formatting-map",
+        "punct-v080-dash-parenthetical-comma",
+        "format-quote-period"
+      ],
+      "assessment": {
+        "schema_version": 1,
+        "selection": "inferred_candidates",
+        "recommended_action": "inspect_candidates_confirm_context",
+        "requires_context_verification": true,
+        "normative_correctness_assessed": false,
+        "automatic_edit_authorized": false,
+        "evidence": [
+          {
+            "id": "turn",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/3520",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "quote",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/2705",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          },
+          {
+            "id": "formatting-map",
+            "match_basis": "lexical_cues",
+            "source_kind": "official_beron_pointer",
+            "source_url": "https://beron.mon.bg/rechnik/3080",
+            "independent_note": true,
+            "online_pointer_only": false,
+            "official_text_bundled": false,
+            "descriptive_scope": false
+          }
+        ],
+        "note": "A reference match cannot determine which rule applies to your sentence. Confirm intended meaning, grammatical function, register and source scope; if those are unclear, request a concrete example. Scores are not probabilities."
+      },
+      "scope_metadata": null,
+      "passed": true
+    }
+  ],
+  "network_requests": 0,
+  "javascript_errors": 0,
+  "narrow_px": 384,
+  "tested_sha256": {
+    "START.html": "1ed214663c6b6a94429c6d024d5645ccffd6c11e3fb782b085d1c70737ff1236",
+    "scripts/intent.py": "932a7b5779e25587462a988f0ebdcf09733ed13f3ce2172e72f54421d7bdfe11",
+    "scripts/intent-web.js": "2c2e23abc51760cff799e14d45d7483c32c31c18c955d130fba1d81e3a850740",
+    "data/intent.js": "0f307b339b95cba8108f77adc392a03e90b3d4bbad54e29161b1deb548bb4c11",
+    "data/language-scope.js": "76a41844ec0e0cbef16be3982108b304d834a0e5585bb2a661651f0caedfe911"
+  }
+}

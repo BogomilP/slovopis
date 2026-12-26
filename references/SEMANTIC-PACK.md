@@ -1,4 +1,4 @@
-# Optional local multilingual semantic pack — 0.10.0
+# Optional local multilingual semantic pack — 0.11.0
 
 The default retrieval engine remains fully offline and dependency-free. The optional encoder is not a universal proof of Bulgarian correctness; it is a candidate-ranking aid for a local Python 3.10+ process. No model or wheel is committed to this source repository, no online inference or API is used, and the optional setup never runs automatically as part of a query.
 
@@ -174,7 +174,7 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v080-semanti
 
 Actual offline upgrade verified, all nine previous pack files unchanged; CPU startup 2.345s and vector build 14.179s on tested Linux cloud machine. Windows model hardware execution remains unverified. Fresh independent 34-positive/6-unrelated/3-ambiguous sample: deterministic top1/3/5 24/29/30, E5 29/32/32; both rejected 5/6 unrelated; ambiguity abstentions 1/3 and 0/3 respectively. All 195 natural-intent fused queries used active local model or explicit abstention, zero fallback; twelve sampled cold CLI parity checks match the warm evaluation. The separate repeated 118-row BulMMLU source diagnostic yielded weaker fused top-five direct results than deterministic, with no fallback. More content does not make semantic fusion universally superior. No model download or hot swap. Candidate retrieval, not correctness.
 
-## v0.10.0 vector-only update (current)
+## v0.10.0 vector-only update (historical)
 
 The immutable pinned MIT E5 AVX2 model/tokenizer are unchanged. Version 0.10.0 encodes 525 documents (494 original cards +31 topic pointers) into 1050 views. Vectors: 1,612,928 bytes, SHA-256 `e931b3ce8b7b86cf63835da6d43819830cd03ed96141779614676d872caacc7e`. Separate `Slovopis-v0.10.0-E5-vector-update.zip`: 1,489,053 bytes, SHA-256 `ab90b87375458608bbd7c1c09770c546263cf55ae473016564d90b1ece6368db`. Reuse explicitly verified old immutable files in a **NEW** local pack directory:
 
@@ -183,3 +183,13 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v090-semanti
 ```
 
 Actual offline side-by-side upgrade verified, all nine previous pack files unchanged; CPU model startup 2.607s and vector build 16.93s on tested Linux cloud machine. Windows model hardware execution remains unverified. Fresh independent sample (38 positive/8 unrelated/6 ambiguous): deterministic top1/3/5 18/25/29, E5 24/31/34. Raw unrelated rejections 8/8 and 7/8; ambiguity abstentions 1/6 both. New result-level advisory assessment always requires context verification and does not authorize or certify editing. It recommends clarification/abstention for all 6 ambiguous fused controls, and all 8 unrelated fused controls including one false candidate. No scoring/fusion change, no tuning, no calibrated ambiguity or correctness claim. All 247 fused queries across fresh/repeated/development sets used the local model or explicit abstention, with zero fallback; fourteen cold CLI parity samples matched. Retain prior pack and independently verify the new local registration before use.
+
+## v0.11.0 vector-only update (current)
+
+Reuse the same pinned MIT E5 AVX2 model and tokenizer, without redownloading weights. Version 0.11.0 encodes 561 documents (530 original notes +31 topic pointers) into 1122 views. Vector file: 1,723,520 bytes, SHA-256 `95a5bf9340678a4004a5d9edc574020a1cb2fa74b32b3f86d04ef2f8be4ca697`. Separate `Slovopis-v0.11.0-E5-vector-update.zip`: 1,591,183 bytes, SHA-256 `bd9f51f79ad2ae7346b8f4dfaeab6a60b0d70841a949a9b6bebe61b1a7ca323a`. Apply to a **NEW** local pack directory only:
+
+```sh
+python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v100-semantic-pack" --vector-update "/absolute/local/Slovopis-v0.11.0-E5-vector-update.zip" --to-pack "/absolute/local/v110-semantic-pack" --sha256 bd9f51f79ad2ae7346b8f4dfaeab6a60b0d70841a949a9b6bebe61b1a7ca323a
+```
+
+Actual offline side-by-side upgrade passed, all nine v0.10 pack files byte-identical afterwards; local Linux CPU startup 2.152s and selected vector build 13.883s. Windows hardware execution still not verified. New frozen 36-positive/8-unrelated/6-ambiguous sample, unscoped deterministic 17/20/25 top1/3/5 and E5 18/25/26; with the fixture author’s already-supplied correct topic scope, deterministic 21/25/28 and E5 23/27/30. Both rejected eight unrelated controls in both runs; raw ambiguity abstention 0/6 unscoped and 1/6 scoped. Every result still requires context verification. All 347 fused queries across eight unrestricted sets and the separate explicitly scoped fresh set were active or explicitly abstained, no fallback; 18 cold CLI parity samples across both engines matched. The scope argument is optional and implemented in both strategies. No automatic theme prediction or proofreading. Comparative scores do not guarantee a benefit on every query. Keep old pack and test the new version before changing any agent registration.

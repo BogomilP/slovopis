@@ -35,7 +35,11 @@ def run(root=ROOT):
         base_date=report['source_navigation_snapshot_checked_utc'][:10]
         nnew=len(report['incremental_delta']['new_reference_ids'])
         original='This is a dated, offline citation audit, not a live check or a reproduction of БЕРОН.'
-        detail=f'Inherited complete v{previous} navigation snapshot from {base_date}; {nnew} newly cited exact terminal rule references verified individually. The full navigation was not re-enumerated for this edition. This is citation breadth, not a live check or reproduction of БЕРОН.'
+        full=report.get('full_navigation_baseline_edition',previous)
+        promotions=len(report['incremental_delta'].get('promoted_pointer_ids',[]))
+        chain=f'Full v{full} navigation snapshot from {base_date}; cumulative checks through archived v{previous} and current v{report["edition"]}.' if full!=previous else f'Inherited complete v{full} navigation snapshot from {base_date}.'
+        pointer_label='existing topic pointer' if promotions==1 else 'existing topic pointers'
+        detail=f'{chain} {nnew} newly cited exact terminal rule references verified individually in this edition; {promotions} {pointer_label} promoted to direct-card citations (no additional combined IDs). The full navigation was not re-enumerated for this edition. This is citation breadth, not a live check or reproduction of БЕРОН.'
         html=html.replace(original,e(detail))
     (Path(root)/'BERON-COVERAGE.html').write_text(html,encoding='utf-8')
 

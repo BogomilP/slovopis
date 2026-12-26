@@ -5786,5 +5786,473 @@
     "supporting_urls": [
       "https://beron.mon.bg/rechnik/901"
     ]
+  },
+  {
+    "id": "gram-v110-gerund-aspect",
+    "title": "Може ли да образувам деепричастие от свършен глагол?",
+    "en": "Gerunds require imperfective verb aspect",
+    "group": "Глаголни форми",
+    "body": "Преди да добавиш -йки, определи вида на глагола. Деепричастна форма се образува от несвършен глагол; не създавай такава форма от свършен глагол. След това провери дали действието съпътства сказуемото и дали има същия извършител. За вече завършено действие често е по-подходящо след като.",
+    "example": "Разлиствайки каталога, тя сравняваше моделите. / След като разлисти каталога, тя поръча лампата.",
+    "tags": "деепричастие -йки свършен несвършен вид образуване герундий perfective imperfective gerund",
+    "url": "https://ibl.bas.bg/pishi_pravilno/vnimavayki-v-kartinkata/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": [
+      "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940"
+    ]
+  },
+  {
+    "id": "orth-v110-nein-neyn",
+    "title": "Неин, нейният, нейна: кога пишем и и кога й?",
+    "en": "Spelling of the feminine possessor pronoun",
+    "group": "Граматика / Местоимения",
+    "body": "Нечленуваната мъжкородова форма на притежателното местоимение е неин. При членуване, при женски и среден род и при множествено число основата се променя графично на ней-. Родът на формата се определя от назованото притежание.",
+    "example": "Това е неин проект. / Нейният проект е готов. / Тя донесе нейни чертежи.",
+    "tags": "неин нейн нейният нейния нейна нейно нейни и й притежателно местоимение possessive spelling",
+    "url": "https://ibl.bas.bg/pishi_pravilno/nein-a-ne-neyn/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v110-demonstrative-not-nego",
+    "title": "В него момент или в този момент?",
+    "en": "Personal versus demonstrative pronoun before a noun",
+    "group": "Граматика / Местоимения",
+    "body": "Него е косвена форма на лично местоимение; може да замества вече назована дума, но не служи вместо този или онзи като съгласувано определение пред съществително. Ако искаш да посочиш място, време или предмет, използвай подходящата показателна форма.",
+    "example": "На онзи завой намалих скоростта. / Стигнах до него след пет минути.",
+    "tags": "него него момент този онзи показателно лично местоимение demonstrative pronoun personal pronoun",
+    "url": "https://ibl.bas.bg/pishi_pravilno/v-nego-moment-ot-nego-moment/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v110-institution-number",
+    "title": "Една организация взема решение или „вземат“?",
+    "en": "Number agreement with singular institution names",
+    "group": "Граматика / Съгласуване",
+    "body": "Когато подлогът е име или абревиатура на една организация, чието название е в единствено число, съгласувай глагола в единствено число. Ако искаш да откроиш хората в нея, добави множествено опорно име като представители или членове. Не заменяй формалното число само поради представата за група хора.",
+    "example": "Агенцията за околната среда оповести резултатите. / Експертите от агенцията оповестиха резултатите.",
+    "tags": "организация институция абревиатура име подлог сказуемо число съгласуване organizational subject number",
+    "url": "https://ibl.bas.bg/pishi_pravilno/abv-poiska-v-ili-abv-poiskaha/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v110-article-substantivized-uchen",
+    "title": "Ученият или ученът: как се членува учен?",
+    "en": "Article of the substantivized scientist noun",
+    "group": "Членуване",
+    "body": "Когато учен назовава занимаващия се с наука човек, членуваната форма се изгражда с допълнителна гласна и: ученият или учения. Избери между двата члена по синтактичната роля, а не по общия модел за съществително на -ен.",
+    "example": "Ученият обясни графиката. / Поканихме учения на следващото заседание.",
+    "tags": "учен ученият учения ученът учената членуване субстантивирано причастие substantivized adjective article scientist",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelno-ime-igrovigrovi-3/1567",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v110-article-direct-address",
+    "title": "Кой член се пише при пряко обръщение?",
+    "en": "Full definite article in masculine direct address",
+    "group": "Членуване",
+    "body": "Ако прякото обръщение е членувана мъжкородова форма в единствено число, използвай пълен член. Това не е обикновено допълнение към глагола: обръщението назовава слушателя и се отделя пунктуационно. Различавай го от споменаване на човек в ролята на допълнение.",
+    "example": "Последният, затвори прозореца! / Изчаках последния пред вратата.",
+    "tags": "пълен член при обръщение пряко адресиране членувано прилагателно vocative definite article full",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-ela-malkiyat-4/341",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "orth-v110-slash-abbrev",
+    "title": "Как се изписва съкращението в/у?",
+    "en": "Slash inside an established graphic abbreviation",
+    "group": "Правопис / Съкращения и ударение",
+    "body": "При краткото означение на върху използвай вътрешна наклонена черта, непосредствено между двете букви. Това е установен графичен модел, различен от съкращение с дефис или от знака между алтернативни думи. В свободен текст пълната дума често е по-ясна.",
+    "example": "Стикерът трябва да се залепи в/у суха повърхност.",
+    "tags": "в/у върху съкращение наклонена черта без интервал slash graphic abbreviation",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/195",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v110-reflexive-short-speaker",
+    "title": "Моята или своята книга, но книгата ми или си?",
+    "en": "Short reflexive possessive for speaker and addressee",
+    "group": "Граматика / Местоимения",
+    "body": "Когато подлогът е говорещият или слушателят и притежанието към допълнението е негово, при пълната форма има избор между свой и съответното мое, твое и т.н. При кратката форма в същата връзка книжовната употреба е възвратното си. Ако притежанието е на друг човек, не заменяй неговата кратка форма със си.",
+    "example": "Приготвих своето яке. / Приготвих моето яке. / Приготвих якето си. / Приготвих якето ти, за да не го забравиш.",
+    "tags": "свой мой твой си ми ти притежание говорещ слушател първо второ лице кратко местоимение reflexive possessive first second person",
+    "url": "https://ibl.bas.bg/pishi_pravilno/toy-se-obadi-na-zhena-mu/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v110-interrogative-whose",
+    "title": "Чий или чии: питам за собственик или за самия предмет?",
+    "en": "Interrogative whose and its agreement",
+    "group": "Граматика / Местоимения",
+    "body": "Когато въпросът е за притежателя, избирай форма на чий според рода и числото на притежаваното: чий, чия, чие, чии. Не съкращавай последната форма до една буква и и не я заменяй с въпросителното кой, когато това би променило въпроса от притежание към идентификация. Възможно е и изразяване с на кого.",
+    "example": "Чий ключ е това? / Чии са тези тетрадки? / На кого е чадърът?",
+    "tags": "чий чия чие чии въпросително притежателно местоимение кой на кого whose interrogative agreement",
+    "url": "https://ibl.bas.bg/pishi_pravilno/tchiy-interes-i-tchii-interesi/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "orth-v110-nonpunct-technical-symbol",
+    "title": "Може ли в български научен текст да има символи от други азбуки?",
+    "en": "Nonpunctuation signs in Bulgarian technical writing",
+    "group": "Правопис / Букви и графика",
+    "body": "В българския текст може да има знаци, които не са букви на българската азбука и не служат като препинателни знаци: например символи от езика на математиката, означения за величини и приети знаци от други графични системи. Не ги заменяй с визуално сходни кирилски букви, когато символът има собствено техническо значение. За конкретния запис спазвай установения стандарт в областта.",
+    "example": "Ъгълът е означен с β, а индексът е x₂. / Формула: 2 × 4 = 8.",
+    "tags": "непунктуационни знаци графична система гръцки математически символ индекс технически текст technical symbols Greek letters",
+    "url": "https://beron.mon.bg/rechnik/96",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v110-imperfective-yavam",
+    "title": "Оценявам или оценям: как се образува несвършеният вид?",
+    "en": "Established -ява- imperfective verb forms",
+    "group": "Глаголни форми",
+    "body": "При някои глаголи несвършеният вид е установен с наставката -ява-, а по-кратка форма с -ям не е книжовният вариант при тези глаголи. За оценя, преценя и намалея използвай съответно оценявам, преценявам и намалявам при обозначаване на продължаващо или повторяемо действие. Не прилагай този модел към всеки глагол.",
+    "example": "Оценяваме изпълнението всеки месец. / След разговора ще оценя конкретния риск.",
+    "tags": "оценявам оценям преценявам преценям намалявам намалям несвършен свършен вид imperfective formation",
+    "url": "https://ibl.bas.bg/pishi_pravilno/namalyam-i-otsenyam-vmesto-namalyavam-i-otsenyavam/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v110-come-imperative",
+    "title": "Ела, елате: защо не следват обичайните повелителни окончания?",
+    "en": "Irregular imperative forms of come",
+    "group": "Глаголни форми",
+    "body": "Ела е установено повелително обръщение към един човек, а елате е формата към повече хора или при учтиво обръщение. Те изпълняват служба на повелителни форми на дойда, но не са получени по обичайния начин от неговата основа.",
+    "example": "Ела при мен за малко. / Господин Тодоров, елате в залата, моля.",
+    "tags": "ела елате дойда повелително наклонение единствено множествено учтива форма come imperative irregular",
+    "url": "https://ibl.bas.bg/pishi_pravilno/kratka-istoriya-na-ela-elate/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "punct-v110-ellipsis-internal-space",
+    "title": "Многоточие по средата на мисълта: какво следва след него?",
+    "en": "Ellipsis within a sentence: spacing and continuation",
+    "group": "Пунктуация / Разширени граници",
+    "body": "При прекъсване на мисъл, която после продължава, многоточието показва паузата, без непременно да започва ново изречение. Ако след него идва дума от същото изречение, остави интервал и запази обичайната ѝ малка начална буква. При начало на отделно изречение действа правилото за главна буква. Редакторският пропуск в цитат има различна функция.",
+    "example": "— Аз бих... но нека първо чуя другите. / Замисли се... После затвори тетрадката.",
+    "tags": "многоточие пауза продължение изречение интервал шпация малка главна буква ellipsis internal pause continuation space capitalization",
+    "url": "https://beron.mon.bg/rechnik/2936",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-prepinatelni-znatsi-9/2132"
+    ]
+  },
+  {
+    "id": "punct-v110-syllabic-chant",
+    "title": "Скандирана дума: разделяне на сричките с дефиси",
+    "en": "Written syllabic chanting and emphatic articulation",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато в реплика искаш да покажеш, че една дума е изговорена на отчетливи сричкови тласъци, можеш да отбележиш това чрез дефиси вътре в нея. Знакът е част от предадения начин на говорене, а не промяна на обичайния речников запис. Не използвай интервали около вътрешните дефиси.",
+    "example": "От трибуната се разнесе: „Шам-пи-о-ни!“ / В неутрален разказ: Феновете наричаха отбора шампиони.",
+    "tags": "скандиране сричка срички изговор по срички дефис емоция shouting chant syllabic speech separation hyphen",
+    "url": "https://beron.mon.bg/rechnik/2972",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "punct-v110-star-masked-text",
+    "title": "Звездички вместо пропуснати букви или цифри",
+    "en": "Asterisks marking omitted characters",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато в пример, пъзел или публичен документ трябва да покажеш, че част от видимия запис е съзнателно пропусната, могат да служат звездички. Те не са автоматично препратки към бележки. При скриване на чувствителна информация провери отделно дали документът действително е обезличен, вместо да приемаш, че визуалната замяна е достатъчна.",
+    "example": "В условната демонстрация е изписан номер 48**72. / В задача за допълване: п*т*ка.",
+    "tags": "звездичка пропуснати букви цифри маскиране редакция обезличаване аsterisk omitted characters redaction masking visible text",
+    "url": "https://beron.mon.bg/rechnik/3063",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "punct-v110-star-section-separator",
+    "title": "Звездичка между два откъса без бележка под линия",
+    "en": "Asterisk as a structural scene or section break",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Звездичка, поставена на отделен ред между смислови части на разказ, може да обозначи преход към следващия откъс. Тогава тя не принадлежи към предходната дума и не изисква съответна бележка под линия. Не третирай такава графична граница като пунктуация на съседните изречения.",
+    "example": "С лампата в ръка тя тръгна по стълбите.\n\n*\n\nНа сутринта дворът вече беше покрит със сняг.",
+    "tags": "звездичка разделител сцена откъс абзац отделен ред текст форматиране asterisk section separator scene break layout",
+    "url": "https://beron.mon.bg/rechnik/3063",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "punct-v110-kato-che-li-function",
+    "title": "Като че ли: част от тона или съюз между изречения?",
+    "en": "Comma with като че ли as modal expression or conjunction",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато като че ли само изразява несигурност в рамките на едно изречение, не го ограждай автоматично със запетаи. Ако целият израз въвежда отделно зависимо изречение, маркирай синтактичната граница пред него. Провери сказуемите, а не само появата на думата като.",
+    "example": "Тя като че ли се усмихна. / Тя се държеше така, като че ли вече знаеше отговора.",
+    "tags": "като че ли сякаш запетая модален израз съюз сказуемо clause conjunction modal expression as if comma",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1523",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2257",
+      "https://beron.mon.bg/rechnik/2100"
+    ]
+  },
+  {
+    "id": "punct-v110-maybe-because-scope",
+    "title": "Може би защото: запетаята променя към коя мисъл сочи съмнението",
+    "en": "Comma scope in maybe because constructions",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Изразът може би не изисква собствени ограждащи запетаи. Ако се колебаеш дали първото действие изобщо е станало, той принадлежи към първата част; границата пред защото остава след него. Ако действието е сигурно и само неговата причина е предположение, границата може да стои пред може би. При неяснота пренареди думите, за да покажеш обхвата на съмнението.",
+    "example": "Той се забави може би, защото бе още светло. (= Може би се забави.) / Той се забави, може би защото автобусът закъсня. (= Причината е предположение.)",
+    "tags": "може би защото запетая причина съмнение обхват граница значение perhaps maybe because scope clause comma",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2246",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2029"
+    ]
+  },
+  {
+    "id": "punct-v110-purpose-intro-noun-clause",
+    "title": "С цел и с цел да: кое начало изисква запетая?",
+    "en": "Introductory purpose phrase versus a да-clause",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Ако в началото на изречението с цел е последвано от съществително и неговите пояснения, целият фрагмент може да е обикновено обстоятелствено пояснение без самостоятелна пунктуационна граница. Когато след с цел има да-изречение, отбележи неговия край. Дължината на първата група думи не определя сама знака.",
+    "example": "С цел намаляване на разходите фирмата обнови склада. / С цел да намали разходите, фирмата обнови склада.",
+    "tags": "с цел с цел да начално пояснение запетая изречение обстоятелство purpose phrase nominalization initial da clause comma",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/zapetaya-2/2600",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2096",
+      "https://beron.mon.bg/rechnik/2130"
+    ]
+  },
+  {
+    "id": "punct-v110-repeat-i-different-level",
+    "title": "Две и в едно изречение, но с различни задачи",
+    "en": "Repeated и at different syntactic levels",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Не преброявай съюзите механично. Едното и може да свързва две думи в една група, а другото и — по-големи синтактични единици. При различни функции повторението само по себе си не поражда запетая. Когато и въведе поредица от равноправни членове в една и съща функция, действа правилото за повторен съюз.",
+    "example": "Събери книгите и тетрадките и ги прибери в шкафа. / В шкафа имаше и книги, и тетрадки, и моливи.",
+    "tags": "повторено и две и различна функция еднородни части изречения изброяване repeated conjunction and different syntactic levels comma",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pred-syuza-i-7/159",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1947",
+      "https://beron.mon.bg/rechnik/2217"
+    ]
+  },
+  {
+    "id": "punct-v110-kakto-sledva",
+    "title": "Както следва пред списък: запетая и двоеточие",
+    "en": "As follows introduces a clause before a list",
+    "group": "Пунктуация / Разширени граници",
+    "body": "В деловата формула както следва думата следва изпълнява глаголна функция. Ако фразата е зависима част към предходното изречение, постави запетая пред както. Двоеточието след цялото въведение има друга задача: то обявява изброяването. Не пропускай първата граница заради наличието на втория знак.",
+    "example": "Данните са разпределени, както следва: първи етап – 15 заявки; втори етап – 18 заявки.",
+    "tags": "както следва запетая двоеточие списък въведение делова формула as follows list colon comma formal",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1925",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2100",
+      "https://beron.mon.bg/rechnik/2360"
+    ]
+  },
+  {
+    "id": "punct-v110-number-thousands-spacing",
+    "title": "Кои големи числа се разделят с интервали?",
+    "en": "Digit grouping and the four-digit exception",
+    "group": "Пунктуация / Разширени граници",
+    "body": "При обичаен български запис на количество с пет или повече цифри групирай цифрите на тройки откъм края чрез интервали. При четирицифреното количество не е необходим разделител след първата цифра. В оформен документ не допускай редът да се прекъсва между тези групи; непрекъсваемият интервал е техническо решение. За стандартизирани технически данни, идентификатори и кодове пази техния собствен формат.",
+    "example": "Малкият тираж е 7480 броя, а големият е 74 800 броя. / Плановият обем е 2 300 000 единици.",
+    "tags": "числа цифри интервал хиляди групиране четирицифрени петцифрени шпация непрекъсваем интервал digit grouping thousands separator four-digit typography",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-pisane-na-chislitelni-s-tsifri-1000010-000-8/1653",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "punct-v110-slash-fraction-versus-verse",
+    "title": "Наклонена черта при дроби и стихове: различно разстояние",
+    "en": "Slash spacing for numeric fractions versus inline verse quotations",
+    "group": "Пунктуация / Разширени граници",
+    "body": "При компактния запис на обикновена дроб използвай наклонената черта непосредствено между двете числа. При цитиране на стихове в рамките на един прозаичен ред същият знак разделя стиховите редове, като се отделя с интервали и от двете страни. Не пренасяй вида на единия знак към другата употреба.",
+    "example": "От останалото тесто използвахме 3/8. / Измислен стих, цитиран в проза: „Нощта се спусна / лампите угаснаха“.",
+    "tags": "наклонена черта дроб числител знаменател стихове цитат интервали шпация slash fraction inline poetry quote spacing",
+    "url": "https://beron.mon.bg/rechnik/3043",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/3390"
+    ]
+  },
+  {
+    "id": "comp-v110-fused-holiday-town",
+    "title": "Празник с „ден“ или град със съставка „град“: кога името е една дума?",
+    "en": "Established fused holiday and town names",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Някои утвърдени имена на празници и населени места включват притежателна основа и втора основа за ден или град. Запази речниковото им слято изписване, вместо да възстановяваш свободното съчетание. Това не е общо разрешение да сливаш многословни имена на празници или словосъчетания с думата град.",
+    "example": "На Димитровден ще отидем в Димитровград. / Тя подготви изложба за Деня на детето.",
+    "tags": "Димитровден Петровден Димитровград имен ден град празнично име слято съставка day name town fused proper name holiday compound",
+    "url": "https://beron.mon.bg/rechnik/1239",
+    "authority": "Original independent explanatory note anchored in the linked official БЕРОН rule; not the source text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "comp-v110-literary-name-common",
+    "title": "Как името на литературен герой се превръща в слято нарицателно?",
+    "en": "Literary multiword character name used as a lexicalized common noun",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Ако утвърдено сложно нарицателно произлиза от името на познат герой, то може да има различен графичен облик от първоначалното собствено име. При обозначаване на тип човек употреби речниковата нарицателна форма като една дума с малка буква. Не прилагай сливането по подразбиране върху нови, авторски метафори или върху собственото име на самия персонаж.",
+    "example": "Четохме комедия за Дон Жуан. / Приятелите му го наричаха същински донжуан.",
+    "tags": "донжуан Дон Жуан донкихот Бай Ганьо байганьо нарицателно герой слято литературен образ character name lexicalized common noun word boundary",
+    "url": "https://beron.mon.bg/rechnik/1292",
+    "authority": "Original independent explanatory note anchored in the linked official БЕРОН rule; not the source text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1596"
+    ]
+  },
+  {
+    "id": "comp-v110-suffix-chain",
+    "title": "Когато от сложна дума образувам прилагателно или съществително, запазвам ли сливането?",
+    "en": "Suffixal derivation from fused nouns and adjectives",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "При добавяне на наставка към вече слято сложна дума не се появяват нови граници между старите основи. Например производно съществително от слято прилагателно и прилагателно от слято съществително с уточняваща първа основа запазват единния запис. Увери се, че става дума за производна дума, а не за свободно словосъчетание; моделът не обхваща всички правописни случаи с изходен дефис.",
+    "example": "Дълготраен → дълготрайност. / Водопровод → водопроводен. / Оценихме дълготрайността на водопроводната инсталация.",
+    "tags": "наставка производна дума сложна дума прилагателно съществително дълготрайност водопроводен suffix derived noun adjective fused base",
+    "url": "https://beron.mon.bg/rechnik/1296",
+    "authority": "Original independent explanatory note anchored in the linked official БЕРОН rule; not the source text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1318"
+    ]
+  },
+  {
+    "id": "comp-v110-author-style-compound",
+    "title": "Стил като на автор с две имена или текст, написан от него?",
+    "en": "Fused qualitative adjective from full personal name versus hyphenated possessive",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Прилагателно на -ски, образувано от цялото лично и фамилно име за описание на характерен стил или качество, може да е слята нарицателна дума. За конкретна творба или притежание на лицето е възможен друг, притежателен модел с две главни букви и дефис. Първо уточни дали определението означава принадлежност, или прилика по качество.",
+    "example": "Редакторът разпозна христоботевски плам в стиховете на младия автор. / За сравнението той прочете Христо-Ботева творба.",
+    "tags": "христоботевски Христо-Ботев автор стил качествено притежателно прилагателно лично фамилно име слято дефис style adjective full name possessive",
+    "url": "https://beron.mon.bg/rechnik/1330",
+    "authority": "Original independent explanatory note anchored in the linked official БЕРОН rule; not the source text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1100"
+    ]
+  },
+  {
+    "id": "comp-v110-negative-action-noun",
+    "title": "Не пред название на действие: защо пишем неизпълнение, но не изпълнявам?",
+    "en": "Negative deverbal noun versus negated verb",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Разграничавай глагола от съществителното, което назовава липсата на действие. Когато от отглаголно съществително се образува утвърдено нарицателно с противоположно значение, не става част от думата. При свободно отрицание на самия глагол частицата остава отделна. В контекст с изрично противопоставяне на две названия прецени дали не отрича първото название, вместо да образува нова дума.",
+    "example": "Не изпълниха задължението си. / Договорът предвижда санкция при неизпълнение. / Причината беше не изпълнението, а последвалото бездействие.",
+    "tags": "отглаголно съществително неизпълнение неподаване неспазване отрицание не дума глагол verbal noun nominalization negative spelling",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/138",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1689"
+    ]
+  },
+  {
+    "id": "comp-v110-svrakh-prefix",
+    "title": "Свръх като част от дума или отделен предлог?",
+    "en": "Bulgarian свръх as bound compound component versus preposition",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "При свръх- в ново название на качество, количество или явление двете основи образуват една дума. Когато свръх въвежда самостоятелно съществително в предлогово съчетание, остави интервал. Провери смисъла: обозначаваш нова категория, или казваш, че нещо надхвърля дадена граница?",
+    "example": "Инженерите следят свръхналягането в системата. / Превозвачът не поема товари свръх допустимата норма.",
+    "tags": "свръх свръхналягане свръхтовар предлог сложна дума отделно слято excess over beyond prefix vs preposition",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/slyato-poluslyato-i-razdelno-pisane-9/2509",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "comp-v110-origin-from-elsewhere",
+    "title": "Защо „от другаде“ не е една дума?",
+    "en": "Preposition followed by a free adverb of place",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Не всяко съседство на предлог и наречие създава слята дума. В израза от другаде наречието запазва пространствения си смисъл, а предлогът обозначава изходното място. При лексикализирано наречие с друго значение провери отделната форма в речника; не сливай свободните предлогови съчетания по аналогия.",
+    "example": "Материалите пристигнаха от другаде, а входът откъм двора беше заключен.",
+    "tags": "от другаде откъм предлог наречие изходно място свободно словосъчетание space adverb origin from elsewhere preposition",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/1923",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1371"
+    ]
+  },
+  {
+    "id": "cap-v110-direction-suffix-location",
+    "title": "Посока след име на обект: дефис и малка буква ли?",
+    "en": "Postposed directional qualifier within a named facility or area",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "В утвърдено собствено име с последващо приложение за посока, което различава част от обекта, посоката може да бъде свързана с дефис и да започва с малка буква. Ако само описваш къде се намира даден обект, използвай обичайното предлогово съчетание, без да създаваш ново собствено име. Провери точното официално название.",
+    "example": "Условно име в транспортна схема: терминал Сливен-юг. / Вторият терминал е на юг от Сливен.",
+    "tags": "посока изток запад север юг задпоставено приложение терминал име дефис directional suffix named sector lowercase hyphen location",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-administrativni-edinitsi-institutsii-organizatsii-trgovski-obekti-10/1092",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1091"
+    ]
+  },
+  {
+    "id": "cap-v110-numbered-facility",
+    "title": "Терминал с номер: име на обекта или обикновено описание?",
+    "en": "Numbered facility as proper name versus ordinary numbered listing",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Ако дума за вид съоръжение и присвоен номер образуват установеното индивидуално название, началната буква на названието е главна. При броене, общо назоваване или произволно номериране това основание липсва. Не приемай всяка дума пред цифра за собствено име. Сверявай официалния надпис при конкретен обект.",
+    "example": "Самолетът излита от Терминал 2. / Летището разполага с два терминала.",
+    "tags": "Терминал 2 терминал номер съоръжение летище собствено име обозначение numbered facility terminal proper name label uppercase",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-administrativni-edinitsi-institutsii-organizatsii-trgovski-obekti-10/2236",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "cap-v110-taxon-rank",
+    "title": "Клас Птици или птици: как да различа таксономичното название?",
+    "en": "Biological taxonomic rank name versus common organism designation",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Когато в биологично изложение се означава определена именувана таксономична група, названието след думата за ранг функционира като собствено име и се изписва с начална главна буква, без кавички. В обикновен разказ названията на животни са нарицателни. Не пренасяй българското правило механично върху латинските биноминални имена, които следват друга научна конвенция.",
+    "example": "В учебника разглеждаме клас Птици. / В парка наблюдавахме птици и един голям синигер.",
+    "tags": "клас Птици Бозайници таксономия животински вид научна класификация главна буква кавички taxon rank class species common noun capitalization biology",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-sobstveno-ili-naritsatelno-ime-4/1604",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/1480"
+    ]
+  },
+  {
+    "id": "cap-v110-breed-named-variety",
+    "title": "Официално име на порода или сорт: как се изписва след „порода“?",
+    "en": "Named breed or cultivated variety as title-like apposition",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Когато установеното индивидуално име е приложение след думата за порода или сорт, отдели самото собствено название с кавички и главна начална буква. Не слагай кавички около нарицателните названия на животни или плодове единствено заради темата. За регистрирани сортове сверявай точното име в документа, вместо да измисляш капитализация.",
+    "example": "В каталога за търга е посочена порода „Холщайн“. / Фермата отглежда млечни крави.",
+    "tags": "порода сорт сортово име животно Холщайн кавички собствено название breed named variety cultivar quotation capitalization specimen",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-trgovski-marki-merlo-i-sort-merlo-3/1617",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "cap-v110-award-name-quoted",
+    "title": "Името на награда в изречение: запазват ли се кавичките без думата „награда“?",
+    "en": "Named award as quoted apposition and standalone reference",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Когато самото индивидуално име е приложение към общо название на награда, отдели именно него с кавички и запази началната му главна буква. При кратко позоваване само на същото собствено име кавичките се запазват. Не прилагай този модел върху всички почетни титли или съставни официални имена без проверка.",
+    "example": "Актрисата спечели наградата „Аскеер“. / Тя благодари на всички, които ѝ помогнаха да получи „Аскеер“.",
+    "tags": "награда отличие Аскеер Оскар собствено име кавички приложение award prize quoted name standalone reference",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nauchni-stepeni-i-zvaniya-nagradi-i-ordeni-6/1526",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "cap-v110-geographic-medical-term",
+    "title": "Название на заболяване, произлизащо от географско име: трябва ли главна буква?",
+    "en": "Geographically derived common medical terminology",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Произходът от собствено географско име не е достатъчен за главна буква в утвърдено нарицателно название на заболяване. В български свързан текст използвай малка буква за такъв термин, ако той не съдържа самостоятелно собствено име. Разграничавай названието от действителното географско място; за научни идентификатори и официални латински наименования проверявай специализираната конвенция.",
+    "example": "Лекарят обясни какво представлява западнонилската треска. / На картата ученикът отбеляза река Нил.",
+    "tags": "заболяване треска западнонилска медицински термин географски произход главна малка буква disease name geographic derived medical terminology lowercase",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/1882",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1025"
+    ]
   }
 ]

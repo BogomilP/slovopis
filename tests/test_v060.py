@@ -9,12 +9,12 @@ def cli(*args):return json.loads(subprocess.check_output([sys.executable,'-B',st
 
 class TestV060(unittest.TestCase):
     def test_prior_cards_and_new_scope(self):
-        c=json.loads((ROOT/'references/editorial-cards.json').read_text(encoding='utf8'));self.assertEqual(len(c),494)
+        c=json.loads((ROOT/'references/editorial-cards.json').read_text(encoding='utf8'));self.assertEqual(len(c),530)
         raw=json.dumps(c[:346],sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()
         self.assertEqual(hashlib.sha256(raw).hexdigest(),'ac8a78d17f0e74743a28ee80a03a1486d4cf70de377e18f86952d4f44bf1dca1')
-        added=c[346:367];self.assertTrue(all(x['id'].startswith('syntax-v060-') for x in added));self.assertEqual(len({x['id'] for x in c}),494)
+        added=c[346:367];self.assertTrue(all(x['id'].startswith('syntax-v060-') for x in added));self.assertEqual(len({x['id'] for x in c}),530)
         self.assertEqual(sum('descriptive' in x['authority'].lower() for x in added),8)
-        grammar=cli('section','grammar');self.assertEqual(len(grammar),118);self.assertEqual(len(cli('section','3080')),73)
+        grammar=cli('section','grammar');self.assertEqual(len(grammar),127);self.assertEqual(len(cli('section','3080')),73)
         self.assertTrue({x['id'] for x in added}<={x['id'] for x in grammar})
 
     def test_ranked_authority_and_exact_source_fragments(self):

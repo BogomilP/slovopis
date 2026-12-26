@@ -1,0 +1,476 @@
+{
+  "method": "Offline v0.11 citation-audit browser acceptance.\n\nRequires Python 3, Playwright Python package and an already-installed local\nChromium (or installed Playwright Chromium). No installation, model execution,\nexternal navigation, or network download is performed. Example:\npython -B tests/evaluate_v110_audit_browser.py --browser /path/to/local/chromium\nChecks dynamic values against the checkout's actual CLI report, not pinned v0.6\ncounts. Supply --output to avoid overwriting any earlier acceptance evidence.\n",
+  "tested_sha256": {
+    "BERON-COVERAGE.html": "52edd503d7fc46bdb0b8144aff5c5d52898de558ba31962b4a44185676d09351",
+    "START.html": "1ed214663c6b6a94429c6d024d5645ccffd6c11e3fb782b085d1c70737ff1236",
+    "Lexicon.html": "187be015f4c1be7ec636d346e6977383aaec68f752a3719ffa47b84d6386fe10",
+    "references/BERON-COVERAGE.json": "b393f79833a8ff858f818412b55c89b36f4202da34c2bf3db50844dc9bba00fd",
+    "references/BERON-COVERAGE-v090.json": "c66379d1b97a889dfa58e783b6fa6d65d036c6b79610a73c6c4be85b5e9abf16",
+    "references/BERON-COVERAGE-v100.json": "e3ae1762b5a7a5dce25d20829871f004cdab8a18fb8e706f5a28832cf6abd024",
+    "scripts/bgref.py": "d66b39d23d7751787362b58bac3b2db0257b4a3dedddc4b7f74ee15ccff9392a"
+  },
+  "edition": "0.11.0",
+  "metrics": {
+    "navigation_nodes": 339,
+    "cited_cards_ids": 254,
+    "cited_cards_or_topics_ids": 257,
+    "content_nodes": 321,
+    "cited_content_ids": 253,
+    "leaf_nodes": 266,
+    "cited_leaf_ids": 237
+  },
+  "source_snapshot_sha256": "10f579db3c1058f6da82633a0c6b6480b0e872dffa191eca96f78084e85edce2",
+  "group_rows": [
+    {
+      "root_id": 0,
+      "actual": {
+        "label_bg": "Предговор",
+        "label_en": "Introduction",
+        "source_url": "https://beron.mon.bg/rechnik/0",
+        "nav": "1/1",
+        "direct": "1 direct-card IDs",
+        "content": "1/1",
+        "leaf": "1/1"
+      },
+      "expected": {
+        "label_bg": "Предговор",
+        "label_en": "Introduction",
+        "source_url": "https://beron.mon.bg/rechnik/0",
+        "nav": "1/1",
+        "direct": "1 direct-card IDs",
+        "content": "1/1",
+        "leaf": "1/1"
+      },
+      "parity": true
+    },
+    {
+      "root_id": 14,
+      "actual": {
+        "label_bg": "Букви и знаци",
+        "label_en": "Letters and signs",
+        "source_url": "https://beron.mon.bg/rechnik/14",
+        "nav": "10/13",
+        "direct": "10 direct-card IDs",
+        "content": "10/11",
+        "leaf": "10/11"
+      },
+      "expected": {
+        "label_bg": "Букви и знаци",
+        "label_en": "Letters and signs",
+        "source_url": "https://beron.mon.bg/rechnik/14",
+        "nav": "10/13",
+        "direct": "10 direct-card IDs",
+        "content": "10/11",
+        "leaf": "10/11"
+      },
+      "parity": true
+    },
+    {
+      "root_id": 99,
+      "actual": {
+        "label_bg": "Принципи на правописа",
+        "label_en": "Spelling principles",
+        "source_url": "https://beron.mon.bg/rechnik/99",
+        "nav": "5/5",
+        "direct": "4 direct-card IDs",
+        "content": "5/5",
+        "leaf": "4/4"
+      },
+      "expected": {
+        "label_bg": "Принципи на правописа",
+        "label_en": "Spelling principles",
+        "source_url": "https://beron.mon.bg/rechnik/99",
+        "nav": "5/5",
+        "direct": "4 direct-card IDs",
+        "content": "5/5",
+        "leaf": "4/4"
+      },
+      "parity": true
+    },
+    {
+      "root_id": 117,
+      "actual": {
+        "label_bg": "Основни правописни правила",
+        "label_en": "General spelling and grammar conventions",
+        "source_url": "https://beron.mon.bg/rechnik/117",
+        "nav": "41/52",
+        "direct": "41 direct-card IDs",
+        "content": "41/49",
+        "leaf": "38/41"
+      },
+      "expected": {
+        "label_bg": "Основни правописни правила",
+        "label_en": "General spelling and grammar conventions",
+        "source_url": "https://beron.mon.bg/rechnik/117",
+        "nav": "41/52",
+        "direct": "41 direct-card IDs",
+        "content": "41/49",
+        "leaf": "38/41"
+      },
+      "parity": true
+    },
+    {
+      "root_id": 586,
+      "actual": {
+        "label_bg": "Чуждоезикови имена",
+        "label_en": "Names originating in other languages",
+        "source_url": "https://beron.mon.bg/rechnik/586",
+        "nav": "7/9",
+        "direct": "7 direct-card IDs",
+        "content": "7/9",
+        "leaf": "6/6"
+      },
+      "expected": {
+        "label_bg": "Чуждоезикови имена",
+        "label_en": "Names originating in other languages",
+        "source_url": "https://beron.mon.bg/rechnik/586",
+        "nav": "7/9",
+        "direct": "7 direct-card IDs",
+        "content": "7/9",
+        "leaf": "6/6"
+      },
+      "parity": true
+    },
+    {
+      "root_id": 780,
+      "actual": {
+        "label_bg": "Латиница за български имена",
+        "label_en": "Bulgarian names in Latin script",
+        "source_url": "https://beron.mon.bg/rechnik/780",
+        "nav": "1/1",
+        "direct": "1 direct-card IDs",
+        "content": "1/1",
+        "leaf": "1/1"
+      },
+      "expected": {
+        "label_bg": "Латиница за български имена",
+        "label_en": "Bulgarian names in Latin script",
+        "source_url": "https://beron.mon.bg/rechnik/780",
+        "nav": "1/1",
+        "direct": "1 direct-card IDs",
+        "content": "1/1",
+        "leaf": "1/1"
+      },
+      "parity": true
+    },
+    {
+      "root_id": 818,
+      "actual": {
+        "label_bg": "Главни и малки букви",
+        "label_en": "Letter capitalization",
+        "source_url": "https://beron.mon.bg/rechnik/818",
+        "nav": "47/62",
+        "direct": "46 direct-card IDs",
+        "content": "47/61",
+        "leaf": "45/52"
+      },
+      "expected": {
+        "label_bg": "Главни и малки букви",
+        "label_en": "Letter capitalization",
+        "source_url": "https://beron.mon.bg/rechnik/818",
+        "nav": "47/62",
+        "direct": "46 direct-card IDs",
+        "content": "47/61",
+        "leaf": "45/52"
+      },
+      "parity": true
+    },
+    {
+      "root_id": 1213,
+      "actual": {
+        "label_bg": "Сложни думи и разделно писане",
+        "label_en": "Compound and separate writing",
+        "source_url": "https://beron.mon.bg/rechnik/1213",
+        "nav": "43/65",
+        "direct": "43 direct-card IDs",
+        "content": "41/59",
+        "leaf": "38/48"
+      },
+      "expected": {
+        "label_bg": "Сложни думи и разделно писане",
+        "label_en": "Compound and separate writing",
+        "source_url": "https://beron.mon.bg/rechnik/1213",
+        "nav": "43/65",
+        "direct": "43 direct-card IDs",
+        "content": "41/59",
+        "leaf": "38/48"
+      },
+      "parity": true
+    },
+    {
+      "root_id": 1737,
+      "actual": {
+        "label_bg": "Пренасяне между редове",
+        "label_en": "Line breaking",
+        "source_url": "https://beron.mon.bg/rechnik/1737",
+        "nav": "7/8",
+        "direct": "7 direct-card IDs",
+        "content": "7/8",
+        "leaf": "7/7"
+      },
+      "expected": {
+        "label_bg": "Пренасяне между редове",
+        "label_en": "Line breaking",
+        "source_url": "https://beron.mon.bg/rechnik/1737",
+        "nav": "7/8",
+        "direct": "7 direct-card IDs",
+        "content": "7/8",
+        "leaf": "7/7"
+      },
+      "parity": true
+    },
+    {
+      "root_id": 1802,
+      "actual": {
+        "label_bg": "Съкратени обозначения",
+        "label_en": "Abbreviation conventions",
+        "source_url": "https://beron.mon.bg/rechnik/1802",
+        "nav": "7/9",
+        "direct": "7 direct-card IDs",
+        "content": "7/9",
+        "leaf": "6/6"
+      },
+      "expected": {
+        "label_bg": "Съкратени обозначения",
+        "label_en": "Abbreviation conventions",
+        "source_url": "https://beron.mon.bg/rechnik/1802",
+        "nav": "7/9",
+        "direct": "7 direct-card IDs",
+        "content": "7/9",
+        "leaf": "6/6"
+      },
+      "parity": true
+    },
+    {
+      "root_id": 1936,
+      "actual": {
+        "label_bg": "Пунктуация",
+        "label_en": "Punctuation",
+        "source_url": "https://beron.mon.bg/rechnik/1936",
+        "nav": "56/78",
+        "direct": "55 direct-card IDs",
+        "content": "56/76",
+        "leaf": "53/61"
+      },
+      "expected": {
+        "label_bg": "Пунктуация",
+        "label_en": "Punctuation",
+        "source_url": "https://beron.mon.bg/rechnik/1936",
+        "nav": "56/78",
+        "direct": "55 direct-card IDs",
+        "content": "56/76",
+        "leaf": "53/61"
+      },
+      "parity": true
+    },
+    {
+      "root_id": 3080,
+      "actual": {
+        "label_bg": "Подреждане на писмен текст",
+        "label_en": "Text presentation and formatting",
+        "source_url": "https://beron.mon.bg/rechnik/3080",
+        "nav": "32/36",
+        "direct": "32 direct-card IDs",
+        "content": "30/32",
+        "leaf": "28/28"
+      },
+      "expected": {
+        "label_bg": "Подреждане на писмен текст",
+        "label_en": "Text presentation and formatting",
+        "source_url": "https://beron.mon.bg/rechnik/3080",
+        "nav": "32/36",
+        "direct": "32 direct-card IDs",
+        "content": "30/32",
+        "leaf": "28/28"
+      },
+      "parity": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "CLI report equals static JSON data",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Exactly twelve audited broad groups",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Official rule pages zero; official export/audio/types/exceptions/Q&A absent",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Fresh local audit page",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Four aggregate values exactly match CLI",
+      "passed": true,
+      "details": {
+        "expected": [
+          "257/339",
+          "253/321",
+          "237/266",
+          "530 + 31"
+        ],
+        "actual": [
+          "257/339",
+          "253/321",
+          "237/266",
+          "530 + 31"
+        ]
+      }
+    },
+    {
+      "name": "Dynamic baseline delta and percentage",
+      "passed": true,
+      "details": "+11 IDs vs v0.10.0; 75.8% source-link breadth only."
+    },
+    {
+      "name": "Dated snapshot and edition displayed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All twelve browser group rows match CLI values and exact source links",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Citation breadth and non-extraction boundary",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Separate official 2.4m forms and 746 types, not bundled",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "CLI limitation statements visible in audit page",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Cumulative lineage: full v0.9 baseline, v0.10 incremental, v0.11 incremental; no full re-enumeration",
+      "passed": true,
+      "details": {
+        "metadata_ok": true,
+        "visible_ok": true,
+        "lineage": {
+          "full_edition": "0.9.0",
+          "previous_edition": "0.10.0",
+          "full_navigation_date": "2026-12-26T18:19:43.882179+00:00",
+          "previous_audit_date": "2026-12-26T18:43:45.727018+00:00",
+          "previous_delta": 8,
+          "current_delta": 11,
+          "cumulative_delta": 19,
+          "new_reference_ids": 11,
+          "source_response_sha256": "10f579db3c1058f6da82633a0c6b6480b0e872dffa191eca96f78084e85edce2"
+        }
+      }
+    },
+    {
+      "name": "Pointer /96 promotion adds one direct-card citation but no additional combined ID",
+      "passed": true,
+      "details": {
+        "promotion_ids": [
+          96
+        ],
+        "direct_delta": 12,
+        "combined_delta": 11,
+        "current_direct_and_pointer": true
+      }
+    },
+    {
+      "name": "External official references are explicit hyperlinks only",
+      "passed": true,
+      "details": {
+        "unique_hyperlinks": 13,
+        "automatic_external_resource_elements": 0
+      }
+    },
+    {
+      "name": "384 px audit page stays within viewport; wide table confined to scroll container",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Audit back link reaches local START reader",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START footer contains audit navigation",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START footer link reaches local audit page",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START reader still defaults to Ask",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy exact formatting section 3080",
+      "passed": true,
+      "details": {
+        "expected_count": 73,
+        "cli_count": 73,
+        "browser_count": 73,
+        "titles_match": true
+      }
+    },
+    {
+      "name": "Legacy exact formatting section 3520",
+      "passed": true,
+      "details": {
+        "expected_count": 9,
+        "cli_count": 9,
+        "browser_count": 9,
+        "titles_match": true
+      }
+    },
+    {
+      "name": "Legacy Ask by idea agrees with CLI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Existing Lexicon navigation remains present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Existing v0.6 valency browser still agrees with CLI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Zero external network requests",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero JavaScript/page errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero failed resource requests",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "browser_version": "158.0.8127.0",
+  "functional_passed": 27,
+  "functional_total": 27
+}

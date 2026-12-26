@@ -8,6 +8,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 CLI = ROOT / 'scripts' / 'bgref.py'
+from intent import SCOPE_GROUPS
 PROTOCOLS = ('2025-06-18', '2025-03-26')
 DEFAULT_PROTOCOL = PROTOCOLS[0]
 MAX_LINE = 128 * 1024
@@ -16,7 +17,7 @@ MAX_ITEM_BYTES = 10 * 1024
 MAX_LIMIT = 25
 
 CAPABILITIES = {
-    'bg_ask': ('ask', 'Find source-qualified normative or descriptive reference pointers and original notes ranked for natural-language Bulgarian/English writing questions. Start here for vague queries. Ranking is heuristic; inspect assessment metadata and confirm context before applying a rule. No automatic edit judgment. Optional local semantic candidates only if the server administrator configured a local pack at startup.', 'required'),
+    'bg_ask': ('ask', 'Find source-qualified normative or descriptive reference pointers and original notes ranked for natural-language Bulgarian/English writing questions. Start here for vague queries. Ranking is heuristic; inspect assessment metadata and confirm context before applying a rule. No automatic edit judgment. Optional explicit scope restricts to original cards in one local thematic group; omit to search all. Optional local semantic candidates only if the server administrator configured a local pack at startup.', 'ask'),
     'bg_meaning': ('meaning', 'Search Bulgarian lexicon entries by descriptive meaning using English or Bulgarian concepts and approximate sense evidence. Returns open, non-official descriptive evidence.', 'required'),
     'bg_rules': ('rules', 'Search original Bulgarian grammar, punctuation and spelling cards by keyword. A blank query lists cards. These are not official texts.', 'optional'),
     'bg_section': ('section', 'Browse thematic groups (orthography, grammar, punctuation, capitalization, compounds, names, formatting), known official БЕРОН section IDs, card IDs or exact reference URLs. Never requests a website.', 'required'),
@@ -117,11 +118,12 @@ def classify(value, mode):
     return safe_pieces(value), {}
 
 
-def read_backend(command, query, semantic_pack=None, semantic_strategy='fused', *, valency_filters=None):
+def read_backend(command, query, semantic_pack=None, semantic_strategy='fused', *, valency_filters=None, ask_scope=None):
     args = [sys.executable, '-B', str(CLI)]
     if command=='ask' and semantic_pack:
         args += ['--semantic-pack',semantic_pack,'--semantic-strategy',semantic_strategy]
     args += [command]
+    if command=='ask' and ask_scope is not None:args.append('--scope='+ask_scope)
     if command == 'valency':
         args += ['--limit', '100']
         for field in ('preposition', 'definition_contains'):
@@ -149,9 +151,10 @@ def schema(qkind):
             props['query']['maxLength'] = 256
             for field in ('preposition','definition_contains'):
                 props[field] = {'type':'string','minLength':1,'maxLength':256}
-        if qkind in ('required','valency'):
+        if qkind in ('required','valency','ask'):
             props['query']['minLength'] = 1
             out['required'] = ['query']
+    if qkind=='ask':props['scope']={'type':'string','enum':list(SCOPE_GROUPS),'description':'Optional explicitly selected local group; omit to search all notes and pointers.'}
     return out
 
 
@@ -160,6 +163,9 @@ def parse_args(arguments, qkind):
         raise RPCError(-32602, 'arguments must be a JSON object')
     allowed = {'offset','limit'} if qkind == 'none' else {'offset','limit','query'}
     if qkind == 'valency': allowed.update(('preposition','definition_contains'))
+    if qkind == 'ask':allowed.add('scope')
+    if qkind=='ask' and 'scope' in arguments and (not isinstance(arguments['scope'],str) or arguments['scope'] not in SCOPE_GROUPS):
+        raise RPCError(-32602,'scope must be one of the supported explicit thematic groups')
     if set(arguments) - allowed:
         raise RPCError(-32602, 'Unexpected tool arguments')
     offset = arguments.get('offset',0)
@@ -167,7 +173,7 @@ def parse_args(arguments, qkind):
     if type(offset) is not int or not 0 <= offset <= 1000000 or type(limit) is not int or not 1 <= limit <= MAX_LIMIT:
         raise RPCError(-32602, 'offset must be 0..1000000 and limit must be 1..25')
     query = None if qkind == 'none' else arguments.get('query','')
-    if qkind != 'none' and (not isinstance(query,str) or len(query)>512 or '\x00' in query or (qkind=='required' and not query.strip())):
+    if qkind != 'none' and (not isinstance(query,str) or len(query)>512 or '\x00' in query or (qkind in ('required','ask') and not query.strip())):
         raise RPCError(-32602, 'query must be a UTF-8 string of at most 512 characters (nonblank for this tool)')
     if isinstance(query,str):
         try: query.encode('utf-8')
@@ -207,6 +213,8 @@ class Server:
                 args = params.get('arguments',{})
                 filters = {k:args[k] for k in ('preposition','definition_contains') if k in args}
                 value = read_backend(mode,query,self.semantic_pack,self.semantic_strategy,valency_filters=filters)
+            elif mode == 'ask':
+                value = read_backend(mode,query,self.semantic_pack,self.semantic_strategy,ask_scope=params.get('arguments',{}).get('scope'))
             else:
                 value = read_backend(mode,query,self.semantic_pack,self.semantic_strategy)
             data, metadata = classify(value,mode)

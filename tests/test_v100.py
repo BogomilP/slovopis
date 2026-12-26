@@ -10,9 +10,9 @@ def cli(*args):return json.loads(subprocess.check_output([sys.executable,'-B',st
 class TestV100(unittest.TestCase):
  def test_new_card_count_and_prior_exact(self):
   cards=json.loads((ROOT/'references/editorial-cards.json').read_text())
-  self.assertEqual(len(cards),494);self.assertEqual(len({c['id'] for c in cards}),494)
+  self.assertEqual(len(cards),530);self.assertEqual(len({c['id'] for c in cards}),530)
   self.assertEqual(hashlib.sha256((json.dumps(cards[:456],ensure_ascii=False,indent=2)+'\n').encode()).hexdigest(),'b345662719552a154c83ed2f1532a294c44ffdc5d4886173b151de092de07f79')
-  for prefix,count in [('orth',6),('gram',8),('comp',10),('punct',5),('cap',9)]:self.assertEqual(sum(c['id'].startswith(prefix+'-v100-') for c in cards[456:]),count)
+  for prefix,count in [('orth',6),('gram',8),('comp',10),('punct',5),('cap',9)]:self.assertEqual(sum(c['id'].startswith(prefix+'-v100-') for c in cards[456:494]),count)
  def test_exact_card_retrieval_and_source_qualification(self):
   ids=['gram-v100-count-day-exception','gram-v100-count-son-exception','cap-v100-symbolic-common-noun','cap-v100-numbered-document-name','comp-v100-negative-participle-function','orth-v100-break-initialism']
   for id in ids:
@@ -23,9 +23,18 @@ class TestV100(unittest.TestCase):
  def test_incremental_source_delta_mcp(self):
   c=Client();self.addCleanup(c.close);c.initialize()
   p=c.call('bg_beron_coverage',limit=12)['result']['structuredContent']
-  self.assertEqual(p['metadata']['metrics']['cited_cards_or_topics_ids'],246)
-  self.assertEqual(len(p['metadata']['incremental_delta']['new_reference_ids']),8)
-  self.assertEqual(p['metadata']['navigation_snapshot_validation']['method'],'incremental_verified_delta_from_v090')
+  # Preserve the frozen v0.10 snapshot, independently of the current MCP view.
+  raw=(ROOT/'references/BERON-COVERAGE-v100.json').read_bytes()
+  self.assertEqual(hashlib.sha256(raw).hexdigest(),'e3ae1762b5a7a5dce25d20829871f004cdab8a18fb8e706f5a28832cf6abd024')
+  historical=json.loads(raw)
+  self.assertEqual(historical['edition'],'0.10.0')
+  self.assertEqual(historical['metrics']['cited_cards_or_topics_ids'],246)
+  self.assertEqual(len(historical['incremental_delta']['new_reference_ids']),8)
+  self.assertEqual(historical['navigation_snapshot_validation']['method'],'incremental_verified_delta_from_v090')
+  self.assertEqual(p['metadata']['edition'],'0.11.0')
+  self.assertEqual(p['metadata']['metrics']['cited_cards_or_topics_ids'],257)
+  self.assertEqual(len(p['metadata']['incremental_delta']['new_reference_ids']),11)
+  self.assertEqual([x['id'] for x in p['metadata']['incremental_delta']['promoted_pointer_ids']],[96])
   self.assertFalse(any(p['metadata']['official_data_offline'].values()))
   self.assertEqual(len(c.request('tools/list')['result']['tools']),22)
 if __name__=='__main__':unittest.main()
