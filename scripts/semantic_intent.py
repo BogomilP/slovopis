@@ -55,7 +55,7 @@ def corpus(root=ROOT):
  docs=[];views=[]
  for c in cards:
   cid=c["id"]
-  docs.append(dict(kind="card",id=cid,title=c["title"],body=c["body"],example=c["example"],url=c["url"],group=c["group"],caveat="Original guidance, not the complete official text."))
+  docs.append(dict(kind="card",id=cid,title=c["title"],body=c["body"],example=c["example"],url=c["url"],supporting_urls=c.get("supporting_urls",[]),group=c["group"],caveat="Original guidance, not the complete official text."))
   topic=" • ".join(str(c.get(k,"")) for k in ("title","en","group") if c.get(k))
   cues=" ".join([topic,str(c.get("tags","")),str(aliases.get(cid,""))])
   views.append((cues," ".join((topic,c["body"],"Example / Пример: "+c["example"]))))
@@ -165,7 +165,7 @@ def ask(q,pack=None,limit=5,strategy="fused"):
   if not base["results"] and not(top>=.82 and cue_rank<=5 and body_rank<=5):
    return dict(base,semantic={"status":"abstained","top_cosine":round(top,5),"margin":round(gap,5),"model":MODEL_ID,"revision":REV})
   # Exact IDs / explicit official sections cannot be overridden by semantic similarity.
-  exact=[c["id"] for c in base["results"] if normal(q) in (c["id"],c.get("url","").rstrip("/").lower()) or (q.strip().isdigit() and c.get("url","").rstrip("/").endswith("/"+q.strip()))]
+  exact=[c["id"] for c in base["results"] if normal(q)==c["id"] or any(normal(q).rstrip("/")==u.rstrip("/").lower() or (q.strip().isdigit() and u.rstrip("/")=="https://beron.mon.bg/rechnik/"+q.strip()) for u in [c.get("url",""),*c.get("supporting_urls",[])])]
   lrank=[c["id"] for c in base["results"]]
   semids=[docs[i]["id"] for i in semantic_order if float(sim[i])>=max(.76,top-.065)]
   semantic_candidates=[{**docs[i],"semantic_rank":r+1,"semantic_cosine":round(float(sim[i]),5),"confidence":"possible match"} for r,i in enumerate(semantic_order[:limit]) if float(sim[i])>=max(.76,top-.065)]

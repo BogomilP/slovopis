@@ -35,21 +35,23 @@ def ask(q,limit=5):
  mag=math.sqrt(sum(v*v for v in qv)) or 1; qv=[v/mag for v in qv]
  out=[]
  for x in D:
+  refs=[x['url'],*x.get('supporting_urls',[])]
+  exact=normal(q)==x['id'] or any(normal(q).rstrip('/')==u.rstrip('/').lower() or (q.strip().isdigit() and u.rstrip('/')=='https://beron.mon.bg/rechnik/'+q.strip()) for u in refs)
   hits=[t for t in iq if t in x['weights']]; terms=list(dict.fromkeys(why[t] for t in hits));lex=sum(iq[t]*x['weights'][t]*features[t] for t in hits)
   cos=max(0.,sum(a*b for a,b in zip(qv,x['vector']))/100.)
   routed=[]
   for route in d.get('routes',[]):
    if x['id'] not in route['targets']:continue
    if all(any((t.startswith(c[:-1]) if c.endswith('*') else t==c) for t in raw for c in group) for group in route['groups']):routed.append(route['boost'])
-  if not hits and not routed:continue
+  if not hits and not routed and not exact:continue
   # Lexical anchors are essential. Latent matches alone are too prone to confident false positives here.
   base=lex*(.7+.3*len(terms)/(len(qs) or 1))+3.8*cos+max(routed,default=0)
-  if normal(q) in (x['id'],x.get('url','').rstrip('/').lower()) or (q.strip().isdigit() and x['url'].rstrip('/').endswith('/'+q.strip())):base+=200
+  if exact:base+=200
   if x['kind']=='topic' and x['id'] not in d['target_topics']:base*=.63
   exact_count=sum(t in x['weights'] for t in qs if t in features)
-  confidence='strong match' if (exact_count>=2 and base>=10) or (routed and base>=16) else 'possible match'
+  confidence='strong match' if exact or (exact_count>=2 and base>=10) or (routed and base>=16) else 'possible match'
   if base<2.8:continue
-  o={k:v for k,v in x.items() if k not in ('weights','vector')};o.update(score=round(base,2),confidence=confidence,why=terms+(['domain context cues'] if routed else []),caveat='Original guidance, not the complete official text.' if x['kind']=='card' else 'Coverage map only; check whether local notes exist.');o['_exact_count']=exact_count;o['_routed']=bool(routed);out.append(o)
+  o={k:v for k,v in x.items() if k not in ('weights','vector')};o.update(score=round(base,2),confidence=confidence,why=terms+(['domain context cues'] if routed else []),caveat='Original guidance, not the complete official text.' if x['kind']=='card' else 'Coverage map only; check whether local notes exist.');o['_exact_count']=exact_count;o['_routed']=bool(routed) or exact;out.append(o)
  out.sort(key=lambda x:(-x['score'],x['id']))
  domain=any((t.startswith(c[:-1]) if c.endswith('*') else t==c) for t in raw for c in d.get('domain_anchors',[]))
  if len(raw)>=5 and not domain and out and not out[0]['_routed'] and out[0]['_exact_count']<2:out=[]

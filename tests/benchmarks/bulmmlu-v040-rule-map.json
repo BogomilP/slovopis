@@ -1,0 +1,1030 @@
+{
+  "version": 1,
+  "source": {
+    "repository": "https://github.com/DCL-IBL/BulMMLU-Dataset",
+    "commit": "6400a54722da54c45c09fafdcf81a5761fdd4e63",
+    "file": "BulMMLU/Test/Spelling and Grammar.csv",
+    "git_blob": "3b3e645d95453735ba30c54ade53c863f759a6fc",
+    "sha256": "b8ea43e70314386917ef302a25cf672f93759de9f2af43c51862ad1cee8ee2f9",
+    "bytes": 50452,
+    "source_license": "CC BY 4.0 (repository README)",
+    "readme_blob": "fb7b35de25874825762d2f84cd656da02bae0017"
+  },
+  "fixed_card_edition": {
+    "commit": "7faf800232bdd74b237b6e9dbe4c9ebb371be31d",
+    "count": 298,
+    "sha256": "ce9b5213f68a3da6caff9b1899eaed02871b76d2b819ea04025b02bdced39479"
+  },
+  "design": "All 118 rows, indexed from one; independently hand-coded from source questions and frozen 0.4.0 cards before retrieval. Mapping identifies directly applicable or partial rule evidence only, not a correct multiple-choice answer. No question, choices or answer key stored in mapping. No-cards and ambiguous rows are distinct; direct/partial retrieval metrics separate. Subject subtypes are clustered by design, not independent samples. No training or indexing benchmark material.",
+  "rows": [
+    {
+      "row": 1,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 2,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 3,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 4,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 5,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 6,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 7,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 8,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 9,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 10,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 11,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 12,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 13,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 14,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 15,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 16,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 17,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 18,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 19,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 20,
+      "category": "paronym_context",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexical choice by meaning; a generic spelling rule cannot settle a near-homograph in context."
+    },
+    {
+      "row": 21,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb",
+        "compound-participle"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 22,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb",
+        "compound-participle"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 23,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb",
+        "compound-participle"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 24,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb",
+        "compound-participle"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 25,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 26,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 27,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb",
+        "compound-participle"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 28,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 29,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 30,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 31,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 32,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 33,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 34,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 35,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 36,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 37,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb",
+        "compound-participle"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 38,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 39,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb",
+        "compound-participle"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 40,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 41,
+      "category": "adverb_adjective_compounding",
+      "coverage": "direct_rule",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "reason": "The local card addresses free adverb + adjective/participle vs established lexical unit; exact word still requires lexical verification."
+    },
+    {
+      "row": 42,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 43,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 44,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 45,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-overview"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 46,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-overview"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 47,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-overview"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 48,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-overview"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 49,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-overview"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 50,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-overview"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 51,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 52,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 53,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 54,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 55,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 56,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 57,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 58,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 59,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 60,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 61,
+      "category": "noun_compounding",
+      "coverage": "partial_rule",
+      "targets": [
+        "compound-prefix-borrowed",
+        "compound-foreign-independent"
+      ],
+      "reason": "The local compound method offers relevant evidence, but particular established lexical forms/variants are not resolved by these cards alone."
+    },
+    {
+      "row": 62,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 63,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 64,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 65,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 66,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 67,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 68,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 69,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 70,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 71,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 72,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 73,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 74,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 75,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 76,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 77,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 78,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 79,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 80,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 81,
+      "category": "borrowed_noun_plural",
+      "coverage": "no_relevant_rule_card",
+      "targets": [],
+      "reason": "Lexically conditioned plural formation of borrowings; general count and gender guidance is not a sufficient relevant plural rule."
+    },
+    {
+      "row": 82,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender",
+        "gram-article-nested"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion. A subordinate-clause subject article is also relevant."
+    },
+    {
+      "row": 83,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender",
+        "gram-article-nested"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion. A subordinate-clause subject article is also relevant."
+    },
+    {
+      "row": 84,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 85,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 86,
+      "category": "initialism_gender_agreement",
+      "coverage": "ambiguous",
+      "targets": [],
+      "reason": "Alternative predicate noun designations can each independently be grammatical; no unique rule target assigned. Not assessing official answer correctness."
+    },
+    {
+      "row": 87,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 88,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 89,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 90,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 91,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 92,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 93,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 94,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 95,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 96,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 97,
+      "category": "initialism_gender_agreement",
+      "coverage": "partial_rule",
+      "targets": [
+        "gram-agree-gender"
+      ],
+      "reason": "General grammatical gender agreement is relevant but lacks explicit procedure for determining gender from an initialism expansion."
+    },
+    {
+      "row": 98,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 99,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 100,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 101,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 102,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 103,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 104,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 105,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 106,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 107,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 108,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 109,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 110,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 111,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 112,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 113,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 114,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 115,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 116,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 117,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    },
+    {
+      "row": 118,
+      "category": "complex_conjunction_vs_adverb",
+      "coverage": "partial_rule",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "reason": "Card gives the compound conjunction boundary and context caveat, but does not directly cover the source’s particular conjunction/adverb contrast in full."
+    }
+  ]
+}

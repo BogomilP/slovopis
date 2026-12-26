@@ -3298,5 +3298,682 @@
     "tags": "semicolon list with internal commas extended homogeneous phrases groups сложни изброени части точка и запетая еднородни части",
     "url": "https://beron.mon.bg/rechnik/2304",
     "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "gram-v050-thousand-gender",
+    "title": "Кой род има числителното пред „хиляди“?",
+    "en": "Gender of numerals before thousands",
+    "group": "Граматика / Числителни",
+    "body": "При съставно число определяй рода по отделните групи. Частта, която брои хиляди, се съобразява с женския род на хиляда, а последната част — с рода на броения предмет.",
+    "example": "Двайсет и една хиляди триста и два билета.",
+    "tags": "хиляда хиляди една две един два число род thousand gender compound number agreement",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2209",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5"
+    ]
+  },
+  {
+    "id": "gram-v050-age-gender",
+    "title": "За мъж на 41 години: един или една годишен?",
+    "en": "Gender inside a spelled-out age",
+    "group": "Граматика / Числителни",
+    "body": "Когато възрастта е изписана словом със съставно числително, последната единица се отнася до подразбиращото се години, а не до пола на човека. При цифри използвай обичайната форма с дефис.",
+    "example": "Четирийсет и една годишен спортист; 41-годишен спортист.",
+    "tags": "възраст годишен години една един forty-one-year-old age written-out gender",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2128",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5"
+    ]
+  },
+  {
+    "id": "gram-v050-cardinal-definite",
+    "title": "Къде се поставя членът в съставно бройно числително?",
+    "en": "Definiteness in compound cardinal numerals",
+    "group": "Граматика / Числителни",
+    "body": "Когато членуваш съставно бройно числително, членът стои върху първата му дума. Ако броят е по-голям от едно, обектът се брои според правилата за множествена или бройна форма, дори числото да завършва на един. Не пренасяй този модел автоматично върху редните числителни.",
+    "example": "Двайсетте и един доклада са приети. Сравни: Двайсет и първият доклад е приет.",
+    "tags": "членуване съставно бройно числително twenty-one definite cardinal ordinal count form",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5"
+    ]
+  },
+  {
+    "id": "gram-v050-personal-dushi",
+    "title": "Пет или петима души?",
+    "en": "Personal numeral with people",
+    "group": "Граматика / Числителни",
+    "body": "При броене на хора с думата души употребявай личната форма на числителното, когато тя съществува. Не разширявай това правило механично до всяко числително или всяко съществително.",
+    "example": "В комисията остават петима души. В залата остават пет стола.",
+    "tags": "петима души мъжколично числително брой хора participants personal numeral animate",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/1708",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5"
+    ]
+  },
+  {
+    "id": "gram-v050-optional-universal-oblique",
+    "title": "Всеки, всекиго или всекиму?",
+    "en": "Optional oblique forms of everyone",
+    "group": "Граматика / Местоимения",
+    "body": "В съвременния книжовен език всекиго е възможна, но не задължителна форма за допълнение. Всекиму също е допустимо за получател; на всеки е обичайна алтернатива. При назоваване на лице с кого, когото, някого и никого обаче спазвай установеното разграничение на граматичната роля.",
+    "example": "Входът е свободен за всеки/за всекиго. На всеки ще изпратя писмо / Всекиму ще изпратя писмо.",
+    "tags": "всекиго всекиму всеки universal pronoun oblique dative accusative optional",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2159",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2269",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5"
+    ]
+  },
+  {
+    "id": "gram-v050-existential-object",
+    "title": "Има ли някого, няма никого: коя форма?",
+    "en": "Object pronouns with existential има and няма",
+    "group": "Граматика / Местоимения",
+    "body": "Разграничавай безличното съобщение за наличие на човек от изречение, в което човекът е подлог. В първия случай проверката с го помага да откриеш допълнението; употреби съответната обектна форма.",
+    "example": "Има ли някого в коридора? В коридора няма никого. Никой не чака отвън.",
+    "tags": "има някого някой няма никого никой existential pronoun someone nobody object subject",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/296",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/1008",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5"
+    ]
+  },
+  {
+    "id": "gram-v050-corporate-relative",
+    "title": "Организация или човек: с който или с когото?",
+    "en": "Relative pronoun for institutions versus people",
+    "group": "Граматика / Местоимения",
+    "body": "Някои думи могат да назовават човек или организация. При съотнасяне към човек избирай когото за допълнение; когато същата дума назовава предприятие или друга институция, употребявай който.",
+    "example": "Доставчикът, с който подписахме договор (дружество). Доставчикът, с когото разговарях (човек).",
+    "tags": "доставчик партньор фирма организация с който с когото person non-person institution relative pronoun",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/672",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5"
+    ]
+  },
+  {
+    "id": "gram-v050-self-pronoun",
+    "title": "Когато действието е насочено към самия извършител",
+    "en": "Reflexive personal pronoun себе си",
+    "group": "Граматика / Местоимения",
+    "body": "Когато действието се отнася до същия човек, който го извършва, използвай възвратното местоимение себе си независимо от лицето. Употребата на мене си или него си в тази функция не е книжовна; при безлични изрази също провери към кого се отнася преживяването.",
+    "example": "Познаваме себе си добре.\nЯд ме е на себе си.",
+    "tags": "себе си мене си възвратно лично местоимение self myself reflexive pronoun emphasis",
+    "url": "https://ibl.bas.bg/pishi_pravilno/sebe-si-ili-mene-si/",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/rbe/%D1%81%D0%B5",
+      "https://ibl.bas.bg/rbe/%D1%81%D0%B8"
+    ]
+  },
+  {
+    "id": "gram-v050-control-possessor",
+    "title": "Чий е предметът след „помолих X да…“?",
+    "en": "Reflexive ownership in controlled да clauses",
+    "group": "Граматика / Местоимения",
+    "body": "В конструкция с да установи кой е подразбиращият се извършител именно на второто действие. Думата, която е допълнение към първия глагол, може да назовава този извършител. Възвратното притежателно местоимение в да-изречението се отнася към него.",
+    "example": "Помолихме певиците да опишат своята работа. Своята е работата на певиците, не на говорещите.",
+    "tags": "своята свой си подразбиращ подлог да изречение помолих control infinitive subordinate reflexive possession",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/mestoimeniya-1/2676",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/mestoimeniya-1"
+    ]
+  },
+  {
+    "id": "gram-v050-se-functions",
+    "title": "Какво означава „се“: себе си, един друг, или страдателна форма?",
+    "en": "Functions of се: reflexive, reciprocal and passive",
+    "group": "Граматика / Местоимения",
+    "body": "Не приемай, че всяко се има еднаква служба. Провери смисъла на конструкцията: действие спрямо извършителя, действие между участниците или действие, извършвано върху назования подлог. Има и глаголи, при които се е част от речниковата им форма.",
+    "example": "Мила се огледа (себе си). Двете приятелки се поздравиха (една друга). Офертите се оценяват от комисия (страдателна конструкция).",
+    "tags": "се възвратно взаимност страдателен залог passive reciprocal reflexive clitic se",
+    "url": "https://ibl.bas.bg/rbe/%D1%81%D0%B5",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/rbe/%D1%81%D0%B8"
+    ]
+  },
+  {
+    "id": "gram-v050-si-benefactive",
+    "title": "Кога „си“ не означава собственост?",
+    "en": "Functions of си beyond possession",
+    "group": "Граматика / Местоимения",
+    "body": "Си може да обозначи ползата за самия извършител, взаимно действие или да участва в установено значение на глагола. При редакция прецени цялата конструкция, вместо да заменяш всяко си с негов или своя.",
+    "example": "Той си направи сандвич. Децата си пишат съобщения. Тя си отдъхна.",
+    "tags": "си притежание възвратно дателно полза benefactive reciprocal clitic fixed verb possession",
+    "url": "https://ibl.bas.bg/rbe/%D1%81%D0%B8",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/rbe/%D1%81%D0%B5"
+    ]
+  },
+  {
+    "id": "gram-v050-whose-agreement",
+    "title": "Чийто, чиято или чиито: с коя дума се съгласува?",
+    "en": "Agreement of whose relative possessive pronoun",
+    "group": "Граматика / Съгласуване",
+    "body": "При относителното притежателно местоимение гледай рода и числото на притежаваното, а не на притежателя. Това помага и когато притежателят е в множествено число, но предметът е един.",
+    "example": "Читателите, чиято карта е изтекла, трябва да я подновят. Писателят, чиито книги пазим, ще дойде.",
+    "tags": "чийто чиято чието чиито whose relative possessive agreement possessed noun",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/2232",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3"
+    ]
+  },
+  {
+    "id": "gram-v050-shared-modifier-nearest",
+    "title": "Едно прилагателно пред две различни съществителни",
+    "en": "Shared modifier with mixed-gender nouns",
+    "group": "Граматика / Съгласуване",
+    "body": "Когато общото определение в единствено число пред две еднородни съществителни се отнася към първо име в единствено число, съобрази рода и члена с него. Ако обхватът е неясен, повтори определението към второто име. Моделът с две лични имена изисква отделна преценка.",
+    "example": "Разглеждаме новата стратегия и бюджет. За еднозначност: Разглеждаме новата стратегия и новия бюджет.",
+    "tags": "общо определение различен род първо съществително ambiguity nearest noun mixed gender modifier agreement",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/2240",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/836",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3"
+    ]
+  },
+  {
+    "id": "gram-v050-shared-modifier-persons",
+    "title": "Общо определение при две лични имена",
+    "en": "Plural common adjective with named individuals",
+    "group": "Граматика / Съгласуване",
+    "body": "При общо определение пред няколко лични имена множественото число може да покаже ясно, че описанието важи за всички. Ако определението е само за единия човек, използвай израз, който не приписва качеството на останалите.",
+    "example": "Ранените Борис и Мила бяха отведени в болница. Сравни: Борис, който беше ранен, и Мила бяха отведени в болница.",
+    "tags": "общо прилагателно две имена лица множествено число adjective scope proper names plural",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/836",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3"
+    ]
+  },
+  {
+    "id": "gram-v050-classifier-compound",
+    "title": "С кое име се съгласува прилагателното при „град държава“?",
+    "en": "Adjective with noun–noun label headed by град",
+    "group": "Граматика / Съгласуване",
+    "body": "При сложно название от две съществителни първо установи водещото име. В град държава това е град; пред него употребявай мъжки род. Не избирай рода само по думата, която е последна.",
+    "example": "Самостоятелният град държава разширява пристанището си.",
+    "tags": "град държава граматичен род главно съществително compound noun head classifier gender agreement",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/930",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3"
+    ]
+  },
+  {
+    "id": "gram-v050-twoqual-one-two",
+    "title": "Едно или две задължения: членуване и съгласуване",
+    "en": "Article and verb agreement when two qualifiers denote one or two referents",
+    "group": "Граматика / Съгласуване",
+    "body": "Две определения към едно име могат да описват една вещ или два различни обекта. Изричното членуване на всяко определение и множествено сказуемо отбелязват второто значение; използвай единствено число, когато става дума за една смислова единица.",
+    "example": "Моралното и юридическо задължение е изпълнено (едно). Моралното и юридическото задължение са изпълнени (две).",
+    "tags": "две прилагателни два обекта едно съществително членуване agreement shared noun one two referents",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1221",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10"
+    ]
+  },
+  {
+    "id": "gram-v050-one-of-relative",
+    "title": "Един от хората, които…: с кого се съгласува относителното изречение?",
+    "en": "Agreement in one-of-the-people-who constructions",
+    "group": "Граматика / Съгласуване",
+    "body": "Ако относителното изречение ограничава групата, формата които се съгласува с нейната множественост. В употребата се среща единствено число при отнасяне към отделния човек, но това може да обърка връзката; за редактиран книжовен текст преформулирай двусмисленото.",
+    "example": "Това е един от инженерите, които работят по моста. Ако целта е да отличиш конкретния: Този инженер от екипа работи по моста.",
+    "tags": "един от които който group antecedent one of those who relative agreement plural semantic scope",
+    "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=33",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10"
+    ]
+  },
+  {
+    "id": "gram-v050-place-name-gender",
+    "title": "Род на географско име със или без „град“",
+    "en": "Gender agreement of place name versus generic label",
+    "group": "Граматика / Съгласуване",
+    "body": "Когато географското име е самостоятелен подлог, съобразявай сказуемото с граматичния му род. Когато въвеждащото нарицателно е част от подлога и е водещото име, то определя рода.",
+    "example": "Венеция е била важен търговски център. Град Венеция е бил важен търговски център.",
+    "tags": "Венеция град била бил име географско име place name gender agreement classifier",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/654",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10"
+    ]
+  },
+  {
+    "id": "gram-v050-greeting-gender",
+    "title": "„Добре заварил“ или „добре заварила“?",
+    "en": "Gender of speaker in return greeting",
+    "group": "Граматика / Съгласуване",
+    "body": "В отговора добре заварил(а) окончанието сочи човека, който отговаря, а не онзи, когото поздравява. Представи си пропуснатото аз.",
+    "example": "– Добре дошла, Неда. – Добре заварила, Павле. (Отговаря Неда.)",
+    "tags": "поздрав добре дошъл дошла заварил заварила род говорещ greeting speaker gender",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1835",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10"
+    ]
+  },
+  {
+    "id": "gram-v050-negative-imperative",
+    "title": "Забрана при свършен и несвършен глагол",
+    "en": "Negative imperative and verb aspect",
+    "group": "Граматика / Глаголи",
+    "body": "За пряка забрана с не и проста повелителна форма използвай глагол от несвършен вид. Ако искаш да назовеш конкретен нежелан резултат със свършен глагол, конструкцията с недей да или недейте да е възможна.",
+    "example": "Не чупи клона! Недей да го счупиш!",
+    "tags": "не чупи не счупи отрицателна повелителна форма забрана свършен несвършен вид negative imperative aspect",
+    "url": "https://ibl.bas.bg/pishi_pravilno/zashto-greshim-pri-prostite-otritsatelni-formi-za-povelitelno-naklonenie/",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/pishi_pravilno/nedey-da-greshish-formi-s-nedey-nedeyte/"
+    ]
+  },
+  {
+    "id": "gram-v050-nedey-construction",
+    "title": "Каква глаголна форма следва след „недей“?",
+    "en": "Verb form after недей / недейте",
+    "group": "Граматика / Глаголи",
+    "body": "В неутрален текст предпочитай недей/недейте с да и съответната лична форма. Допустим е и все по-рядко употребяваният съкратен инфинитив без да. Не го смесвай с повелителната форма: съчетание като недей пипай не следва този модел.",
+    "example": "Недей да пипаш кабела! Недейте да пипате кабела!",
+    "tags": "недей недейте да пипай пипаш повелително наклонение prohibition auxiliary imperative reduced infinitive",
+    "url": "https://ibl.bas.bg/pishi_pravilno/nedey-da-greshish-formi-s-nedey-nedeyte/",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/pishi_pravilno/zashto-greshim-pri-prostite-otritsatelni-formi-za-povelitelno-naklonenie/"
+    ]
+  },
+  {
+    "id": "gram-v050-participles-imperfect-aorist",
+    "title": "Ходели или ходили при преразказ?",
+    "en": "Imperfect versus aorist active participles",
+    "group": "Граматика / Глаголи",
+    "body": "Различавай формата, която представя минало продължително или обичайно действие, от формата за минало действие, представено като цяло. В преразказа тази разлика може да се прояви без отделна промяна на глаголния вид. Не решавай избора само по окончанието.",
+    "example": "Съседите разказаха, че през зимата ходели до града всеки ден. Чух, че вчера ходили до града за лекарства.",
+    "tags": "ходели ходили минало несвършено свършено деятелно причастие aorist imperfect renarrative reported speech",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1268",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8"
+    ]
+  },
+  {
+    "id": "gram-v050-participles-passive-aspect",
+    "title": "Разхвърлени или разхвърляни?",
+    "en": "Passive participle from perfective versus imperfective verb",
+    "group": "Граматика / Глаголи",
+    "body": "Формата на страдателното причастие зависи и от глагола, от който го образуваш. Разграничението между разхвърля и разхвърлям може да предаде различен поглед към действието — например резултат от едно действие или повторяемо действие.",
+    "example": "Вестниците са разхвърлени по дивана. Тези книжа бяха разхвърляни из стаята всеки ден.",
+    "tags": "разхвърлен разхвърлян минало страдателно причастие глаголен вид passive participle imperfective perfective",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1040",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8"
+    ]
+  },
+  {
+    "id": "gram-v050-uchasht-participle",
+    "title": "Учащ и учещ: коя форма в коя служба?",
+    "en": "Lexical noun учащ versus participle учещ",
+    "group": "Граматика / Глаголи",
+    "body": "Учащ функционира като съществително название на човек, който се обучава; не го използвай като произволна причастна форма. Учещ (се) е причастие и в зависимост от контекста може да се употреби прилагателно или като съществително.",
+    "example": "Учещият се архитект посещава курс. Залата е за учащи.",
+    "tags": "учащ учащи учещ учещи сегашно деятелно причастие lexicalized noun student studying participle",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1172",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8"
+    ]
+  },
+  {
+    "id": "gram-v050-passive-doublet",
+    "title": "Залян или залят: допустими вариантни причастия",
+    "en": "Accepted passive participle alternants",
+    "group": "Граматика / Глаголи",
+    "body": "Някои страдателни причастия имат повече от една книжовна форма. За заливането от вода са допустими залян и залят. Проверявай конкретната дума, вместо да приемаш, че -н и -т са взаимозаменими във всички глаголи.",
+    "example": "След бурята проходът беше залят/залян с вода.",
+    "tags": "залян залят дублет минало страдателно причастие passive participle alternative doublet",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1847",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8"
+    ]
+  },
+  {
+    "id": "gram-v050-future-copula",
+    "title": "Ще съм или ще бъда?",
+    "en": "Future forms of the copula",
+    "group": "Граматика / Глаголи",
+    "body": "За бъдещо състояние могат да се използват както ще съм, така и ще бъда. Не редактирай едната форма като грешна само заради личния си стил; контекстът може да обясни предпочитанието.",
+    "example": "Утре ще съм в офиса. Утре ще бъда в офиса.",
+    "tags": "ще съм ще бъда съм бъдеще време copula future be alternative forms",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1151",
+    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8"
+    ]
+  },
+  {
+    "id": "gram-v050-homograph-chete",
+    "title": "„Чете“ като сегашна или минала форма",
+    "en": "Present/aorist homograph distinguished by context and stress",
+    "group": "Граматика / Глаголи",
+    "body": "При някои глаголи сегашната и миналата свършена форма изглеждат еднакво без знак за ударение. При чете различавай времето според контекста и произношението; в обикновен текст ударението не е задължително.",
+    "example": "Елица четѐ протокола сега. Елица чѐте протокола вчера.",
+    "tags": "чете чéте четѐ чѐте ударение многозначна глаголна форма homograph stress present aorist tense",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-tcheteneto-mezhdu-redovete-i-morfologiyata/",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/pishi_pravilno/osobenosti-na-minalo-svarsheno-vreme/"
+    ]
+  },
+  {
+    "id": "gram-v050-aorist-vowels",
+    "title": "Форми на донеса и други подобни глаголи в минало свършено време",
+    "en": "Vowel variation in common aorist forms",
+    "group": "Граматика / Глаголи",
+    "body": "При определени глаголи формите на минало свършено време се образуват с различни гласни в отделните лица. Проверявай конкретната глаголна парадигма, вместо да уеднаквяваш механично всички лица.",
+    "example": "Вчера аз донесох писмото; ти донесе папката.",
+    "tags": "донесох донесе донесохме минало свършено време аорист vowel alternation person conjugation",
+    "url": "https://ibl.bas.bg/pishi_pravilno/osobenosti-na-minalo-svarsheno-vreme/",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8"
+    ]
+  },
+  {
+    "id": "gram-v050-clitic-position",
+    "title": "Къде стои „си е“ при минало неопределено време?",
+    "en": "Position of clitics and auxiliary in perfect constructions",
+    "group": "Граматика / Глаголи",
+    "body": "В трето лице, единствено число, при глагол със се или си в минало неопределено време кратката местоименна форма стои пред спомагателното е, но позицията на причастието може да се промени. Не пренасяй този словоред механично към другите лица и конструкции.",
+    "example": "Той си е представил победата. Представил си е победата.\nВ първо лице: Аз съм си представил победата. Представил съм си победата.",
+    "tags": "си е е си клитики кратко местоимение спомагателен глагол словоред perfect auxiliary pronoun word order clitic",
+    "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=32",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/rbe/%D1%81%D0%B8"
+    ]
+  },
+  {
+    "id": "usage-v050-address",
+    "title": "Адресат или адресант: кой изпраща и кой получава?",
+    "en": "Addressee versus sender",
+    "group": "Лексика / Пароними",
+    "body": "При описание на обмен на писма или съобщения различавай ролите по посоката на изпращане. Адресант е този, от когото тръгва посланието; адресат е този, към когото е насочено.",
+    "example": "Ако Мария прати покана на Теодор, Мария е адресантът, а Теодор — адресатът.",
+    "tags": "адресат адресант подател получател пратка писмо paronym sender recipient addressee addressor",
+    "url": "https://ibl.bas.bg/rbe/%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0%D1%82",
+    "authority": "Original descriptive usage guidance; linked primary linguistic reference is online, not copied. Not an exhaustive dictionary entry.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/rbe/%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0%D0%BD%D1%82",
+      "https://ibl.bas.bg/pishi_pravilno/paronimiya-i-tchetene/"
+    ]
+  },
+  {
+    "id": "usage-v050-effective",
+    "title": "Ефектен или ефективен: впечатление и резултат",
+    "en": "Striking versus effective",
+    "group": "Лексика / Пароними",
+    "body": "За нещо, което привлича погледа или прави впечатление, обикновено избирай ефектен. За действие, решение или метод, които постигат желания резултат, по-подходящо е ефективен. Някои значения се доближават; провери какво точно твърдиш.",
+    "example": "Дизайнерът измисли ефектна витрина. Новата процедура се оказа ефективна при обработването на заявките.",
+    "tags": "ефектен ефективен впечатляващ резултатен ефикасен ефект effective efficient striking impactful paronym",
+    "url": "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
+    "authority": "Original descriptive usage guidance; linked primary linguistic reference is online, not copied. Not an exhaustive dictionary entry.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/pishi_pravilno/paronimiya-i-tchetene/"
+    ]
+  },
+  {
+    "id": "usage-v050-tact",
+    "title": "Тактичен и тактически — различни качества",
+    "en": "Tactful versus tactical",
+    "group": "Лексика / Пароними",
+    "body": "Тактичен описва деликатност и усет към другите хора; тактически се отнася до тактика и избор на способ за действие. Говоренето с такт не е само по себе си тактически ход.",
+    "example": "Лекарят беше тактичен при разговора. Отборът направи тактическа промяна на почивката.",
+    "tags": "тактичен тактически деликатен тактика такт tactful tactical considerate strategy paronym",
+    "url": "https://ibl.bas.bg/rbe/%D1%82%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D0%BD",
+    "authority": "Original descriptive usage guidance; linked primary linguistic reference is online, not copied. Not an exhaustive dictionary entry.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/rbe/%D1%82%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8",
+      "https://ibl.bas.bg/pishi_pravilno/paronimiya-i-tchetene/"
+    ]
+  },
+  {
+    "id": "usage-v050-address-circulation",
+    "title": "Обръщение или обращение?",
+    "en": "Form of address versus circulation",
+    "group": "Лексика / Пароними",
+    "body": "При назоваване на думи към събеседник използвай обръщение. В значения като движение на пари или стоки е обращение. В сложни думи запази подходящата основа според смисъла.",
+    "example": "„Уважаеми колеги“ е обръщение. Старите монети постепенно излизат от обращение.",
+    "tags": "обръщение обращение обръщам обращение пари стоки currency circulation salutation vocative paronym",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/628",
+    "authority": "Original descriptive usage guidance; linked primary linguistic reference is online, not copied. Not an exhaustive dictionary entry.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/a-ili-7/2221"
+    ]
+  },
+  {
+    "id": "usage-v050-epidemic",
+    "title": "Епидемичен или епидемиологичен?",
+    "en": "Epidemic versus epidemiological",
+    "group": "Лексика / Пароними",
+    "body": "Епидемичен свързва назованото явление с епидемия. Епидемиологичен го свързва с изследването на разпространението и причините за заболяванията. Когато мерките са насочени срещу епидемия, препоръчителното название е противоепидемични.",
+    "example": "Епидемичният взрив доведе до ограничаване на посещенията. Университетът организира епидемиологично проучване.",
+    "tags": "епидемичен епидемиологичен епидемия епидемиология противоепидемичен outbreak epidemic epidemiological paronym",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2201",
+    "authority": "Original descriptive usage guidance; linked primary linguistic reference is online, not copied. Not an exhaustive dictionary entry.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2202"
+    ]
+  },
+  {
+    "id": "usage-v050-innovation",
+    "title": "Иновационен или иновативен: кое е подходящо?",
+    "en": "Innovation-related versus innovative",
+    "group": "Лексика / Пароними",
+    "body": "Двете думи се припокриват при технологии, подходи или продукти. Иновационен е по-обща връзка с иновациите, докато иновативен може да назовава лично качество: способността да се създава или въвежда новото. Не заменяй едната с другата механично във всеки контекст.",
+    "example": "Програмата финансира иновационни проекти. Тя е иновативна преподавателка.",
+    "tags": "иновативен иновационен иновации innovative innovation-related person adjectival collocation paronym",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2125",
+    "authority": "Original descriptive usage guidance; linked primary linguistic reference is online, not copied. Not an exhaustive dictionary entry.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/pishi_pravilno/inovatsionen-i-inovativen/"
+    ]
+  },
+  {
+    "id": "usage-v050-prefix-transfer",
+    "title": "Превеждам или привеждам?",
+    "en": "Distinguish пре- and при- in related verbs",
+    "group": "Лексика / Пароними",
+    "body": "За прехвърляне на сума или предаване на текст на друг език е подходящо превеждам. За въвеждане в определено състояние или посочване на аргументи се използва привеждам. Различната представка променя значението, не само правописа.",
+    "example": "Ще преведа таксата в понеделник. Техниците привеждат системата в работно състояние.",
+    "tags": "превеждам привеждам превод пари преведа приведа translation transfer payment bring into condition prefix paronym",
+    "url": "https://ibl.bas.bg/pishi_pravilno/glavoboliya-s-predstavkite/",
+    "authority": "Original descriptive usage guidance; linked primary linguistic reference is online, not copied. Not an exhaustive dictionary entry.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/pishi_pravilno/paronimiya-i-tchetene/"
+    ]
+  },
+  {
+    "id": "usage-v050-mail-plural",
+    "title": "Имейли и мейлове: различни окончания",
+    "en": "Email and mail plural versus count forms",
+    "group": "Граматика / Число на съществителните",
+    "body": "Две широко употребявани заемки с близко значение имат различни обикновени множествени форми: имейли и мейлове. След числително при тези предметни значения употребявай бройните имейла и мейла. Мейл е по-разговорна дума; за неутрален текст предпочети имейл или електронно писмо.",
+    "example": "Новите имейли пристигнаха сутринта. Изтрих три стари мейла.",
+    "tags": "имейл мейл имейли мейлове имейла мейла plural loanword email count form",
+    "url": "https://ibl.bas.bg/pishi_pravilno/pravilno-e-da-se-pishe-imeyl-i-meyl/",
+    "authority": "Original practical normative note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2"
+    ]
+  },
+  {
+    "id": "usage-v050-podcast-plural",
+    "title": "Подкасти или подкастове?",
+    "en": "Recommended plural of podcast",
+    "group": "Граматика / Число на съществителните",
+    "body": "За аудио или видео поредицата подкаст предпочитай множествената форма подкасти според езиковата консултация на ИБЕ. Това е препоръка за конкретна заемка, а не доказателство, че всяко друго разговорно окончание е системно недопустимо.",
+    "example": "Абонирахме се за нови научнопопулярни подкасти.",
+    "tags": "подкаст подкасти подкастове podcast plural recommendation borrowed word",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/1322-chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove1/1657",
+    "authority": "Original practical normative note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2"
+    ]
+  },
+  {
+    "id": "usage-v050-studio-plural",
+    "title": "Студио в множествено число",
+    "en": "Plural and stress of studio",
+    "group": "Граматика / Число на съществителните",
+    "body": "За студио обикновената множествена форма е студиа. Допустими са две ударения в множественото число; в обикновен писмен текст знак за ударение не е необходим.",
+    "example": "Двете звукозаписни студиа са в една и съща сграда. При означаване на ударение: сту̀диа / студиа̀.",
+    "tags": "студио студиа студия ударение plural studio stress doublet borrowed noun",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/173",
+    "authority": "Original practical normative note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2"
+    ]
+  },
+  {
+    "id": "usage-v050-cappuccino-plural",
+    "title": "Как да поръчам повече от едно капучино?",
+    "en": "Counting cappuccino without inventing a plural",
+    "group": "Граматика / Число на съществителните",
+    "body": "В книжовна употреба капучино няма отделна множествена форма. При поръчка на няколко напитки използвай единица за броене, вместо да създаваш окончание по аналогия с други заемки.",
+    "example": "За масата до прозореца са нужни четири чаши капучино.",
+    "tags": "капучино капучина капучини неброимо plural loanword mass noun cappuccino count order cups",
+    "url": "https://ibl.bas.bg/pishi_pravilno/kak-e-pravilno-da-si-poratchame-povetche-ot-edno-kaputchino/",
+    "authority": "Original practical normative note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2"
+    ]
+  },
+  {
+    "id": "usage-v050-component-gender",
+    "title": "Компонент или компонента в единствено число?",
+    "en": "Grammatical gender and count form of component",
+    "group": "Граматика / Род и съкращения",
+    "body": "Компонент е име от мъжки род. Формата компонента може да е кратко членувана или бройна, но не е основна форма от женски род. Съгласувай прилагателното и избирай члена според синтаксиса.",
+    "example": "Основният компонент е повреден. Смених основния компонент. Имаме два резервни компонента.",
+    "tags": "компонент компонента компонентът род мъжки съставка component gender masculine count definite article",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/1672",
+    "authority": "Original practical normative note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2"
+    ]
+  },
+  {
+    "id": "usage-v050-guru-gender",
+    "title": "Гуру: род и броене",
+    "en": "Grammatical gender and counting guru",
+    "group": "Граматика / Род и съкращения",
+    "body": "Не определяй рода на дума само по последната гласна. В книжовния език гуру е от мъжки род, независимо от окончанието -у; при числително за хора се употребява формата гуру.",
+    "example": "Местният гуру води лекции. На конференцията присъстваха двама гуру.",
+    "tags": "гуру род мъжки на у думи заемки guru noun gender human numeral invariable",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/1528",
+    "authority": "Original practical normative note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2"
+    ]
+  },
+  {
+    "id": "usage-v050-initial-quotes",
+    "title": "Кавички и малки букви в инициалните съкращения",
+    "en": "Quotation marks and conventional lowercase initialisms",
+    "group": "Граматика / Род и съкращения",
+    "body": "Когато съкращаваш съставно название до начални букви, не пренасяй вътрешните кавички на разгънатото име върху отделните букви. Общата традиция е главни букви, но някои установени съкращения имат малки букви. Проверявай конкретното съкращение, а не измисляй нов регистър.",
+    "example": "Проверката е възложена на ДАНС. Пътуваме с жп транспорт.",
+    "tags": "инициални съкращения абревиатура кавички главни малки букви ДАНС жп acronym initialism quotation case",
+    "url": "https://beron.mon.bg/rechnik/1910",
+    "authority": "Original practical normative note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1898"
+    ]
+  },
+  {
+    "id": "usage-v050-bot-compounds",
+    "title": "Чатбот и чат бот; спамбот и спам бот",
+    "en": "Alternative spelling of evolving digital compounds",
+    "group": "Слято, полуслято и разделно писане / Диагностични случаи",
+    "body": "Когато чуждата съставка вече съществува като отделна дума в български, може да се появи и конкурентно разделно изписване на сложното название. При чатбот/чат бот и спамбот/спам бот ИБЕ допуска вариантност. Избери последователен запис; това не означава, че дефисът е универсална алтернатива.",
+    "example": "Нашият чатбот отговаря на въпросите. Филтърът блокира спам бот.",
+    "tags": "чатбот чат бот спамбот спам бот chatbot spam bot spelling compound alternatives digital",
+    "url": "https://ibl.bas.bg/pishi_pravilno/botove-debnat-otvsyakade/",
+    "authority": "Original practical normative note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1578"
+    ]
+  },
+  {
+    "id": "usage-v050-near-to",
+    "title": "Напът или на път?",
+    "en": "About to versus on the way",
+    "group": "Слято, полуслято и разделно писане / Диагностични случаи",
+    "body": "Ако изразът означава, че нещо скоро ще стане, употребявай слятата форма напът. Ако описваш пътуване по или към даден маршрут, на и път остават отделни.",
+    "example": "Екипът е напът да приключи проекта. Екипът е на път към офиса.",
+    "tags": "напът на път предстои скоро пътуване fused adverb about to on the way diagnostic",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2174",
+    "authority": "Original practical normative note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/316"
+    ]
+  },
+  {
+    "id": "usage-v050-comparison-conjunction",
+    "title": "Отколкото и доколкото при свързване на изречения",
+    "en": "Comparison and extent conjunctions",
+    "group": "Слято, полуслято и разделно писане / Съюзи и предлози",
+    "body": "Когато въвеждаш съпоставка, използвай отколкото; когато въвеждаш граница на знанието или твърдението, използвай доколкото. В различна конструкция, където от или до е действителен предлог към отделна дума или група, не сливай частите само по слух.",
+    "example": "Пътуването продължи повече, отколкото очаквахме. Доколкото знам, залата е отворена. До колко часа работи залата?",
+    "tags": "отколкото доколкото от колкото до колко than insofar as extent comparison fused conjunction",
+    "url": "https://beron.mon.bg/rechnik/1402",
+    "authority": "Original practical normative note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2245"
+    ]
+  },
+  {
+    "id": "usage-v050-temporal-conjunction",
+    "title": "Докато и откогато; след като и преди да",
+    "en": "Fused versus multiword temporal conjunctions",
+    "group": "Слято, полуслято и разделно писане / Съюзи и предлози",
+    "body": "За съюзите докато и откогато употребявай една дума. В многословните връзки след като и преди да запази интервала, независимо че въвеждат едно подчинено изречение. Не извеждай писането единствено от функцията на съюза.",
+    "example": "Докато печката загрява, нарежи зеленчуците. Откогато се преместихме, пътуваме по-малко. След като водата заври, прибави макароните.",
+    "tags": "докато откогато след като преди да temporal conjunction while since after before fused multiword",
+    "url": "https://beron.mon.bg/rechnik/1402",
+    "authority": "Original practical normative note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/predlozi-i-syuzi-7"
+    ]
+  },
+  {
+    "id": "usage-v050-initial-gender",
+    "title": "Какъв род има абревиатурата в изречението?",
+    "en": "Grammatical gender and agreement of initialisms",
+    "group": "Граматика / Род и съкращения",
+    "body": "В обичайната употреба разгърни съкращението и намери главното име, по чийто род да съгласуваш сказуемото или определението. При някои инициални съкращения изговорът или общото значение водят до установена друга форма. Това не е универсално отделно правило в правописния речник; при колебание изписвай опорното име или провери конкретното название.",
+    "example": "БНТ (телевизия) е излъчила репортажа. БНР (радио) е съобщило новината. МВР (министерство) е издало становище.",
+    "tags": "initialism abbreviation acronym grammatical gender head noun expanded name agreement predicate абревиатура съкращение род съгласуване опорна дума разгърнато название",
+    "url": "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=31",
+    "authority": "Original descriptive guidance from published IBE monitoring of usage. Not an absolute codified orthographic rule; verify particular abbreviation."
   }
 ]

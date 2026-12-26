@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0] - 2026-12-26
+- Added 48 independently authored and source-reviewed grammar and lexical-usage notes (29 grammar + 19 usage): 346 original cards, 31 topic pointers, eight thematic scope groups. The 73-card formatting desk and nine direct-speech cards are preserved.
+- Added separate historical IATE 2019 BG/EN literal-term evidence under COM_REUSE: 37,036 Bulgarian-centred concepts, including 36,249 bilingual; 45,561 Bulgarian and 58,271 English source term rows with original concept IDs and available raw metadata. Not current legal terminology or a normative dictionary.
+- Added `bg_iate_terms` and `bg_coverage`, bringing default MCP tools to 20; browser/CLI coverage gaps and source lookup now include the usage group and exact supporting reference URLs. Stats retain source-specific licenses.
+- Added pinned, answer-key-blind BulMMLU reference-coverage diagnostics (118 source rows; questions/choices/key excluded from distribution). Separate original mapping and later preregistered coverage extensions measure only evidence retrieval, not multiple-choice answer accuracy. The test corpus is never ingested into retrieval. Expanded predeclared map: 25 direct/57 partial/35 unsupported/1 ambiguous; repeated direct top-five 25/25 deterministic vs 23/25 optional E5. Partial retrieval remains weak; not answer accuracy.
+- Rebuilt the 165-page PDF and optional version-bound local E5 vectors. Existing pinned model/tokenizer may be reused in a new pack directory with the verified small vector update; no new model download at query time or automatic integration. Fresh 24-positive/4-negative natural-language sample: default top-three 11/24, optional fused 17/24; both rejected 3/4 unrelated. Still heuristic, not authoritative correction.
+
 ## [0.4.0] - 2026-12-26
 - Added 16 independently written, source-reviewed notes on line breaks, foreign-name transcription and specific punctuation boundaries: 298 original cards, 29 topic pointers in total.
 - Added filtered aggregate-only Bulgarian Sense-Annotated Corpus attestations (25,540 distinct rows; no passages, authors/documents or annotation-system metadata) under CC BY-SA 4.0.

@@ -1,0 +1,59 @@
+{
+  "catalog_distribution_id": "472aec57-7cbe-4df5-b21e-f842a5a31a6d",
+  "catalog_url": "https://data.europa.eu/api/hub/search/datasets/iate",
+  "changes": "Historical BG-centred subset: retain only concepts with an eligible Bulgarian literal, original concept identifiers, raw subject field strings and English/Bulgarian terms with safe categorical metadata. Omit all other languages, English-only concepts, definitions, notes, context, references, personal and other metadata. Exclude long, multiline, contact-like and control-character labels; stored eligible labels are unchanged apart from standard XML character decoding.",
+  "counts": {
+    "all_concepts": 934921,
+    "all_literal_tigs_bg": 45592,
+    "all_literal_tigs_en": 1057100,
+    "excluded_en_only_concepts": 773569,
+    "excluded_no_eligible_bg_en_concepts": 124316,
+    "excluded_term_labels_bg": 31,
+    "excluded_term_labels_en": 126,
+    "included_bg_only_concepts": 787,
+    "included_bilingual_concepts": 36249,
+    "included_concepts": 37036,
+    "included_domains": 37036,
+    "included_terms_bg": 45561,
+    "included_terms_en": 58271,
+    "language_sets_bg": 37060,
+    "language_sets_en": 809918
+  },
+  "derived_filename": "literal-terms-bg-en.jsonl.gz",
+  "derived_sha256": "a2ab403e33fd81bae43752d6e07bb4fc0f3d6e0e45b537cf0206c31dbacb5fbe",
+  "derived_size_bytes": 1665135,
+  "license_url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng",
+  "observed_categorical_metadata_values_bg_en_all_parsed": {
+    "reliability": {
+      "1": 208268,
+      "2": 124595,
+      "3": 748782,
+      "4": 21047
+    },
+    "status": {
+      "admittedTerm-admn-sts": 405,
+      "deprecatedTerm-admn-sts": 575,
+      "preferredTerm-admn-sts": 1891,
+      "supersededTerm-admn-sts": 2248
+    },
+    "type": {
+      "abbreviation": 94217,
+      "formula": 35,
+      "fullForm": 993148,
+      "phraseologicalUnit": 9743,
+      "shortForm": 5549
+    }
+  },
+  "publisher": "European Union institutions and bodies; IATE",
+  "scope": "Descriptive specialist terminology only; no modern, general-language, normative, legal, synonym, or authoritative translation claim. Different concepts and reliability codes must remain distinct.",
+  "source": "IATE (InterActive Terminology for Europe), historical full TBX export 2019-02-26",
+  "source_archive_date": "2019-02-26",
+  "source_archive_member": "IATE_export_26022019.tbx",
+  "source_archive_notice": "Single TBX member. No separate license notice. TBX header says downloaded from the IATE website. Catalog explicitly assigns COM_REUSE to the ZIP distribution.",
+  "source_http_last_modified": "2019-09-30",
+  "source_license": "European Commission reuse notice (COM_REUSE), Decision 2011/833/EU",
+  "source_member_uncompressed_bytes": 1859969923,
+  "source_sha256": "ac50c2a701484f3108eec6aea80ee23b5da0c0a2062fd5cc72790ac57ccf5c6f",
+  "source_size_bytes": 112828998,
+  "source_url": "https://iate.europa.eu/em-api/artifacts/full-tbx"
+}

@@ -87,11 +87,27 @@ def import_file(a):
    out.write('BGLOAD("private",'+json.dumps(prior,ensure_ascii=False,separators=(',',':')).replace('\u2028','\\u2028').replace('\u2029','\\u2029')+');\n');tmp=out.name
   os.replace(tmp,dest)
  return {'added':added,'already_present':len(rows)-added,'source_file_unchanged':True,'file_sha256':sha,'private_total':len(prior)}
+def coverage(query=''):
+    """Return the authored coverage matrix as independently browsable areas."""
+    registry=json.loads((BASE/'references'/'LANGUAGE-COVERAGE.json').read_text(encoding='utf-8'))
+    q=query.strip().rstrip('/');k=q.casefold()
+    alias=q.rsplit('/',1)[-1] if q.startswith('https://beron.mon.bg/rechnik/') else k
+    selected=registry['sections'].get(alias,{}).get('group')
+    rows=[]
+    for group,g in registry['groups'].items():
+        for area in g['areas']:
+            refs=area['verified_reference_urls'];ids=area['card_ids']
+            exact=q in refs or (q.isdigit() and any(u=='https://beron.mon.bg/rechnik/'+q for u in refs)) or k in ids
+            searchable=norm(group+' '+g['label']+' '+area['label']+' '+' '.join(area['gaps']))
+            if not q or (selected==group if selected else (exact or k in searchable)):
+                rows.append(dict(group=group,group_label=g['label'],area=area['label'],card_count=area['count'],card_ids=ids,source_urls=refs,gaps=area['gaps'],authority='Independent practical scope; no original official rulebook or complete normative coverage claimed.'))
+    return rows
+
 def main():
  if hasattr(sys.stdout,'reconfigure'):sys.stdout.reconfigure(encoding='utf-8')
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--semantic-pack',help='Optional explicit absolute local pack; only used for ask');p.add_argument('--semantic-strategy',choices=['supplement','fused'],default='fused');sub=p.add_subparsers(dest='cmd',required=True)
- for m in ['word','forms','rules','docs','section','topics','ask','meaning',*OPERATIONS]:
-  sp=sub.add_parser(m);sp.add_argument('query',nargs='?' if m in ('rules','docs','topics') else None,default='')
+ for m in ['word','forms','rules','docs','section','topics','coverage','ask','meaning',*OPERATIONS]:
+  sp=sub.add_parser(m);sp.add_argument('query',nargs='?' if m in ('rules','docs','topics','coverage') else None,default='')
  sp=sub.add_parser('dump');sp.add_argument('kind',choices=['words','rules','docs','topics'])
  sub.add_parser('stats')
  sp=sub.add_parser('import-file');sp.add_argument('path');sp.add_argument('--source',required=True);sp.add_argument('--rights',required=True)
@@ -106,7 +122,10 @@ def main():
  elif a.cmd=='meaning':
   from lexmean import meaning as meaning_search
   ret=meaning_search(a.query)
- elif a.cmd=='stats':ret=json.loads((DATA/'manifest.json').read_text(encoding='utf-8'));ret['private_records']=len(load_file(DATA/'private.js','private'))
+ elif a.cmd=='coverage':ret=coverage(a.query)
+ elif a.cmd=='stats':
+  ret=json.loads((DATA/'manifest.json').read_text(encoding='utf-8'));ret['private_records']=len(load_file(DATA/'private.js','private'))
+  manifest=json.loads((DATA/'supplements'/'manifest.json').read_text(encoding='utf-8'));ret['supplement_source_rights']=[{k:s[k] for k in ('id','upstream','license','license_reference') if k in s} for s in manifest['sources']]
  elif a.cmd=='import-file':ret=import_file(a)
  elif a.cmd=='dump':
   if a.kind=='words':
@@ -123,7 +142,7 @@ def main():
   scope=json.loads((BASE/'references'/'LANGUAGE-COVERAGE.json').read_text(encoding='utf-8'))['sections']; scope.update(json.loads((BASE/'references'/'FORMATTING-COVERAGE.json').read_text(encoding='utf-8'))['sections']); key=q.rsplit('/',1)[-1] if q.startswith('https://beron.mon.bg/rechnik/') else q.casefold()
   if key in scope:
    by_id={x['id']:x for x in c};ret=[by_id[id] for id in scope[key]['card_ids']]
-  else:ret=[x for x in c if x['id']==q or x['url'].rstrip('/')==q or (q.isdigit() and x['url'].rstrip('/').endswith('/'+q))]
+  else:ret=[x for x in c if x['id']==q.casefold() or any(u.rstrip('/')==q or (q.isdigit() and u.rstrip('/')=='https://beron.mon.bg/rechnik/'+q) for u in [x['url'],*x.get('supporting_urls',[])])]
  else:
   n={'rules':'cards','docs':'private','topics':'topics'}[a.cmd];ret=search(load_file(DATA/(n+'.js'),n),a.query)
  print(json.dumps(ret,ensure_ascii=False,indent=2))

@@ -1,0 +1,162 @@
+{
+  "version": 2,
+  "design": "Independent answer-key-blind applicability review of the same 118 publicly licensed questions against final 346-card corpus; second review adds the final 19 separately authored usage notes. No source answer labels or retrieval results examined. Existing 0.4 mapping preserved. New coverage is repeated-source diagnostic, not independent/answer accuracy; broad public category priorities informed additional content, not test-question or answer tailoring. A direct target addresses an explicit tested lexical/rule distinction, not necessarily every choice; partial targets address a related principle but not the complete decision. Ambiguous rows remain distinct.",
+  "base_map_sha256": "2285cccc5a4a703674084a8cc1c4c66c126e8548e6cae6daf6a4f22ff2825da6",
+  "prior_no_upgrade_addendum_sha256": "57e6e7dfa158ad77ae60fa61e785cf4c5ab222d24bf66f6dbde288e1f8ac5ead",
+  "source_sha256": "b8ea43e70314386917ef302a25cf672f93759de9f2af43c51862ad1cee8ee2f9",
+  "fixed_card_edition": {
+    "count": 346,
+    "sha256": "76cb6a8d8a18b13e8a2b7eb3b53168987860f0ca914cdb16d050158fcf069058"
+  },
+  "reviewed_rows": 118,
+  "reviewed_new_usage_cards": 19,
+  "additions": [
+    {
+      "row": 2,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-address-circulation"
+      ]
+    },
+    {
+      "row": 3,
+      "coverage": "direct_rule",
+      "add_targets": [
+        "usage-v050-address-circulation"
+      ]
+    },
+    {
+      "row": 4,
+      "coverage": "direct_rule",
+      "add_targets": [
+        "usage-v050-address-circulation"
+      ]
+    },
+    {
+      "row": 69,
+      "coverage": "direct_rule",
+      "add_targets": [
+        "usage-v050-cappuccino-plural"
+      ]
+    },
+    {
+      "row": 75,
+      "coverage": "direct_rule",
+      "add_targets": [
+        "usage-v050-cappuccino-plural"
+      ]
+    },
+    {
+      "row": 82,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 83,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 84,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 85,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 87,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 88,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 89,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 90,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 91,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 92,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 93,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 94,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 95,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 96,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "row": 97,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "usage-v050-initial-gender"
+      ]
+    }
+  ],
+  "notes": "Rows 2–4: new lexical distinction is explicit for monetary use; metaphorical extension is partial. Rows 69 and 75: newly explicit named borrow-word form contributes direct lexical evidence without reading the answer key. Initialism-agreement cards give a practically relevant source-linked principle with exceptions, but do not validate the specific acronym’s accepted agreement gender; retain partial coverage. Ambiguous predicate-choice item stays unchanged. No other old targets upgraded based on unrelated or incidental vocabulary.",
+  "fixed_coverage_counts": {
+    "no_relevant_rule_card": 35,
+    "partial_rule": 57,
+    "direct_rule": 25,
+    "ambiguous": 1
+  }
+}

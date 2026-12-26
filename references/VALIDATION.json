@@ -1,24 +1,24 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "checked_date": "2026-12-26",
   "unit_and_protocol_tests": {
-    "total": 64,
-    "passed_dependency_free": 61,
-    "skipped_optional_model": 3,
+    "total": 75,
+    "passed_dependency_free": 71,
+    "skipped_optional_model_or_source_archive": 4,
     "failed": 0,
     "actual_optional_semantic_suite_passed": 9,
     "command": "python -B -m unittest discover -s tests -p test_*.py -v",
-    "scope": "All legacy and added source/CLI/MCP tests, actual semantic tests opt-in. Actual pack tests include both semantic MCP strategies, default fallback and exact IDs."
+    "scope": "All legacy and new source/CLI/MCP, coverage/secondary URLs, vector update rejects, actual pack tests opt-in. The pinned IATE large archive build was independently reproduced."
   },
   "functional_offline_browser_checks": {
-    "passed": 14,
+    "passed": 20,
     "failed": 0,
-    "deterministic_cli_browser_parity": 36,
+    "deterministic_cli_browser_parity": 28,
     "http_requests": 0,
     "resource_errors": 0,
     "javascript_errors": 0,
-    "lexicon_modes": 10,
-    "negative_lexicon_checks": 3,
+    "lexicon_modes": 11,
+    "negative_lexicon_checks": 4,
     "all_scope_counts": {
       "3080": 73,
       "https://beron.mon.bg/rechnik/3080": 73,
@@ -27,66 +27,362 @@
       "1936": 82,
       "https://beron.mon.bg/rechnik/1936": 82,
       "orthography": 52,
-      "grammar": 50,
+      "grammar": 87,
       "punctuation": 82,
       "capitalization": 24,
-      "compounds": 27,
+      "compounds": 31,
       "names": 13,
-      "formatting": 73
+      "formatting": 73,
+      "usage": 7
     },
-    "report": "../tests/V040-BROWSER-ACCEPTANCE.json"
+    "coverage_area_results": {
+      "orthography": {
+        "areas": 8,
+        "cards": 52,
+        "parity": true
+      },
+      "grammar": {
+        "areas": 13,
+        "cards": 87,
+        "parity": true
+      },
+      "punctuation": {
+        "areas": 8,
+        "cards": 84,
+        "parity": true
+      },
+      "capitalization": {
+        "areas": 3,
+        "cards": 24,
+        "parity": true
+      },
+      "compounds": {
+        "areas": 5,
+        "cards": 31,
+        "parity": true
+      },
+      "names": {
+        "areas": 2,
+        "cards": 13,
+        "parity": true
+      },
+      "formatting": {
+        "areas": 1,
+        "cards": 73,
+        "parity": true
+      },
+      "usage": {
+        "areas": 1,
+        "cards": 7,
+        "parity": true
+      }
+    },
+    "coverage_count_note": "Area memberships may overlap; section counts are unique card IDs (punctuation area memberships 84, unique IDs 82).",
+    "report": "../tests/V050-BROWSER-ACCEPTANCE.json"
   },
   "pdf": {
-    "pages": 141,
-    "card_bookmarks_verified": 298,
-    "clickable_source_uris": 358,
-    "all_298_card_ids_and_main_sources_verified": true,
-    "all_eight_supporting_links_verified": true,
-    "all_page_versions_0_4_0": true,
+    "pages": 165,
+    "card_bookmarks_verified": 346,
+    "clickable_source_uris": 468,
+    "all_346_card_ids_and_main_sources_verified": true,
+    "supporting_source_links_verified": 63,
+    "all_page_versions_0_5_0": true,
     "out_of_bounds_spans": 0,
     "notice_attachments_byte_match": true,
-    "sha256": "3fab4299805837718f7301c5fd8434a4c789e9e076c38554bebbe8a0043453c7"
+    "sha256": "7f40d5407ff235f30d933a40c4265fc427efdfadf3810d693037e7feb7b403a8"
   },
   "source_validation": {
     "status": "pass",
-    "supplement_sources": 7,
-    "stored_supplement_files_verified": 33,
-    "original_shards_and_semantic_lex_index_byte_identical_to_v030": true,
-    "new_sources": "Pinned BAS BulSemCor filtered aggregate-only data, original archive excluded, 6 dedicated tests and byte-identical rebuild; official EuroVoc COM_REUSE BG/EN subset, original archive excluded, 8 dedicated tests incl DTD rejection and exact wrapper equality. No official BERON corpus."
+    "supplement_sources": 8,
+    "stored_supplement_files_verified": 37,
+    "original_lexical_shards_preserved": true,
+    "new_sources": "Historical IATE 2019 exact public COM_REUSE 112,828,998-byte pinned archive; independent 1,859,969,923-byte streaming TBX parse and full deterministic rebuild byte identical, no external entities or raw archive/notes/definitions/personal metadata. Separate source notice. No official BERON corpus."
   },
   "retrieval": {
-    "design": "Third independent purposeful bilingual retrieval sample. Created using only the 298 editorial card IDs and titles; no aliases, model implementation, route rules, rankings, or prior test wording inspected. Each target is fixed before scoring; listed alternatives are independently defensible responses, not post hoc matches. Coverage is deliberately varied, not statistically representative. Out-of-domain prompts count as rejected only for empty result arrays; any result is a false positive, even if weakly related words occur. No model or search configuration should be tuned to this sample.",
-    "case_sha256": "ad742b4f2587ba11ad49afd9c28e8779535e3976349ceafef0c89c738b74be4e",
+    "design": "Fourth independent purposeful bilingual retrieval sample. Created using final newly authored card titles and note descriptions only; no new ranking output, semantic routes, encoder or benchmark answers examined. Separate natural-language questions, not drawn from the 118-row benchmark or previous heldout samples. Targets and acceptable equivalents frozen in advance; any non-empty answer to an unrelated prompt counts as false positive. This is coverage-oriented, not representative of real user traffic.",
+    "case_sha256": "802dbfd466f5ccd6bffa9185d7fa10ee24ce5aa55575ca9d4001328a4ea75ca5",
     "default_independent": {
-      "positive": 30,
-      "acceptable_top1": 10,
-      "acceptable_top3": 16,
-      "acceptable_top5": 20,
-      "negative": 6,
-      "unrelated_no_match": 6,
-      "report": "../tests/V040-HELDOUT-BASELINE.json"
+      "positive": 24,
+      "acceptable_top1": 8,
+      "acceptable_top3": 11,
+      "acceptable_top5": 15,
+      "negative": 4,
+      "unrelated_no_match": 3,
+      "report": "../tests/V050-HELDOUT-BASELINE.json"
     },
     "optional_fused_independent": {
-      "positive": 30,
-      "acceptable_top1": 17,
-      "acceptable_top3": 25,
-      "acceptable_top5": 25,
-      "negative": 6,
-      "unrelated_no_match": 6,
-      "report": "../tests/V040-HELDOUT-FUSED.json"
+      "positive": 24,
+      "acceptable_top1": 11,
+      "acceptable_top3": 17,
+      "acceptable_top5": 18,
+      "negative": 4,
+      "unrelated_no_match": 3,
+      "report": "../tests/V050-HELDOUT-FUSED.json"
     },
-    "optional_fused_final_loader_recheck": {
-      "positive": 30,
-      "acceptable_top1": 17,
-      "acceptable_top3": 25,
-      "acceptable_top5": 25,
-      "negative": 6,
-      "unrelated_no_match": 6,
-      "report": "../tests/V040-HELDOUT-FUSED-RECHECK.json",
-      "ranked_lists_equal_all_36": true,
-      "role": "same prompt recheck, not independent; hardened local loader, no ranking changes"
+    "caution": "Separate 24-positive+4-unrelated frozen sample, not a population-wide accuracy claim. Both engines have false positives and retrieval misses; optional E5 is an additional retrieval strategy, never a proofreader or official authority."
+  },
+  "bulmmlu_repeated_rule_evidence_diagnostic": {
+    "source": "DCL-IBL BulMMLU grammar, CC BY4, pinned commit 6400a54722da54c45c09fafdcf81a5761fdd4e63, 118 rows; source text/key excluded",
+    "source_sha256": "b8ea43e70314386917ef302a25cf672f93759de9f2af43c51862ad1cee8ee2f9",
+    "previous_frozen_coverage": {
+      "direct_rule": 21,
+      "partial_rule": 56,
+      "unsupported": 40,
+      "ambiguous": 1
     },
-    "caution": "Small, separately frozen targeted sample, acceptable intended/equivalent card IDs predeclared, not a population-wide accuracy claim. Secondary citation, adjective article, count-of-set contexts and some title/dash questions remain problematic. Semantic scores are not probabilities; neither engine is official authority."
+    "predeclared_v050_coverage": {
+      "no_relevant_rule_card": 35,
+      "partial_rule": 57,
+      "direct_rule": 25,
+      "ambiguous": 1
+    },
+    "coverage_changes": 20,
+    "metrics_old_map": {
+      "deterministic": {
+        "direct_rule": {
+          "n": 21,
+          "candidate_produced": 21,
+          "hits_at_1": 13,
+          "hits_at_3": 19,
+          "hits_at_5": 21
+        },
+        "partial_rule": {
+          "n": 56,
+          "candidate_produced": 56,
+          "hits_at_1": 1,
+          "hits_at_3": 1,
+          "hits_at_5": 1
+        },
+        "no_relevant_rule_card": {
+          "n": 40,
+          "candidate_produced": 40
+        },
+        "ambiguous": {
+          "n": 1,
+          "candidate_produced": 1
+        },
+        "per_category": {
+          "adverb_adjective_compounding": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 21
+          },
+          "borrowed_noun_plural": {
+            "n": 20,
+            "targeted_rows": 0,
+            "hits_at_5": 0
+          },
+          "complex_conjunction_vs_adverb": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 0
+          },
+          "initialism_gender_agreement": {
+            "n": 16,
+            "targeted_rows": 15,
+            "hits_at_5": 0
+          },
+          "noun_compounding": {
+            "n": 20,
+            "targeted_rows": 20,
+            "hits_at_5": 1
+          },
+          "paronym_context": {
+            "n": 20,
+            "targeted_rows": 0,
+            "hits_at_5": 0
+          }
+        },
+        "semantic_status_counts": {
+          "None": 118
+        }
+      },
+      "semantic_fused": {
+        "direct_rule": {
+          "n": 21,
+          "candidate_produced": 21,
+          "hits_at_1": 12,
+          "hits_at_3": 17,
+          "hits_at_5": 19
+        },
+        "partial_rule": {
+          "n": 56,
+          "candidate_produced": 56,
+          "hits_at_1": 1,
+          "hits_at_3": 1,
+          "hits_at_5": 1
+        },
+        "no_relevant_rule_card": {
+          "n": 40,
+          "candidate_produced": 40
+        },
+        "ambiguous": {
+          "n": 1,
+          "candidate_produced": 1
+        },
+        "per_category": {
+          "adverb_adjective_compounding": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 19
+          },
+          "borrowed_noun_plural": {
+            "n": 20,
+            "targeted_rows": 0,
+            "hits_at_5": 0
+          },
+          "complex_conjunction_vs_adverb": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 0
+          },
+          "initialism_gender_agreement": {
+            "n": 16,
+            "targeted_rows": 15,
+            "hits_at_5": 0
+          },
+          "noun_compounding": {
+            "n": 20,
+            "targeted_rows": 20,
+            "hits_at_5": 1
+          },
+          "paronym_context": {
+            "n": 20,
+            "targeted_rows": 0,
+            "hits_at_5": 0
+          }
+        },
+        "semantic_status_counts": {
+          "active": 118
+        }
+      }
+    },
+    "metrics_expanded_map": {
+      "deterministic": {
+        "direct_rule": {
+          "n": 25,
+          "candidate_produced": 25,
+          "hits_at_1": 15,
+          "hits_at_3": 22,
+          "hits_at_5": 25
+        },
+        "partial_rule": {
+          "n": 57,
+          "candidate_produced": 57,
+          "hits_at_1": 2,
+          "hits_at_3": 2,
+          "hits_at_5": 2
+        },
+        "no_relevant_rule_card": {
+          "n": 35,
+          "candidate_produced": 35
+        },
+        "ambiguous": {
+          "n": 1,
+          "candidate_produced": 1
+        },
+        "per_category": {
+          "adverb_adjective_compounding": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 21
+          },
+          "borrowed_noun_plural": {
+            "n": 20,
+            "targeted_rows": 2,
+            "hits_at_5": 2
+          },
+          "complex_conjunction_vs_adverb": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 0
+          },
+          "initialism_gender_agreement": {
+            "n": 16,
+            "targeted_rows": 15,
+            "hits_at_5": 0
+          },
+          "noun_compounding": {
+            "n": 20,
+            "targeted_rows": 20,
+            "hits_at_5": 1
+          },
+          "paronym_context": {
+            "n": 20,
+            "targeted_rows": 3,
+            "hits_at_5": 3
+          }
+        },
+        "semantic_status_counts": {
+          "None": 118
+        }
+      },
+      "semantic_fused": {
+        "direct_rule": {
+          "n": 25,
+          "candidate_produced": 25,
+          "hits_at_1": 15,
+          "hits_at_3": 21,
+          "hits_at_5": 23
+        },
+        "partial_rule": {
+          "n": 57,
+          "candidate_produced": 57,
+          "hits_at_1": 1,
+          "hits_at_3": 2,
+          "hits_at_5": 2
+        },
+        "no_relevant_rule_card": {
+          "n": 35,
+          "candidate_produced": 35
+        },
+        "ambiguous": {
+          "n": 1,
+          "candidate_produced": 1
+        },
+        "per_category": {
+          "adverb_adjective_compounding": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 19
+          },
+          "borrowed_noun_plural": {
+            "n": 20,
+            "targeted_rows": 2,
+            "hits_at_5": 2
+          },
+          "complex_conjunction_vs_adverb": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 0
+          },
+          "initialism_gender_agreement": {
+            "n": 16,
+            "targeted_rows": 15,
+            "hits_at_5": 0
+          },
+          "noun_compounding": {
+            "n": 20,
+            "targeted_rows": 20,
+            "hits_at_5": 1
+          },
+          "paronym_context": {
+            "n": 20,
+            "targeted_rows": 3,
+            "hits_at_5": 3
+          }
+        },
+        "semantic_status_counts": {
+          "active": 118
+        }
+      }
+    },
+    "timing_seconds": {
+      "deterministic": 1.6462,
+      "semantic_fused": 4.2115
+    },
+    "report": "../tests/benchmarks/bulmmlu-v050-retrieval.json",
+    "caution": "Repeated-source diagnostic, NOT independent accuracy, no answer label supplied or answer solver. Broad gap priorities informed separately authored content without benchmark question/choice/key exposure. 35 unsupported and one ambiguous still emit candidate results; partial matches are weak and not direct evidence."
   },
   "optional_cpu_semantic_pack": {
     "included_in_base_release": false,
@@ -94,48 +390,34 @@
     "model_revision": "953f3cbda2dea51e7e2845d697366e0f65925958",
     "model_sha256": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610",
     "tokenizer_sha256": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932",
-    "passage_vectors_sha256": "5bdd40ef705a4359799c50d88fd3ee049c0d3c06b04a53724648df498df4ec5c",
-    "documents": 327,
-    "passage_views": 2,
+    "documents": 377,
+    "passage_views": 754,
     "vector_dimensions": 384,
-    "verified_bilingual_tokenizer_samples": 14,
-    "model_and_tokenizer_bytes": 135471096,
-    "vector_file_bytes": 1004672,
-    "test_platform": "Cloud Linux x86_64 CPU; ONNX Runtime 1.22.1, tokenizers 0.22.1, numpy 2.3.5; Windows model runtime NOT executed",
-    "measured_isolated_warm_query_median_ms": 12.14,
-    "measured_cold_first_query_seconds": 0.954,
-    "measured_isolated_peak_rss_kib": 599512,
-    "independent_cli_process_average_seconds": {
-      "default": 0.088,
-      "optional_fused": 1.141
+    "vectors_sha256": "06cdd327e31866ea8bb3ec63cc0981a15d2c5e303732daace7794e2c09472c63",
+    "vector_file_bytes": 1158272,
+    "pack_update_test": "Actual verified v0.4 immutable model file copy, vector update, matching v0.5 CPU query; old all-file aggregate SHA unchanged, no network. Separate CP311 Windows deps verified 26 wheels and offline hash-locked dry-run, no Windows runtime execution. Prior CP312 Linux/Windows deps remain reusable.",
+    "test_platform": "Cloud Linux x86_64 CPU; v0.4 optional environment reused. Windows CPU execution not tested.",
+    "fresh_cli_process_mean_seconds": {
+      "default": 0.1004,
+      "optional_fused": 1.3078
     },
-    "recheck_total_seconds_36_queries": 38.496,
-    "network": "No online inference. Optional setup only with explicit verified download/transfer; requests use local files and CPU, ORT telemetry disabled. Model and wheelhouse separate opt-in assets.",
+    "vector_builder_startup_seconds": 2.335,
+    "vector_builder_encode_seconds": 9.858,
     "separate_archive_artifacts": {
-      "Slovopis-v0.4.0-E5-AVX2-model-pack.zip": {
-        "bytes": 88675387,
-        "sha256": "b118602219ebb86d4ee9a4153bbc248dbd59ed918ee70914899bab17253a8c37"
+      "Slovopis-v0.5.0-E5-vector-update.zip": {
+        "bytes": 1069839,
+        "sha256": "a0799cbbd5476f2ae9b9ff1940247a3603057e1d640d3343d63bc05178c67f9f"
       },
-      "Slovopis-v0.4.0-Linux-x64-CP312-offline-dependencies.zip": {
-        "bytes": 51208943,
-        "sha256": "6a65c0cdf10b9a8401f32de800cf3da624244eccf89332244c6e19913d04b321"
-      },
-      "Slovopis-v0.4.0-Windows-x64-CP312-offline-dependencies.zip": {
-        "bytes": 42314025,
-        "sha256": "ff53fe4352bf2a6b1fb42c2c6e17def286d077644ce816ade021fac9f1633c90"
+      "Slovopis-v0.5.0-Windows-x64-CP311-offline-dependencies.zip": {
+        "bytes": 42616488,
+        "sha256": "7222a81121681e6f93a5819ce3a842194abd6092c035588b55587586c0a75873"
       }
-    },
-    "dependency_wheelhouses": {
-      "windows_x64_cp312_wheels": 26,
-      "linux_x64_cp312_wheels": 24,
-      "target_abi_and_dependency_marker_closure_verified": true,
-      "both_pip_no_index_require_hashes_dry_run_pass": true,
-      "windows_model_execution_tested": false
     }
   },
   "historical_reports": [
     "VALIDATION-v011.json",
     "VALIDATION-v020.json",
-    "VALIDATION-v030.json"
+    "VALIDATION-v030.json",
+    "VALIDATION-v040.json"
   ]
 }

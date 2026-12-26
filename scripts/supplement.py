@@ -204,4 +204,5 @@ from advanced_morphology import morphology
 from transliteration import transliterate
 from sense_context import sense_context
 from terminology import terminology
-OPERATIONS={'sense-context':sense_context,'terminology':terminology,'morphology':morphology,'transliterate':transliterate,'spelling':spelling,'affix-forms':affixes,'synonyms':synonyms,'define-bg':define_bg,'hyphenate':hyphenate,'frequency':frequency}
+from iate_terms import iate_terms
+OPERATIONS={'iate-terms':iate_terms,'sense-context':sense_context,'terminology':terminology,'morphology':morphology,'transliterate':transliterate,'spelling':spelling,'affix-forms':affixes,'synonyms':synonyms,'define-bg':define_bg,'hyphenate':hyphenate,'frequency':frequency}

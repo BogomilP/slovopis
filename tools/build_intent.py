@@ -11,6 +11,7 @@ cards=json.loads((P/'references/editorial-cards.json').read_text());topics=json.
 for i,c in enumerate(cards+topics):
  iscard=i<len(cards);id=c['id'] if iscard else 'map-'+str(i-len(cards)+1).zfill(2)
  doc={'kind':'card','id':id,'title':c['title'],'body':c['body'],'example':c['example'],'url':c['url'],'group':c['group']} if iscard else {'kind':'topic','id':id,'title':c['title'],'body':c['detail'],'coverage':c['coverage'],'url':c['url']}
+ if iscard and c.get('supporting_urls'):doc['supporting_urls']=c['supporting_urls']
  counts0=Counter()
  for s,weight in [(c['title'],2.3),(c.get('en',''),2.1),(c.get('tags',''),1.8),(aliases.get(id,''),2.6),(c.get('body',c.get('detail','')),.72),(c.get('example',''),.38),(c['url'].rstrip('/').split('/')[-1] if c['url'].rstrip('/').split('/')[-1].isdigit() else '',3.)]:
   for w,n in Counter(t for t in words(s) if t not in stop).items():counts0[w]=max(counts0[w],weight*(1+.12*min(3,n-1)))

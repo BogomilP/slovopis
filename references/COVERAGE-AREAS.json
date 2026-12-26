@@ -164,13 +164,13 @@
         },
         {
           "label": "Пренасяне и морфемни граници – допълнение",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "orth-break-single-consonant",
             "orth-break-single-vowel",
             "orth-break-consonant-cluster",
             "orth-break-morpheme-boundary"
           ],
-          "existing_card_ids": [],
           "verified_reference_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
             "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2118",
@@ -342,6 +342,152 @@
           ],
           "gaps": [
             "§22–23 идентификатори в БЕРОН не са потвърдени; включени са проверени първични консултации на ИБЕ. Видът е описателна, не императивна бележка."
+          ]
+        },
+        {
+          "label": "Числителни · допълнение v0.5",
+          "new_card_ids": [
+            "gram-v050-thousand-gender",
+            "gram-v050-age-gender",
+            "gram-v050-cardinal-definite",
+            "gram-v050-personal-dushi"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2209",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2128",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/1708"
+          ],
+          "gaps": [
+            "Not exhaustive: all lexical numeral and count-form exceptions, fraction/decimal constructions and genre-specific retrieval remain open.",
+            "Normative consultations and descriptive linguistic accounts are distinguished on each card; not a comprehensive official grammar."
+          ]
+        },
+        {
+          "label": "Местоимения · допълнение v0.5",
+          "new_card_ids": [
+            "gram-v050-optional-universal-oblique",
+            "gram-v050-existential-object",
+            "gram-v050-corporate-relative",
+            "gram-v050-self-pronoun",
+            "gram-v050-control-possessor",
+            "gram-v050-se-functions",
+            "gram-v050-si-benefactive"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2159",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/296",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/672",
+            "https://ibl.bas.bg/pishi_pravilno/sebe-si-ili-mene-si/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/mestoimeniya-1/2676",
+            "https://ibl.bas.bg/rbe/%D1%81%D0%B5",
+            "https://ibl.bas.bg/rbe/%D1%81%D0%B8"
+          ],
+          "gaps": [
+            "Not exhaustive: distributives, possessive clitics in complex predications, object doubling, all forms and register distinctions.",
+            "Normative consultations and descriptive linguistic accounts are distinguished on each card; not a comprehensive official grammar."
+          ]
+        },
+        {
+          "label": "Съгласуване · допълнение v0.5",
+          "new_card_ids": [
+            "gram-v050-whose-agreement",
+            "gram-v050-shared-modifier-nearest",
+            "gram-v050-shared-modifier-persons",
+            "gram-v050-classifier-compound",
+            "gram-v050-twoqual-one-two",
+            "gram-v050-one-of-relative",
+            "gram-v050-place-name-gender",
+            "gram-v050-greeting-gender"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/2232",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/2240",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/836",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/930",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1221",
+            "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=33",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/654",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1835"
+          ],
+          "gaps": [
+            "Not exhaustive: conjunctive/disjunctive coordination, quantifiers and collective nouns, comparative constructions, agreement with inverted or nonfinite clauses.",
+            "Normative consultations and descriptive linguistic accounts are distinguished on each card; not a comprehensive official grammar."
+          ]
+        },
+        {
+          "label": "Глаголи · допълнение v0.5",
+          "new_card_ids": [
+            "gram-v050-negative-imperative",
+            "gram-v050-nedey-construction",
+            "gram-v050-participles-imperfect-aorist",
+            "gram-v050-participles-passive-aspect",
+            "gram-v050-uchasht-participle",
+            "gram-v050-passive-doublet",
+            "gram-v050-future-copula",
+            "gram-v050-homograph-chete",
+            "gram-v050-aorist-vowels",
+            "gram-v050-clitic-position"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/zashto-greshim-pri-prostite-otritsatelni-formi-za-povelitelno-naklonenie/",
+            "https://ibl.bas.bg/pishi_pravilno/nedey-da-greshish-formi-s-nedey-nedeyte/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1268",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1040",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1172",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1847",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1151",
+            "https://ibl.bas.bg/pishi_pravilno/za-tcheteneto-mezhdu-redovete-i-morfologiyata/",
+            "https://ibl.bas.bg/pishi_pravilno/osobenosti-na-minalo-svarsheno-vreme/",
+            "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=32"
+          ],
+          "gaps": [
+            "Not exhaustive: complete verb paradigms, all tense–evidentiality–mood combinations, auxiliaries, dialects, competing clitic orders and lexical aspect exceptions.",
+            "Normative consultations and descriptive linguistic accounts are distinguished on each card; not a comprehensive official grammar."
+          ]
+        },
+        {
+          "label": "Граматика / Число на съществителните · допълнение v0.5",
+          "new_card_ids": [
+            "usage-v050-mail-plural",
+            "usage-v050-podcast-plural",
+            "usage-v050-studio-plural",
+            "usage-v050-cappuccino-plural"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/pravilno-e-da-se-pishe-imeyl-i-meyl/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/1322-chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove1/1657",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/173",
+            "https://ibl.bas.bg/pishi_pravilno/kak-e-pravilno-da-si-poratchame-povetche-ot-edno-kaputchino/"
+          ],
+          "gaps": [
+            "Selected borrowed nouns only; do not infer endings for all loanwords.",
+            "Selected independent practical distinctions, not an exhaustive reference dictionary."
+          ]
+        },
+        {
+          "label": "Граматика / Род и съкращения · допълнение v0.5",
+          "new_card_ids": [
+            "usage-v050-component-gender",
+            "usage-v050-guru-gender",
+            "usage-v050-initial-quotes",
+            "usage-v050-initial-gender"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/1672",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/1528",
+            "https://beron.mon.bg/rechnik/1910",
+            "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=31"
+          ],
+          "gaps": [
+            "Selected problematic gender forms and abbreviation casing/quoting; acronym agreement and all exceptional labels remain open.",
+            "Selected independent practical distinctions, not an exhaustive reference dictionary."
           ]
         }
       ]
@@ -575,13 +721,13 @@
         },
         {
           "label": "Тире и точка и запетая – конкретизиране",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "punct-dash-summary",
             "punct-dash-explanatory-question",
             "punct-dash-expansion-da",
             "punct-semicolon-expanded-items"
           ],
-          "existing_card_ids": [],
           "verified_reference_urls": [
             "https://beron.mon.bg/rechnik/2579",
             "https://beron.mon.bg/rechnik/2604",
@@ -765,6 +911,37 @@
           "gaps": [
             "Negation and lexicalized expressions depend on part of speech; no complete catalog."
           ]
+        },
+        {
+          "label": "Слято, полуслято и разделно писане / Диагностични случаи · допълнение v0.5",
+          "new_card_ids": [
+            "usage-v050-bot-compounds",
+            "usage-v050-near-to"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/botove-debnat-otvsyakade/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2174"
+          ],
+          "gaps": [
+            "Specific diagnostic contrast and evolving technical variants; not a new complete compound taxonomy.",
+            "Selected independent practical distinctions, not an exhaustive reference dictionary."
+          ]
+        },
+        {
+          "label": "Слято, полуслято и разделно писане / Съюзи и предлози · допълнение v0.5",
+          "new_card_ids": [
+            "usage-v050-comparison-conjunction",
+            "usage-v050-temporal-conjunction"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/1402"
+          ],
+          "gaps": [
+            "Selected temporal, comparison, and extent constructions supplement existing general conjunction card; not exhaustive.",
+            "Selected independent practical distinctions, not an exhaustive reference dictionary."
+          ]
         }
       ]
     },
@@ -792,7 +969,8 @@
         },
         {
           "label": "Транскрипция по звуков състав – допълнение",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "names-foreign-double",
             "names-foreign-th",
             "names-foreign-shch",
@@ -802,7 +980,6 @@
             "names-foreign-nasal",
             "names-foreign-iotation"
           ],
-          "existing_card_ids": [],
           "verified_reference_urls": [
             "https://beron.mon.bg/rechnik/649",
             "https://beron.mon.bg/rechnik/598"
@@ -902,6 +1079,37 @@
           ],
           "gaps": [
             "See FORMATTING-COVERAGE.json for 35 linked pages and granular scope; no original official text or full official subrule transcription."
+          ]
+        }
+      ]
+    },
+    "usage": {
+      "label": "Лексикален избор и пароними · Lexical usage",
+      "areas": [
+        {
+          "label": "Лексика / Пароними · допълнение v0.5",
+          "new_card_ids": [
+            "usage-v050-address",
+            "usage-v050-effective",
+            "usage-v050-tact",
+            "usage-v050-address-circulation",
+            "usage-v050-epidemic",
+            "usage-v050-innovation",
+            "usage-v050-prefix-transfer"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/rbe/%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0%D1%82",
+            "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
+            "https://ibl.bas.bg/rbe/%D1%82%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D0%BD",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/628",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2201",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2125",
+            "https://ibl.bas.bg/pishi_pravilno/glavoboliya-s-predstavkite/"
+          ],
+          "gaps": [
+            "Not exhaustive; regional, historical, specialist lexical meanings and fine-grained registers are not enumerated.",
+            "Selected independent practical distinctions, not an exhaustive reference dictionary."
           ]
         }
       ]

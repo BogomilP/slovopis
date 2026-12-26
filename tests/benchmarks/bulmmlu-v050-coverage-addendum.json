@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "design": "Independent answer-key-blind applicability review of all 118 fixed benchmark rows against the 29 independently authored v0.5 grammar draft cards. Only question and four ordered choices considered; no answer keys, previous retrieval results, model rankings or new ranking runs examined. This is a coverage predeclaration, not an answer-accuracy test. Only cards that materially address the tested rule or constitute an independently defensible alternative were eligible; incidental overlapping vocabulary, morphology or a distractor does not count.",
+  "base_map_sha256": "2285cccc5a4a703674084a8cc1c4c66c126e8548e6cae6daf6a4f22ff2825da6",
+  "reviewed_new_draft_sha256": "ad3466d24c2ed5f78038066c73a629f10908ab68ca8a5bb7a9dbc9d40230561a",
+  "reviewed_new_card_count": 29,
+  "source_sha256": "b8ea43e70314386917ef302a25cf672f93759de9f2af43c51862ad1cee8ee2f9",
+  "reviewed_rows": 118,
+  "category_review": [
+    {
+      "category": "paronym_context",
+      "row_range": [
+        1,
+        20
+      ],
+      "n": 20,
+      "coverage_changes": 0
+    },
+    {
+      "category": "adverb_adjective_compounding",
+      "row_range": [
+        21,
+        41
+      ],
+      "n": 21,
+      "coverage_changes": 0
+    },
+    {
+      "category": "noun_compounding",
+      "row_range": [
+        42,
+        61
+      ],
+      "n": 20,
+      "coverage_changes": 0
+    },
+    {
+      "category": "borrowed_noun_plural",
+      "row_range": [
+        62,
+        81
+      ],
+      "n": 20,
+      "coverage_changes": 0
+    },
+    {
+      "category": "initialism_gender_agreement",
+      "row_range": [
+        82,
+        97
+      ],
+      "n": 16,
+      "coverage_changes": 0
+    },
+    {
+      "category": "complex_conjunction_vs_adverb",
+      "row_range": [
+        98,
+        118
+      ],
+      "n": 21,
+      "coverage_changes": 0
+    }
+  ],
+  "additions": [],
+  "fixed_coverage_counts": {
+    "direct_rule": 21,
+    "partial_rule": 56,
+    "no_relevant_rule_card": 40,
+    "ambiguous": 1
+  },
+  "judgment": "No changes. The new independently authored grammar topics do not materially resolve the specific spelling, lexical-selection, loanword-plural, initialism-gender, or split-conjunction distinctions tested in this narrow benchmark. Existing direct targets remain valid and no new defensible equivalent is needed. A shared grammatical category is not sufficient evidence for upgrading coverage."
+}

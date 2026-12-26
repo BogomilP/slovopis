@@ -1,4 +1,4 @@
-# Optional local multilingual semantic pack — experimental 0.4.0
+# Optional local multilingual semantic pack — 0.5.0
 
 The default retrieval engine remains fully offline and dependency-free. The optional encoder is not a universal proof of Bulgarian correctness; it is a candidate-ranking aid for a local Python 3.10+ process. No model or wheel is committed to this source repository, no online inference or API is used, and the optional setup never runs automatically as part of a query.
 
@@ -60,7 +60,7 @@ Build on the frozen 298-card + 29-topic version: 327 documents, 654 passage view
 
 On 42 **already known** historical in-scope v0.3 prompts, deterministic top-1/top-3/top-5 were 24/33/33; final experimental fusion 27/35/38. Both rejected all four known unrelated inputs. Supplemented mode preserves deterministic ordering (46/46 comparisons). These prompts informed selection of the guarded fusion strategy and are explicitly development/regression data, not a newly independent performance claim. Run new unseen Bulgarian/English queries before selecting fusion over the default. The separate supplemental mode is useful even if rank fusion fails to improve independent results.
 
-## Measured v0.4.0 results
+## Historical v0.4.0 natural-language results
 
 On a fresh, predeclared 30-positive/6-unrelated bilingual coverage sample, acceptable card retrieval improved from 10/30 top-one and 16/30 top-three (base) to 17/30 and 25/30 (fused); top-five 20/30 versus 25/30. Both rejected 6/6 unrelated prompts. Independently authored cases were hidden from the model development process. See [versioned validation](VALIDATION.json) and full test reports; this is a targeted small sample. Misranking remains: secondary citations, adjective articles, count-of-set contexts and some title/dash questions can fail. Every candidate still needs source verification. Cloud CPU only: mean per-process test 1.141s (including loading), isolated cold first query 0.954s, median warm 12.14ms, approximate peak RSS 586 MiB. No online model inference was invoked. Windows dependency preparation is separate and does not constitute a Windows hardware model test.
 
@@ -74,7 +74,7 @@ Keep these separate from the unchanged, dependency-free base release:
 | `Slovopis-v0.4.0-Windows-x64-CP312-offline-dependencies.zip` | `ff53fe4352bf2a6b1fb42c2c6e17def286d077644ce816ade021fac9f1633c90` | 42,314,025 B |
 | `Slovopis-v0.4.0-Linux-x64-CP312-offline-dependencies.zip` | `6a65c0cdf10b9a8401f32de800cf3da624244eccf89332244c6e19913d04b321` | 51,208,943 B |
 
-The model ZIP contains nine verified frozen files and no optional verification-only tokenizer, wheels, private data or application configuration. The Windows wheelhouse contains 26 official PyPI wheels, including the two Windows-specific dependencies; the Linux wheelhouse contains 24. Both include a complete pinned hash lock, wheel metadata/provenance, preserved embedded licenses and the matching external Apache-2.0 notice for the Tokenizers 0.22.1 wheel. The target ABI and marker closure (28 required Windows dependency edges, 26 Linux edges) and exact PyPI per-file size/SHA-256 were verified, plus offline pip dry-runs with `--no-index --require-hashes`. This is not a Windows execution test or a universal Python installer: the target needs its own x64 CPython 3.12 environment. The Linux example assumes x86_64 glibc >= 2.28. Windows may need the already-installed compatible Microsoft VC++ x64 runtime.
+The model ZIP contains nine verified frozen files and no optional verification-only tokenizer, wheels, private data or application configuration. The v0.4.0 Windows CP3.12 wheelhouse contains 26 official PyPI wheels, including the two Windows-specific dependencies; the Linux CP3.12 wheelhouse contains 24. Both include a complete pinned hash lock, wheel metadata/provenance, preserved embedded licenses and the matching external Apache-2.0 notice for the Tokenizers 0.22.1 wheel. The target ABI and marker closure (28 required Windows dependency edges, 26 Linux edges) and exact PyPI per-file size/SHA-256 were verified, plus offline pip dry-runs with `--no-index --require-hashes`. This is not a Windows execution test or a universal Python installer: the target needs its own x64 CPython 3.12 environment. The Linux example assumes x86_64 glibc >= 2.28. Windows may need the already-installed compatible Microsoft VC++ x64 runtime.
 
 Extract the official base release, model ZIP and correct dependency ZIP into separate directories. From the extracted dependency ZIP, create a **new** virtual environment and install only the locked wheelhouse; for example on PowerShell:
 
@@ -105,3 +105,27 @@ Choose the absolute base release path and extracted model `semantic-pack/` direc
 ```
 
 The example paths must be adapted to the local installation. Use `supplement` to preserve deterministic ordering or select `fused` explicitly after evaluating that experimental mode's results. The old CLI and MCP registration can stay unchanged. No global installation, registry edit, paid inference, active-job restart or model download happens at query time.
+
+
+## v0.5.0 update without downloading the model again
+
+The publisher-pinned MIT AVX2 model weights and tokenizer are exactly unchanged. The new reference has 377 documents (346 original cards + 31 topic pointers), encoded in 754 views. Its version-bound vectors are 1,158,272 bytes, SHA-256 `06cdd327e31866ea8bb3ec63cc0981a15d2c5e303732daace7794e2c09472c63`. They cannot be used with an older corpus.
+
+| New optional archive | SHA-256 | Compressed bytes |
+| --- | --- | ---: |
+| `Slovopis-v0.5.0-E5-vector-update.zip` | `a0799cbbd5476f2ae9b9ff1940247a3603057e1d640d3343d63bc05178c67f9f` | 1,069,839 |
+| `Slovopis-v0.5.0-Windows-x64-CP311-offline-dependencies.zip` | `7222a81121681e6f93a5819ce3a842194abd6092c035588b55587586c0a75873` | 42,616,488 |
+
+First-time setup may use the v0.4.0 model ZIP (the weights are identical) and the correct optional CPython wheelhouse, then apply the v0.5.0 vector update. Already equipped users only need the small update and the new base release. To create a NEW pack, from the **v0.5.0** base release run:
+
+```sh
+python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v040/semantic-pack" --vector-update "/absolute/local/Slovopis-v0.5.0-E5-vector-update.zip" --to-pack "/absolute/local/v050-semantic-pack" --sha256 a0799cbbd5476f2ae9b9ff1940247a3603057e1d640d3343d63bc05178c67f9f
+```
+
+The updater validates exact old model/tokenizer/config/model-card bytes and notice, update archive hash/size, exact three ZIP members, matching reference corpus/ordered IDs, numeric file size and digest. It copies into a deliberately new directory, without changing the prior pack or executable; explicit local E5 CPU query verified on the updated pack after copy. Reserve approximately 137 MB extracted storage for each complete pack (a physical copy protects the older version). No new model download. Do not copy unverified vectors or replace old files in place. The CP3.11 Windows x64 wheelhouse includes 26 exact PyPI releases, 23 reused verified wheels plus three CP3.11-specific variants, offline no-index require-hashes dependency dry-run passed; no actual Windows inference executed. Prior verified CP3.12 Windows/Linux dependencies are reusable. Optional pack and dependency archives not tracked in the repository.
+
+For the conditional MCP tool, point a *new* registration at the selected optional interpreter and the v0.5.0 base server, use `--semantic-pack /absolute/local/v050-semantic-pack --semantic-strategy fused` or `supplement`. The latter preserves deterministic ordering with separate model candidates. Never hot-swap another agent’s active work or edit old configurations. The source of all lexical and editorial evidence stays distinct; optional E5 is only ranking.
+
+### v0.5.0 evidence
+
+Fresh independent natural questions: 24 in scope, four unrelated. Optional fusion found an acceptable intended card in the first three for 17/24 versus 11/24 built-in; top-one 11/24 vs 8/24; top-five 18/24 vs 15/24. Both rejected 3/4 unrelated questions. 28 standalone CLI launches took 36.619s with the local pack versus 2.810s base, including startup; no universal speed or accuracy claim. The separate repeated BulMMLU question-and-options diagnostic favours deterministic retrieval on direct-rule cases (25/25 top-five against 23/25 E5) and shows poor partial-rule hits. Use deterministic lookup or supplement strategy when useful; do not assume semantic fusion is always better. Neither provides a proofreading or answer solver.

@@ -1,0 +1,33 @@
+{
+  "design": "Fourth independent purposeful bilingual retrieval sample. Created using final newly authored card titles and note descriptions only; no new ranking output, semantic routes, encoder or benchmark answers examined. Separate natural-language questions, not drawn from the 118-row benchmark or previous heldout samples. Targets and acceptable equivalents frozen in advance; any non-empty answer to an unrelated prompt counts as false positive. This is coverage-oriented, not representative of real user traffic.",
+  "cases":[
+    {"category":"grammar","query":"If there are twenty-one thousand kilograms in Bulgarian text, does the number before хиляди follow the masculine form because kilogram is masculine?","targets":["gram-v050-thousand-gender"]},
+    {"category":"grammar","query":"Пиша възрастта на брат ми като дума, не с цифра. Той навършва 31, но се колебая между един и една в сложното прилагателно.","targets":["gram-v050-age-gender"]},
+    {"category":"grammar","query":"My Bulgarian sentence refers to a definite group of exactly twenty-one participants. Where does the article belong inside the multiword number?","targets":["gram-v050-cardinal-definite"]},
+    {"category":"grammar","query":"В официално съобщение за брой загинали използвам думата души. Когато числото е пет, има ли специална форма за хора?","targets":["gram-v050-personal-dushi","gram-count-person"]},
+    {"category":"grammar","query":"Does the universal pronoun in the expression I informed everybody have an obligatory object ending in Bulgarian, like кого?","targets":["gram-v050-optional-universal-oblique"]},
+    {"category":"grammar","query":"Въпросът „има ли някой тук“: коя форма трябва, ако това е безлично съобщение за наличие, а не действие на човека?","targets":["gram-v050-existential-object"]},
+    {"category":"grammar","query":"I have to refer to the supplier in a contract, which is a limited company, not its manager. Should the relative pronoun after the preposition be the personal object form?","targets":["gram-v050-corporate-relative"]},
+    {"category":"grammar","query":"Помолих Петя да вземе чантата ... . Чантата е на Петя, не на мен. За кого се отнася възвратното притежателно в зависимата част?","targets":["gram-v050-control-possessor","gram-owner-nested"]},
+    {"category":"grammar","query":"The house is being painted, the brothers are hugging one another, and a child is washing his own hands. The same small Bulgarian marker occurs in all three but does it express the same function?","targets":["gram-v050-se-functions"]},
+    {"category":"grammar","query":"Две семейства имат една обща градина. В относителната връзка за градината родът и числото идват от семействата или от притежаваното?","targets":["gram-v050-whose-agreement"]},
+    {"category":"grammar","query":"My two coordinated objects have different noun genders but are modified together by one adjective written before them. If I leave it singular, which noun controls the agreement?","targets":["gram-v050-shared-modifier-nearest"]},
+    {"category":"grammar","query":"На въпрос за Варна изписах „град Варна е известна“. Мога ли със същото окончание да пиша и ако махна град?","targets":["gram-v050-place-name-gender"]},
+    {"category":"grammar","query":"When I greet a guest in Bulgarian, they answer me ‘добре заварил’ or ‘добре заварила’. Is that ending chosen according to my gender or theirs?","targets":["gram-v050-greeting-gender"]},
+    {"category":"grammar","query":"За предупреждение към дете искам просто отрицателна повелителна форма за действие, което резултатът му е еднократен. Какъв вид на глагола е допустим?","targets":["gram-v050-negative-imperative","gram-v050-nedey-construction"]},
+    {"category":"grammar","query":"A character corrects a sentence containing недей бързай. Is there supposed to be another small word between the two verbs?","targets":["gram-v050-nedey-construction"]},
+    {"category":"grammar","query":"В предсказание за бъдещето мога да кажа ще съм, но редакторът insists on ще бъда. Кое е книжовно?","targets":["gram-v050-future-copula"]},
+    {"category":"usage","query":"I mailed the invitation to a client. Which Bulgarian word sounds like адресат and denotes me rather than the person receiving it?","targets":["usage-v050-address"]},
+    {"category":"usage","query":"Рекламата изглежда впечатляващо, но не повишава продажбите. Как да опиша визуалното впечатление, без да твърдя че постига ефект?","targets":["usage-v050-effective"]},
+    {"category":"usage","query":"Which word describes tact and sensitivity to someone else's feelings, rather than a maneuver on the field? Тактически or the similar adjective?","targets":["usage-v050-tact"]},
+    {"category":"usage","query":"Говоря за редовни интервюта, които следя чрез абонамент и слушалки. Как да кажа много подкаст в множествено число?","targets":["usage-v050-podcast-plural"]},
+    {"category":"usage","query":"Can the actual spelling of the borrowed noun for a single recording studio reveal the ordinary Bulgarian plural?","targets":["usage-v050-studio-plural"]},
+    {"category":"usage","query":"Пиша, че роботът отговаря на съобщения в сайта. Допустимо ли е „чат бот“ вместо една дума?","targets":["usage-v050-bot-compounds"]},
+    {"category":"usage","query":"I am just about to finish the assignment, not physically travelling along a road. Is the corresponding Bulgarian expression written as one word or two?","targets":["usage-v050-near-to"]},
+    {"category":"usage","query":"Съкращението БНР съдържа букви от цяло словосъчетание. Когато описвам самото радио, по какво да определя рода на съгласувания глагол?","targets":["usage-v050-initial-gender"]},
+    {"category":"unrelated","query":"How do I charge my camera battery without damaging it?","targets":[]},
+    {"category":"unrelated","query":"Колко минути се пече замразена пица?","targets":[]},
+    {"category":"unrelated","query":"Where is the nearest supermarket with free parking?","targets":[]},
+    {"category":"unrelated","query":"Защо климатикът спира да духа топъл въздух през зимата?","targets":[]}
+  ]
+}

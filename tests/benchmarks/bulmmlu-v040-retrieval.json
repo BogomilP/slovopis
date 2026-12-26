@@ -1,0 +1,4049 @@
+{
+  "design": "All 118 rows, indexed from one; independently hand-coded from source questions and frozen 0.4.0 cards before retrieval. Mapping identifies directly applicable or partial rule evidence only, not a correct multiple-choice answer. No question, choices or answer key stored in mapping. No-cards and ambiguous rows are distinct; direct/partial retrieval metrics separate. Subject subtypes are clustered by design, not independent samples. No training or indexing benchmark material.",
+  "mapping_sha256": "2285cccc5a4a703674084a8cc1c4c66c126e8548e6cae6daf6a4f22ff2825da6",
+  "source_sha256": "b8ea43e70314386917ef302a25cf672f93759de9f2af43c51862ad1cee8ee2f9",
+  "fixed_card_edition": {
+    "commit": "7faf800232bdd74b237b6e9dbe4c9ebb371be31d",
+    "count": 298,
+    "sha256": "ce9b5213f68a3da6caff9b1899eaed02871b76d2b819ea04025b02bdced39479"
+  },
+  "tested_files": {
+    "references/editorial-cards.json": "ce9b5213f68a3da6caff9b1899eaed02871b76d2b819ea04025b02bdced39479",
+    "data/intent.js": "da462353c7a89b8d37576fb66899e86d90d03b386068e990c0843045f0393a05",
+    "scripts/intent.py": "84b2fe6bf3a4795ab0775981c49d545981195e3b4efacfdf1cab241c2ce0d2cb",
+    "scripts/semantic_intent.py": "0a5e973cc89a4ba53b5ba6765ca891f9f89fb43828e49c6386d2e6861b930bea"
+  },
+  "query_mode": "Unmodified question and ordered choices A–D separated by newlines; sixth answer field never sent to any ranker. No text in results.",
+  "metrics": {
+    "deterministic": {
+      "direct_rule": {
+        "n": 21,
+        "candidate_produced": 21,
+        "hits_at_1": 11,
+        "hits_at_3": 19,
+        "hits_at_5": 21
+      },
+      "partial_rule": {
+        "n": 56,
+        "candidate_produced": 56,
+        "hits_at_1": 1,
+        "hits_at_3": 1,
+        "hits_at_5": 1
+      },
+      "no_relevant_rule_card": {
+        "n": 40,
+        "candidate_produced": 40
+      },
+      "ambiguous": {
+        "n": 1,
+        "candidate_produced": 1
+      },
+      "per_category": {
+        "adverb_adjective_compounding": {
+          "n": 21,
+          "targeted_rows": 21,
+          "hits_at_5": 21
+        },
+        "borrowed_noun_plural": {
+          "n": 20,
+          "targeted_rows": 0,
+          "hits_at_5": 0
+        },
+        "complex_conjunction_vs_adverb": {
+          "n": 21,
+          "targeted_rows": 21,
+          "hits_at_5": 0
+        },
+        "initialism_gender_agreement": {
+          "n": 16,
+          "targeted_rows": 15,
+          "hits_at_5": 0
+        },
+        "noun_compounding": {
+          "n": 20,
+          "targeted_rows": 20,
+          "hits_at_5": 1
+        },
+        "paronym_context": {
+          "n": 20,
+          "targeted_rows": 0,
+          "hits_at_5": 0
+        }
+      },
+      "semantic_status_counts": {
+        "None": 118
+      }
+    },
+    "semantic_fused": {
+      "direct_rule": {
+        "n": 21,
+        "candidate_produced": 21,
+        "hits_at_1": 9,
+        "hits_at_3": 17,
+        "hits_at_5": 19
+      },
+      "partial_rule": {
+        "n": 56,
+        "candidate_produced": 56,
+        "hits_at_1": 1,
+        "hits_at_3": 1,
+        "hits_at_5": 1
+      },
+      "no_relevant_rule_card": {
+        "n": 40,
+        "candidate_produced": 40
+      },
+      "ambiguous": {
+        "n": 1,
+        "candidate_produced": 1
+      },
+      "per_category": {
+        "adverb_adjective_compounding": {
+          "n": 21,
+          "targeted_rows": 21,
+          "hits_at_5": 19
+        },
+        "borrowed_noun_plural": {
+          "n": 20,
+          "targeted_rows": 0,
+          "hits_at_5": 0
+        },
+        "complex_conjunction_vs_adverb": {
+          "n": 21,
+          "targeted_rows": 21,
+          "hits_at_5": 0
+        },
+        "initialism_gender_agreement": {
+          "n": 16,
+          "targeted_rows": 15,
+          "hits_at_5": 0
+        },
+        "noun_compounding": {
+          "n": 20,
+          "targeted_rows": 20,
+          "hits_at_5": 1
+        },
+        "paronym_context": {
+          "n": 20,
+          "targeted_rows": 0,
+          "hits_at_5": 0
+        }
+      },
+      "semantic_status_counts": {
+        "active": 118
+      }
+    }
+  },
+  "cases": {
+    "deterministic": [
+      {
+        "row": 1,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "gram-agree-gender",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "format-quote-accuracy"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 2,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "compound-common-phrase",
+          "punct-colon-clarifying-clause",
+          "punct-comma-relative-clause",
+          "names-foreign-spanish",
+          "punct-comma-parenthetical-function"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 3,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "orth-principle-sound-check",
+          "names-foreign-spanish",
+          "address",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 4,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "orth-verb-root-k-g",
+          "names-foreign-spanish",
+          "address",
+          "layout-list-intro"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 5,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "degree",
+          "format-quote-accuracy"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 6,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "layout-list-intro",
+          "dialog-comma-choice",
+          "coord"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 7,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "orth-principle-sound-check",
+          "format-quote-accuracy"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 8,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "degree",
+          "names-foreign-spanish",
+          "orth-abbrev-space",
+          "compound-degree-emphasis"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 9,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "names-foreign-th",
+          "dialog-comma-choice",
+          "format-quote-accuracy"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 10,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "format-quote-accuracy",
+          "indirect"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 11,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "format-quote-accuracy",
+          "punct-comma-relative-clause"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 12,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "action",
+          "punct-comma-relative-clause",
+          "names-foreign-spanish",
+          "compound-common-phrase"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 13,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "orth-yat-diagnosis",
+          "dialog-comma-choice",
+          "cap-holiday-calendar"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 14,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "punct-comma-adjacent-conjunctions",
+          "punct-comma-adversative",
+          "compound-degree-emphasis"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 15,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "format-quote-accuracy",
+          "punct-comma-relative-clause"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 16,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "punct-colon-clarifying-clause",
+          "punct-comma-relative-clause",
+          "dialog-comma-choice",
+          "format-quote-accuracy"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 17,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "format-quote-accuracy",
+          "punct-comma-relative-clause"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 18,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "gram-article-short-prep",
+          "dialog-comma-choice",
+          "format-quote-accuracy"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 19,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "format-quote-accuracy",
+          "punct-comma-relative-clause"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 20,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "format-quote-accuracy",
+          "orth-principle-sound-check"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 21,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-equal-adj",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 22,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-equal-adj",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 23,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 2,
+        "ranked_ids": [
+          "orth-double-n-derived",
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 24,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "orth-double-n-derived",
+          "compound-equal-adj"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 25,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 3,
+        "ranked_ids": [
+          "compound-not-adjective",
+          "negative",
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 26,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-equal-adj",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 27,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "punct-semicolon-clause",
+          "compound-participle",
+          "compound-equal-adj"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 28,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 2,
+        "ranked_ids": [
+          "compound-participle",
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "cap-possessive-adjective",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 29,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-equal-adj",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 30,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "orth-double-n-derived",
+          "compound-participle",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 31,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 4,
+        "ranked_ids": [
+          "degree",
+          "compound-degree-emphasis",
+          "compound-adj-country",
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 32,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 3,
+        "ranked_ids": [
+          "degree",
+          "compound-degree-emphasis",
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "orth-double-n-derived"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 33,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 2,
+        "ranked_ids": [
+          "compound-adj-country",
+          "compound-adj-adverb",
+          "orth-double-n-derived",
+          "compound-participle",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 34,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 2,
+        "ranked_ids": [
+          "compound-adj-country",
+          "compound-adj-adverb",
+          "compound-participle",
+          "compound-equal-adj",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 35,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 2,
+        "ranked_ids": [
+          "compound-adj-country",
+          "compound-adj-adverb",
+          "compound-participle",
+          "compound-equal-adj",
+          "orth-double-n-derived"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 36,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-equal-adj",
+          "orth-double-n-derived"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 37,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 2,
+        "ranked_ids": [
+          "compound-adj-country",
+          "compound-adj-adverb",
+          "compound-participle",
+          "compound-equal-adj",
+          "names-original-identity"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 38,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-equal-adj",
+          "orth-double-n-derived"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 39,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-equal-adj",
+          "colors"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 40,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 4,
+        "ranked_ids": [
+          "compound-not-adjective",
+          "negative",
+          "compound-adj-country",
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 41,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "names-foreign-spanish",
+          "compound-equal-adj"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 42,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "owner",
+          "cap-title-multiword",
+          "orth-principle-syntax",
+          "quote-dual-sign"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 43,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "orth-foreign-double",
+          "names-foreign-spanish",
+          "orth-double-prefix",
+          "orth-stress-disambiguation",
+          "orth-principle-syntax"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 44,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "orth-principle-syntax",
+          "parenthesis",
+          "quote-dual-sign",
+          "format-quote-period"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 45,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "gram-agree-gender",
+          "prep",
+          "parenthesis",
+          "orth-principle-syntax"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 46,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "cap-measure-currency",
+          "names-foreign-spanish",
+          "format-quote-period",
+          "parenthesis",
+          "quote-dual-sign"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 47,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "cap-measure-currency",
+          "punct-comma-appositive",
+          "orth-abbrev-space",
+          "abbrev"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 48,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "cap-measure-currency",
+          "names-foreign-spanish",
+          "abbrev",
+          "format-quote-period",
+          "parenthesis"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 49,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "cap-measure-currency",
+          "names-foreign-spanish",
+          "format-quote-period",
+          "parenthesis",
+          "quote-dual-sign"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 50,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "cap-measure-currency",
+          "names-foreign-spanish",
+          "abbrev",
+          "format-quote-period",
+          "parenthesis"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 51,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "map-19",
+          "names-foreign-spanish",
+          "orth-ski-cluster",
+          "cap-derived-place",
+          "compound-sub-noun"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 52,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "compound-repeat-adverb",
+          "orth-principle-syntax",
+          "parenthesis",
+          "format-quote-period"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 53,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "cap-art-religion",
+          "names-foreign-spanish",
+          "format-quote-period",
+          "quote-dual-sign",
+          "orth-principle-syntax"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 54,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-foreign-independent",
+          "names-foreign-spanish",
+          "orth-schwa-adjective",
+          "compound-common-phrase",
+          "test-stem"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 55,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "punct-dash-ellipsis",
+          "orth-principle-syntax",
+          "compound-sub-noun",
+          "compound-common-phrase"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 56,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "quote",
+          "orth-double-n-nik",
+          "format-cite-footnotes",
+          "gram-plural-double-i"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 57,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "quote-dual-sign",
+          "tag",
+          "format-quote-period",
+          "orth-principle-syntax"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 58,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "indirect",
+          "quote-dual-sign",
+          "parenthesis-citation",
+          "orth-principle-syntax"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 59,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "cap-art-religion",
+          "names-foreign-spanish",
+          "layout-epigraph",
+          "stage-manner",
+          "format-quote-omission"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 60,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "orth-principle-syntax",
+          "format-quote-period",
+          "quote-dual-sign",
+          "parenthesis"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 61,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "test-options",
+          "test-answer-shape",
+          "names-foreign-spanish",
+          "names-translation-or-script",
+          "test-negative"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 62,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "names-foreign-spanish",
+          "gram-count-other-genders",
+          "gram-plural-double-i",
+          "compound-equal-nouns"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 63,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "paired",
+          "gram-count-other-genders",
+          "cap-measure-currency",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 64,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "gram-count-other-genders",
+          "gram-plural-double-i",
+          "names-foreign-spanish",
+          "compound-hyphen-numbers"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 65,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "compound-hyphen-numbers",
+          "map-09",
+          "gram-count-other-genders",
+          "names-foreign-spanish",
+          "gram-plural-double-i"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 66,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "names-foreign-spanish",
+          "parenthesis-nesting",
+          "quote-dual-sign",
+          "compound-equal-nouns"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 67,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "cap-holiday-calendar",
+          "punct-comma-da-chain-list",
+          "names-foreign-spanish",
+          "punct-semicolon-expanded-items",
+          "map-09"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 68,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "repeat",
+          "da",
+          "punct-comma-da-chain-list",
+          "names-foreign-spanish",
+          "punct-semicolon-expanded-items"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 69,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "names-foreign-spanish",
+          "gram-count-other-genders",
+          "compound-hyphen-numbers",
+          "quote-dual-sign"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 70,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "names-foreign-spanish",
+          "compound-equal-nouns",
+          "orth-principle-syntax",
+          "gram-plural-double-i"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 71,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "names-foreign-spanish",
+          "parenthesis-nesting",
+          "compound-equal-nouns",
+          "gram-plural-double-i"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 72,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "names-foreign-spanish",
+          "gram-count-other-genders",
+          "compound-hyphen-numbers",
+          "quote-dual-sign"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 73,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "format-quote-period",
+          "turn",
+          "names-foreign-spanish",
+          "map-09",
+          "compound-common-phrase"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 74,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "map-09",
+          "orth-principle-syntax",
+          "parenthesis",
+          "parenthesis-citation"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 75,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "gram-count-other-genders",
+          "map-09",
+          "gram-agree-separate",
+          "names-foreign-spanish",
+          "compound-hyphen-numbers"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 76,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "gram-count-person-object",
+          "gram-count-person",
+          "orth-stress-disambiguation",
+          "map-09",
+          "compound-equal-nouns"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 77,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "gram-count-other-genders",
+          "colors",
+          "map-09",
+          "punct-comma-da-chain-list",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 78,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "cap-calendar-dates",
+          "names-foreign-spanish",
+          "format-quote-period",
+          "parenthesis-citation",
+          "punct-comma-relative-object"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 79,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "parenthesis-citation",
+          "punct-comma-da-chain-list",
+          "cap-roles-character-names",
+          "map-09"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 80,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "punct-comma-da-chain-list",
+          "degree",
+          "map-09",
+          "compound-degree-emphasis"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 81,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "map-09",
+          "orth-principle-syntax",
+          "parenthesis-citation",
+          "parenthesis"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 82,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender",
+          "gram-article-nested"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "home",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 83,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender",
+          "gram-article-nested"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-heading-multiple",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 84,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 85,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 86,
+        "category": "initialism_gender_agreement",
+        "coverage": "ambiguous",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "dialog-comma-choice",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 87,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "punct-comma-appositive",
+          "punct-comma-gerund",
+          "punct-comma-adverbial-clarification"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 88,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-list-marker",
+          "names-foreign-spanish",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 89,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 90,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-heading-multiple",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 91,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-heading-multiple",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 92,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-heading-multiple",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 93,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 94,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 95,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "punct-comma-da-chain-list",
+          "layout-caption-number",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 96,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-heading-multiple",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 97,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "format-cite-method",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 98,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "layout-table-cell",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 99,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "cap-holiday-calendar",
+          "names-foreign-spanish",
+          "punct-comma-asyndetic"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 100,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-list-marker",
+          "names-foreign-spanish",
+          "punct-comma-asyndetic"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 101,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-list-marker",
+          "names-foreign-spanish",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 102,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 103,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "format-cite-numbers",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 104,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 105,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 106,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 107,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 108,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "cap-holiday-calendar",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 109,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 110,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "punct-comma-da-chain-list",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 111,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 112,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 113,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "punct-comma-da-chain-list",
+          "paired"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 114,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-list-marker",
+          "names-foreign-spanish",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 115,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-heading-multiple",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 116,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "paired",
+          "names-foreign-spanish",
+          "layout-caption-number",
+          "layout-list-marker"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 117,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "paired",
+          "repeat",
+          "layout-caption-number",
+          "layout-numbered-section"
+        ],
+        "semantic_status": null
+      },
+      {
+        "row": 118,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker",
+          "layout-caption-number"
+        ],
+        "semantic_status": null
+      }
+    ],
+    "semantic_fused": [
+      {
+        "row": 1,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "compound-common-phrase",
+          "gram-agree-gender",
+          "names-foreign-spanish",
+          "orth-yat-diagnosis"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 2,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "compound-common-phrase",
+          "punct-colon-clarifying-clause",
+          "punct-comma-relative-clause",
+          "orth-principle-tradition",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 3,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "orth-yat-unstressed",
+          "orth-principle-sound-check",
+          "names-foreign-spanish",
+          "cap-measure-currency"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 4,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "compound-common-phrase",
+          "orth-verb-root-k-g",
+          "names-foreign-spanish",
+          "orth-yat-unstressed"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 5,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "orth-preposition-enlarged",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "orth-double-prefix"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 6,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "punct-dash-explanatory-question",
+          "names-foreign-spanish",
+          "layout-list-intro",
+          "punct-comma-da-in-middle"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 7,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "orth-letter-a-ending",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "orth-schwa-adjective"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 8,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "orth-yat-unstressed",
+          "degree",
+          "names-foreign-spanish",
+          "orth-stress-disambiguation"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 9,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "yat",
+          "names-foreign-spanish",
+          "names-foreign-th",
+          "punct-comma-da-in-middle"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 10,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "orth-yat-unstressed",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "orth-yat-diagnosis"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 11,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "punct-comma-da-in-middle",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "punct-dash-explanatory-question"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 12,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "quote-nesting",
+          "action",
+          "punct-comma-relative-clause",
+          "dialog-action-diagnostic"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 13,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "dialog-new-thought",
+          "names-foreign-spanish",
+          "orth-yat-diagnosis",
+          "dialog-comma-choice"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 14,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "test-negative",
+          "names-foreign-spanish",
+          "punct-comma-adjacent-conjunctions",
+          "punct-comma-parenthetical-function"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 15,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "orth-preposition-enlarged",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "orth-yat-unstressed"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 16,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "orth-double-prefix",
+          "punct-colon-clarifying-clause",
+          "punct-comma-relative-clause",
+          "punct-comma-da-in-middle"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 17,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "orth-yat-diagnosis",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "punct-dash-explanatory-question"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 18,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "orth-yat-diagnosis",
+          "names-foreign-spanish",
+          "gram-article-short-prep",
+          "punct-comma-relative-object"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 19,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "punct-comma-parenthetical-function",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "punct-comma-da-in-middle"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 20,
+        "category": "paronym_context",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "punct-colon-clarifying-clause",
+          "orth-preposition-enlarged",
+          "names-foreign-spanish",
+          "dialog-comma-choice",
+          "orth-yat-unstressed"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 21,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "orth-yat-derived-exception",
+          "compound-adj-country",
+          "compound-participle",
+          "gram-pronoun-person"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 22,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 2,
+        "ranked_ids": [
+          "orth-yat-derived-exception",
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "polite"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 23,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 3,
+        "ranked_ids": [
+          "orth-double-n-derived",
+          "orth-yat-derived-exception",
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "gram-agree-gender"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 24,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "orth-yat-derived-exception",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 25,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 4,
+        "ranked_ids": [
+          "compound-not-adjective",
+          "gram-polite-one-many",
+          "negative",
+          "compound-adj-adverb",
+          "quote-dual-sign"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 26,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-equal-adj",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 27,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 2,
+        "ranked_ids": [
+          "compound-equal-adj",
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "punct-semicolon-clause",
+          "colors"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 28,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 3,
+        "ranked_ids": [
+          "compound-participle",
+          "compound-equal-adj",
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "cap-possessive-adjective"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 29,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 2,
+        "ranked_ids": [
+          "compound-equal-adj",
+          "compound-adj-adverb",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-adverb-fused"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 30,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-equal-adj",
+          "compound-adj-country",
+          "orth-double-n-derived",
+          "terminal-ellipsis-combined"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 31,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "degree",
+          "compound-equal-adj",
+          "compound-degree-emphasis",
+          "compound-adj-country",
+          "polite"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 32,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 4,
+        "ranked_ids": [
+          "compound-equal-adj",
+          "degree",
+          "compound-degree-emphasis",
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 33,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 3,
+        "ranked_ids": [
+          "compound-adj-country",
+          "compound-participle",
+          "compound-adj-adverb",
+          "orth-double-n-derived",
+          "compound-equal-adj"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 34,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 3,
+        "ranked_ids": [
+          "compound-participle",
+          "compound-adj-country",
+          "compound-adj-adverb",
+          "orth-yat-derived-exception",
+          "compound-equal-adj"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 35,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 3,
+        "ranked_ids": [
+          "orth-yat-derived-exception",
+          "compound-adj-country",
+          "compound-adj-adverb",
+          "compound-participle",
+          "terminal-ellipsis-combined"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 36,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-equal-adj",
+          "compound-adj-country",
+          "compound-participle",
+          "orth-double-n-derived"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 37,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-participle",
+          "compound-adj-country",
+          "compound-adj-adverb",
+          "compound-equal-adj",
+          "names-original-identity"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 38,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "compound-equal-adj",
+          "compound-adj-country",
+          "compound-participle",
+          "punct-semicolon-expanded-items"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 39,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb",
+          "compound-participle"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "gram-article-nested",
+          "compound-adj-country",
+          "compound-participle",
+          "punct-dash-ellipsis"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 40,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "compound-participle",
+          "compound-not-adjective",
+          "negative",
+          "compound-adj-country",
+          "orth-stress-disambiguation"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 41,
+        "category": "adverb_adjective_compounding",
+        "coverage": "direct_rule",
+        "targets": [
+          "compound-adj-adverb"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-adj-adverb",
+          "punct-comma-yes-no",
+          "compound-adj-country",
+          "compound-participle",
+          "compound-not-adjective"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 42,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "quote-dual-sign",
+          "owner",
+          "cap-title-multiword",
+          "quote-nesting"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 43,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "orth-double-prefix",
+          "orth-foreign-double",
+          "names-foreign-spanish",
+          "quote-dual-sign",
+          "orth-stress-disambiguation"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 44,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "quote-dual-sign",
+          "names-foreign-spanish",
+          "orth-principle-syntax",
+          "parenthesis",
+          "quote-nesting"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 45,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "quote-dual-sign",
+          "gram-agree-gender",
+          "prep",
+          "orth-yat-derived-exception"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 46,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "cap-measure-currency",
+          "quote-dual-sign",
+          "names-foreign-spanish",
+          "format-quote-period",
+          "orth-double-prefix"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 47,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "clauses",
+          "cap-measure-currency",
+          "punct-comma-appositive",
+          "quote-dual-sign"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 48,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "cap-measure-currency",
+          "orth-double-prefix",
+          "names-foreign-spanish",
+          "abbrev",
+          "quote-dual-sign"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 49,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "cap-measure-currency",
+          "quote-dual-sign",
+          "names-foreign-spanish",
+          "format-quote-period",
+          "clauses"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 50,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-overview"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "cap-measure-currency",
+          "quote-dual-sign",
+          "names-foreign-spanish",
+          "abbrev",
+          "orth-double-prefix"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 51,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "quote-dual-sign",
+          "map-19",
+          "names-foreign-spanish",
+          "orth-ski-cluster",
+          "orth-double-prefix"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 52,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "quote-dual-sign",
+          "names-foreign-spanish",
+          "compound-repeat-adverb",
+          "orth-principle-syntax",
+          "quote-nesting"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 53,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "quote-dual-sign",
+          "cap-art-religion",
+          "names-foreign-spanish",
+          "format-quote-period",
+          "orth-double-prefix"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 54,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": 1,
+        "ranked_ids": [
+          "compound-foreign-independent",
+          "names-foreign-spanish",
+          "orth-schwa-adjective",
+          "format-quote-intro",
+          "compound-common-phrase"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 55,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "quote-dual-sign",
+          "punct-dash-ellipsis",
+          "orth-principle-syntax",
+          "quote-nesting"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 56,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "quote-dual-sign",
+          "names-foreign-spanish",
+          "quote",
+          "orth-double-n-nik",
+          "quote-nesting"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 57,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "quote-dual-sign",
+          "names-foreign-spanish",
+          "tag",
+          "format-quote-mixed-signs",
+          "format-quote-period"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 58,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "quote-dual-sign",
+          "indirect",
+          "orth-double-prefix",
+          "parenthesis-citation"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 59,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "quote-dual-sign",
+          "cap-art-religion",
+          "names-foreign-spanish",
+          "layout-epigraph",
+          "orth-double-prefix"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 60,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "quote-dual-sign",
+          "names-foreign-spanish",
+          "orth-principle-syntax",
+          "format-quote-period",
+          "orth-double-prefix"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 61,
+        "category": "noun_compounding",
+        "coverage": "partial_rule",
+        "targets": [
+          "compound-prefix-borrowed",
+          "compound-foreign-independent"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "quote-dual-sign",
+          "test-options",
+          "test-answer-shape",
+          "names-foreign-spanish",
+          "orth-double-prefix"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 62,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "gram-agree-with",
+          "map-09",
+          "names-foreign-spanish",
+          "gram-count-other-genders",
+          "punct-comma-da-chain-list"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 63,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "quote-dual-sign",
+          "paired",
+          "gram-count-other-genders",
+          "map-20"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 64,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "punct-comma-da-chain-list",
+          "gram-count-other-genders",
+          "gram-plural-double-i",
+          "map-20"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 65,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "compound-hyphen-numbers",
+          "semicolon",
+          "map-09",
+          "gram-count-other-genders",
+          "map-18"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 66,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "compound-equal-adj",
+          "names-foreign-spanish",
+          "parenthesis-nesting",
+          "punct-dash-range"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 67,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "cap-holiday-calendar",
+          "quote-dual-sign",
+          "punct-comma-da-chain-list",
+          "names-foreign-spanish",
+          "map-18"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 68,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "repeat",
+          "terminal-ellipsis-combined",
+          "da",
+          "punct-comma-da-chain-list",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 69,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "compound-equal-adj",
+          "names-foreign-spanish",
+          "gram-count-other-genders",
+          "quote-dual-sign"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 70,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "compound-equal-adj",
+          "names-foreign-spanish",
+          "compound-equal-nouns",
+          "terminal-ellipsis-combined"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 71,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "semicolon",
+          "names-foreign-spanish",
+          "parenthesis-nesting",
+          "terminal-ellipsis-combined"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 72,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "map-09",
+          "semicolon",
+          "names-foreign-spanish",
+          "gram-count-other-genders",
+          "compound-equal-adj"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 73,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "format-quote-period",
+          "terminal-ellipsis-combined",
+          "turn",
+          "names-foreign-spanish",
+          "gram-count-ending"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 74,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "orth-letter-ya-glide",
+          "map-09",
+          "orth-principle-syntax",
+          "orth-letter-a-ending"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 75,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "gram-count-other-genders",
+          "compound-equal-adj",
+          "map-09",
+          "gram-agree-separate",
+          "quote-dual-sign"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 76,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "gram-count-person-object",
+          "map-20",
+          "gram-count-person",
+          "orth-stress-disambiguation",
+          "orth-double-t-article"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 77,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "compound-equal-adj",
+          "gram-count-other-genders",
+          "colors",
+          "map-09",
+          "compound-participle"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 78,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "cap-calendar-dates",
+          "orth-yat-palatal-cluster",
+          "names-foreign-spanish",
+          "format-quote-period",
+          "orth-yat-derived-exception"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 79,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "terminal-ellipsis-combined",
+          "parenthesis-citation",
+          "punct-comma-da-chain-list",
+          "cap-roles-character-names"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 80,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "gram-agree-with",
+          "punct-comma-da-chain-list",
+          "degree",
+          "orth-yat-diagnosis"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 81,
+        "category": "borrowed_noun_plural",
+        "coverage": "no_relevant_rule_card",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "names-foreign-spanish",
+          "compound-equal-adj",
+          "map-09",
+          "orth-principle-syntax",
+          "test-negative"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 82,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender",
+          "gram-article-nested"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "map-20",
+          "repeat",
+          "home",
+          "map-18"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 83,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender",
+          "gram-article-nested"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "map-20",
+          "repeat",
+          "layout-heading-multiple",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 84,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "compound-participle",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 85,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "map-20",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 86,
+        "category": "initialism_gender_agreement",
+        "coverage": "ambiguous",
+        "targets": [],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "dialog-comma-choice",
+          "map-20",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 87,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "map-20",
+          "repeat",
+          "punct-comma-appositive",
+          "punct-comma-gerund"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 88,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-list-marker",
+          "punct-comma-da-chain-list",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 89,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "punct-comma-da-in-middle",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 90,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-heading-multiple",
+          "quote-dual-sign",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 91,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-heading-multiple",
+          "quote-dual-sign",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 92,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-heading-multiple",
+          "orth-double-prefix",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 93,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "format-quote-intro",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 94,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "punct-comma-adjacent-conjunctions",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 95,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "punct-comma-da-chain-list",
+          "punct-comma-adjacent-conjunctions",
+          "layout-caption-number"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 96,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "map-20",
+          "repeat",
+          "layout-heading-multiple",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 97,
+        "category": "initialism_gender_agreement",
+        "coverage": "partial_rule",
+        "targets": [
+          "gram-agree-gender"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "map-20",
+          "format-cite-method",
+          "repeat",
+          "orth-double-prefix"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 98,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "layout-table-cell",
+          "repeat",
+          "orth-double-prefix",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 99,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "map-20",
+          "repeat",
+          "cap-holiday-calendar",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 100,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-list-marker",
+          "map-02",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 101,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-list-marker",
+          "map-18",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 102,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "quote-dual-sign",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 103,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "map-01",
+          "format-cite-numbers",
+          "repeat",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 104,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "quote-dual-sign",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 105,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "quote-dual-sign",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 106,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "format-quote-intro",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 107,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "orth-double-prefix",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 108,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "format-quote-intro",
+          "repeat",
+          "cap-holiday-calendar",
+          "map-18"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 109,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "map-20",
+          "repeat",
+          "names-foreign-spanish",
+          "map-18"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 110,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "punct-comma-da-chain-list",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 111,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "orth-double-prefix",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 112,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "map-01",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 113,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "names-foreign-spanish",
+          "format-quote-intro",
+          "punct-comma-da-chain-list"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 114,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-list-marker",
+          "quote-dual-sign",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 115,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "repeat",
+          "layout-heading-multiple",
+          "format-quote-intro",
+          "names-foreign-spanish"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 116,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "paired",
+          "names-foreign-spanish",
+          "format-quote-intro",
+          "layout-caption-number"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 117,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "layout-heading-multiple",
+          "paired",
+          "repeat",
+          "layout-caption-number"
+        ],
+        "semantic_status": "active"
+      },
+      {
+        "row": 118,
+        "category": "complex_conjunction_vs_adverb",
+        "coverage": "partial_rule",
+        "targets": [
+          "punct-comma-complex-conjunction"
+        ],
+        "rank": null,
+        "ranked_ids": [
+          "clauses",
+          "map-20",
+          "repeat",
+          "names-foreign-spanish",
+          "layout-list-marker"
+        ],
+        "semantic_status": "active"
+      }
+    ]
+  }
+}

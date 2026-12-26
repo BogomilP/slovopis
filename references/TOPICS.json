@@ -32,7 +32,7 @@
   {
     "title": "06 · Форми и синтактична функция / grammar",
     "coverage": "expanded original notes",
-    "detail": "Article choice, vocatives, plural/count, pronouns, agreement and verb forms. Scope alias grammar.",
+    "detail": "Article choice, vocatives, plural/count, pronouns, agreement and verb forms. Scope alias grammar. Added numeral, pronoun, agreement and verb usage cases from IBE primary consultations and linguistic studies; descriptive topics marked.",
     "url": "https://beron.mon.bg/rechnik/281"
   },
   {
@@ -172,5 +172,17 @@
     "coverage": "official EU controlled vocabulary · BG/EN subset",
     "detail": "Find EuroVoc preferred and alternative Bulgarian and English labels by concept or exact term. Not official Bulgarian spelling or universal/legal translation.",
     "url": "https://data.europa.eu/data/datasets/eurovoc"
+  },
+  {
+    "title": "30 · Историческа специализирана терминология / IATE 2019",
+    "coverage": "EU licensed historical term snapshot · BG-centred",
+    "detail": "Find original BG/EN literal labels, concept IDs, source reliability/type/status. Exact 2019 snapshot, not current legal or universal translation.",
+    "url": "https://data.europa.eu/data/datasets/iate"
+  },
+  {
+    "title": "31 · Лексикален избор и пароними / Similar-looking words",
+    "coverage": "selected independently written notes · lexical usage",
+    "detail": "Contrast commonly confused words, register, semantic roles, and contextual meaning. Scope alias usage. Not an exhaustive paronym dictionary.",
+    "url": "https://ibl.bas.bg/ezikovispravki/"
   }
 ]
