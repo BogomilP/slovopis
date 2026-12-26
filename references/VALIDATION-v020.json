@@ -1,0 +1,74 @@
+{
+  "version": "0.2.0",
+  "checked_date": "2026-12-26",
+  "unit_and_protocol_tests": {
+    "passed": 31,
+    "failed": 0,
+    "command": "python -B -m unittest discover -s tests -p test_*.py -v",
+    "scope": "existing intent/lexical/protocol tests plus formatting scope, source-specific parsing/MCP test, and supplemental data validation"
+  },
+  "functional_offline_browser_checks": {
+    "passed": 15,
+    "failed": 0,
+    "http_requests": 0,
+    "resource_errors": 0,
+    "javascript_errors": 0,
+    "report": "FORMATTING-FINAL-EVAL.json"
+  },
+  "pdf": {
+    "pages": 55,
+    "card_ids_checked": 108,
+    "card_outline_links_checked": 108,
+    "outline_entries": 114,
+    "link_annotations": 141,
+    "word_boundary_violations": 0,
+    "empty_pages": 0,
+    "replacement_characters": 0,
+    "sha256": "44763090bee91ebfff31f039536bb03ba3977897b182c9277f7f228ac216bfe8"
+  },
+  "source_validation": {
+    "status": "pass",
+    "original_lexical_shards": 256,
+    "original_lexical_shards_and_semantic_index_byte_identical_to_v011": true,
+    "independent_supplement_provenance_audit": "All 12 upstream originals/README/license/citation files byte-verified at pinned commits; filtered OMW subset exact; each of three browser wrappers byte-reproducible, source licenses kept separate. No private source inputs or official BERON corpus."
+  },
+  "retrieval": {
+    "historical_v011": "INDEPENDENT-EVAL.json",
+    "initial_independent_02": {
+      "in_scope": 14,
+      "section_top1": 9,
+      "section_top3": 10,
+      "target_card_top1": 6,
+      "target_card_top3": 8,
+      "out_of_scope": 2,
+      "unrelated_no_match": 1,
+      "browser_cli_rank_parity": 16,
+      "browser_offline_mode": true
+    },
+    "repeated_prompt_regression_not_independent": {
+      "section_top1": 14,
+      "section_top3": 14,
+      "card_top1": 13,
+      "card_top3": 13,
+      "unrelated_rejected": 1
+    },
+    "new_independent_final": {
+      "in_scope": 12,
+      "section_top1": 9,
+      "section_top3": 10,
+      "target_card_top1": 6,
+      "target_card_top3": 9,
+      "out_of_scope": 2,
+      "unrelated_no_match": 1,
+      "browser_cli_rank_parity": 14,
+      "browser_offline_mode": true
+    },
+    "caution": "These small convenience samples are not a representative benchmark and do not establish correctness or completeness. Exact section lookup is deterministic; vague concept retrieval remains imperfect."
+  },
+  "reports": [
+    "VALIDATION-v011.json",
+    "FORMATTING-ACCEPTANCE.json",
+    "FORMATTING-REGRESSION.json",
+    "FORMATTING-FINAL-EVAL.json"
+  ]
+}

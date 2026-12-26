@@ -1,0 +1,25 @@
+# Source roadmap • 2026-12-26
+
+Slovopis is a growing offline aid, not an exhaustive inventory of Bulgarian language or a complete authoritative mirror. A source may be public to read while its editorial presentation, database selection, audio, illustrations, annotated corpus or access interface still have distinct rights. Each candidate below has a separate acquisition and reuse gate before incorporation.
+
+| Need | Primary source to evaluate | Release decision |
+| --- | --- | --- |
+| Official orthography, grammar, usage rulings, complete headwords, inflections and audio | [БЕРОН](https://beron.mon.bg/), [publisher](https://ibl.bas.bg/beron-balgarski-ezikovi-resursi-onlayn/) | Official links and original practical notes only. A verified structured export and explicit applicable reuse terms are needed before bulk inclusion. |
+| Balanced contemporary frequency, context, register and syntax | [Bulgarian National Corpus terms](https://dcl.bas.bg/bulnc/en/dostap/prava/); [downloadable parts](https://dcl.bas.bg/bulnc/en/dostap/izteglyane/) | Distributed subcorpora use CC BY-NC 3.0; underlying authors and publishers may have additional rights. Not included in unrestricted commercial releases. A separate authorized workflow could evaluate permissible noncommercial uses. |
+| Sentence structure and dependency examples | [Universal Dependencies Bulgarian-BTB](https://universaldependencies.org/treebanks/bg_btb/index.html) | CC BY-NC-SA 3.0. Not included in unrestricted commercial releases; do not silently substitute the general UD defaults for this treebank's license. Check annotation and underlying text scope separately. |
+| Semantic context and sense examples | [Bulgarian Sense-Annotated Corpus](https://dcl.bas.bg/en/resources_list/bulsemcor/) | Publisher describes the downloadable corpus as CC BY-SA 4.0. Promising follow-on; verify exact release file, underlying text scope, contributor conditions and intended transformed fields before incorporating. Not bundled. |
+| Multilingual controlled terms and domains | [EuroVoc](https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http%3A%2F%2Fpublications.europa.eu%2Fresource%2Fdataset%2Feurovoc), [EU reuse context](https://interoperable-europe.ec.europa.eu/collection/eu-semantic-interoperability-catalogue/news/eurovoc-freely-available) | Official multilingual thesaurus is publicly downloadable. Confirm exact edition, asset-level reuse terms, attribution and third-party rights before extraction; do not assume the release of a differently licensed related EP dataset governs it. |
+| Professional translation terminology | [IATE](https://iate.europa.eu/en), [export guidance](https://iate.europa.eu/assets/brochure_search_by_collections_and_download.pdf) | Evaluate the official data export mechanism, access conditions and terms of reuse for specific fields and attribution. Do not treat account-limited access or an API as authorization for wholesale reproduction. Not bundled. |
+| Formal grammar and generation | [Grammatical Framework RGL](https://github.com/GrammaticalFramework/gf-rgl), [license](https://github.com/GrammaticalFramework/gf-rgl/blob/master/LICENSE), [Bulgarian coverage status](https://www.grammaticalframework.org/lib/doc/status.html) | Grammar implementation is available; evaluate pinned Bulgarian source, individual notices, library/build and distribution obligations (including applicable LGPL/GPL terms) before integrating. Do not declare GPL-compatible or MIT licensing without reviewing the architecture and dependencies. |
+| Additional orthographic, historical and regional forms; pronunciation and audio | [IBE resources](https://ibl.bas.bg/), [БЕРОН](https://beron.mon.bg/) | Original rule guidance and already licensed lexical sources may be expanded. Individual rights, edition, attribution and additional field conditions govern inclusion; audio and dialect records are different evidence types. |
+
+## Inclusion gate
+
+1. Confirm the originating publisher, edition, artifact and stable acquisition channel.
+2. Confirm exact rights for code, data, annotations, underlying texts and generated derivatives, including commercial reuse if intended.
+3. Preserve the upstream notice, source URI, version, byte counts and hashes; document every transformation and omitted field.
+4. Keep source-specific licensing and metadata visible in storage and query output. Do not merge incompatible sources into a unified relicensed corpus.
+5. Verify parser limits, examples, direction-specific analysis/generation semantics, deterministic build and offline tests before publication.
+6. Label the scope accurately: a dictionary of observed forms, a grammatical description, a frequency hint, a translation term or an original rule reference is not interchangeable with an official normative authority.
+
+Acquisition candidates in this roadmap are not shipped or promised. The published material already included in 0.3.0 is listed in [SOURCES.md](references/SOURCES.md) and its source-specific data manifests. Official online pointers are not offline source copies.

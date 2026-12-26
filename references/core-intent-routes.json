@@ -1,0 +1,1672 @@
+[
+  {
+    "groups": [
+      [
+        "article*",
+        "членув*",
+        "член",
+        "членът",
+        "членува*",
+        "definite",
+        "ending"
+      ],
+      [
+        "masculin*",
+        "мъжк*",
+        "long",
+        "full",
+        "пълен",
+        "пълни",
+        "крат*",
+        "short",
+        "subject",
+        "подлог"
+      ]
+    ],
+    "targets": [
+      "article",
+      "gram-article-hard"
+    ],
+    "boost": 17
+  },
+  {
+    "groups": [
+      [
+        "full",
+        "long",
+        "пълн*",
+        "членув*",
+        "член",
+        "article*"
+      ],
+      [
+        "predicate",
+        "copula",
+        "глагол*",
+        "съм",
+        "след",
+        "becomes",
+        "is",
+        "become",
+        "be",
+        "оказвам",
+        "оказа"
+      ]
+    ],
+    "targets": [
+      "predicate",
+      "gram-article-copula"
+    ],
+    "boost": 17
+  },
+  {
+    "groups": [
+      [
+        "article*",
+        "членув*",
+        "член",
+        "ending"
+      ],
+      [
+        "passive",
+        "страдател*",
+        "пасив*",
+        "подлог",
+        "subject",
+        "recipient",
+        "receives"
+      ]
+    ],
+    "targets": [
+      "gram-article-passive"
+    ],
+    "boost": 20
+  },
+  {
+    "groups": [
+      [
+        "vocative",
+        "address",
+        "addressing",
+        "call",
+        "обръщ*",
+        "звател*",
+        "викане",
+        "викна"
+      ],
+      [
+        "form",
+        "name",
+        "имена",
+        "име",
+        "окончан*",
+        "наставк*",
+        "жена",
+        "женск*",
+        "мъжк*",
+        "ending"
+      ]
+    ],
+    "targets": [
+      "gram-vocative-masc",
+      "gram-vocative-fem-a",
+      "gram-vocative-title"
+    ],
+    "boost": 14
+  },
+  {
+    "groups": [
+      [
+        "count",
+        "counting",
+        "брой*",
+        "numeral*",
+        "number",
+        "числит*",
+        "колко",
+        "several",
+        "few",
+        "няколко"
+      ],
+      [
+        "noun*",
+        "съществ*",
+        "masculine",
+        "мъжк*",
+        "object*",
+        "предмет*",
+        "chair*",
+        "стол*"
+      ]
+    ],
+    "targets": [
+      "count",
+      "gram-count-ending"
+    ],
+    "boost": 16
+  },
+  {
+    "groups": [
+      [
+        "count",
+        "counting",
+        "брой*",
+        "numeral*",
+        "number",
+        "числит*",
+        "колко",
+        "several",
+        "few",
+        "няколко"
+      ],
+      [
+        "people",
+        "person*",
+        "persons",
+        "студент*",
+        "учениц*",
+        "човек",
+        "хора",
+        "лица"
+      ]
+    ],
+    "targets": [
+      "gram-count-person",
+      "gram-count-person-object"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "кого",
+        "когото",
+        "кой",
+        "who",
+        "whom",
+        "which"
+      ],
+      [
+        "person",
+        "лице",
+        "човек",
+        "preposition",
+        "предлог",
+        "object",
+        "допълнен*"
+      ]
+    ],
+    "targets": [
+      "gram-pronoun-person",
+      "whom"
+    ],
+    "boost": 17
+  },
+  {
+    "groups": [
+      [
+        "свой",
+        "моята",
+        "неговата",
+        "нейният",
+        "си",
+        "собствен*",
+        "possess*",
+        "owner*",
+        "belonging",
+        "belongs"
+      ],
+      [
+        "subject",
+        "подлог",
+        "owner",
+        "own",
+        "чия",
+        "чий",
+        "чие",
+        "whose"
+      ]
+    ],
+    "targets": [
+      "owner",
+      "gram-owner-speaker",
+      "gram-owner-nested"
+    ],
+    "boost": 16
+  },
+  {
+    "groups": [
+      [
+        "polite",
+        "formal",
+        "учтив*",
+        "уважител*"
+      ],
+      [
+        "agreement",
+        "plural",
+        "singular",
+        "множествен*",
+        "единствен*",
+        "сте",
+        "Вие",
+        "вие"
+      ]
+    ],
+    "targets": [
+      "polite",
+      "gram-polite-one-many"
+    ],
+    "boost": 17
+  },
+  {
+    "groups": [
+      [
+        "agreement",
+        "agree",
+        "съгласува*",
+        "съгласув*",
+        "сказуемо"
+      ],
+      [
+        "title",
+        "titles",
+        "gender",
+        "род",
+        "мъжк*",
+        "женск*",
+        "длъжност*"
+      ]
+    ],
+    "targets": [
+      "gram-agree-title",
+      "gram-agree-gender"
+    ],
+    "boost": 15
+  },
+  {
+    "groups": [
+      [
+        "gerund",
+        "деепричаст*",
+        "walking",
+        "running",
+        "вървейки",
+        "четейки"
+      ],
+      [
+        "subject",
+        "подлог",
+        "same",
+        "simultaneously",
+        "while",
+        "едноврем*"
+      ]
+    ],
+    "targets": [
+      "gram-gerund-subject",
+      "gram-gerund-time"
+    ],
+    "boost": 17
+  },
+  {
+    "groups": [
+      [
+        "verb",
+        "глагол*",
+        "conjugat*",
+        "спреж*"
+      ],
+      [
+        "ме",
+        "м",
+        "окончан*",
+        "ending",
+        "говорим",
+        "говориме",
+        "четем",
+        "четеме"
+      ]
+    ],
+    "targets": [
+      "gram-verb-me"
+    ],
+    "boost": 16
+  },
+  {
+    "groups": [
+      [
+        "aspect",
+        "вид"
+      ],
+      [
+        "perfective",
+        "imperfective",
+        "свършен",
+        "несвършен",
+        "глагол*"
+      ]
+    ],
+    "targets": [
+      "gram-verb-aspect"
+    ],
+    "boost": 17
+  },
+  {
+    "groups": [
+      [
+        "yat",
+        "ятов*",
+        "ят",
+        "екане",
+        "променлив*"
+      ],
+      [
+        "vowel",
+        "гласн*",
+        "stress",
+        "ударен*",
+        "ударени*",
+        "ударениe",
+        "я",
+        "е"
+      ]
+    ],
+    "targets": [
+      "orth-yat-diagnosis",
+      "orth-yat-unstressed",
+      "orth-yat-next-vowel"
+    ],
+    "boost": 20
+  },
+  {
+    "groups": [
+      [
+        "stress",
+        "stressed",
+        "unstressed",
+        "ударени*",
+        "неударен*"
+      ],
+      [
+        "vowel",
+        "гласн*",
+        "check",
+        "провер*"
+      ]
+    ],
+    "targets": [
+      "orth-principle-sound-check",
+      "orth-yat-unstressed"
+    ],
+    "boost": 13
+  },
+  {
+    "groups": [
+      [
+        "ъ",
+        "schwa",
+        "vowel",
+        "гласн*"
+      ],
+      [
+        "fleeting",
+        "disappearing",
+        "drop",
+        "drops",
+        "изпад*",
+        "вметн*",
+        "непостоян*"
+      ]
+    ],
+    "targets": [
+      "orth-schwa-adjective",
+      "orth-schwa-participle"
+    ],
+    "boost": 20
+  },
+  {
+    "groups": [
+      [
+        "double",
+        "doubled",
+        "удво*",
+        "двой*",
+        "две"
+      ],
+      [
+        "н",
+        "nn",
+        "n",
+        "adjective",
+        "прилагат*"
+      ]
+    ],
+    "targets": [
+      "orth-double-n-adjective",
+      "orth-double-n-derived"
+    ],
+    "boost": 20
+  },
+  {
+    "groups": [
+      [
+        "double",
+        "doubled",
+        "удво*",
+        "двой*",
+        "две"
+      ],
+      [
+        "т",
+        "tt",
+        "t",
+        "article",
+        "член*",
+        "членув*"
+      ]
+    ],
+    "targets": [
+      "orth-double-t-article",
+      "orth-double-t-adverb"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "prefix",
+        "представк*"
+      ],
+      [
+        "double",
+        "doubled",
+        "удво*",
+        "двой*",
+        "assimilation",
+        "озвуч*",
+        "обеззвуч*"
+      ]
+    ],
+    "targets": [
+      "orth-double-prefix",
+      "orth-principle-prefix-assimilation"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "hyphenat*",
+        "line",
+        "пренася*",
+        "пренос*"
+      ],
+      [
+        "break",
+        "ending",
+        "row",
+        "ред",
+        "syllabl*",
+        "сричк*"
+      ]
+    ],
+    "targets": [
+      "map-10",
+      "orth-break-y",
+      "orth-break-dzh-dz"
+    ],
+    "boost": 15
+  },
+  {
+    "groups": [
+      [
+        "abbrev*",
+        "acronym*",
+        "съкращ*",
+        "инициали*"
+      ],
+      [
+        "period",
+        "dot",
+        "точка",
+        "точки",
+        "units",
+        "единиц*"
+      ]
+    ],
+    "targets": [
+      "orth-abbrev-short",
+      "orth-abbrev-units",
+      "orth-abbrev-latin-initial"
+    ],
+    "boost": 17
+  },
+  {
+    "groups": [
+      [
+        "proper",
+        "common",
+        "capital",
+        "capitaliz*",
+        "uppercase",
+        "lowercase",
+        "главн*",
+        "малк*"
+      ],
+      [
+        "name*",
+        "noun*",
+        "собствен*",
+        "нарицател*",
+        "назван*"
+      ]
+    ],
+    "targets": [
+      "cap-common-or-name"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "capital",
+        "capitaliz*",
+        "uppercase",
+        "lowercase",
+        "главн*",
+        "малк*"
+      ],
+      [
+        "institution*",
+        "ministry",
+        "ministr*",
+        "институц*",
+        "министерств*",
+        "организац*",
+        "университет*",
+        "school",
+        "училищ*"
+      ]
+    ],
+    "targets": [
+      "cap-title-multiword",
+      "cap-short-institution"
+    ],
+    "boost": 17
+  },
+  {
+    "groups": [
+      [
+        "capital",
+        "capitaliz*",
+        "uppercase",
+        "lowercase",
+        "главн*",
+        "малк*"
+      ],
+      [
+        "holiday*",
+        "festival",
+        "празни*",
+        "month*",
+        "месец*",
+        "week",
+        "седмиц*"
+      ]
+    ],
+    "targets": [
+      "cap-holiday-calendar",
+      "cap-calendar-dates"
+    ],
+    "boost": 17
+  },
+  {
+    "groups": [
+      [
+        "capital",
+        "capitaliz*",
+        "uppercase",
+        "lowercase",
+        "главн*",
+        "малк*"
+      ],
+      [
+        "direction*",
+        "east",
+        "west",
+        "north",
+        "south",
+        "посок*",
+        "изток",
+        "запад",
+        "север",
+        "юг"
+      ]
+    ],
+    "targets": [
+      "cap-direction-region"
+    ],
+    "boost": 19
+  },
+  {
+    "groups": [
+      [
+        "compound*",
+        "сложн*",
+        "съставн*"
+      ],
+      [
+        "expression*",
+        "word*",
+        "дум*",
+        "adjective*",
+        "съществ*",
+        "noun*"
+      ]
+    ],
+    "targets": [
+      "map-09",
+      "compound-overview"
+    ],
+    "boost": 16
+  },
+  {
+    "groups": [
+      [
+        "compound*",
+        "hyphen*",
+        "слято",
+        "полуслято",
+        "разделно",
+        "дефис"
+      ],
+      [
+        "number*",
+        "numeral*",
+        "числ*",
+        "цифр*"
+      ]
+    ],
+    "targets": [
+      "compound-number-noun",
+      "compound-hyphen-numbers",
+      "compound-adj-numeral"
+    ],
+    "boost": 19
+  },
+  {
+    "groups": [
+      [
+        "compound*",
+        "hyphen*",
+        "слято",
+        "полуслято",
+        "разделно",
+        "дефис"
+      ],
+      [
+        "equal",
+        "равноправ*",
+        "equivalent",
+        "равностой*",
+        "adjectives",
+        "прилагат*",
+        "цвет*",
+        "color*"
+      ]
+    ],
+    "targets": [
+      "compound-equal-adj",
+      "compound-equal-nouns"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "не",
+        "negation",
+        "negative",
+        "отрицан*"
+      ],
+      [
+        "adjective",
+        "прилагат*",
+        "noun",
+        "съществ*"
+      ]
+    ],
+    "targets": [
+      "compound-not-adjective",
+      "negative"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "не",
+        "negation",
+        "negative",
+        "отрицан*"
+      ],
+      [
+        "verb",
+        "глагол*"
+      ]
+    ],
+    "targets": [
+      "compound-not-verb"
+    ],
+    "boost": 19
+  },
+  {
+    "groups": [
+      [
+        "по",
+        "най",
+        "superlative",
+        "comparative",
+        "degree",
+        "степени",
+        "степенув*"
+      ],
+      [
+        "hyphen",
+        "дефис",
+        "adjective",
+        "прилагат*",
+        "adverb",
+        "нареч*"
+      ]
+    ],
+    "targets": [
+      "compound-degree-emphasis",
+      "degree"
+    ],
+    "boost": 19
+  },
+  {
+    "groups": [
+      [
+        "translit*",
+        "latin",
+        "латиниц*",
+        "транслит*",
+        "romaniz*"
+      ],
+      [
+        "name*",
+        "Bulgarian",
+        "българ*",
+        "букв*",
+        "паспорт*",
+        "паспорт"
+      ]
+    ],
+    "targets": [
+      "names-latin-law",
+      "names-original-identity"
+    ],
+    "boost": 19
+  },
+  {
+    "groups": [
+      [
+        "comma*",
+        "запета*"
+      ],
+      [
+        "although",
+        "but",
+        "however",
+        "а",
+        "но",
+        "ала",
+        "обаче",
+        "adversative",
+        "противопос*"
+      ]
+    ],
+    "targets": [
+      "punct-comma-adversative"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "comma*",
+        "запета*"
+      ],
+      [
+        "relative",
+        "който",
+        "която",
+        "което",
+        "които",
+        "relative",
+        "whom",
+        "whose",
+        "относит*"
+      ]
+    ],
+    "targets": [
+      "punct-comma-relative-clause",
+      "punct-comma-relative-object"
+    ],
+    "boost": 19
+  },
+  {
+    "groups": [
+      [
+        "comma*",
+        "запета*"
+      ],
+      [
+        "da",
+        "да",
+        "want",
+        "need",
+        "искам",
+        "трябва",
+        "мога",
+        "only",
+        "едва",
+        "само"
+      ]
+    ],
+    "targets": [
+      "da",
+      "punct-comma-da-in-middle",
+      "punct-comma-only-when"
+    ],
+    "boost": 16
+  },
+  {
+    "groups": [
+      [
+        "comma*",
+        "запета*"
+      ],
+      [
+        "whether",
+        "дали",
+        "question",
+        "interrogative",
+        "въпросителн*",
+        "where",
+        "кога",
+        "къде"
+      ]
+    ],
+    "targets": [
+      "punct-comma-interrogative-middle",
+      "punct-comma-interrogative-preposed",
+      "indirect"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "comma*",
+        "запета*"
+      ],
+      [
+        "conjunctions",
+        "съюз*",
+        "next",
+        "adjacent",
+        "consecutive",
+        "съседств*",
+        "непосредств*",
+        "together"
+      ]
+    ],
+    "targets": [
+      "punct-comma-adjacent-conjunctions"
+    ],
+    "boost": 19
+  },
+  {
+    "groups": [
+      [
+        "comma*",
+        "запета*"
+      ],
+      [
+        "parenthetic*",
+        "parenthetical",
+        "inserted",
+        "вметнат*",
+        "поясн*",
+        "обособ*",
+        "separated",
+        "interruption"
+      ]
+    ],
+    "targets": [
+      "punct-comma-parenthetical-function",
+      "punct-comma-detached-adjective"
+    ],
+    "boost": 17
+  },
+  {
+    "groups": [
+      [
+        "comma*",
+        "запета*"
+      ],
+      [
+        "interjection*",
+        "междумет*",
+        "ах",
+        "ох",
+        "ех",
+        "уви"
+      ]
+    ],
+    "targets": [
+      "punct-comma-interjection"
+    ],
+    "boost": 20
+  },
+  {
+    "groups": [
+      [
+        "dash",
+        "hyphen",
+        "тире",
+        "дефис"
+      ],
+      [
+        "range",
+        "interval",
+        "диапазон",
+        "интервал",
+        "от",
+        "до"
+      ]
+    ],
+    "targets": [
+      "punct-dash-range",
+      "punct-hyphen-vs-dash"
+    ],
+    "boost": 19
+  },
+  {
+    "groups": [
+      [
+        "decimal*",
+        "fraction*",
+        "десетич*",
+        "дроб*"
+      ],
+      [
+        "comma",
+        "dot",
+        "period",
+        "запета*",
+        "точк*"
+      ]
+    ],
+    "targets": [
+      "punct-numeric-decimal"
+    ],
+    "boost": 20
+  },
+  {
+    "groups": [
+      [
+        "abbreviat*",
+        "symbol*",
+        "unit*",
+        "мерн*",
+        "единиц*"
+      ],
+      [
+        "space",
+        "spacing",
+        "интервал*",
+        "number",
+        "цифр*",
+        "числ*"
+      ]
+    ],
+    "targets": [
+      "punct-numeric-unit",
+      "orth-abbrev-space"
+    ],
+    "boost": 19
+  },
+  {
+    "groups": [
+      [
+        "quotation*",
+        "кавич*",
+        "quote*"
+      ],
+      [
+        "name*",
+        "heading*",
+        "title*",
+        "имен*",
+        "назван*",
+        "заглав*"
+      ]
+    ],
+    "targets": [
+      "punct-quotes-names"
+    ],
+    "boost": 16
+  },
+  {
+    "groups": [
+      [
+        "hard",
+        "schwa",
+        "ъ",
+        "а",
+        "vowel",
+        "гласн*"
+      ],
+      [
+        "ending",
+        "end",
+        "final",
+        "окончан*",
+        "накрая"
+      ],
+      [
+        "verb*",
+        "глагол*",
+        "conjugat*",
+        "спреж*",
+        "hear",
+        "чувам",
+        "звучи"
+      ]
+    ],
+    "targets": [
+      "orth-letter-a-ending"
+    ],
+    "boost": 43
+  },
+  {
+    "groups": [
+      [
+        "dot",
+        "period",
+        "точк*"
+      ],
+      [
+        "measure*",
+        "weight",
+        "тегло",
+        "единиц*",
+        "metr*",
+        "метр*",
+        "kilogram*",
+        "килограм*",
+        "kg",
+        "кг",
+        "SI",
+        "symbols",
+        "означен*"
+      ],
+      [
+        "write",
+        "writings",
+        "писан*",
+        "пиша",
+        "слагам",
+        "number*",
+        "цифр*",
+        "числ*",
+        "abbreviation*",
+        "съкращ*"
+      ]
+    ],
+    "targets": [
+      "orth-abbrev-units"
+    ],
+    "boost": 46
+  },
+  {
+    "groups": [
+      [
+        "count*",
+        "брой*",
+        "numeral*",
+        "числит*"
+      ],
+      [
+        "person*",
+        "people",
+        "programmer*",
+        "engineer*",
+        "employee*",
+        "teacher*",
+        "student*",
+        "staff",
+        "хора",
+        "човек",
+        "лица",
+        "програмист*",
+        "инженер*",
+        "служител*",
+        "ученик*",
+        "студент*"
+      ],
+      [
+        "noun*",
+        "name*",
+        "form*",
+        "форма",
+        "дум*",
+        "назван*",
+        "професи*"
+      ]
+    ],
+    "targets": [
+      "gram-count-person"
+    ],
+    "boost": 52
+  },
+  {
+    "groups": [
+      [
+        "count*",
+        "брой*",
+        "numeral*",
+        "числит*"
+      ],
+      [
+        "editor*",
+        "редактор*",
+        "program*",
+        "програм*",
+        "agent*",
+        "device*",
+        "машин*",
+        "предмет*",
+        "робот*"
+      ],
+      [
+        "person*",
+        "people",
+        "thing*",
+        "software*",
+        "object*",
+        "човек",
+        "хора",
+        "предмет*",
+        "устрой*",
+        "програм*"
+      ]
+    ],
+    "targets": [
+      "gram-count-person-object"
+    ],
+    "boost": 58
+  },
+  {
+    "groups": [
+      [
+        "polite",
+        "formal",
+        "учтив*",
+        "уважител*"
+      ],
+      [
+        "one",
+        "single",
+        "singular",
+        "woman",
+        "man",
+        "individual",
+        "един*",
+        "една",
+        "лице",
+        "единствен*",
+        "жена",
+        "мъж"
+      ],
+      [
+        "plural",
+        "agree*",
+        "describ*",
+        "adjective*",
+        "participl*",
+        "множествен*",
+        "съгласув*",
+        "причаст*",
+        "прилагат*"
+      ]
+    ],
+    "targets": [
+      "gram-polite-one-many"
+    ],
+    "boost": 75
+  },
+  {
+    "groups": [
+      [
+        "article*",
+        "ending",
+        "long",
+        "full",
+        "членув*",
+        "член",
+        "пълен",
+        "пълни",
+        "крат*"
+      ],
+      [
+        "passive",
+        "страдател*",
+        "пасив*"
+      ],
+      [
+        "subject",
+        "подлог",
+        "subject*",
+        "patient",
+        "receiver",
+        "noun",
+        "съществ*"
+      ]
+    ],
+    "targets": [
+      "gram-article-passive"
+    ],
+    "boost": 90
+  },
+  {
+    "groups": [
+      [
+        "profession*",
+        "professional",
+        "title*",
+        "job",
+        "role*",
+        "професи*",
+        "длъжност*"
+      ],
+      [
+        "gender",
+        "masculine",
+        "feminine",
+        "род",
+        "мъжк*",
+        "женск*"
+      ],
+      [
+        "predicate",
+        "agreement",
+        "сказуем*",
+        "съгласув*",
+        "предикатив*"
+      ]
+    ],
+    "targets": [
+      "gram-agree-title"
+    ],
+    "boost": 47
+  },
+  {
+    "groups": [
+      [
+        "institution*",
+        "organization*",
+        "ministry",
+        "university",
+        "school",
+        "official",
+        "институц*",
+        "организац*",
+        "министерств*",
+        "университет*",
+        "училищ*"
+      ],
+      [
+        "multiple",
+        "several",
+        "five",
+        "word*",
+        "every",
+        "each",
+        "много",
+        "няколко",
+        "съставк*",
+        "дум*"
+      ],
+      [
+        "headline",
+        "title",
+        "upper*",
+        "capital*",
+        "English",
+        "заглав*",
+        "главн*",
+        "английск*"
+      ]
+    ],
+    "targets": [
+      "cap-title-multiword"
+    ],
+    "boost": 45
+  },
+  {
+    "groups": [
+      [
+        "calendar",
+        "month*",
+        "weekday*",
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "january",
+        "february",
+        "march",
+        "april",
+        "may",
+        "june",
+        "july",
+        "august",
+        "september",
+        "october",
+        "november",
+        "december",
+        "календар*",
+        "месец*",
+        "седмиц*",
+        "понеделник",
+        "вторник",
+        "сряда",
+        "четвъртък",
+        "петък",
+        "събота",
+        "неделя",
+        "януари",
+        "февруари",
+        "март",
+        "април",
+        "май",
+        "юни",
+        "юли",
+        "август",
+        "септември",
+        "октомври",
+        "ноември",
+        "декември"
+      ],
+      [
+        "capital*",
+        "upper*",
+        "lowercase",
+        "write",
+        "date*",
+        "главн*",
+        "голям*",
+        "малк*",
+        "букв*",
+        "дат*",
+        "пиша"
+      ]
+    ],
+    "targets": [
+      "cap-calendar-dates"
+    ],
+    "boost": 42
+  },
+  {
+    "groups": [
+      [
+        "earth",
+        "moon",
+        "sun",
+        "planet*",
+        "dirt",
+        "soil",
+        "ground",
+        "Земята",
+        "Земя",
+        "Луна",
+        "Слънце",
+        "планет*",
+        "почва",
+        "пръст",
+        "земя"
+      ],
+      [
+        "word*",
+        "write",
+        "capital*",
+        "spell*",
+        "proper",
+        "name",
+        "дум*",
+        "пиша",
+        "изпис*",
+        "главн*",
+        "собствен*"
+      ]
+    ],
+    "targets": [
+      "cap-earth-or-ground"
+    ],
+    "boost": 42
+  },
+  {
+    "groups": [
+      [
+        "age",
+        "year*",
+        "old",
+        "birthday",
+        "child*",
+        "възраст",
+        "годиш*",
+        "годин*",
+        "рожден*",
+        "дете",
+        "навърш*"
+      ],
+      [
+        "digit*",
+        "number*",
+        "hyphen",
+        "dash",
+        "numeral*",
+        "числ*",
+        "цифр*",
+        "дефис",
+        "черт*"
+      ]
+    ],
+    "targets": [
+      "compound-adj-numeral"
+    ],
+    "boost": 42
+  },
+  {
+    "groups": [
+      [
+        "borrow*",
+        "loan*",
+        "foreign",
+        "English",
+        "чужд*",
+        "заемк*",
+        "английск*"
+      ],
+      [
+        "independent",
+        "separate",
+        "prefix*",
+        "самостоят*",
+        "отделн*",
+        "разделн*",
+        "част*"
+      ],
+      [
+        "noun*",
+        "word*",
+        "compound*",
+        "joined",
+        "съществ*",
+        "дум*",
+        "съставк*",
+        "сложн*",
+        "слято"
+      ]
+    ],
+    "targets": [
+      "compound-foreign-independent"
+    ],
+    "boost": 42
+  },
+  {
+    "groups": [
+      [
+        "omitted",
+        "missing",
+        "omit",
+        "ellipsis",
+        "repeats",
+        "implies",
+        "implied",
+        "gapping",
+        "пропус*",
+        "липс*",
+        "подразбир*",
+        "повтор*",
+        "изпус*"
+      ],
+      [
+        "verb",
+        "predicate",
+        "clause*",
+        "sentence*",
+        "глагол*",
+        "сказуем*",
+        "изречен*"
+      ]
+    ],
+    "targets": [
+      "punct-dash-ellipsis"
+    ],
+    "boost": 40
+  },
+  {
+    "groups": [
+      [
+        "perhaps",
+        "maybe",
+        "actually",
+        "probably",
+        "apparently",
+        "however",
+        "example",
+        "supposedly",
+        "впрочем",
+        "всъщност",
+        "навярно",
+        "вероятно",
+        "например",
+        "може",
+        "би",
+        "обаче"
+      ],
+      [
+        "comma*",
+        "parenthetic*",
+        "introductory",
+        "introductory",
+        "punctuation",
+        "запета*",
+        "вметн*",
+        "отделя*",
+        "знак*"
+      ],
+      [
+        "always",
+        "both",
+        "automatic",
+        "side*",
+        "винаги",
+        "двустран*",
+        "автомат*",
+        "двете"
+      ]
+    ],
+    "targets": [
+      "punct-comma-particles-no"
+    ],
+    "boost": 45
+  },
+  {
+    "groups": [
+      [
+        "question*",
+        "interrogative",
+        "embedded",
+        "dependent",
+        "въпрос*",
+        "питане*",
+        "косвен*",
+        "зависим*"
+      ],
+      [
+        "main",
+        "continues",
+        "continuation",
+        "end",
+        "resumes",
+        "основн*",
+        "главн*",
+        "продълж*",
+        "краят",
+        "остатък*"
+      ]
+    ],
+    "targets": [
+      "punct-comma-interrogative-middle"
+    ],
+    "boost": 40
+  },
+  {
+    "groups": [
+      [
+        "slash",
+        "slant",
+        "slanted",
+        "diagonal",
+        "наклонен*",
+        "настрани"
+      ],
+      [
+        "alternative*",
+        "pair*",
+        "label*",
+        "sign*",
+        "вариант*",
+        "алтернатив*",
+        "надпис*",
+        "знак*",
+        "черта"
+      ]
+    ],
+    "targets": [
+      "punct-slash-pairs"
+    ],
+    "boost": 43
+  }
+]

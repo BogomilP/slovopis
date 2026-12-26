@@ -200,4 +200,6 @@ def frequency(query):
  if r:out=[dict(word=q,rank=r[0],observed_tokens=r[1],provenance=FREQUENCY)]
  return dict(query=query,results=out,caution='Counts/rank from the historical top-50,000 subtitle tokens, not balanced literary frequency, normative spelling or correctness. Missing means outside this list or unseen.')
 
-OPERATIONS={'spelling':spelling,'affix-forms':affixes,'synonyms':synonyms,'define-bg':define_bg,'hyphenate':hyphenate,'frequency':frequency}
+from advanced_morphology import morphology
+from transliteration import transliterate
+OPERATIONS={'morphology':morphology,'transliterate':transliterate,'spelling':spelling,'affix-forms':affixes,'synonyms':synonyms,'define-bg':define_bg,'hyphenate':hyphenate,'frequency':frequency}

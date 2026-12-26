@@ -1,0 +1,22 @@
+{
+  "source_sha256": "c9c67520ec43b061730732de66d6f6263231c2b7e218e78f4da9bbfa68e854c2",
+  "form_file_sha256": "6f5063f03e0e87989f7fec0dd21e71f40cf945edb4c4d16ccf411d7b669ecb6d",
+  "main_entries": 8574,
+  "paradigms": 317,
+  "other_sections_entries_excluded": 10,
+  "expanded_rows_before_deduplication": 98202,
+  "unique_rows": 93226,
+  "unique_surface_strings": 75565,
+  "unique_analysis_lemmas": 8178,
+  "direction_counts": {
+    "analysis,generation": 90887,
+    "analysis": 1683,
+    "generation": 656
+  },
+  "exclusions": {
+    "excluded_paradigm_variants:unsupported symbol a": 2,
+    "excluded_main_entries:unsupported symbol g": 53,
+    "excluded_paradigm_variants:unsupported symbol j": 2
+  },
+  "scope": "Finite main-section lexical expansions only. Boundaries, joins, group markers, regex entries, prefix/final sections and unsupported variants omitted. No full finite-state transducer or grammar checker; raw source retained separately under GPL-3.0."
+}

@@ -116,7 +116,7 @@ def main():
   return
  elif a.cmd=='section':
   c=load_file(DATA/'cards.js','cards');q=a.query.strip().rstrip('/')
-  scope=json.loads((BASE/'references'/'FORMATTING-COVERAGE.json').read_text(encoding='utf-8'))['sections']; key=q.rsplit('/',1)[-1] if q.startswith('https://beron.mon.bg/rechnik/') else q
+  scope=json.loads((BASE/'references'/'LANGUAGE-COVERAGE.json').read_text(encoding='utf-8'))['sections']; scope.update(json.loads((BASE/'references'/'FORMATTING-COVERAGE.json').read_text(encoding='utf-8'))['sections']); key=q.rsplit('/',1)[-1] if q.startswith('https://beron.mon.bg/rechnik/') else q.casefold()
   if key in scope:
    by_id={x['id']:x for x in c};ret=[by_id[id] for id in scope[key]['card_ids']]
   else:ret=[x for x in c if x['id']==q or x['url'].rstrip('/')==q or (q.isdigit() and x['url'].rstrip('/').endswith('/'+q))]

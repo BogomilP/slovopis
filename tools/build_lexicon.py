@@ -57,6 +57,9 @@ dump(A/'topics.js','topics',json.loads((P/'references/TOPICS.json').read_text(en
 dump(A/'private.js','private',[])
 
 sha_snapshot=count_hash(cfg.kaikki)
-manifest={'edition':'2026-12-26','stats':dict(stats),'official_beron_full_pages_offline':0,'kaikki_raw_sha256':sha_snapshot,'unimorph_raw_sha256':count_hash(cfg.unimorph),'unimorph_commit':'b60b78dbf1d65867419a260e91ca213dc355c2f3','authority':'Open third-party lexical evidence + original usage notes. Not an official БЕРОН mirror.'}
+# Preserve independently maintained scope, supplement and release metadata on lexical-only rebuilds.
+manifest=json.loads((A/'manifest.json').read_text(encoding='utf-8')) if (A/'manifest.json').is_file() else {}
+manifest.update(edition='2026-12-26',official_beron_full_pages_offline=0,kaikki_raw_sha256=sha_snapshot,unimorph_raw_sha256=count_hash(cfg.unimorph),unimorph_commit='b60b78dbf1d65867419a260e91ca213dc355c2f3',authority='Open third-party lexical evidence + original usage notes. Not an official БЕРОН mirror.')
+manifest.setdefault('stats',{}).update(stats)
 (A/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n');dump(A/'stats.js','stats',manifest)
 print(manifest)

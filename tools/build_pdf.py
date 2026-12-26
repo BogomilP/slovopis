@@ -5,10 +5,10 @@ from reportlab.lib.pagesizes import A5
 from reportlab.pdfbase import pdfmetrics as fm
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.colors import HexColor
-P=Path(__file__).resolve().parents[1]; cards=json.loads((P/'references/editorial-cards.json').read_text());topics=json.loads((P/'references/TOPICS.json').read_text());W,H=A5
+P=Path(__file__).resolve().parents[1]; VERSION=(P/'VERSION').read_text().strip(); cards=json.loads((P/'references/editorial-cards.json').read_text());topics=json.loads((P/'references/TOPICS.json').read_text());W,H=A5
 for name,f in [('Sans','DejaVuSans'),('Bold','DejaVuSans-Bold'),('Serif','DejaVuSerif'),('SerifBold','DejaVuSerif-Bold'),('Mono','DejaVuSansMono')]:
  fm.registerFont(TTFont(name,str(Path(os.environ.get('DEJAVU_DIR','/usr/share/fonts/truetype/dejavu'))/(f+'.ttf'))))
-C=Canvas(str(P/'Guide-BG.pdf'),pagesize=A5,pageCompression=True,invariant=1);C.setTitle('Писмен български • Офлайн помагало и картотека');C.setAuthor('Offline writing desk • original working notes')
+C=Canvas(str(P/'Guide-BG.pdf'),pagesize=A5,pageCompression=True,invariant=1);C.setTitle('Словопис • Офлайн помагало за писмен български');C.setAuthor('Offline writing desk • original working notes')
 green='#006653';ink='#183735';muted='#465C5C';paper='#FAF8F1';gold='#AD742E';L=26;R=W-26;K=R-L
 def col(h):C.setFillColor(HexColor(h))
 def tx(x,y,s,font='Sans',size=9,clr=ink):
@@ -29,25 +29,36 @@ def para(y,s,font='Sans',size=9.7,leading=14,x=L,width=K,clr=ink):
  return y
 def pg(label):
  col(paper);C.rect(0,0,W,H,fill=1,stroke=0);tx(L,H-27,'П И С М Е Н   Б Ъ Л Г А Р С К И', 'Bold',8,green);tx(L,H-43,label,'Sans',8,muted)
- C.setStrokeColor(HexColor('#D6CAB5'));C.line(L,27,R,27);tx(L,14,'OFFLINE WRITING DESK     /     2026.12',size=7,clr=muted);C.setFont('Sans',8);C.drawRightString(R,14,str(C.getPageNumber()));return H-70
+ C.setStrokeColor(HexColor('#D6CAB5'));C.line(L,27,R,27);tx(L,14,f'SLOVOPIS     /     v{VERSION}',size=7,clr=muted);C.setFont('Sans',8);C.drawRightString(R,14,str(C.getPageNumber()));return H-70
 def link(x,y,label,url):
  tx(x,y,label,'Bold',8,green);C.linkURL(url,(x,y-3,x+fm.stringWidth(label,'Bold',8),y+9),relative=0,thickness=0)
 def block(y,title,body):
  y=para(y,title,'Bold',11.4,16,clr=green)-2
  return para(y,body)-13
-C.bookmarkPage('guide');C.addOutlineEntry('Ръководство','guide',0,False);y=pg('РЪКОВОДСТВО   /   GUIDE');y=para(y-8,'Преди да сложиш\nзапетаята.','SerifBold',29,35)-9
+C.bookmarkPage('guide');C.addOutlineEntry('Ръководство','guide',0,False);y=pg('РЪКОВОДСТВО   /   GUIDE');y=para(y-8,'Словопис.\nПреди да пишеш.','SerifBold',29,35)-9
 y=para(y,'Справочник за човек и локален агент','Bold',13,17,clr=green)-12
-y=para(y,'Как се отбелязва недоверие в реплика? Къде е точката при „каза тя“? Какво показва формата книгите? Избери правилното чекмедже: правило, речникова форма или официален източник.')-17
-y=block(y,'01  /  Чети тук',f'{len(cards)} авторски бележки с примери. Разширена картотека за оформяне на текст (раздел 3080), включително пряка реч, цитати, списъци и бележки. Това не е препечатка на БЕРОН.')
-y=block(y,'02  /  Търси офлайн','Разархивирай целия ZIP и отвори START.html. Опиши въпроса в „Попитай“ или потърси дума по описание. За точна справка: 3080 в „Правила“. В Lexicon.html има синоними, значения, пренасяне и честота.')
+y=para(y,'Кой е правилният член? Слято ли се пише думата? Къде се поставя запетаята? Как се оформя репликата? Избери подходящата справка: правило, словоформа или официален източник.')-17
+y=block(y,'01  /  Чети тук',f'{len(cards)} авторски бележки с примери: правопис, граматика, пунктуация, главни букви, сложни думи, имена и оформяне на текст. Запазен е отделният обхват от 73 бележки по раздел 3080. Това не е препечатка на БЕРОН.')
+y=block(y,'02  /  Търси офлайн','Разархивирай целия ZIP и отвори START.html. Опиши въпроса в „Попитай“. В Lexicon.html потърси значение, синоним, морфологична форма, пренасяне или честота. За точна справка по оформянето потърси 3080 в „Правила“.')
 y=block(y,'03  /  За агент','Посочи папката и SKILL.md. Интерфейси: MCP през stdio или Python с JSON. Примери за настройка има в configs/. Не се изпраща текст за обработка към външен модел.')
 assert y>22,y;C.showPage()
+C.bookmarkPage('areas');C.addOutlineEntry('Области на помагалото','areas',0,False);y=pg('КАКВО ДА ТЪРСИШ   /   TOPIC OVERVIEW');y=para(y,'От въпроса към правилото','SerifBold',20,26)-10
+for lab,txt,url in [
+ ('Правопис и звукове','Гласни и съгласни, променливо я, изпадане и вметване на звукове, удвояване, предлози, отделни словоформи.','https://beron.mon.bg/rechnik/15'),
+ ('Граматика','Членуване, звателни форми, бройни форми, местоимения, съгласуване, учтивост и глаголни форми.','https://beron.mon.bg/rechnik/288'),
+ ('Основна пунктуация','Запетаи в простото и сложното изречение, вметнати части, двоеточие, тире, кавички, скоби и числови означения.','https://beron.mon.bg/rechnik/1944'),
+ ('Главни букви','Собствени названия, учреждения, документи, титли и учтиво обръщение.','https://beron.mon.bg/rechnik/821'),
+ ('Сложни думи','Слято, полуслято и разделно писане; частици и съединени означения.','https://beron.mon.bg/rechnik/1213'),
+ ('Имена и латиница','Чужди имена, предаване на звучене, установени изписвания и транслитерация.','https://beron.mon.bg/rechnik/588'),
+ ('Оформяне на текст','73 бележки в обхвата на раздел 3080: пряка реч, цитати, рубрики, сценичен текст, бележки и знаци в края на изречението.','https://beron.mon.bg/rechnik/3080')]:
+ y=para(y,lab,'Bold',11.0,15,clr=green)-2;y=para(y,txt,'Sans',9.4,12)-2;link(L,y,'Официална справка онлайн ↗',url);y-=20
+assert y>28,y;C.showPage()
 C.bookmarkPage('sources');C.addOutlineEntry('Видове източници','sources',0,False);y=pg('ИЗБОР НА ИЗТОЧНИК   /   SOURCE CHECK');y=para(y,'Какво всъщност има тук?','SerifBold',19,25)-9
 y=block(y,'Официална норма ≠ данни от общността','Бележките обясняват избрани факти с нови примери. Връзките водят към БЕРОН или към справка на ИБЕ. Оригиналният текст, аудиото и официалните парадигми не са локални.')
 y=block(y,'Уикиречник чрез Kaikki','56 049 различни заглавни форми; 58 435 записа и 76 441 значения. Тълкуванията са на английски. Има граматични бележки, фонетични транскрипции и подбрани таблици с форми, включително исторически.')
 y=block(y,'UniMorph','55 730 анализа за 2468 заглавни форми. Речникът е описателен. Ако дадена дума или форма липсва, това не я прави неправилна.')
 y=block(y,'Практичен тест','„Моста освети фенерът.“ Кой осветява? Фенерът, не мостът. Този въпрос е за синтактичната роля; списък с валидни форми сам по себе си няма да избере члена.')
-y=block(y,'Трите първоизточника','Следващите връзки са само за сравнение онлайн:')
+y=block(y,'Отправни точки' ,'Следващите връзки са само за сравнение онлайн:')
 for lab,url in [('Старт: beron.mon.bg','https://beron.mon.bg/'),('Предговор: /rechnik/0','https://beron.mon.bg/rechnik/0'),('Пряка реч: /rechnik/3520','https://beron.mon.bg/rechnik/3520'),('Оформяне на текст: /rechnik/3080','https://beron.mon.bg/rechnik/3080')]:link(L,y,lab,url);y-=15
 assert y>22,y;C.showPage()
 def example_wrap(text,width):
@@ -81,7 +92,7 @@ C.bookmarkPage('cards');C.addOutlineEntry('Картотека — всички �
 for c in cards:
  if y-linesh(c)<38:
   C.showPage();y=pg('КАРТОТЕКА   /   ORIGINAL USAGE NOTES')
- C.bookmarkHorizontalAbsolute(c['id'],y+12);C.addOutlineEntry(c['title'],c['id'],1,False)
+ key='card:'+c['id'];C.bookmarkHorizontalAbsolute(key,y+12);C.addOutlineEntry(c['title'],key,1,False)
  y=card_at(y,c);assert y>9,(y,c['id'])
 C.showPage()
 C.bookmarkPage('coverage');C.addOutlineEntry('Карта на темите','coverage',0,False);y=pg('ОБХВАТ   /   COVERAGE MAP');y=para(y,'Карта на темите','SerifBold',22,28)-8
@@ -97,6 +108,25 @@ y=block(y,'BulTreeBank WordNet • CC BY 3.0','4969 български тълк�
 y=block(y,'FrequencyWords 2018 • CC BY-SA 3.0','50 000 честотни токена от субтитри. Често срещана дума не е непременно книжовна или подходяща в художествен текст.')
 y=block(y,'Как да ги използваш','Отвори Lexicon.html. За агент: synonyms красив, define-bg сграда за книги, spelling книгите, affix-forms книга, hyphenate литература, frequency книга. Всеки отговор отбелязва източника.')
 y=block(y,'Съпоставка с официалната норма','При противоречие търси конкретна справка и контекст. Не използвай липсата на дума като доказателство за грешка. Лицензите са разделени в data/supplements/.');assert y>22,y;C.showPage()
+C.bookmarkPage('morphology');C.addOutlineEntry('Морфологични справки','morphology',0,False)
+y=pg('МОРФОЛОГИЯ   /   MORPHOLOGICAL EVIDENCE');y=para(y,'Една дума, много форми','SerifBold',20,26)-10
+y=block(y,'MULTEXT-East • CC BY-SA 4.0','Български речник, версия 4: 55 199 записа, 40 909 различни изписвания и 22 981 лемни низа. Прочети оригиналния MSD код и избраните разчетени граматични признаци. Езиковата спецификация е отделен източник (CC BY-SA 3.0).')
+link(L,y,'Издание на CLARIN.SI ↗','https://hdl.handle.net/11356/1041');y-=15
+link(L,y,'Българска MSD спецификация ↗','https://nl.ijs.si/ME/Vault/V4/msd/html/msd-bg.html');y-=21
+y=block(y,'Apertium Bulgarian • GPLv3','93 226 уникални реда от ограничено разгъване на крайни словоформи: 90 887 и в двете посоки, 1683 само за анализ, 656 само за генериране. Не е пълният езиков трансдюсер. Суровият речник и лицензът са запазени отделно.')
+link(L,y,'Речник в точната фиксирана версия ↗','https://github.com/apertium/apertium-bul/tree/eb63c022e6f86134ee9b41ed5e16f49dc954fd65');y-=14
+y=para(y,'eb63c022e6f86134ee9b41ed5e16f49dc954fd65','Mono',8.4,12,clr=muted)-8
+y=block(y,'Защо източниците се разминават?','Системите имат различни означения на леми (например пиша или пише), различни тагове и непълен обхват. Наличието на форма не доказва книжовна употреба; липсата не доказва грешка. Търси конкретната граматична роля и нормативната справка.')
+y=para(y,'Команда за агент: morphology пишем','Bold',10.2,15,clr=green)
+assert y>28,y;C.showPage()
+C.bookmarkPage('translit');C.addOutlineEntry('Транслитерация','translit',0,False)
+y=pg('ТРАНСЛИТЕРАЦИЯ   /   LETTER MAPPING');y=para(y,'Кирилица на латиница','SerifBold',23,30)-10
+y=block(y,'Самостоятелна офлайн операция','Детерминистично предаване на букви и някои буквосъчетания по Закона за транслитерацията, чл. 4–6 (ДВ, бр. 19 от 2009 г.). Включва особените съчетания, краесловно -ия и установеното изписване на България.')
+link(L,y,'Обнародван закон (Държавен вестник) ↗','https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16943');y-=24
+y=block(y,'Пример','Щъркел → Shtarkel; София → Sofia; България → Bulgaria. Използвай команда transliterate или bg_transliterate чрез MCP.')
+y=block(y,'Какво НЕ прави операцията','Не превежда географски термини, не определя вече установеното изписване в личен документ, не проверява законовото приложение към отделния случай и не гарантира обратимо преобразуване. За юридически цели провери действащите разпоредби и официалните документи.')
+y=block(y,'Работа с различни азбуки','Неподдържаните кирилски знаци се отбелязват. Инструментът не е транслитератор за всички славянски езици. Предназначен е за практически справки, без изпращане на текст към външна услуга.')
+assert y>28,y;C.showPage()
 C.bookmarkPage('provenance');C.addOutlineEntry('Произход и лицензи','provenance',0,False)
 y=pg('ПРОИЗХОД И ЛОКАЛНИ ФАЙЛОВЕ   /   PROVENANCE');y=para(y,'Проследима справка','SerifBold',21,27)-11
 for lab,txt,url in [
@@ -113,6 +143,6 @@ font_note=(P/'licenses/DejaVu-notice.txt').read_bytes()
 path=P/'Guide-BG.pdf'
 with fitz.open(path) as guide:
  guide.embfile_add('DejaVu-notice.txt',font_note,filename='DejaVu-notice.txt',desc='Embedded DejaVu font copyright notice and permission')
- guide.embfile_add('Project-notices.txt',(P/'LICENSE.md').read_bytes(),filename='Project-notices.txt',desc='Project and original editorial content licenses')
+ guide.embfile_add('Project-notices.txt',(P/'LICENSE.md').read_bytes(),filename='Project-notices.txt',desc='Project, editorial content and data licenses')
  guide.save(str(path.with_suffix('.notices.pdf')),garbage=4,deflate=True,no_new_id=True)
 path.with_suffix('.notices.pdf').replace(path)

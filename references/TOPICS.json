@@ -13,68 +13,68 @@
   },
   {
     "title": "03 · Букви и знаци / alphabet",
-    "coverage": "selected notes",
-    "detail": "alphabet, soft и accent разглеждат азбука, ь и ѝ; няма пълен набор от буквени таблици.",
+    "coverage": "expanded original notes",
+    "detail": "Original cards on selected grapheme–sound relationships, vowel groups and stress, plus prior alphabet notes.",
     "url": "https://beron.mon.bg/rechnik/15"
   },
   {
     "title": "04 · Принципи на писане / orthographic principles",
-    "coverage": "online pointer",
-    "detail": "За морфологичен, фонетичен, синтактичен и исторически принцип виж първоизточника. Няма локална глава.",
+    "coverage": "expanded original notes",
+    "detail": "Four principles, including sound-check and prefix spelling; selected factual explanations and examples.",
     "url": "https://beron.mon.bg/rechnik/99"
   },
   {
     "title": "05 · Гласни и съгласни / phonological spelling",
-    "coverage": "selected notes",
-    "detail": "yat, soft, prep. Не са покрити всички редувания, изпадания и удвоявания.",
+    "coverage": "expanded original notes",
+    "detail": "Yat, fleeting ъ, consonant groups, doubled н/т, suffixes and prepositions; lexical exceptions are not exhaustive.",
     "url": "https://beron.mon.bg/rechnik/120"
   },
   {
     "title": "06 · Форми и синтактична функция / grammar",
-    "coverage": "selected notes",
-    "detail": "article, predicate, count, owner, whom, polite. Проверява се конкретна конструкция, не цялостна граматика.",
+    "coverage": "expanded original notes",
+    "detail": "Article choice, vocatives, plural/count, pronouns, agreement and verb forms. Scope alias grammar.",
     "url": "https://beron.mon.bg/rechnik/281"
   },
   {
     "title": "07 · Предаване на собствени имена / names",
-    "coverage": "selected notes",
-    "detail": "sound-name, translit. Няма пълни съответствия за отделните езици.",
+    "coverage": "expanded original notes",
+    "detail": "Transcription, translation or retained spelling; statutory transliteration and identity limitations. Scope alias names.",
     "url": "https://beron.mon.bg/rechnik/588"
   },
   {
     "title": "08 · Главни букви / capitalization",
-    "coverage": "selected notes",
-    "detail": "lang, people, polite-letter и casing. Не са обхванати всички институции и исторически имена.",
+    "coverage": "expanded original notes",
+    "detail": "Common versus proper names, institutions, time, place, art, brands and titles. Scope alias capitalization.",
     "url": "https://beron.mon.bg/rechnik/818"
   },
   {
     "title": "09 · Слято, с дефис или отделно / compounds",
-    "coverage": "selected notes",
-    "detail": "degree, negative, colors. За рядка или лексикализирана сложна дума търси речникова статия.",
+    "coverage": "expanded original notes",
+    "detail": "Compounds, prefixes, equal partners, numbers, abbreviations, spellings of particles. Scope alias compounds.",
     "url": "https://beron.mon.bg/rechnik/1213"
   },
   {
     "title": "10 · Пренасяне / line breaks",
-    "coverage": "official pointer + open hyphenation patterns",
-    "detail": "Отделна справка за възможно пренасяне от отворени модели на LibreOffice: hyphenate, bg_hyphenate. Няма пълно официално ръководство или надеждна фонетична сричковка.",
+    "coverage": "expanded original notes + open hyphenation",
+    "detail": "Selected official line-break questions plus open hyphen patterns; not exhaustive.",
     "url": "https://beron.mon.bg/rechnik/1758"
   },
   {
     "title": "11 · Съкращения / abbreviations",
-    "coverage": "selected note",
-    "detail": "abbrev; на сайта има отделни предписания за различни видове съкращения.",
+    "coverage": "expanded original notes",
+    "detail": "Abbreviations, units, initials and stress conventions.",
     "url": "https://beron.mon.bg/rechnik/1831"
   },
   {
     "title": "12 · Запетая и граници / clauses",
-    "coverage": "selected notes",
-    "detail": "list, coord, clauses, da, indirect, address, paired, repeat и semicolon. Не предполагай, че са обхванати всички сложни изречения.",
+    "coverage": "expanded original notes",
+    "detail": "Comma in simple and complex sentences, other signs and numerical conventions. Scope alias punctuation.",
     "url": "https://beron.mon.bg/rechnik/1936"
   },
   {
     "title": "13 · Графични знаци / typography",
-    "coverage": "selected notes",
-    "detail": "quote, elision, accent, abbrev; точният контекст решава дали знакът е нужен.",
+    "coverage": "expanded original notes",
+    "detail": "Letter and sign boundaries, diacritics, abbreviation and spacing conventions. Scope alias orthography.",
     "url": "https://beron.mon.bg/rechnik/96"
   },
   {
@@ -148,5 +148,17 @@
     "coverage": "73 mapped original notes",
     "url": "https://beron.mon.bg/rechnik/3080",
     "detail": "Всички 30 непосредствено свързани страници и 5 по-дълбоки страници са свързани с оригинални практически бележки. section 3080 дава пълния местен подбор. Не е пълна транскрипция на нормата."
+  },
+  {
+    "title": "26 · Морфологичен анализ / tagged morphology",
+    "coverage": "open data · MULTEXT-East and Apertium",
+    "detail": "Two separately licensed tagged lexicons; exact words and raw source analyses. 55,199 MULTEXT rows, 93,226 Apertium finite rows. Descriptive only.",
+    "url": "https://hdl.handle.net/11356/1041"
+  },
+  {
+    "title": "27 · Транслитерация / statutory letter correspondence",
+    "coverage": "original guidance + deterministic utility",
+    "detail": "Bulgarian letter correspondence under arts. 4–6, with final -ия and Bulgaria; no passport or certified identity claim.",
+    "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16943"
   }
 ]

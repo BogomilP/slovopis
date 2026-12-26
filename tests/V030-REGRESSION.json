@@ -1,0 +1,690 @@
+{
+  "design": "Frozen, manually authored broad retrieval evaluation; no query tuning.\nRun on the completed index with --browser /path/to/chromium and optional --out.\nThese questions were written from card IDs/titles, not routes, aliases, prior rankings,\nor generated training queries. Targeting known topics is a purposeful coverage sample,\nnot a representative benchmark of real user traffic.\n",
+  "checks": [
+    {
+      "name": "Ask by idea default",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon navigation present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Browser/CLI ranking parity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All scope lists equal CLI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "3080 count and first card",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START narrow layout",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Morphology browser distinguishes both licenses",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Eight modes + missing word",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon narrow layout",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Zero HTTP(S) requests",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero JS errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero failed resources",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "cases": [
+    {
+      "query": "Why do I hear a hard vowel at the end of the verb although the written form seems to use the other letter?",
+      "target": "orth-letter-a-ending",
+      "ranked": [
+        "orth-letter-a-ending",
+        "yat",
+        "orth-letter-ya-glide",
+        "map-19",
+        "article"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "orth-letter-a-ending",
+        "yat",
+        "orth-letter-ya-glide",
+        "map-19",
+        "article"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Дали се променя буквата, когато гласната преди съгласните р и л си сменя мястото?",
+      "target": "orth-r-schwa",
+      "ranked": [
+        "orth-r-schwa",
+        "orth-r-schwa-verbs",
+        "yat",
+        "orth-yat-diagnosis",
+        "orth-principle-phonetic"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "orth-r-schwa",
+        "orth-r-schwa-verbs",
+        "yat",
+        "orth-yat-diagnosis",
+        "orth-principle-phonetic"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Ако думата е „стра̀нен“ какво става с броя на буквите при описание на жена?",
+      "target": "orth-double-n-adjective",
+      "ranked": [
+        "orth-double-n-adjective",
+        "count",
+        "gram-agree-title",
+        "orth-ski-cluster",
+        "orth-yat-past-e-exception"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "orth-double-n-adjective",
+        "count",
+        "gram-agree-title",
+        "orth-ski-cluster",
+        "orth-yat-past-e-exception"
+      ],
+      "parity": true
+    },
+    {
+      "query": "I am wrapping a word across two lines but it has a soft sign near the end. Is splitting it just like other letters?",
+      "target": "orth-break-soft-sign",
+      "ranked": [
+        "map-10",
+        "orth-break-soft-sign",
+        "map-09",
+        "soft",
+        "orth-letter-soft-sign"
+      ],
+      "rank": 2,
+      "rejected": null,
+      "browser_ranked": [
+        "map-10",
+        "orth-break-soft-sign",
+        "map-09",
+        "soft",
+        "orth-letter-soft-sign"
+      ],
+      "parity": true
+    },
+    {
+      "query": "При писане на няколко страници числа след думите за тегло трябва ли да слагам точка?",
+      "target": "orth-abbrev-units",
+      "ranked": [
+        "orth-abbrev-units",
+        "layout-list-long-items",
+        "compound-hyphen-numbers",
+        "tag",
+        "abbrev"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "orth-abbrev-units",
+        "layout-list-long-items",
+        "compound-hyphen-numbers",
+        "tag",
+        "abbrev"
+      ],
+      "parity": true
+    },
+    {
+      "query": "I am counting programmers at the office, are their job nouns written in that special counting form?",
+      "target": "gram-count-person-object",
+      "ranked": [
+        "gram-count-person",
+        "count",
+        "gram-count-ending",
+        "compound-number-noun",
+        "lang"
+      ],
+      "rank": null,
+      "rejected": null,
+      "browser_ranked": [
+        "gram-count-person",
+        "count",
+        "gram-count-ending",
+        "compound-number-noun",
+        "lang"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Момчето чете книгата на баща си, но изречението има и друг подлог. Как да реша чий е предметът?",
+      "target": "gram-owner-nested",
+      "ranked": [
+        "gram-owner-nested",
+        "owner",
+        "gram-owner-speaker",
+        "orth-principle-syntax",
+        "gram-article-passive"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "gram-owner-nested",
+        "owner",
+        "gram-owner-speaker",
+        "orth-principle-syntax",
+        "gram-article-passive"
+      ],
+      "parity": true
+    },
+    {
+      "query": "I wrote a polite message to a single woman. Do the words describing her have to be plural simply because I use the polite you?",
+      "target": "gram-polite-one-many",
+      "ranked": [
+        "gram-polite-one-many",
+        "polite",
+        "citation",
+        "polite-letter",
+        "gram-plural-double-i"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "gram-polite-one-many",
+        "polite",
+        "citation",
+        "polite-letter",
+        "gram-plural-double-i"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Отделната дума за професия до името на Мария граматически остава от мъжки род. А сказуемното определение?",
+      "target": "gram-agree-title",
+      "ranked": [
+        "gram-agree-title",
+        "predicate",
+        "gram-agree-gender",
+        "article",
+        "gram-article-apposition"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "gram-agree-title",
+        "predicate",
+        "gram-agree-gender",
+        "article",
+        "gram-article-apposition"
+      ],
+      "parity": true
+    },
+    {
+      "query": "If the subject is not doing the action because the sentence is passive, does the noun still get its long ending?",
+      "target": "gram-article-passive",
+      "ranked": [
+        "gram-article-passive",
+        "article",
+        "gram-article-hard",
+        "predicate",
+        "gram-article-copula"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "gram-article-passive",
+        "article",
+        "gram-article-hard",
+        "predicate",
+        "gram-article-copula"
+      ],
+      "parity": true
+    },
+    {
+      "query": "If the name of a research institution has five words, should every word start like an English headline?",
+      "target": "cap-title-multiword",
+      "ranked": [
+        "cap-title-multiword",
+        "casing",
+        "cap-short-institution",
+        "turn",
+        "lang"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "cap-title-multiword",
+        "casing",
+        "cap-short-institution",
+        "turn",
+        "lang"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Винаги ли трябва да започвам думите януари и петък с голяма буква в дата?",
+      "target": "cap-calendar-dates",
+      "ranked": [
+        "cap-calendar-dates",
+        "orth-letter-ya-glide",
+        "orth-yat-unstressed",
+        "punct-numeric-dates",
+        "gram-article-short-prep"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "cap-calendar-dates",
+        "orth-letter-ya-glide",
+        "orth-yat-unstressed",
+        "punct-numeric-dates",
+        "gram-article-short-prep"
+      ],
+      "parity": true
+    },
+    {
+      "query": "I mean the planet we live on rather than the dirt in a flowerpot, how should I write the word?",
+      "target": "cap-earth-or-ground",
+      "ranked": [
+        "cap-earth-or-ground",
+        "layout-list-long-items",
+        "punct-comma-adversative",
+        "map-10",
+        "negative"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "cap-earth-or-ground",
+        "layout-list-long-items",
+        "punct-comma-adversative",
+        "map-10",
+        "negative"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Слагаме ли малка черта в думата за дете, което току-що е навършило 9?",
+      "target": "compound-adj-numeral",
+      "ranked": [
+        "compound-adj-numeral",
+        "punct-slash-pairs",
+        "format-quote-poetry",
+        "layout-inline-heading",
+        "tag"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "compound-adj-numeral",
+        "punct-slash-pairs",
+        "format-quote-poetry",
+        "layout-inline-heading",
+        "tag"
+      ],
+      "parity": true
+    },
+    {
+      "query": "The term has a first piece that is an independent English loan used before a Bulgarian noun, like парти. Is it always joined?",
+      "target": "compound-foreign-independent",
+      "ranked": [
+        "compound-foreign-independent",
+        "coord",
+        "article",
+        "gram-article-adjective",
+        "compound-noun-head-first"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "compound-foreign-independent",
+        "coord",
+        "article",
+        "gram-article-adjective",
+        "compound-noun-head-first"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Искам да пиша, че ще присъстват не точно осем, а осем или девет човека, с две непосредствено съседни думи.",
+      "target": "compound-hyphen-numbers",
+      "ranked": [
+        "compound-hyphen-numbers",
+        "orth-letter-dzh-boundary",
+        "count",
+        "map-09",
+        "compound-overview"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "compound-hyphen-numbers",
+        "orth-letter-dzh-boundary",
+        "count",
+        "map-09",
+        "compound-overview"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Which alphabet system should I apply if Bulgarian street names have to appear in Latin letters?",
+      "target": "names-latin-law",
+      "ranked": [
+        "names-latin-law",
+        "translit",
+        "alphabet",
+        "names-original-identity",
+        "orth-abbrev-latin-initial"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "names-latin-law",
+        "translit",
+        "alphabet",
+        "names-original-identity",
+        "orth-abbrev-latin-initial"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Двете съседни изречения нямат глагол във второто, защото той се подразбира от първото. Как го отбелязвам?",
+      "target": "punct-dash-ellipsis",
+      "ranked": [
+        "punct-dash-ellipsis",
+        "clauses",
+        "tag",
+        "punct-comma-da-chain-list",
+        "punct-comma-only-when"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "punct-dash-ellipsis",
+        "clauses",
+        "tag",
+        "punct-comma-da-chain-list",
+        "punct-comma-only-when"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Does a short introductory phrase like perhaps always need commas on both sides?",
+      "target": "punct-comma-particles-no",
+      "ranked": [
+        "punct-comma-particles-no",
+        "article",
+        "repeat",
+        "punct-comma-da-in-middle",
+        "punct-comma-only-when"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "punct-comma-particles-no",
+        "article",
+        "repeat",
+        "punct-comma-da-in-middle",
+        "punct-comma-only-when"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Има думи в последния ред след въпросителна дума, но после основната мисъл продължава. Къде е краят на зависимото питане?",
+      "target": "punct-comma-interrogative-middle",
+      "ranked": [
+        "punct-comma-interrogative-middle",
+        "punct-comma-preposed-condition",
+        "punct-comma-addendum",
+        "layout-heading-period",
+        "interrupt"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "punct-comma-interrogative-middle",
+        "punct-comma-preposed-condition",
+        "punct-comma-addendum",
+        "layout-heading-period",
+        "interrupt"
+      ],
+      "parity": true
+    },
+    {
+      "query": "A fraction of a euro in Bulgarian prose: should I use the same dot as English decimals?",
+      "target": "punct-numeric-decimal",
+      "ranked": [
+        "punct-numeric-decimal",
+        "abbrev",
+        "casing",
+        "lang",
+        "cap-measure-currency"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "punct-numeric-decimal",
+        "abbrev",
+        "casing",
+        "lang",
+        "cap-measure-currency"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Гледам два варианта в един кратък надпис, искам знак като черта, наклонена настрани, между тях.",
+      "target": "punct-slash-pairs",
+      "ranked": [
+        "punct-slash-pairs",
+        "layout-caption-text",
+        "layout-caption-number",
+        "layout-diagram-label",
+        "format-quote-poetry"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "punct-slash-pairs",
+        "layout-caption-text",
+        "layout-caption-number",
+        "layout-diagram-label",
+        "format-quote-poetry"
+      ],
+      "parity": true
+    },
+    {
+      "query": "How many protein grams are in a boiled chicken breast?",
+      "target": null,
+      "ranked": [],
+      "rank": null,
+      "rejected": true,
+      "browser_ranked": [],
+      "parity": true
+    },
+    {
+      "query": "Кой е най-добър сорт краставици за оранжерията?",
+      "target": null,
+      "ranked": [],
+      "rank": null,
+      "rejected": true,
+      "browser_ranked": [],
+      "parity": true
+    }
+  ],
+  "scope_results": {
+    "3080": {
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    },
+    "https://beron.mon.bg/rechnik/3080": {
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    },
+    "orthography": {
+      "cli": 48,
+      "browser": 48,
+      "parity": true
+    },
+    "grammar": {
+      "cli": 50,
+      "browser": 50,
+      "parity": true
+    },
+    "punctuation": {
+      "cli": 78,
+      "browser": 78,
+      "parity": true
+    },
+    "capitalization": {
+      "cli": 24,
+      "browser": 24,
+      "parity": true
+    },
+    "compounds": {
+      "cli": 27,
+      "browser": 27,
+      "parity": true
+    },
+    "names": {
+      "cli": 5,
+      "browser": 5,
+      "parity": true
+    },
+    "formatting": {
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    }
+  },
+  "lexicon": [
+    {
+      "mode": "synonyms",
+      "query": "красив",
+      "needle": "красив",
+      "count": 4,
+      "status": "4 резултата / results. Select the sense and register before replacing a word.",
+      "passed": true
+    },
+    {
+      "mode": "define",
+      "query": "остров",
+      "needle": "остров",
+      "count": 1,
+      "status": "1 резултата / results. Exact lexical and simple keyword search here; use the Python/MCP adapter for fuzzy Bulgarian concept lookup.",
+      "passed": true
+    },
+    {
+      "mode": "spelling",
+      "query": "книгите",
+      "needle": "книга",
+      "count": 1,
+      "status": "1 резултата / results. Attestation or suffix evidence, not official spelling.",
+      "passed": true
+    },
+    {
+      "mode": "affix",
+      "query": "книга",
+      "needle": "книги",
+      "count": 1,
+      "status": "1 резултата / results. Generated suffix forms, not complete labeled paradigms.",
+      "passed": true
+    },
+    {
+      "mode": "hyphen",
+      "query": "литература",
+      "needle": "–",
+      "count": 4,
+      "status": "4 резултата / results. Candidate line breaks, not phonetic syllabification.",
+      "passed": true
+    },
+    {
+      "mode": "frequency",
+      "query": "книга",
+      "needle": "rank",
+      "count": 1,
+      "status": "1 резултата / results. Historical subtitle usage, not literary norm or grammatical validity.",
+      "passed": true
+    },
+    {
+      "mode": "morphology",
+      "query": "КНИ́ГИТЕ",
+      "needle": "Ncfp-y",
+      "count": 2,
+      "status": "2 резултата / results. Source-specific raw tags; see agent CLI for selected decoded features. Descriptive, not normative.",
+      "passed": true
+    },
+    {
+      "mode": "transliterate",
+      "query": "БЪЛГАРИЯ, София; Щъркел!",
+      "needle": "BULGARIA, Sofia; Shtarkel!",
+      "count": 1,
+      "status": "1 резултата / results. Letters only; check exact identity and geographical context.",
+      "passed": true
+    },
+    {
+      "mode": "morphology",
+      "query": "zzqxv_unattested",
+      "needle": "",
+      "count": 0,
+      "status": "0 резултата / results. Source-specific raw tags; see agent CLI for selected decoded features. Descriptive, not normative. No match is inconclusive.",
+      "passed": true
+    }
+  ],
+  "tested_sha256": {
+    "START.html": "7d43926a58f969fff13ad1a3f1844f7a0e8b20faefbc4992c6065db18046cd65",
+    "Lexicon.html": "07ca4a6e39cdb3f77a32f4c40d4f9fad7439336e17d3d3578c0ae47beaa00376",
+    "data/cards.js": "0785441b81eaf7de64acef99bf123f27c830c24a9d270869f639846a4b6161f0",
+    "data/intent.js": "5aa4e20e7bce695fa1fe4ab275810caf0f0df19353807ee8e6c561e2766a21ff",
+    "scripts/intent.py": "84b2fe6bf3a4795ab0775981c49d545981195e3b4efacfdf1cab241c2ce0d2cb",
+    "scripts/intent-web.js": "3fdd4053afe6d33bebce04a5d1f29e36ab4e2b02971de2187d6f6fe086f359e7",
+    "scripts/supplement-web.js": "e57e634a3ab0b903723c63f0b99c48ad1c9175ac4e6e70b65b0ded2502105407",
+    "scripts/advanced_morphology.py": "ec85fb7ad0fed8b27ce578073a27d482a5a3625cf863b8bd71d946690a85920c",
+    "scripts/transliteration.py": "6377ffdda0cd8d8864a98c0c12a065264effb579542a871d9e7311e0d95531eb",
+    "Guide-BG.pdf": "e7d13a4cf1d19a20d660484e3573c208dac10a5b07a4a7fc82c091aafe32ca3a"
+  },
+  "browser_version": "158.0.8127.0",
+  "metrics": {
+    "in_scope": 22,
+    "target_top1": 20,
+    "target_top3": 21,
+    "out_of_scope": 2,
+    "unrelated_no_match": 2,
+    "browser_cli_parity": 24
+  },
+  "evaluation_note": "Recheck of prior frozen prompt sample after legacy speech/quotation cue fix; regression, not a fresh unseen test. No second-set prompts were used in the legacy fix."
+}

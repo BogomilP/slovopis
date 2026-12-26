@@ -23,7 +23,7 @@ def _load():
  s=(ROOT/'data/intent.js').read_text(encoding='utf-8').strip()
  return json.loads(s[len('BGLOAD("intent",'):-2])
 def ask(q,limit=5):
- d=_load(); stop=set(d['stop']);qs=list(dict.fromkeys(t for t in words(q) if t not in stop));features=d['vocab'];vectors=d['latent'];D=d['documents'];iq=Counter();why={}
+ d=_load(); raw=words(q);stop=set(d['stop']);qs=list(dict.fromkeys(t for t in words(q) if t not in stop));features=d['vocab'];vectors=d['latent'];D=d['documents'];iq=Counter();why={}
  for t in qs:
   if t in features:cs=[(1.,t)]
   else:cs=sorted(((similarity(t,x),x) for x in features if len(t)>=4 and x[:1]==t[:1]),key=lambda v:(-v[0],v[1]))[:2]
@@ -40,14 +40,18 @@ def ask(q,limit=5):
   routed=[]
   for route in d.get('routes',[]):
    if x['id'] not in route['targets']:continue
-   if all(any((t.startswith(c[:-1]) if c.endswith('*') else t==c) for t in words(q) for c in group) for group in route['groups']):routed.append(route['boost'])
+   if all(any((t.startswith(c[:-1]) if c.endswith('*') else t==c) for t in raw for c in group) for group in route['groups']):routed.append(route['boost'])
   if not hits and not routed:continue
   # Lexical anchors are essential. Latent matches alone are too prone to confident false positives here.
   base=lex*(.7+.3*len(terms)/(len(qs) or 1))+3.8*cos+max(routed,default=0)
   if normal(q) in (x['id'],x.get('url','').rstrip('/').lower()) or (q.strip().isdigit() and x['url'].rstrip('/').endswith('/'+q.strip())):base+=200
   if x['kind']=='topic' and x['id'] not in d['target_topics']:base*=.63
-  confidence='strong match' if (len(terms)>=2 and base>=10) or base>=15 else 'possible match'
+  exact_count=sum(t in x['weights'] for t in qs if t in features)
+  confidence='strong match' if (exact_count>=2 and base>=10) or (routed and base>=16) else 'possible match'
   if base<2.8:continue
-  o={k:v for k,v in x.items() if k not in ('weights','vector')};o.update(score=round(base,2),confidence=confidence,why=terms+(['formatting context cues'] if routed else []),caveat='Original guidance, not the complete official text.' if x['kind']=='card' else 'Coverage map only; check whether local notes exist.');out.append(o)
+  o={k:v for k,v in x.items() if k not in ('weights','vector')};o.update(score=round(base,2),confidence=confidence,why=terms+(['domain context cues'] if routed else []),caveat='Original guidance, not the complete official text.' if x['kind']=='card' else 'Coverage map only; check whether local notes exist.');o['_exact_count']=exact_count;o['_routed']=bool(routed);out.append(o)
  out.sort(key=lambda x:(-x['score'],x['id']))
- return {'query':q,'status':'candidates' if out else 'no_supported_match','method':'Offline bilingual concept cues + fuzzy token search + 24-dimensional latent semantic ranking + explicit formatting context cues. Scores are relevance, not probabilities.','results':out[:limit]}
+ domain=any((t.startswith(c[:-1]) if c.endswith('*') else t==c) for t in raw for c in d.get('domain_anchors',[]))
+ if len(raw)>=5 and not domain and out and not out[0]['_routed'] and out[0]['_exact_count']<2:out=[]
+ for o in out:o.pop('_exact_count');o.pop('_routed')
+ return {'query':q,'status':'candidates' if out else 'no_supported_match','method':'Offline bilingual concept cues + fuzzy token search + 24-dimensional latent semantic ranking + explicit domain context cues. Scores are relevance, not probabilities.','results':out[:limit]}

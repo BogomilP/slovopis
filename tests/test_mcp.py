@@ -70,7 +70,7 @@ class TestMCP(unittest.TestCase):
         self.assertEqual(c.request('ping')['result'],{})
         tools=c.request('tools/list')['result']['tools']
         names={t['name'] for t in tools}
-        self.assertEqual(names,{'bg_ask','bg_meaning','bg_rules','bg_section','bg_word','bg_forms','bg_topics','bg_stats','bg_spelling','bg_affix_forms','bg_synonyms','bg_define_bg','bg_hyphenate','bg_frequency'})
+        self.assertEqual(names,{'bg_ask','bg_meaning','bg_rules','bg_section','bg_word','bg_forms','bg_topics','bg_stats','bg_spelling','bg_affix_forms','bg_synonyms','bg_define_bg','bg_hyphenate','bg_frequency','bg_morphology','bg_transliterate'})
         self.assertTrue(all(t['annotations']['readOnlyHint'] and not t['annotations']['openWorldHint'] for t in tools))
         self.assertNotIn('bg_docs',names)
         self.assertEqual(c.request('initialize',{'protocolVersion':'2025-06-18'})['error']['code'],-32600)

@@ -1,0 +1,645 @@
+{
+  "design": "Frozen, manually authored broad retrieval evaluation; no query tuning.\nRun on the completed index with --browser /path/to/chromium and optional --out.\nThese questions were written from card IDs/titles, not routes, aliases, prior rankings,\nor generated training queries. Targeting known topics is a purposeful coverage sample,\nnot a representative benchmark of real user traffic.\n",
+  "checks": [
+    {
+      "name": "Ask by idea default",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon navigation present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Browser/CLI ranking parity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All scope lists equal CLI",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "3080 count and first card",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START narrow layout",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Morphology browser distinguishes both licenses",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Eight modes + missing word",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon narrow layout",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Zero HTTP(S) requests",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero JS errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero failed resources",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "cases": [
+    {
+      "query": "Като кажа „прагове“, чувам г ясно, а в единствено число често звучи като к. Коя буква трябва да остане?",
+      "target": "orth-principle-sound-check",
+      "ranked": [
+        "orth-verb-root-k-g",
+        "orth-principle-sound-check",
+        "orth-letter-a-ending",
+        "polite",
+        "orth-principle-prefix-assimilation"
+      ],
+      "rank": 2,
+      "rejected": null,
+      "browser_ranked": [
+        "orth-verb-root-k-g",
+        "orth-principle-sound-check",
+        "orth-letter-a-ending",
+        "polite",
+        "orth-principle-prefix-assimilation"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Can the same family of adjectives change a vowel when the stress moves onto a different syllable?",
+      "target": "orth-yat-unstressed",
+      "ranked": [
+        "orth-yat-unstressed",
+        "orth-principle-sound-check",
+        "orth-break-y",
+        "orth-yat-diagnosis",
+        "action"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "orth-yat-unstressed",
+        "orth-principle-sound-check",
+        "orth-break-y",
+        "orth-yat-diagnosis",
+        "action"
+      ],
+      "parity": true
+    },
+    {
+      "query": "На български при фамилии от други езици има две еднакви съседни букви. Дали задължително ги запазваме?",
+      "target": "orth-foreign-double",
+      "ranked": [
+        "orth-letter-dzh-boundary",
+        "lang",
+        "names-latin-law",
+        "cap-title-multiword",
+        "gram-owner-speaker"
+      ],
+      "rank": null,
+      "rejected": null,
+      "browser_ranked": [
+        "orth-letter-dzh-boundary",
+        "lang",
+        "names-latin-law",
+        "cap-title-multiword",
+        "gram-owner-speaker"
+      ],
+      "parity": true
+    },
+    {
+      "query": "I am addressing someone named a profession in masculine gender, how would I form the direct call as opposed to just mentioning them?",
+      "target": "gram-vocative-masc",
+      "ranked": [
+        "address",
+        "gram-vocative-masc",
+        "gram-vocative-title",
+        "gram-vocative-fem-a",
+        "gram-vocative-role"
+      ],
+      "rank": 2,
+      "rejected": null,
+      "browser_ranked": [
+        "address",
+        "gram-vocative-masc",
+        "gram-vocative-title",
+        "gram-vocative-fem-a",
+        "gram-vocative-role"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Как се пише множественото число на съществително което завършва на -ий, и има ли два пъти и накрая?",
+      "target": "gram-plural-double-i",
+      "ranked": [
+        "gram-plural-double-i",
+        "orth-letter-a-ending",
+        "gram-agree-separate",
+        "article",
+        "gram-plural-vowel-drop"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "gram-plural-double-i",
+        "orth-letter-a-ending",
+        "gram-agree-separate",
+        "article",
+        "gram-plural-vowel-drop"
+      ],
+      "parity": true
+    },
+    {
+      "query": "My sentence says the woman and her colleagues completed the task, with one noun phrase introduced by “with”. Which number should the verb use?",
+      "target": "gram-agree-with",
+      "ranked": [
+        "count",
+        "polite",
+        "gram-count-ending",
+        "predicate",
+        "article"
+      ],
+      "rank": null,
+      "rejected": null,
+      "browser_ranked": [
+        "count",
+        "polite",
+        "gram-count-ending",
+        "predicate",
+        "article"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Отваряйки вратата, токът изгасна. Какво е проблемно в построението, ако отварянето е действие на човек?",
+      "target": "gram-gerund-subject",
+      "ranked": [
+        "gram-gerund-subject",
+        "punct-comma-gerund",
+        "polite",
+        "gram-gerund-impersonal",
+        "compound-participle"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "gram-gerund-subject",
+        "punct-comma-gerund",
+        "polite",
+        "gram-gerund-impersonal",
+        "compound-participle"
+      ],
+      "parity": true
+    },
+    {
+      "query": "I am writing the names of the unit watt and of a scientist, but the unit came from the name of a person. Same capital letter?",
+      "target": "cap-measure-currency",
+      "ranked": [
+        "cap-common-or-name",
+        "sound-name",
+        "polite-letter",
+        "casing",
+        "address"
+      ],
+      "rank": null,
+      "rejected": null,
+      "browser_ranked": [
+        "cap-common-or-name",
+        "sound-name",
+        "polite-letter",
+        "casing",
+        "address"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Пиша за художници с типично импресионистично течение и за музикалните жанрове. Започват ли с големи букви?",
+      "target": "cap-art-religion",
+      "ranked": [
+        "cap-writing-emphasis",
+        "cap-art-religion",
+        "cap-title-multiword",
+        "elision",
+        "orth-foreign-double"
+      ],
+      "rank": 2,
+      "rejected": null,
+      "browser_ranked": [
+        "cap-writing-emphasis",
+        "cap-art-religion",
+        "cap-title-multiword",
+        "elision",
+        "orth-foreign-double"
+      ],
+      "parity": true
+    },
+    {
+      "query": "A local government committee is mentioned by its full name first and by a single shortened reference later in the same document. How to capitalize that later reference?",
+      "target": "cap-short-institution",
+      "ranked": [
+        "cap-short-institution",
+        "cap-common-or-name",
+        "predicate",
+        "gram-article-copula",
+        "format-cite-author-year"
+      ],
+      "rank": 1,
+      "rejected": null,
+      "browser_ranked": [
+        "cap-short-institution",
+        "cap-common-or-name",
+        "predicate",
+        "gram-article-copula",
+        "format-cite-author-year"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Имам дума за машина, която измерва количество вода. Защо две основи образуват една дума, а не се разделят?",
+      "target": "compound-sub-noun",
+      "ranked": [
+        "compound-overview",
+        "gram-agree-unit",
+        "orth-break-dzh-dz",
+        "compound-hyphen-numbers",
+        "compound-equal-nouns"
+      ],
+      "rank": null,
+      "rejected": null,
+      "browser_ranked": [
+        "compound-overview",
+        "gram-agree-unit",
+        "orth-break-dzh-dz",
+        "compound-hyphen-numbers",
+        "compound-equal-nouns"
+      ],
+      "parity": true
+    },
+    {
+      "query": "When I describe a thing in the superlative, how do I join the particle to the word?",
+      "target": "compound-degree-emphasis",
+      "ranked": [
+        "compound-overview",
+        "compound-degree-emphasis",
+        "negative",
+        "citation",
+        "degree"
+      ],
+      "rank": 2,
+      "rejected": null,
+      "browser_ranked": [
+        "compound-overview",
+        "compound-degree-emphasis",
+        "negative",
+        "citation",
+        "degree"
+      ],
+      "parity": true
+    },
+    {
+      "query": "При отрицание на термина искам изрично да противопоставя друго качество: не красив, а функционален. Оставям ли разстояние между думите?",
+      "target": "compound-not-adjective",
+      "ranked": [
+        "punct-dash-range",
+        "compound-not-adjective",
+        "compound-participle",
+        "cap-possessive-adjective",
+        "negative"
+      ],
+      "rank": 2,
+      "rejected": null,
+      "browser_ranked": [
+        "punct-dash-range",
+        "compound-not-adjective",
+        "compound-participle",
+        "cap-possessive-adjective",
+        "negative"
+      ],
+      "parity": true
+    },
+    {
+      "query": "There is a phrase meaning as a consequence, but a very similar phrase is about that object. When is a space necessary?",
+      "target": "compound-conjunction-sense",
+      "ranked": [],
+      "rank": null,
+      "rejected": null,
+      "browser_ranked": [],
+      "parity": true
+    },
+    {
+      "query": "Как се предава чужда фамилия, ако произношението на буквите по английски не е същото като в оригиналния език?",
+      "target": "names-translation-or-script",
+      "ranked": [
+        "lang",
+        "cap-o-apostrophe",
+        "compound-foreign-independent",
+        "gram-vocative-title",
+        "cap-title-multiword"
+      ],
+      "rank": null,
+      "rejected": null,
+      "browser_ranked": [
+        "lang",
+        "cap-o-apostrophe",
+        "compound-foreign-independent",
+        "gram-vocative-title",
+        "cap-title-multiword"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Suppose I cite an actual company officer’s official signature, and I also use a Cyrillic adaptation of the same name elsewhere. What should the official document preserve?",
+      "target": "names-original-identity",
+      "ranked": [
+        "sound-name",
+        "thought",
+        "names-original-identity",
+        "gram-count-person-object",
+        "cap-embedded-name"
+      ],
+      "rank": 3,
+      "rejected": null,
+      "browser_ranked": [
+        "sound-name",
+        "thought",
+        "names-original-identity",
+        "gram-count-person-object",
+        "cap-embedded-name"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Пиша „като лекар“ и след това пояснявам роля, а не допълнителна черта в изречението. Трябва ли знак пред като?",
+      "target": "punct-comma-kato",
+      "ranked": [
+        "punct-comma-conj-detached",
+        "punct-comma-kato",
+        "punct-slash-pairs",
+        "article",
+        "punct-numeric-ordinal"
+      ],
+      "rank": 2,
+      "rejected": null,
+      "browser_ranked": [
+        "punct-comma-conj-detached",
+        "punct-comma-kato",
+        "punct-slash-pairs",
+        "article",
+        "punct-numeric-ordinal"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Where does the mark go in a two-word conjunction which introduces the intended purpose of an action – in front of both words, or inside?",
+      "target": "punct-comma-complex-conjunction",
+      "ranked": [
+        "map-09",
+        "turn",
+        "accent",
+        "coord",
+        "repeat"
+      ],
+      "rank": null,
+      "rejected": null,
+      "browser_ranked": [
+        "map-09",
+        "turn",
+        "accent",
+        "coord",
+        "repeat"
+      ],
+      "parity": true
+    },
+    {
+      "query": "При изброяване на два дълги свързани откъса, които вече съдържат по няколко запетаи, има ли друг подходящ междинен знак?",
+      "target": "punct-semicolon-clause",
+      "ranked": [
+        "semicolon",
+        "punct-comma-relative-clause",
+        "punct-comma-relative-object",
+        "punct-comma-asyndetic",
+        "layout-list-intro"
+      ],
+      "rank": null,
+      "rejected": null,
+      "browser_ranked": [
+        "semicolon",
+        "punct-comma-relative-clause",
+        "punct-comma-relative-object",
+        "punct-comma-asyndetic",
+        "layout-list-intro"
+      ],
+      "parity": true
+    },
+    {
+      "query": "A resident appears in a report with a name in quotes because it is a metaphorical description, not his actual name. How do you signal deliberate irony?",
+      "target": "punct-quotes-figurative",
+      "ranked": [
+        "punct-quotes-names",
+        "punct-quotes-figurative",
+        "cap-common-or-name",
+        "thought",
+        "quote"
+      ],
+      "rank": 2,
+      "rejected": null,
+      "browser_ranked": [
+        "punct-quotes-names",
+        "punct-quotes-figurative",
+        "cap-common-or-name",
+        "thought",
+        "quote"
+      ],
+      "parity": true
+    },
+    {
+      "query": "What is the proper storage temperature for raw pork in a refrigerator?",
+      "target": null,
+      "ranked": [],
+      "rank": null,
+      "rejected": true,
+      "browser_ranked": [],
+      "parity": true
+    },
+    {
+      "query": "Кога трябва да пресадя лимон в по-голяма саксия?",
+      "target": null,
+      "ranked": [],
+      "rank": null,
+      "rejected": true,
+      "browser_ranked": [],
+      "parity": true
+    }
+  ],
+  "scope_results": {
+    "3080": {
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    },
+    "https://beron.mon.bg/rechnik/3080": {
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    },
+    "3520": {
+      "cli": 9,
+      "browser": 9,
+      "parity": true
+    },
+    "https://beron.mon.bg/rechnik/3520": {
+      "cli": 9,
+      "browser": 9,
+      "parity": true
+    },
+    "orthography": {
+      "cli": 48,
+      "browser": 48,
+      "parity": true
+    },
+    "grammar": {
+      "cli": 50,
+      "browser": 50,
+      "parity": true
+    },
+    "punctuation": {
+      "cli": 78,
+      "browser": 78,
+      "parity": true
+    },
+    "capitalization": {
+      "cli": 24,
+      "browser": 24,
+      "parity": true
+    },
+    "compounds": {
+      "cli": 27,
+      "browser": 27,
+      "parity": true
+    },
+    "names": {
+      "cli": 5,
+      "browser": 5,
+      "parity": true
+    },
+    "formatting": {
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    }
+  },
+  "lexicon": [
+    {
+      "mode": "synonyms",
+      "query": "красив",
+      "needle": "красив",
+      "count": 4,
+      "status": "4 резултата / results. Select the sense and register before replacing a word.",
+      "passed": true
+    },
+    {
+      "mode": "define",
+      "query": "остров",
+      "needle": "остров",
+      "count": 1,
+      "status": "1 резултата / results. Exact lexical and simple keyword search here; use the Python/MCP adapter for fuzzy Bulgarian concept lookup.",
+      "passed": true
+    },
+    {
+      "mode": "spelling",
+      "query": "книгите",
+      "needle": "книга",
+      "count": 1,
+      "status": "1 резултата / results. Attestation or suffix evidence, not official spelling.",
+      "passed": true
+    },
+    {
+      "mode": "affix",
+      "query": "книга",
+      "needle": "книги",
+      "count": 1,
+      "status": "1 резултата / results. Generated suffix forms, not complete labeled paradigms.",
+      "passed": true
+    },
+    {
+      "mode": "hyphen",
+      "query": "литература",
+      "needle": "–",
+      "count": 4,
+      "status": "4 резултата / results. Candidate line breaks, not phonetic syllabification.",
+      "passed": true
+    },
+    {
+      "mode": "frequency",
+      "query": "книга",
+      "needle": "rank",
+      "count": 1,
+      "status": "1 резултата / results. Historical subtitle usage, not literary norm or grammatical validity.",
+      "passed": true
+    },
+    {
+      "mode": "morphology",
+      "query": "КНИ́ГИТЕ",
+      "needle": "Ncfp-y",
+      "count": 2,
+      "status": "2 резултата / results. Source-specific raw tags; see agent CLI for selected decoded features. Descriptive, not normative.",
+      "passed": true
+    },
+    {
+      "mode": "transliterate",
+      "query": "БЪЛГАРИЯ, София; Щъркел!",
+      "needle": "BULGARIA, Sofia; Shtarkel!",
+      "count": 1,
+      "status": "1 резултата / results. Letters only; check exact identity and geographical context.",
+      "passed": true
+    },
+    {
+      "mode": "morphology",
+      "query": "zzqxv_unattested",
+      "needle": "",
+      "count": 0,
+      "status": "0 резултата / results. Source-specific raw tags; see agent CLI for selected decoded features. Descriptive, not normative. No match is inconclusive.",
+      "passed": true
+    }
+  ],
+  "tested_sha256": {
+    "START.html": "7d43926a58f969fff13ad1a3f1844f7a0e8b20faefbc4992c6065db18046cd65",
+    "Lexicon.html": "07ca4a6e39cdb3f77a32f4c40d4f9fad7439336e17d3d3578c0ae47beaa00376",
+    "data/cards.js": "0785441b81eaf7de64acef99bf123f27c830c24a9d270869f639846a4b6161f0",
+    "data/intent.js": "031f2d55fb20f6c7c9bde696f5d4c7db6f8c60abfb639cfdfcdf079d20d1a394",
+    "scripts/intent.py": "84b2fe6bf3a4795ab0775981c49d545981195e3b4efacfdf1cab241c2ce0d2cb",
+    "scripts/intent-web.js": "3fdd4053afe6d33bebce04a5d1f29e36ab4e2b02971de2187d6f6fe086f359e7",
+    "scripts/supplement-web.js": "e57e634a3ab0b903723c63f0b99c48ad1c9175ac4e6e70b65b0ded2502105407",
+    "scripts/advanced_morphology.py": "ec85fb7ad0fed8b27ce578073a27d482a5a3625cf863b8bd71d946690a85920c",
+    "scripts/transliteration.py": "6377ffdda0cd8d8864a98c0c12a065264effb579542a871d9e7311e0d95531eb",
+    "Guide-BG.pdf": "e7d13a4cf1d19a20d660484e3573c208dac10a5b07a4a7fc82c091aafe32ca3a"
+  },
+  "browser_version": "158.0.8127.0",
+  "metrics": {
+    "in_scope": 20,
+    "target_top1": 4,
+    "target_top3": 12,
+    "out_of_scope": 2,
+    "unrelated_no_match": 2,
+    "browser_cli_parity": 22
+  }
+}

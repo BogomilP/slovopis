@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.2.0
+# Versioned agent integration • v0.3.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -31,9 +31,11 @@ On Windows use the actual Python executable path; e.g., JSON `"C:\\Users\\me\\Ap
 | `bg_affix_forms` | Possible forms from source suffix rules, opaque flags not POS | `query` |
 | `bg_hyphenate` | Candidate line-break positions from TeX-style patterns | `query` |
 | `bg_frequency` | Word frequency within pinned historical top-50k subtitles | `query` |
+| `bg_morphology` | Exact form/lemma and direction-aware independent analyses; selected decoded tags plus raw tags | `query` |
+| `bg_transliterate` | Bulgarian statutory letter correspondences; not personal-name certification | `query` |
 | `bg_docs` | Locally imported documents, **only with explicit opt-in via server argument `--include-private`** | `query` |
 
-`section 3080` maps the entire text-formatting topic to 73 local cards across its mapped pages; follow `next_offset` for all. The new tools are additive and source-labeled. They do not change the existing protocol or expose owner imports. Preserve version pinning until a consuming application elects a safe upgrade.
+`section 3080` maps the entire text-formatting topic to 73 local cards across its mapped pages; follow `next_offset` for all. Aggregate section aliases: `orthography`, `grammar`, `punctuation`, `capitalization`, `compounds`, `names`, `formatting`. There are 16 default tools and an explicit private-docs opt-in. The new tools are additive and source-labeled. They do not change the existing protocol or expose owner imports. Preserve version pinning until a consuming application elects a safe upgrade.
 
 Every tool also accepts optional `offset` (0..1,000,000) and `limit` (1..25, default 10). Repeat the same query with `offset=next_offset` until `next_offset` is null. Offsets refer to response items in the backend’s returned candidate set, not source pages; conceptual search may return only the top ranked candidates. morphology separates headword metadata and individual form rows to make even long paradigms accessible. In rare cases very large records are split into numbered `serialized_record_fragment` pieces (reassemble consecutively to recover the original record JSON); the result page aims for a ~56 KiB payload. An MCP response also contains the JSON text representation, so the wire message may be roughly twice that size. Private document text, when enabled, is split into local character ranges with source metadata. A missing result is not proof of incorrect writing; semantic ranking is heuristic. Source URL and evidence tier are more important than relevance score.
 
@@ -76,3 +78,14 @@ python3 scripts/bgref.py stats
 Important: the shipped `data/private.js` stays an empty versioned template. Actual document imports go to `data/private.local.js`, ignored by Git. Never force-stage that file or package a private working data directory for anyone else. Review staged paths with `git diff --cached --name-only`; never commit credentials or personal source files. A separate local working copy avoids accidental disclosure. No remote push/publication is required or implied.
 
 Protocol references: [MCP 2025-06-18 lifecycle](https://modelcontextprotocol.io/specification/2025-06-18/basic/lifecycle), [stdio transport](https://modelcontextprotocol.io/specification/2025-06-18/basic/transports), [tool discovery/calls](https://modelcontextprotocol.io/specification/2025-06-18/server/tools).
+
+### Additional 0.3.0 examples
+
+```sh
+python3 scripts/bgref.py morphology книгите
+python3 scripts/bgref.py transliterate "Велико Търново"
+python3 scripts/bgref.py section grammar
+python3 scripts/bgref.py section compounds
+```
+
+For MCP call `bg_morphology` or `bg_transliterate` with the same `query` string. Do not merge two sources' tag categories into an invented consensus. Respect source-specific direction flags and raw codes; missing/conflicting data cannot alone prove a word wrong. Transliteration does not confirm passport spelling, resolve non-Bulgarian names or translate terms.
