@@ -753,8 +753,7 @@
             "https://beron.mon.bg/rechnik/2424"
           ],
           "gaps": [
-            "Двоеточието пред списъци вече е разглеждано при оформление 0.2.0; двоеточието пред реч и цитат също.",
-            "Списъчни, технически и стилови правила не са взаимозаменяеми."
+            "Selected running-sentence enumeration, layout credit and integrated quotation distinctions are now supplemented. Other list genres, display typography and punctuation decisions remain context dependent."
           ]
         },
         {
@@ -784,8 +783,7 @@
             "https://beron.mon.bg/rechnik/2662"
           ],
           "gaps": [
-            "Покрити са пропуснато сказуемо, отделяне на пояснение, причинно-следствена връзка и интервали.",
-            "Тире пред да-изречения, изречения с въпросителна дума, обобщаващи изрази и подробни съчетания с многоточие остават за допълване."
+            "Now includes selected asymmetric dash/comma, demonstrative да and inserted quotation distinctions. Other compositional and rhetorical choices remain open; the presence of a dash is not proof of error."
           ]
         },
         {
@@ -812,8 +810,7 @@
             "https://beron.mon.bg/rechnik/2491"
           ],
           "gaps": [
-            "Основното комбиниране на кавички, скоби и крайни знаци е от v0.2.0.",
-            "Няма пълно описание на всички видове собствени имена и професионална типографска нотация."
+            "Now includes selected equivalence, alternative reading, legal enumeration and outer comma, plus mid-sentence quoted question punctuation. Not complete typographic or multilingual coverage."
           ]
         },
         {
@@ -892,6 +889,73 @@
           ],
           "gaps": [
             "Syntax and style affect punctuation; other nuanced cases remain."
+          ]
+        },
+        {
+          "label": "Двоеточие и вградени цитати · 0.8",
+          "new_card_ids": [
+            "punct-v080-colon-credit-layout",
+            "punct-v080-colon-list-optional",
+            "punct-v080-colon-embedded-quotation"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/2337",
+            "https://beron.mon.bg/rechnik/2360",
+            "https://beron.mon.bg/rechnik/2409",
+            "https://beron.mon.bg/rechnik/3355"
+          ],
+          "gaps": [
+            "Selected graphical and ordinary-sentence contexts; no automatic insertion of colon or guessing a list structure.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ]
+        },
+        {
+          "label": "Скоби, уточнения и външна пунктуация · 0.8",
+          "new_card_ids": [
+            "punct-v080-parenthesis-equivalent",
+            "punct-v080-parenthesis-alternative-reading",
+            "punct-v080-parenthesis-external-comma",
+            "punct-v080-parentheses-legal-number"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/2447",
+            "https://beron.mon.bg/rechnik/3676",
+            "https://beron.mon.bg/rechnik/2491"
+          ],
+          "gaps": [
+            "Selected grammar boundary, parenthetic alternatives and legal numbering; does not determine legal interpretation or all spacing/format rules.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ]
+        },
+        {
+          "label": "Тире, цитати, числови дати и краен знак · 0.8",
+          "new_card_ids": [
+            "punct-v080-dash-parenthetical-comma",
+            "punct-v080-dash-demonstrative-da",
+            "punct-v080-quote-two-sentences-interruption",
+            "punct-v080-quote-question-mid-clause",
+            "punct-v080-date-partial-range",
+            "punct-v080-question-indirect-vs-main",
+            "punct-v080-exclaim-predicate-interjection"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/2565",
+            "https://beron.mon.bg/rechnik/2029",
+            "https://beron.mon.bg/rechnik/2599",
+            "https://beron.mon.bg/rechnik/2632",
+            "https://beron.mon.bg/rechnik/3355",
+            "https://beron.mon.bg/rechnik/2714",
+            "https://beron.mon.bg/rechnik/3647",
+            "https://beron.mon.bg/rechnik/2834",
+            "https://beron.mon.bg/rechnik/2881",
+            "https://beron.mon.bg/rechnik/2901"
+          ],
+          "gaps": [
+            "Selected optional accent, embedded clause and quoted speech, dates and direct confirmation question contexts. No complete authorial intonation or automatic correction.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
           ]
         }
       ],
@@ -1079,7 +1143,7 @@
             "https://beron.mon.bg/rechnik/1244"
           ],
           "gaps": [
-            "Not a complete lexical dictionary of written variants; for unusual loans and exception patterns, confirm individual headwords."
+            "Selected bound/free borrowed forms, derived compounds and coordination distinctions are now supplemented. Specific current loanword variants, all lexical exceptions and specialized terms remain dictionary questions."
           ]
         },
         {
@@ -1110,7 +1174,7 @@
             "https://beron.mon.bg/rechnik/1639"
           ],
           "gaps": [
-            "Not all productive compound templates or special technical nomenclature covered."
+            "Now includes selected shape-letter, numeral phrase, lexical/literal and paired-range distinctions. Other productive compound templates and technical nomenclature remain open."
           ]
         },
         {
@@ -1165,6 +1229,73 @@
           "gaps": [
             "Selected temporal, comparison, and extent constructions supplement existing general conjunction card; not exhaustive.",
             "Selected independent practical distinctions, not an exhaustive reference dictionary."
+          ]
+        },
+        {
+          "label": "Съставки, заемки и сложни прилагателни · 0.8",
+          "new_card_ids": [
+            "comp-v080-borrowed-bound-versus-free",
+            "comp-v080-shape-letter-adjective",
+            "comp-v080-imperative-noun",
+            "comp-v080-reverse-adjective-base",
+            "comp-v080-derived-adjective-hyphen",
+            "comp-v080-multiword-numeral-adjective"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/1256",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/717",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1804",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1866",
+            "https://beron.mon.bg/rechnik/1502",
+            "https://beron.mon.bg/rechnik/1287",
+            "https://beron.mon.bg/rechnik/1322",
+            "https://beron.mon.bg/rechnik/1326",
+            "https://beron.mon.bg/rechnik/1533",
+            "https://beron.mon.bg/rechnik/1344"
+          ],
+          "gaps": [
+            "Selected bound/free loans and adjective/numeral contrasts; no exhaustive lexical model or list of approved borrowed variants.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ]
+        },
+        {
+          "label": "Наречни съчетания и неопределителни форми · 0.8",
+          "new_card_ids": [
+            "comp-v080-adverb-range",
+            "comp-v080-fused-adverb-noun-sense",
+            "comp-v080-historical-adverb",
+            "comp-v080-indefinite-hyphen",
+            "comp-v080-toku-fixed-adverb",
+            "comp-v080-other-day"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/1371",
+            "https://beron.mon.bg/rechnik/1383",
+            "https://beron.mon.bg/rechnik/1553",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/1176",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1090"
+          ],
+          "gaps": [
+            "Selected paired ranges, phrase meaning contrasts, historical forms and fixed expressions; dictionary exceptions remain.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ]
+        },
+        {
+          "label": "Междуметия и чужди устойчиви изрази · 0.8",
+          "new_card_ids": [
+            "comp-v080-sound-interjection",
+            "comp-v080-traditional-foreign-spelling"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/1564",
+            "https://beron.mon.bg/rechnik/1644"
+          ],
+          "gaps": [
+            "Selected sound-symbolic and traditional borrowed expressions; authorial speech segmentation and individual loanword spellings remain context dependent.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
           ]
         }
       ]

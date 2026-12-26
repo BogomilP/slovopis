@@ -1,4 +1,4 @@
-# Quality and completeness roadmap — v0.7.0
+# Quality and completeness roadmap — v0.8.0
 
 Slovopis is an independent, offline Bulgarian language reference. It is not a copy of the complete official БЕРОН rulebook, a complete dictionary of Bulgarian, or an automatic proofreader. More source rows and overlapping notes are not evidence of normative correctness. v0.6.0 adds real descriptive valency frames with raw source provenance and bounded syntax guidance, not a grammar parser or automatic corrector. Independently validate any future correction/stress aid separately; it is deliberately not included in this stable release.
 
@@ -17,3 +17,7 @@ Do not advance the version merely to count incremental sources. Ship a new versi
 ## Measurable citation breadth, not completeness
 
 The dated v0.7 audit compares structured source URLs to the 339 distinct public navigation IDs. It found 204 cited IDs (up from 181), 200 of 321 content-bearing and 184 of 266 leaves. These counts do not measure translation quality, exhaustive factual coverage or extraction. The independent notes remain selective. Next high-value rule areas by source-link breadth and practical usefulness are compounds/separate writing, foreign-name handling and nuanced punctuation; within each select new distinctions and source-check original examples rather than mechanically duplicating the official outline. No general automatic correction or stress feature is ready for production. See [the audit](BERON-COVERAGE.json) and [the offline reader](../BERON-COVERAGE.html).
+
+## 0.8.0 quality-controlled writing expansion
+
+Selected compound/separate and punctuation distinctions add 28 original cards; 228/339 citation IDs, 224/321 content-bearing and 208/266 leaf links. Compound citation breadth is 33/65 and punctuation 52/78. The new [development-only experiment report](RETRIEVAL-DEV-v080.json) documents unsuccessful ranking variants that were deliberately excluded. Fresh and repeated independent fixtures are separately reported; do not infer factual correctness or universal search improvement. Further high-value work includes foreign names and transliteration contexts, remaining specific compound/punctuation choices and independently validated editing cases; official exhaustive data require authorized acquisition.

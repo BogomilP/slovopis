@@ -1,4 +1,4 @@
-# 0.7.0 — scope and road to a comprehensive reference
+# 0.8.0 — scope and road to a comprehensive reference
 
 ## Why focus on text formatting?
 The retained 0.2.0 formatting work makes the official [БЕРОН text-formatting landing page](https://beron.mon.bg/rechnik/3080) navigable offline through independently authored guidance. `section 3080` and `bg_section {"query":"3080"}` return all 73 local cards in its mapped scope, first the overview. The official landing page links 30 destinations; the project maps each of these plus five further rule pages. [FORMATTING-COVERAGE.json](FORMATTING-COVERAGE.json) gives exact mapping, card IDs and counts. Text-formatting authors' choice of paragraphing, editorial house style and type conventions are not all prescriptions; the notes identify particular circumstances and preserve examples. `Lexicon.html` is a separate offline view of the new open lexical evidence. `START.html` still provides all old and new editorial cards.
@@ -33,3 +33,7 @@ The CLaDA 2020 BVFL contains 9,574 source rows for 1,895 distinct lemma strings 
 ## 0.7.0 factual writing and accountability
 
 27 new source-linked notes on letter/sound distinctions, selected line breaks, contextual abbreviations and practical capitalization (394 total). Preserved all 367 previous notes and previous independent lexical data. A dated aggregate-only [citation audit](BERON-COVERAGE.json) distinguishes source reference breadth from complete official rules and lexicon. No material from the full protected official dictionary, text or audio is incorporated.
+
+## 0.8.0 targeted compound and punctuation guidance
+
+28 selected new rule notes (14 compound or separated expressions, 14 punctuation cases), 422 total. Existing 394 original records and 31 topic pointers are unchanged. The updated aggregate citation audit reaches 228/339 public navigation IDs and retains the prior snapshot. Citation count is not extraction or correctness. No additional licensed corpus was added, no automatic correction or contextual stress model was promoted, and production retrieval scoring/fusion are unchanged after unsuccessful development experiments.

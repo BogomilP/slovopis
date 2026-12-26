@@ -23,7 +23,7 @@ Slovopis is a growing offline aid, not an exhaustive inventory of Bulgarian lang
 5. Verify parser limits, examples, direction-specific analysis/generation semantics, deterministic build and offline tests before publication.
 6. Label the scope accurately: a dictionary of observed forms, a grammatical description, a frequency hint, a translation term or an original rule reference is not interchangeable with an official normative authority.
 
-Unshipped acquisition candidates in this roadmap are not promised; shipped sources are explicitly identified. The material included in 0.7.0 is listed in [SOURCES.md](references/SOURCES.md) and its source-specific data manifests. Official online pointers are not offline source copies.
+Unshipped acquisition candidates in this roadmap are not promised; shipped sources are explicitly identified. The material included in 0.8.0 is listed in [SOURCES.md](references/SOURCES.md) and its source-specific data manifests. Official online pointers are not offline source copies.
 
 ## Additional verified next-source boundaries
 
@@ -34,3 +34,7 @@ Unshipped acquisition candidates in this roadmap are not promised; shipped sourc
 ## Measured official navigation gaps (v0.7.0)
 
 The actual dated [aggregate audit](references/BERON-COVERAGE.json) and local [human view](BERON-COVERAGE.html) report 204/339 citation IDs, 200/321 citations to content-bearing nodes, and 184/266 leaf links. That is source-link breadth only. Newly source-targeted writing notes expand graphemes (10/13 IDs cited), line breaking (7/8), abbreviation conventions (7/9) and capitalization (37/62). Compounds/separate writing (21/65), foreign-name treatment (4/9) and nuanced punctuation (40/78) remain appropriate next candidate areas for targeted original practical guidance, not a reconstruction checklist. The complete official word list, reported 2.4 million forms and 746 inflection types, audio, exceptions and current answers need separately authorized export/reuse. No such content is bundled in this release.
+
+## v0.8.0 targeted citation update
+
+The [current aggregate snapshot](references/BERON-COVERAGE.json) gives 228/339 cited navigation IDs (+24), 224/321 content-bearing and 208/266 leaf citations. Compound/separate writing now has 33/65 IDs cited and punctuation 52/78. Foreign-name handling, selected capitalization distinctions and further compound/punctuation depth remain worthwhile areas, but reference breadth is not extracted text, normative completeness, or accuracy. The full official dataset is a separate permission/export question.

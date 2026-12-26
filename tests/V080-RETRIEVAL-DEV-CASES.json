@@ -1,0 +1,236 @@
+{
+  "design": "Explicit development-only diagnostic; original synthetic English/Bulgarian prompts, scoped against existing v0.7 practical cards, not independent test evidence. 24 specific language intent queries, 8 off-topic everyday/task controls, 4 underspecified ambiguous controls. Targets are acceptable precise editorial-card IDs; empty target lists signal no justified rule recommendation. Can be inspected and used for development; do not report as held-out. Prior test queries/rankings/route tables not consulted.",
+  "cases": [
+    {
+      "category": "orthography",
+      "query": "От произношението на „говоря“ и „четат“ ми се струва, че краят на глагола е с ъ. На писане така ли е?",
+      "targets": [
+        "orth-letter-a-ending"
+      ]
+    },
+    {
+      "category": "orthography",
+      "query": "In connected Bulgarian speech an s in front of a voiced segment can sound like z. How do I decide whether that changes the written prefix?",
+      "targets": [
+        "orth-principle-prefix-assimilation"
+      ]
+    },
+    {
+      "category": "orthography",
+      "query": "Защо в някои сродни думи пиша я, но при местене на ударението същото коренче вече е с е?",
+      "targets": [
+        "orth-yat-unstressed",
+        "orth-yat-diagnosis"
+      ]
+    },
+    {
+      "category": "grammar",
+      "query": "Собствениците са няколко, но става дума за една тяхна кола. Да съгласувам ли относителното местоимение за притежание със собствениците?",
+      "targets": [
+        "gram-v050-whose-agreement"
+      ]
+    },
+    {
+      "category": "grammar",
+      "query": "Казах на брат ми да остави обувките си отвън. Как разбирам дали „си“ тук се отнася до мен или до него?",
+      "targets": [
+        "gram-v050-control-possessor"
+      ]
+    },
+    {
+      "category": "grammar",
+      "query": "I want to say she handed it to him in one Bulgarian sentence. Which little pronoun represents the recipient and which the object?",
+      "targets": [
+        "syntax-v060-dative-accusative"
+      ]
+    },
+    {
+      "category": "grammar",
+      "query": "My friend and I are going to see a film, not referring to any particular building. Which preposition do Bulgarians use for that activity?",
+      "targets": [
+        "syntax-v060-location-activity"
+      ]
+    },
+    {
+      "category": "punctuation",
+      "query": "Той попита „Къде беше вчера?“ и аз искам това да стои като край на мое съобщително изречение. Точката ми остава ли след кавичките?",
+      "targets": [
+        "quote-dual-sign",
+        "format-quote-mixed-signs",
+        "quote-scope"
+      ]
+    },
+    {
+      "category": "punctuation",
+      "query": "Is the comma immediately before Bulgarian и sometimes necessary because a relative clause ends there?",
+      "targets": [
+        "coord"
+      ]
+    },
+    {
+      "category": "punctuation",
+      "query": "В скобите в края на изречението има възклицание от редактора. Основният текст е обикновено съобщение. Какви крайни знаци остават?",
+      "targets": [
+        "parenthesis-internal-tone"
+      ]
+    },
+    {
+      "category": "punctuation",
+      "query": "Как да отбележа, че героинята започва да пита, но гласът ѝ затихва преди да довърши?",
+      "targets": [
+        "terminal-ellipsis-combined"
+      ]
+    },
+    {
+      "category": "formatting",
+      "query": "I only saw a passage from a nineteenth-century scholar reproduced in a recent article. How should my reference show which text I actually read?",
+      "targets": [
+        "format-cite-secondary"
+      ]
+    },
+    {
+      "category": "formatting",
+      "query": "Цитирам две съседни стихчета в средата на абзац от рецензията, без нови редове. Как читателят да разбере къде е била границата между тях?",
+      "targets": [
+        "format-quote-poetry"
+      ]
+    },
+    {
+      "category": "formatting",
+      "query": "Where does the superscript marker go if the note explains a single expression within quoted speech rather than identifying its whole source?",
+      "targets": [
+        "footnote-quote-scope"
+      ]
+    },
+    {
+      "category": "formatting",
+      "query": "В таблицата първата колона е озаглавена „Приход“, втората „Разход“. Трябва ли да слагам точки в края на тези кратки обозначения?",
+      "targets": [
+        "layout-table-cell"
+      ]
+    },
+    {
+      "category": "compounds",
+      "query": "How do I write a Bulgarian adjective meaning a twelve-minute session if the twelve is shown as digits rather than words?",
+      "targets": [
+        "compound-adj-numeral"
+      ]
+    },
+    {
+      "category": "compounds",
+      "query": "В названието на една длъжност вече има дефис, а сега слагам още една дума отпред, че човекът е временно заместник. Три части с два дефиса ли стават?",
+      "targets": [
+        "compound-third-word"
+      ]
+    },
+    {
+      "category": "compounds",
+      "query": "Изпуснах автобуса и вследствие на това закъснях. Сравнявам го с „мисля за това отдавна“. Защо двете форми не са изписани еднакво?",
+      "targets": [
+        "compound-conjunction-sense"
+      ]
+    },
+    {
+      "category": "naming",
+      "query": "Do I lowercase the short connecting particle inside a foreign surname when I refer to the owner by their full name rather than starting with the particle?",
+      "targets": [
+        "cap-v070-foreign-particles-position"
+      ]
+    },
+    {
+      "category": "naming",
+      "query": "Името на село съдържа старо военно звание, последвано от име на човек. Трябва ли званието да запази малката буква, както обикновено в изречение?",
+      "targets": [
+        "cap-v070-settlement-name-person"
+      ]
+    },
+    {
+      "category": "naming",
+      "query": "A brand name has become a general expression for an individual machine in a character’s speech. How do I distinguish that from an official company name for capitalization?",
+      "targets": [
+        "cap-v070-product-instance"
+      ]
+    },
+    {
+      "category": "usage",
+      "query": "Искам да похваля дизайн, който изглежда впечатляващо, но не твърдя, че методът работи добре. Ефектен или ефективен?",
+      "targets": [
+        "usage-v050-effective"
+      ]
+    },
+    {
+      "category": "usage",
+      "query": "Как да кажа, че изпращам пари от едната банкова сметка в друга, а в следващото изречение искам да посоча доводи в подкрепа на решението си?",
+      "targets": [
+        "usage-v050-prefix-transfer"
+      ]
+    },
+    {
+      "category": "usage",
+      "query": "In Bulgarian I have an acronym for a committee but do not know whether the following past participle should be neuter or masculine. What noun should I look for?",
+      "targets": [
+        "usage-v050-initial-gender"
+      ]
+    },
+    {
+      "category": "unrelated",
+      "query": "How long should I leave lentils soaking before cooking them?",
+      "targets": []
+    },
+    {
+      "category": "unrelated",
+      "query": "Колко килограма картофи ми трябват за вечеря за шестима?",
+      "targets": []
+    },
+    {
+      "category": "unrelated",
+      "query": "Give me a simple Python function that adds two lists element by element.",
+      "targets": []
+    },
+    {
+      "category": "unrelated",
+      "query": "Направи кратък график за поливане на алое през зимата.",
+      "targets": []
+    },
+    {
+      "category": "unrelated",
+      "query": "Create a polite appointment reminder for tomorrow at noon.",
+      "targets": []
+    },
+    {
+      "category": "unrelated",
+      "query": "Измисли име на измислен космически кораб за настолна игра.",
+      "targets": []
+    },
+    {
+      "category": "unrelated",
+      "query": "What is the difference between HDMI and DisplayPort?",
+      "targets": []
+    },
+    {
+      "category": "unrelated",
+      "query": "Шаблон за седмичен бюджет за храна и транспорт.",
+      "targets": []
+    },
+    {
+      "category": "ambiguous",
+      "query": "Can you fix this?",
+      "targets": []
+    },
+    {
+      "category": "ambiguous",
+      "query": "Това правилно ли е?",
+      "targets": []
+    },
+    {
+      "category": "ambiguous",
+      "query": "How am I supposed to do it?",
+      "targets": []
+    },
+    {
+      "category": "ambiguous",
+      "query": "Може би по друг начин.",
+      "targets": []
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Optional local multilingual semantic pack — 0.7.0
+# Optional local multilingual semantic pack — 0.8.0
 
 The default retrieval engine remains fully offline and dependency-free. The optional encoder is not a universal proof of Bulgarian correctness; it is a candidate-ranking aid for a local Python 3.10+ process. No model or wheel is committed to this source repository, no online inference or API is used, and the optional setup never runs automatically as part of a query.
 
@@ -142,7 +142,7 @@ Alternatively copy the reviewed immutable model files to a new local directory a
 
 Independent v0.6 syntax retrieval: 21 positives +4 unrelated; deterministic top1/3/5 10/12/14, fused 13/15/16; both rejected 4/4 unrelated. Repeated v0.5 sample: fused unchanged at 11/17/18; deterministic 8/11/14 (one prior top-five match lost); both 3/4 unrelated rejected. Source authority stays attached; this is candidate retrieval, not correctness.
 
-## v0.7.0 vector-only update (current)
+## v0.7.0 vector-only update (historical)
 
 The immutable MIT E5 AVX2 model and tokenizer are unchanged. Version 0.7.0 encodes 425 documents (394 original cards +31 topic pointers) into 850 views. The vectors are 1,305,728 bytes, SHA-256 `98da533da442e92b676a42b1d8a524a06051ba3868804e1fc9e5485fefe1ece3`. The separate `Slovopis-v0.7.0-E5-vector-update.zip` is 1,205,483 bytes, SHA-256 `8774c89b9ceab78e1723d472043a501a211408a9d704b0cf78792808e89f8a17`. Create a **new** pack using the unchanged verified model files of v0.6 or another compatible verified old pack:
 
@@ -153,3 +153,13 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v060-semanti
 Actual upgrade was verified in a new directory, all nine previous pack files unchanged; CPU startup 2.316s, vector encoding 11.892s on the tested cloud machine. No runtime download or hot swap. Reuse an existing model-enabled interpreter/wheelhouse, verify before adoption; Windows model hardware execution remains untested. Fresh independently frozen v0.7 sample (23 in-scope, 4 unrelated) deterministic top-one/three/five 14/19/20, E5 fusion 17/20/21; both rejected 3/4 unrelated. This is candidate retrieval, not editorial correctness.
 
 Repeated v0.6 prompts: deterministic 10/11/14 and fused 13/15/16; both 4/4 unrelated. Repeated v0.5 prompts: deterministic 8/12/13 and fused 11/16/17; both 3/4 unrelated. Some prior ranks declined; no tuning on those test sets. See the current validation report for exact comparisons.
+
+## v0.8.0 vector-only update (current)
+
+The immutable MIT E5 AVX2 model/tokenizer are unchanged. Version 0.8.0 encodes 453 documents (422 original cards +31 topic pointers) into 906 views. The vectors are 1,391,744 bytes, SHA-256 `a7cf6a036d3dae0c6989cfb8159ebce8b92794714ce3071438f52c6b0eddbcd4`. Separate `Slovopis-v0.8.0-E5-vector-update.zip` 1,284,878 bytes, SHA-256 `f721bd94f6abd0f5e40fd0293662cb4c7d5e26d760b100e95d874390189ad31a`. Reuse explicitly verified old immutable files in a **NEW** local pack directory:
+
+```sh
+python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v070-semantic-pack" --vector-update "/absolute/local/Slovopis-v0.8.0-E5-vector-update.zip" --to-pack "/absolute/local/v080-semantic-pack" --sha256 f721bd94f6abd0f5e40fd0293662cb4c7d5e26d760b100e95d874390189ad31a
+```
+
+Actual upgrade verified, all nine previous pack files unchanged; CPU model startup 2.175s and vector build 10.681s on the tested Linux cloud computer. No runtime download or hot swap; Windows model hardware execution remains unverified. Fresh independent 28-positive/6-unrelated/2-ambiguous sample: deterministic top1/3/5 12/19/20, E5 13/21/25; unrelated rejection 6/6 and 5/6, one ambiguity abstention each. Repeated v0.7 and v0.5 unchanged; repeated v0.6 deterministic loses one top1/top5 while E5 unchanged. All 152 fused queries used active local model or explicit abstention, zero fallback; ten sampled cold CLI parity checks match the warm evaluation. Production ranking/fusion remains unchanged after unsuccessful development-only variants. Candidate retrieval, not correctness.

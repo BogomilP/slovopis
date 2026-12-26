@@ -56,6 +56,16 @@ def load_audit(root=ROOT):
         roots.add(nid)
     if any(sum(row[k] for row in groups) != metrics[k] for k in METRICS):
         raise ValueError('Aggregate audit counts do not match source groups.')
+    if 'previous_metrics' in report:
+        previous = report['previous_metrics']
+        _counts(previous)
+        edition_tag = report.get('previous_edition')
+        if not isinstance(edition_tag, str) or not re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+', edition_tag):
+            raise ValueError('Invalid previous source-audit version.')
+        if any(type(r.get('previous_cited_ids')) is not int or type(r.get('previous_delta')) is not int or r['previous_cited_ids'] < 0 or r['previous_cited_ids'] + r['previous_delta'] != r['cited_cards_or_topics_ids'] for r in groups):
+            raise ValueError('Inconsistent previous-release citation delta.')
+        if sum(r['previous_cited_ids'] for r in groups) != previous['cited_cards_or_topics_ids']:
+            raise ValueError('Previous-release group counts do not match previous aggregate.')
     card_ids = reference_ids(cards)
     combined_ids = card_ids | reference_ids(topics)
     if (len(cards) != report['original_card_count'] or len(topics) != report['online_pointer_count']

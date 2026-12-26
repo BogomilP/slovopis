@@ -1,0 +1,173 @@
+{
+  "status": "explicit development-only calibration on preexisting v0.7 corpus; not independent held-out evidence",
+  "baseline_tag": "v0.7.0",
+  "baseline_commit": "aab8fa0633bcc3ef0adf9f241b1a151ae7cfca3c",
+  "baseline_model_vectors_sha256": "98da533da442e92b676a42b1d8a524a06051ba3868804e1fc9e5485fefe1ece3",
+  "fixture": "tests/V080-RETRIEVAL-DEV-CASES.json",
+  "fixture_sha256": "9840d8ef9abc75a787f741fa46121e9b0b7502b82bc82ec4242a2d0c98c97ee0",
+  "first_bounded_experiment": {
+    "fixture_sha256": "9840d8ef9abc75a787f741fa46121e9b0b7502b82bc82ec4242a2d0c98c97ee0",
+    "status": "development calibration only; not held-out evidence",
+    "rules": {
+      "cue_gate": "only non-domain, non-exact, non-routed queries; top result requires salient title/tag/English/alias hit with weight >=1.8 and query match weight >=.56; retain old long-query exact-match gate",
+      "cue_gate_bonus": "additional 12% of cue lexical score",
+      "cue_gate_incidental_discount": "10% cue bonus and 25% discount of body/example lex contribution",
+      "conservative_interleave": "unless top semantic cosine >=.81 and both views rank <=5, keep lexical first three then semantic candidate; exact and dominant semantic promotion unchanged",
+      "selection": "predeclared no top3 loss, at most one top1/top5 loss, demonstrated positive or negative benefit; prefer positive ranks; simpler on ties"
+    },
+    "lexical_metrics": {
+      "baseline": {
+        "positive": 24,
+        "top1": 9,
+        "top3": 14,
+        "top5": 16,
+        "negative": 8,
+        "unrelated_rejected": 8,
+        "ambiguous": 4,
+        "ambiguous_abstained": 2,
+        "neg_by_category": {
+          "ambiguous": {
+            "total": 4,
+            "rejected": 2
+          },
+          "unrelated": {
+            "total": 8,
+            "rejected": 8
+          }
+        }
+      },
+      "cue_gate": {
+        "positive": 24,
+        "top1": 9,
+        "top3": 14,
+        "top5": 16,
+        "negative": 8,
+        "unrelated_rejected": 8,
+        "ambiguous": 4,
+        "ambiguous_abstained": 3,
+        "neg_by_category": {
+          "ambiguous": {
+            "total": 4,
+            "rejected": 3
+          },
+          "unrelated": {
+            "total": 8,
+            "rejected": 8
+          }
+        }
+      },
+      "cue_gate_bonus": {
+        "positive": 24,
+        "top1": 9,
+        "top3": 14,
+        "top5": 16,
+        "negative": 8,
+        "unrelated_rejected": 8,
+        "ambiguous": 4,
+        "ambiguous_abstained": 3,
+        "neg_by_category": {
+          "ambiguous": {
+            "total": 4,
+            "rejected": 3
+          },
+          "unrelated": {
+            "total": 8,
+            "rejected": 8
+          }
+        }
+      },
+      "cue_gate_incidental_discount": {
+        "positive": 24,
+        "top1": 9,
+        "top3": 14,
+        "top5": 16,
+        "negative": 8,
+        "unrelated_rejected": 8,
+        "ambiguous": 4,
+        "ambiguous_abstained": 3,
+        "neg_by_category": {
+          "ambiguous": {
+            "total": 4,
+            "rejected": 3
+          },
+          "unrelated": {
+            "total": 8,
+            "rejected": 8
+          }
+        }
+      }
+    },
+    "selected_lexical": "baseline",
+    "semantic_fusion_metrics": {
+      "prior_fusion": {
+        "positive": 24,
+        "top1": 11,
+        "top3": 16,
+        "top5": 18,
+        "negative": 8,
+        "unrelated_rejected": 7,
+        "ambiguous": 4,
+        "ambiguous_abstained": 1,
+        "neg_by_category": {
+          "ambiguous": {
+            "total": 4,
+            "rejected": 1
+          },
+          "unrelated": {
+            "total": 8,
+            "rejected": 7
+          }
+        }
+      },
+      "conservative_interleave": {
+        "positive": 24,
+        "top1": 11,
+        "top3": 16,
+        "top5": 17,
+        "negative": 8,
+        "unrelated_rejected": 7,
+        "ambiguous": 4,
+        "ambiguous_abstained": 1,
+        "neg_by_category": {
+          "ambiguous": {
+            "total": 4,
+            "rejected": 1
+          },
+          "unrelated": {
+            "total": 8,
+            "rejected": 7
+          }
+        }
+      }
+    },
+    "selected_fusion": "prior_fusion"
+  },
+  "second_bounded_experiment": {
+    "fixture_sha256": "9840d8ef9abc75a787f741fa46121e9b0b7502b82bc82ec4242a2d0c98c97ee0",
+    "status": "development-only second bounded experiment, not held-out",
+    "rule": "after removing stop tokens, count query adjacent pairs whose two tokens match adjacent Bulgarian title or English summary tokens at similarity >= .77; add 2.2 per pair, max 3. No body/example/alias phrase bonus. Keep all other score and abstention rules.",
+    "predeclared_gate": "no top3 loss, at most one top1/top5 loss, demonstrated positive or unrelated rejection benefit",
+    "baseline": {
+      "positive": 24,
+      "top1": 9,
+      "top3": 14,
+      "top5": 16,
+      "negative": 8,
+      "unrelated_rejected": 8,
+      "ambiguous": 4,
+      "ambiguous_abstained": 2
+    },
+    "field_bigram_variant": {
+      "positive": 24,
+      "top1": 9,
+      "top3": 13,
+      "top5": 16,
+      "negative": 8,
+      "unrelated_rejected": 8,
+      "ambiguous": 4,
+      "ambiguous_abstained": 2
+    },
+    "selected": false
+  },
+  "decision": "No trial passed the predeclared selection gate; stable deterministic scoring and local E5 fusion both preserved. Cue gate variants abstained on one additional ambiguous query but did not improve positive rank or unrelated rejection. Conservative interleave lost one top-five hit; title/summary phrase bonus lost one top-three hit. Do not select or tune using held-out or repeated historical fixtures. The final corpus adds only source-checked notes/aliases; report actual new and repeated performance separately."
+}

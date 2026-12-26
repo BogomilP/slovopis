@@ -4541,5 +4541,348 @@
     "tags": "редно числително име цифра училище полк фестивал глава главна малка буква ordinal numeral proper name numerical title capitalization",
     "url": "https://ibl.bas.bg/pishi_pravilno/upotreba-na-glavni-i-malki-bukvi-pri-sastavni-sobstveni-imena-vklyutchvashti-tchislitelno-redno-ime/",
     "authority": "Original practical note informed by the linked IBE language consultation. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "comp-v080-borrowed-bound-versus-free",
+    "title": "Тестдрайв и видеоурок: кога две графични форми са допустими?",
+    "en": "Joined loanword compounds versus optional separated variants",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "При заемки не приемай, че всяка изходна английска дума е самостоятелна и в български. За установена сложна дума с несамостоятелна чужда съставка се употребява слят запис. Когато и двете съставки функционират отделно, за съответния модел може да са допустими слят и разделен вариант; дефисът не следва от тази вариантност. Проверявай текущата речникова форма, особено при нови заемки.",
+    "example": "Записах се за тестдрайв. / Заснехме видеоурок или видео урок. / След ремонта проверихме видеокартата (допустимо и видео картата).",
+    "tags": "чужди съставки самостоятелни несамостоятелни тестдрайв видеоурок видеокарта разделно слято дублет foreign loan compound lexicalized components spelling variants",
+    "url": "https://beron.mon.bg/rechnik/1256",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/717",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1804",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1866"
+    ]
+  },
+  {
+    "id": "comp-v080-shape-letter-adjective",
+    "title": "Как да запиша прилагателно, което показва формата на буква?",
+    "en": "Letter-shaped adjectives take a hyphen",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Ако прилагателното описва контур чрез самата буква, остави буквата отделима и я свържи със словната основа с дефис. Обичайният знак е главна буква; при конкретен контур или утвърден технически запис може да се използва малка. Не заменяй дефиса с тире с интервали.",
+    "example": "Монтирахме L-образна планка. / Дизайнерът избра U-образна рамка за масата.",
+    "tags": "буква форма очертание L U Т Г образен дефис прилагателно знак hyphen letter-shaped adjective L-shaped U-shaped",
+    "url": "https://beron.mon.bg/rechnik/1502",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "comp-v080-imperative-noun",
+    "title": "Заповед или едно образно съществително?",
+    "en": "Lexical nouns formed from imperative verb forms",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "При някои установени съществителни началната част има форма на повелителен глагол, а цялото название обозначава предмет, човек или явление. То се пише като една дума. Истинската заповед с отделно допълнение остава изречение, а не се превръща в сложна дума.",
+    "example": "Неточният срок се оказа препъникамък за екипа. / Прескочи локвата и продължи.",
+    "tags": "повелителна форма в сложна дума глагол съществително препъникамък заповед imperative compound noun joined spelling imperative plus object",
+    "url": "https://beron.mon.bg/rechnik/1287",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "comp-v080-reverse-adjective-base",
+    "title": "Как се изписва прилагателно с обърнат спрямо изходния израз ред на основите?",
+    "en": "Adjective with reversed head/modifier order",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Изходното словосъчетание може да съдържа прилагателно пред съществително, а новото сложно прилагателно да започва с основата на съществителното. Когато връзката е подчинителна и се запазва в едно установено качество, не поставяй дефис само защото виждаш две основи. Различавай съчетанията с действително равноправни характеристики.",
+    "example": "За учениците подготвихме научнопопулярен текст, тоест текст за популярно представена наука. / Одобрихме и научно-образователни дейности (научни и образователни).",
+    "tags": "сложно прилагателно главна основа отпред научнопопулярен подчинителна връзка обратен ред adjective reverse noun adjective compound head modifier",
+    "url": "https://beron.mon.bg/rechnik/1322",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "comp-v080-derived-adjective-hyphen",
+    "title": "Защо дефисът в сложното съществително понякога изчезва в прилагателното?",
+    "en": "Hyphenated noun to compound adjective: dependency versus coordination",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Не пренасяй автоматично дефиса от изходното съществително. Ако в названието втората основа уточнява главната, полученото чрез наставка сложно прилагателно се пише слято по този модел. Когато изходните основи са равноправни и тази връзка остава, прилагателното запазва полуслят запис.",
+    "example": "Кандидат-студент → кандидатстудентски курс. / След курса обсъдиха зидаро-мазачески умения (от зидаро-мазач).",
+    "tags": "прилагателно от сложно съществително наставка кандидатстудентски кандидат-студент равноправни основи дефис adj derived from hyphenated noun coordinate dependency",
+    "url": "https://beron.mon.bg/rechnik/1326",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1533"
+    ]
+  },
+  {
+    "id": "comp-v080-multiword-numeral-adjective",
+    "title": "Когато размерът е написан с няколко думи, трябва ли да ги слея с прилагателното?",
+    "en": "Compound adjective from a multiword spelled-out numeral",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Едносъставното числително с букви може да участва в слято прилагателно, а цифровият запис се присъединява с дефис. При числително, което само по себе си съдържа няколко думи, изписани с букви, запази разделността на всички думи в цялата конструкция. Не залепвай последната част на числителното към основата.",
+    "example": "Закачихме десетметров кабел. / Поръчахме 28-метров кабел. / Поръчахме двадесет и осем метров кабел.",
+    "tags": "сложно прилагателно многословно числително размер възраст дължина метри с думи с цифри numeral adjective multiword number spelled out measurement hyphen spacing",
+    "url": "https://beron.mon.bg/rechnik/1344",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "comp-v080-adverb-range",
+    "title": "От горе до долу или отгоре додолу?",
+    "en": "Keep paired range expressions separate",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Самостоятелното наречие за посока, положение или време може да е утвърдена слята дума. В двойна конструкция, която назовава начало и край на обхват с предлозите от и до, не пренасяй това сливане върху всяка половина. Когато второто наречие е надолу, надясно или нататък, то остава цяла дума.",
+    "example": "Завесата се протри от горе до долу. / Отгоре имаше малък процеп. / Проверихме всички дати от тогава до сега. / От сега нататък ще пазя копие.",
+    "tags": "наречие предлог пространствен обхват времеви обхват от горе до долу от тогава до сега separate paired range preposition adverb",
+    "url": "https://beron.mon.bg/rechnik/1371",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "comp-v080-fused-adverb-noun-sense",
+    "title": "Купувам накуп или изсипвам нещо на куп?",
+    "en": "Fused adverb versus literal prepositional noun phrase",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Една и съща звукова последователност може да означава начин на действие или буквално отношение към предмет. За утвърденото наречие с ново значение пиши слято; когато предлогът има самостоятелна връзка със съществително, пази интервала. Замяната на съществителното с определена или пояснена форма помага да различиш употребите.",
+    "example": "Купих всички билети накуп (с едно плащане). / Котката се покатери на куп дърва (на големия куп дърва).",
+    "tags": "накуп на куп наречие предлог съществително буквално ново значение слято разделно fused adverb literal prepositional phrase heap together",
+    "url": "https://beron.mon.bg/rechnik/1383",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "comp-v080-historical-adverb",
+    "title": "Защо пишем наизуст, а не на изуст?",
+    "en": "Lexical adverbs with old grammatical forms",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Не всяко начало на наречие, приличащо на предлог, остава самостоятелно. В утвърдени наречия може да е запазена стара форма на име, която вече не се употребява свободно. Тогава проверявай целия запис като речникова дума; не отделяй частта по аналогия с обикновена предложна група.",
+    "example": "Детето повтори стихотворението наизуст. / Останахме вкъщи до вечерта. / Съседите се прибраха в къщата си.",
+    "tags": "наизуст вкъщи падежна форма стара форма наречие слято historical case form lexical adverb learnt by heart at home",
+    "url": "https://beron.mon.bg/rechnik/1383",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "comp-v080-indefinite-hyphen",
+    "title": "Еди-какво си и еди-кой си: кое се свързва с дефис?",
+    "en": "Indefinite forms with еди- and separate си",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "При тези неопределителни форми началното еди- се свързва с останалата словна част с дефис. Ако се добавя си, то остава отделна дума. Не заменяй дефиса с интервал и не съединявай цялата група в един запис.",
+    "example": "Казаха ми, че документите са у еди-кой си. / Упътването споменава еди-къде си, без точен адрес.",
+    "tags": "еди-кой си еди-какво си еди-къде неопределително местоимение частица дефис си indefinite pronoun particle hyphen somebody unspecified place",
+    "url": "https://beron.mon.bg/rechnik/1553",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "comp-v080-toku-fixed-adverb",
+    "title": "Току-що или току що?",
+    "en": "Fixed hyphenated temporal and manner adverbs",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "При утвърденото наречие за непосредствено предходен момент използвай дефис, а не интервал. Някои други наречни съчетания с току или що- също имат установен полуслят запис; не създавай такъв автоматично за всяка свободна последователност с подобни части.",
+    "example": "Получих пратката току-що. / Часовникът още работи що-годе надеждно.",
+    "tags": "току-що що-годе слято разделно полуслято дефис наречие частица just now reasonably hyphenated adverb",
+    "url": "https://beron.mon.bg/rechnik/1553",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/1176"
+    ]
+  },
+  {
+    "id": "comp-v080-sound-interjection",
+    "title": "Повторения при звукоподражание в художествен текст",
+    "en": "Repeated sound imitations and interjections",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Когато две или повече междуметия се възприемат като една обща звукоподражателна или възклицателна форма, свържи съставките с дефис. Ако авторът предава отделни възгласи или реплики с паузи, пунктуацията служи на тези отделни изказвания и не бива да се заменя механично с дефис.",
+    "example": "От долния етаж долиташе туп-туп.\n– Ха! – извика Мира.\n– Ха! – повтори Дани.",
+    "tags": "междуметия звукоподражание повторени звуци художествен текст дефис interjection onomatopoeia sound repetition hyphen separate cries",
+    "url": "https://beron.mon.bg/rechnik/1564",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "comp-v080-traditional-foreign-spelling",
+    "title": "Чужда фраза, приета като дума: защо моделите се различават?",
+    "en": "Traditional spelling of lexicalized foreign expressions",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "При трайно възприети чужди названия традицията може да запази дефис, да установи една слята дума или да остави отделни думи. Самият брой думи в езика източник не решава българския запис. Провери конкретния речников запис, вместо да налагаш една графична схема на всички заемки.",
+    "example": "Инженерът описа ноу-хауто си. / Не приемай априори това предположение. / Тя де факто пое ръководството.",
+    "tags": "традиционни чужди думи заемки ноу-хау априори де факто дежавю различен правопис foreign fixed expression borrowed phrase hyphen joined separate traditional spelling",
+    "url": "https://beron.mon.bg/rechnik/1644",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "comp-v080-other-day",
+    "title": "Онзиден или онзи ден: точен ден или посочен спомен?",
+    "en": "Temporal adverb versus demonstrative noun phrase",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Слятото наречие онзиден назовава точно деня преди вчера. Отделното словосъчетание онзи ден посочва ден от миналото, който се установява от контекста и не е непременно денят преди вчера. Така избраният запис може да промени смисъла на времевото указание.",
+    "example": "Онзиден завърших чертежа, а вчера го изпратих. / Помня онзи ден през 2019 г., когато видях морето за пръв път.",
+    "tags": "онзиден онзи ден преди вчера точен ден минало време наречие местоимение съществително temporal adverb day before yesterday that day fused separate",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1090",
+    "authority": "Original practical note informed by the linked IBE language consultation. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-colon-credit-layout",
+    "title": "Етикет с двоеточие или графично отделен надпис?",
+    "en": "Colon in a label versus a separate display credit",
+    "group": "Пунктуация / Разширени граници",
+    "body": "В обикновен кратък запис двоеточието свързва названието на полето с неговата стойност. В афиш, начални надписи или библиографско каре, където стойността е видимо разграничена с шрифт или собствен ред, знакът не е необходим само за да повтори графичното разделяне.",
+    "example": "Във формуляр: Отговорник: Елена Ганева\nВ афиш: \nОтговорник\nЕЛЕНА ГАНЕВА",
+    "tags": "двоеточие етикет стойност надпис афиш графично оформление label value credits display colon",
+    "url": "https://beron.mon.bg/rechnik/2337",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-colon-list-optional",
+    "title": "Двоеточие и при изброяване без „следните“?",
+    "en": "Optional colon in an unannounced enumeration",
+    "group": "Пунктуация / Разширени граници",
+    "body": "При изрично обобщаване преди изброяване използвай двоеточие. Ако елементите са обикновени еднородни части след глагол или предлог и няма предварителна обобщаваща дума, знакът е допустим, но не е задължителен. Не смятай простия вариант без двоеточие за грешка.",
+    "example": "Работилницата предлага следните услуги: боядисване, шлайфане и лакиране.\nРаботилницата предлага боядисване, шлайфане и лакиране. Допустимо е и: Работилницата предлага: боядисване, шлайфане и лакиране.",
+    "tags": "двоеточие изброяване без обобщаваща дума допустимо незадължително optional colon enumeration list",
+    "url": "https://beron.mon.bg/rechnik/2360",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-colon-embedded-quotation",
+    "title": "„Казва, че“ пред цитат: поставя ли се двоеточие?",
+    "en": "Do not insert a colon into a grammatically integrated quotation",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Дори при глагол за съобщаване провери дали цитатът е част от зависимо изречение, въведено например с че. Ако продължава неговия граматичен строеж, не поставяй двоеточие между съюза и заемката. За самостоятелно представено изказване след въвеждащата авторова фраза моделът е друг.",
+    "example": "В доклада се посочва, че „разходите остават непроменени“. Сравни: Докладът гласи: „Разходите остават непроменени“.",
+    "tags": "цитат че глагол казва посочва без двоеточие quotation colon embedded subordinate clause",
+    "url": "https://beron.mon.bg/rechnik/2409",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/3355"
+    ],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-parenthesis-equivalent",
+    "title": "Скоби за второ название на същото нещо",
+    "en": "Parentheses for equivalent terms and repeated information",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато пояснението не е нова равнопоставена част, а второ название, превод или еквивалент на непосредствено предходния израз, скобите позволяват да отличиш основното название от допълнителното. Не свързвай автоматично еквивалентите като два различни обекта.",
+    "example": "В статията е обяснен принципът на обратната връзка (feedback). В склада има 2 кг (2000 г) ориз.",
+    "tags": "скоби еквивалент превод второ название преобразуване единици повторение equivalent gloss parenthetical",
+    "url": "https://beron.mon.bg/rechnik/2447",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-parenthesis-alternative-reading",
+    "title": "Скоби вътре в думата за алтернативен прочит",
+    "en": "Parentheses marking optional word material",
+    "group": "Пунктуация / Разширени граници",
+    "body": "В стилистична игра или внимателно конструиран кратък запис скобите около част от дума или около отделна дума могат да дадат две различни четения. Това не е обикновено вметнато изречение и не изисква автоматично интервали около частта вътре в думата. Ако прочитите са двусмислени, в делови текст ги изпиши отделно.",
+    "example": "Изследването разглежда (не)равенството в достъпа. Двата прочита са равенството и неравенството.",
+    "tags": "скоби вътре в дума алтернативно значение (не) добавка word internal parentheses optional reading stylistic alternatives",
+    "url": "https://beron.mon.bg/rechnik/2447",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-parenthesis-external-comma",
+    "title": "Запетая след скобите, но пред съюза",
+    "en": "A parenthetical insert does not erase the outer comma",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Мислено извади скобното пояснение. Ако основното изречение и без него изисква запетая в това място, запази я след затварящата скоба, а не я приписвай на вметнатия текст. Ако основната конструкция няма нужда от запетая, не я добавяй заради самите скоби.",
+    "example": "Тя се върна след срещата (донесе и списъка), но не остана дълго.\nПакетът (втората доставка) пристигна навреме.",
+    "tags": "запетая след скоби пред но външна пунктуация parenthesis comma outer clause boundary",
+    "url": "https://beron.mon.bg/rechnik/2447",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/3676"
+    ],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-parentheses-legal-number",
+    "title": "Скобите при означаване на алинея не са пояснение",
+    "en": "Parentheses as an alinea identifier in legal drafting",
+    "group": "Пунктуация / Разширени граници",
+    "body": "В номерацията на нормативни текстове арабският номер на алинеята се огражда със скоби като структурен идентификатор. Тази употреба е различна от вметнатото пояснение в обикновено изречение. Не решавай правно тълкуване от графичния знак и съобразявай цитата с точния нормативен текст.",
+    "example": "Измислен пример за оформление: Чл. 4. (2) Заявките се подават писмено. Тук (2) е номер на алинеята.",
+    "tags": "алинея член закон скоби номер нормативно оформление legal drafting paragraph subsection identifier parentheses",
+    "url": "https://beron.mon.bg/rechnik/2491",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-dash-parenthetical-comma",
+    "title": "Може ли вметнатото да започва с тире, а да завършва със запетая?",
+    "en": "Asymmetric dash and comma for a parenthetical phrase",
+    "group": "Пунктуация / Разширени граници",
+    "body": "За по-силен акцент пред действително вметнат израз може да употребиш тире вместо запетая. Когато изразът е вътре в изречението, разрешен е край с второ тире или със запетая; не третирай асиметрията автоматично като печатна грешка. Това не е правило за всеки произволно отделен фрагмент.",
+    "example": "Решението – признавам, не беше лесно. Допустимо е и: Решението – признавам – не беше лесно.",
+    "tags": "тире вметнат израз начало тире край запетая асиметрично parenthetical asymmetric dash comma punctuation",
+    "url": "https://beron.mon.bg/rechnik/2565",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2029"
+    ],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-dash-demonstrative-da",
+    "title": "Това желание – да…: кога се връщам към главното изречение?",
+    "en": "Dash before a da-clause specifying a demonstrative noun phrase",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато словосъчетание с показателно местоимение е последвано от да-изречение, което назовава конкретното му съдържание, отдели уточнението с тире. Ако главната конструкция продължава след него, отбележи и края на зависимата част. Така се различава от обикновено допълнение с да след глагол.",
+    "example": "Това желание – да засади ябълкова градина, не го напускаше. Сравни: Той искаше да засади ябълкова градина.",
+    "tags": "това желание тази мисъл онова намерение да тире запетая demonstrative noun phrase explicative da clause inserted",
+    "url": "https://beron.mon.bg/rechnik/2599",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-quote-two-sentences-interruption",
+    "title": "Авторов коментар между две изречения на една заемка",
+    "en": "Authorial interruption between two quoted sentences",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато в самостоятелен цитат поясняващият авторов текст стои след първото от две отделни цитирани изречения, завърши самото пояснение с точка и възстанови новото цитирано изречение след второто тире. Не оформяй новата мисъл като продължение с малка буква.",
+    "example": "„Планът е готов – отбелязва авторът. – Следва проверка.“ (Измислен цитат.)",
+    "tags": "тире цитат две изречения поясняващ авторов текст точка главна буква quoted sentences author insertion dash period",
+    "url": "https://beron.mon.bg/rechnik/2632",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/3355"
+    ],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-quote-question-mid-clause",
+    "title": "Въпросителен знак в кавички, запетая след тях?",
+    "en": "Quoted question inside a continuing authorial clause",
+    "group": "Пунктуация / Разширени граници",
+    "body": "При дословен въпрос, включен в по-голямо авторово изречение, запази въпросителния знак на чуждата реплика вътре в кавичките. Ако основното изречение продължава след цитата и граматичната граница изисква запетая, постави я извън кавичките. Не премахвай единия знак само за да не стоят близо.",
+    "example": "Ако някой те попита: „Къде е входът?“, посочи северната врата.",
+    "tags": "въпросителен знак кавички запетая след кавички пряка реч mid sentence quoted question comma outer clause",
+    "url": "https://beron.mon.bg/rechnik/2714",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/3647"
+    ],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-date-partial-range",
+    "title": "Две дати с обща година и римски месец",
+    "en": "Date interval with an omitted shared year and Roman numeral month",
+    "group": "Пунктуация / Разширени граници",
+    "body": "При традиционен цифров запис на дата точките след деня и месеца отделят съставките. Ако първата дата от интервал с обща година е изписана без година, точката след месеца остава пред тирето. Допустим е и месец, означен с римски цифри.",
+    "example": "Период: 3.04. – 6.04.2027 г. Или: 3.IV. – 6.IV.2027 г.",
+    "tags": "дата интервал обща година римски цифри месец точка пред тире date range roman numeral month partial date",
+    "url": "https://beron.mon.bg/rechnik/2834",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-question-indirect-vs-main",
+    "title": "Въпрос с утвърдителен словоред или съобщение?",
+    "en": "Declarative word order as a confirmation question and short follow-up question",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Въпросът не е задължително изречение с въпросителна дума. В диалог изказ с утвърдителен словоред може да представлява искане за потвърждение; когато авторът го представя като въпрос, завърши го с въпросителен знак. Кратко доуточняващо питане може да следва и предходно съобщение. Обратно, косвеният въпрос сам по себе си не променя крайния знак на едно съобщение.",
+    "example": "Утре ще пристигнеш по обяд? (Искам потвърждение.) / Тя намери изход, но как? / Попитах кога ще пристигне.",
+    "tags": "въпросителен знак утвърдителен словоред потвърждение интонация доуточняващо питане косвен въпрос declarative order confirmation question rising intonation short follow-up question",
+    "url": "https://beron.mon.bg/rechnik/2881",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-v080-exclaim-predicate-interjection",
+    "title": "Удивителен знак вътре в изречението при звукоподражателно действие",
+    "en": "Exclamation mark within a sentence after a predicative interjection",
+    "group": "Пунктуация / Разширени граници",
+    "body": "В изразителна повествователна реч междуметие може да замества глаголното сказуемо. Удивителният знак след него може да стои пред продължение на същото изречение, а не да означава непременно ново изречение с главна буква. Различавай това от самостоятелна възклицателна реплика.",
+    "example": "Котето скок! в скута ми. Сравни: Ах! Котето беше мокро.",
+    "tags": "удивителен знак вътре в изречението междуметие сказуемо звукоподражателно предикативно exclamation predicative interjection",
+    "url": "https://beron.mon.bg/rechnik/2901",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
   }
 ]

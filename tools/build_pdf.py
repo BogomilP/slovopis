@@ -108,7 +108,7 @@ for t in topics:
  y=para(y,t['title'],'Bold',11,14,clr=green)-3;y=para(y,t['detail'],'Sans',9,12)-2;link(L,y,'Source / '+t['coverage'],t['url']);y-=22
 C.showPage()
 C.bookmarkPage('beron-audit');C.addOutlineEntry('БЕРОН: проверка на препратките','beron-audit',0,False)
-report=json.loads((P/'references/BERON-COVERAGE.json').read_text(encoding='utf-8'));m=report['metrics'];base=report['baseline_0_6_0_metrics'];y=pg('ПРОВЕРКА НА ПРЕПРАТКИТЕ  /  CITATION AUDIT')
+report=json.loads((P/'references/BERON-COVERAGE.json').read_text(encoding='utf-8'));m=report['metrics'];base=report.get('previous_metrics',report['baseline_0_6_0_metrics']);y=pg('ПРОВЕРКА НА ПРЕПРАТКИТЕ  /  CITATION AUDIT')
 y=para(y,'БЕРОН: какво е проверено?','SerifBold',20,26)-10
 y=block(y,'Препратки ≠ извлечени правила',f"Към {report['checked_utc'][:10]} г. има {m['cited_cards_or_topics_ids']} от {m['navigation_nodes']} различни навигационни ID, цитирани в нашите карти и онлайн препратки. В предходното издание са {base['cited_cards_or_topics_ids']}. Това не е процент на извлечени правила, тяхната пълнота или точност.")
 y=block(y,'Наличност на съдържание',f"Цитирани са {m['cited_content_ids']} от {m['content_nodes']} възела със собствено съдържание и {m['cited_leaf_ids']} от {m['leaf_nodes']} крайни навигационни възела. Един възел може да съдържа повече от едно правило или особени случаи.")

@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "edition": "0.7.0",
-  "checked_utc": "2026-12-26T17:41:01.985613+00:00",
+  "edition": "0.8.0",
+  "checked_utc": "2026-12-26T18:00:06.445840+00:00",
   "source": "https://beron.mon.bg/rechnik/0",
-  "source_response_sha256": "c242dc276be71838ea0d81f1f9f9d854dbb17f2aecb54341ad1893d841b67202",
+  "source_response_sha256": "1c6aa647183f76a3f03a48c7a0c3cba82b35ed19b28035b8d7de3b1eebd4654a",
   "snapshot_note": "Snapshot of public navigation metadata, not an extraction or coverage of the official textual rules; no live query.",
   "metrics": {
     "navigation_nodes": 339,
-    "cited_cards_ids": 200,
-    "cited_cards_or_topics_ids": 204,
+    "cited_cards_ids": 224,
+    "cited_cards_or_topics_ids": 228,
     "content_nodes": 321,
-    "cited_content_ids": 200,
+    "cited_content_ids": 224,
     "leaf_nodes": 266,
-    "cited_leaf_ids": 184
+    "cited_leaf_ids": 208
   },
   "baseline_0_6_0_metrics": {
     "navigation_nodes": 339,
@@ -24,12 +24,12 @@
     "cited_leaf_ids": 162
   },
   "baseline_audit_file": "references/BERON-COVERAGE-v060.json",
-  "original_card_count": 394,
+  "original_card_count": 422,
   "online_pointer_count": 31,
-  "cards_with_direct_beron_main_url": 310,
+  "cards_with_direct_beron_main_url": 337,
   "cited_cards_and_topic_ids_unmatched": 0,
   "input_sha256": {
-    "editorial-cards.json": "c2cc90a260a3e7f5a25b774d42d1b24f2a3161d14309003e0d8587887d46116e",
+    "editorial-cards.json": "76dd57f1b652bdeacf5c7ea961e5833b8fb7526125d6bf62845118c4fa0d6ef0",
     "TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e"
   },
   "official_data_offline": {
@@ -68,7 +68,9 @@
       "label_en": "Introduction",
       "source_url": "https://beron.mon.bg/rechnik/0",
       "baseline_v060_cited_ids": 1,
-      "cited_id_change": 0
+      "cited_id_change": 0,
+      "previous_cited_ids": 1,
+      "previous_delta": 0
     },
     {
       "root_id": 14,
@@ -83,7 +85,9 @@
       "label_en": "Letters and signs",
       "source_url": "https://beron.mon.bg/rechnik/14",
       "baseline_v060_cited_ids": 7,
-      "cited_id_change": 3
+      "cited_id_change": 3,
+      "previous_cited_ids": 10,
+      "previous_delta": 0
     },
     {
       "root_id": 99,
@@ -98,7 +102,9 @@
       "label_en": "Spelling principles",
       "source_url": "https://beron.mon.bg/rechnik/99",
       "baseline_v060_cited_ids": 5,
-      "cited_id_change": 0
+      "cited_id_change": 0,
+      "previous_cited_ids": 5,
+      "previous_delta": 0
     },
     {
       "root_id": 117,
@@ -113,7 +119,9 @@
       "label_en": "General spelling and grammar conventions",
       "source_url": "https://beron.mon.bg/rechnik/117",
       "baseline_v060_cited_ids": 40,
-      "cited_id_change": 0
+      "cited_id_change": 0,
+      "previous_cited_ids": 40,
+      "previous_delta": 0
     },
     {
       "root_id": 586,
@@ -128,7 +136,9 @@
       "label_en": "Names originating in other languages",
       "source_url": "https://beron.mon.bg/rechnik/586",
       "baseline_v060_cited_ids": 4,
-      "cited_id_change": 0
+      "cited_id_change": 0,
+      "previous_cited_ids": 4,
+      "previous_delta": 0
     },
     {
       "root_id": 780,
@@ -143,7 +153,9 @@
       "label_en": "Bulgarian names in Latin script",
       "source_url": "https://beron.mon.bg/rechnik/780",
       "baseline_v060_cited_ids": 0,
-      "cited_id_change": 0
+      "cited_id_change": 0,
+      "previous_cited_ids": 0,
+      "previous_delta": 0
     },
     {
       "root_id": 818,
@@ -158,22 +170,26 @@
       "label_en": "Letter capitalization",
       "source_url": "https://beron.mon.bg/rechnik/818",
       "baseline_v060_cited_ids": 24,
-      "cited_id_change": 13
+      "cited_id_change": 13,
+      "previous_cited_ids": 37,
+      "previous_delta": 0
     },
     {
       "root_id": 1213,
       "navigation_nodes": 65,
-      "cited_cards_ids": 21,
-      "cited_cards_or_topics_ids": 21,
+      "cited_cards_ids": 33,
+      "cited_cards_or_topics_ids": 33,
       "content_nodes": 59,
-      "cited_content_ids": 19,
+      "cited_content_ids": 31,
       "leaf_nodes": 48,
-      "cited_leaf_ids": 16,
+      "cited_leaf_ids": 28,
       "label_bg": "Сложни думи и разделно писане",
       "label_en": "Compound and separate writing",
       "source_url": "https://beron.mon.bg/rechnik/1213",
       "baseline_v060_cited_ids": 21,
-      "cited_id_change": 0
+      "cited_id_change": 12,
+      "previous_cited_ids": 21,
+      "previous_delta": 12
     },
     {
       "root_id": 1737,
@@ -188,7 +204,9 @@
       "label_en": "Line breaking",
       "source_url": "https://beron.mon.bg/rechnik/1737",
       "baseline_v060_cited_ids": 3,
-      "cited_id_change": 4
+      "cited_id_change": 4,
+      "previous_cited_ids": 7,
+      "previous_delta": 0
     },
     {
       "root_id": 1802,
@@ -203,22 +221,26 @@
       "label_en": "Abbreviation conventions",
       "source_url": "https://beron.mon.bg/rechnik/1802",
       "baseline_v060_cited_ids": 4,
-      "cited_id_change": 3
+      "cited_id_change": 3,
+      "previous_cited_ids": 7,
+      "previous_delta": 0
     },
     {
       "root_id": 1936,
       "navigation_nodes": 78,
-      "cited_cards_ids": 39,
-      "cited_cards_or_topics_ids": 40,
+      "cited_cards_ids": 51,
+      "cited_cards_or_topics_ids": 52,
       "content_nodes": 76,
-      "cited_content_ids": 40,
+      "cited_content_ids": 52,
       "leaf_nodes": 61,
-      "cited_leaf_ids": 37,
+      "cited_leaf_ids": 49,
       "label_bg": "Пунктуация",
       "label_en": "Punctuation",
       "source_url": "https://beron.mon.bg/rechnik/1936",
       "baseline_v060_cited_ids": 40,
-      "cited_id_change": 0
+      "cited_id_change": 12,
+      "previous_cited_ids": 40,
+      "previous_delta": 12
     },
     {
       "root_id": 3080,
@@ -233,7 +255,9 @@
       "label_en": "Text presentation and formatting",
       "source_url": "https://beron.mon.bg/rechnik/3080",
       "baseline_v060_cited_ids": 32,
-      "cited_id_change": 0
+      "cited_id_change": 0,
+      "previous_cited_ids": 32,
+      "previous_delta": 0
     }
   ],
   "navigation_snapshot_validation": {
@@ -243,5 +267,16 @@
     "unresolved_parent_chains": 0,
     "root_groups": 12,
     "structured_reference_ids_all_matched": true
-  }
+  },
+  "previous_edition": "0.7.0",
+  "previous_metrics": {
+    "navigation_nodes": 339,
+    "cited_cards_ids": 200,
+    "cited_cards_or_topics_ids": 204,
+    "content_nodes": 321,
+    "cited_content_ids": 200,
+    "leaf_nodes": 266,
+    "cited_leaf_ids": 184
+  },
+  "previous_audit_file": "references/BERON-COVERAGE-v070.json"
 }
