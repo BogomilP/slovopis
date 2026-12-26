@@ -1,0 +1,728 @@
+{
+  "design": {
+    "status": "development-only",
+    "purpose": "algorithm selection and diagnosis; explicitly not held-out or an independent estimate of generalization",
+    "positive_cases": 48,
+    "unrelated_cases": 10,
+    "ambiguous_cases": 10,
+    "positive_groups": 8,
+    "queries_per_group": 6,
+    "language_mix": "Every positive group contains three Bulgarian and three English learner/editor questions; controls are also balanced by language.",
+    "construction": "Independent original context questions, based only on v0.11 canonical card IDs/titles/English descriptions/body/examples. No aliases, tags, prior fixtures, rankings, or retrieval runs consulted. The targets are acceptable concrete evidence cards (alternatives only where independently defensible).",
+    "control_scoring": "Unrelated queries require no grammar-reference target. Ambiguous controls deliberately lack enough information to select a unique rule; seek context rather than treating a plausible generic hit as sufficient. Do not combine the two control types as a single accuracy measure.",
+    "interpretation": "Targets and intended subject are analysis metadata only; never feed them into retrieval, query rewriting, features, or ranking. Report repeated development diagnostics as such and use separately authored frozen held-out evaluation before generalization claims."
+  },
+  "cases": [
+    {
+      "id": "dev-p01",
+      "kind": "positive",
+      "category": "grammar_agreement",
+      "query": "В репортаж пиша „Видях, че директор_ чака отвън“. След „видях“ бих очаквал кратката форма, но тук има още един глагол. Как да реша?",
+      "targets": [
+        "gram-article-nested"
+      ],
+      "intended_subject": "Article depends on the local subordinate-clause subject.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p02",
+      "kind": "positive",
+      "category": "grammar_agreement",
+      "query": "I am writing a report: “Поздравих победителя, нов_ състезател от Варна.” The second phrase identifies the same person. Which masculine definite ending belongs on the adjective?",
+      "targets": [
+        "gram-article-apposition"
+      ],
+      "intended_subject": "Article agreement for apposition to an object.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p03",
+      "kind": "positive",
+      "category": "grammar_agreement",
+      "query": "В разказа всички наричат героя Беглеца. В началото на изречение той извършва действието. Трябва ли да променя финала на установения му прякор?",
+      "targets": [
+        "gram-v100-fixed-nickname-article"
+      ],
+      "intended_subject": "Fixed article in a nickname, despite subject function.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p04",
+      "kind": "positive",
+      "category": "grammar_agreement",
+      "query": "In an instruction addressed directly to the youngest boy, “Най-млад_ , изчакай тук!”, which definite ending belongs in that address, even though he is not the grammatical subject?",
+      "targets": [
+        "gram-v110-article-direct-address"
+      ],
+      "intended_subject": "Full definite article in direct masculine address.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p05",
+      "kind": "positive",
+      "category": "grammar_agreement",
+      "query": "В новина за едно сдружение написах, че „Сдружението поискаха промяна“, понеже имам предвид хората в него. Как да го редактирам, без да променям смисъла?",
+      "targets": [
+        "gram-v110-institution-number"
+      ],
+      "intended_subject": "Number agreement with a singular organization name versus its members.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p06",
+      "kind": "positive",
+      "category": "grammar_agreement",
+      "query": "Writing to a single woman in a formal email, should “Вие сте избран_” use the same plural ending as “Вие сте прочели”?",
+      "targets": [
+        "gram-polite-one-many"
+      ],
+      "intended_subject": "Polite singular addressee; passive participle versus -л participle.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p07",
+      "kind": "positive",
+      "category": "syntax_pronouns",
+      "query": "В изречението „Накараха комисията да преразгледа своето решение“ може ли да се разбере, че решението е на тези, които са я накарали?",
+      "targets": [
+        "gram-v050-control-possessor"
+      ],
+      "intended_subject": "Reflexive possessive controlled by the subordinate action’s subject.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p08",
+      "kind": "positive",
+      "category": "syntax_pronouns",
+      "query": "Can I use a -йки form made from затворя to mean “having shut the gate” before the character walks off, or do I need to express that completed action a different way?",
+      "targets": [
+        "gram-v110-gerund-aspect"
+      ],
+      "intended_subject": "No perfective gerund; use a construction marking completed prior action.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p09",
+      "kind": "positive",
+      "category": "syntax_pronouns",
+      "query": "Като казвам, че съм измил своята кола, как трябва да съкратя притежателното местоимение след думата кола, за да остане ясно, че е моя?",
+      "targets": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "intended_subject": "Short reflexive possessive for speaker’s own object.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p10",
+      "kind": "positive",
+      "category": "syntax_pronouns",
+      "query": "A reviewer changed “промените го повлияха” to a construction without го. Why is the object form of the pronoun a problem with this verb?",
+      "targets": [
+        "syntax-v060-influence-case"
+      ],
+      "intended_subject": "Influence verb governs a preposition or dative clitic, not accusative.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p11",
+      "kind": "positive",
+      "category": "syntax_pronouns",
+      "query": "Заместих „връчих писмото на Мария“ само с две кратки местоименни форми. Как да различа формата за получателя и тази за писмото?",
+      "targets": [
+        "syntax-v060-dative-accusative"
+      ],
+      "intended_subject": "Dative recipient and accusative object clitics.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p12",
+      "kind": "positive",
+      "category": "syntax_pronouns",
+      "query": "My narrator is reporting that she wondered whether the tram had arrived, not asking the reader anything. How does Bulgarian handle the original question’s sentence-final intonation and punctuation?",
+      "targets": [
+        "syntax-v060-indirect-question",
+        "punct-v080-question-indirect-vs-main"
+      ],
+      "intended_subject": "Indirect interrogative contents versus matrix utterance.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p13",
+      "kind": "positive",
+      "category": "orthography_forms",
+      "query": "Редактирам текст с „бял“ и производно название за качеството му: бялота или белота? Какво става с буквата, когато ударението е върху окончанието?",
+      "targets": [
+        "orth-yat-unstressed",
+        "orth-yat-diagnosis"
+      ],
+      "intended_subject": "Yat alternation when the root vowel loses stress.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p14",
+      "kind": "positive",
+      "category": "orthography_forms",
+      "query": "The character has “излязъл” already; I switch the subject to a woman. Does the vowel just before the final л stay there when the gender changes?",
+      "targets": [
+        "orth-schwa-participle"
+      ],
+      "intended_subject": "Fleeting schwa in past active participle.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p15",
+      "kind": "positive",
+      "category": "orthography_forms",
+      "query": "Основата е с последна буква н, а искам от нея название на човек чрез наставката, която срещам в „наставник“. Как да разбера колко н да напиша на границата?",
+      "targets": [
+        "orth-double-n-nik"
+      ],
+      "intended_subject": "Consecutive н when base-final н meets suffix-initial н.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p16",
+      "kind": "positive",
+      "category": "orthography_forms",
+      "query": "My Bulgarian newsletter has a narrow column. A pronounceable all-capital abbreviation like БАН almost fits, and a longer one needs wrapping. Is ordinary hyphenation allowed inside a longer initial-letter abbreviation?",
+      "targets": [
+        "orth-v100-break-initialism"
+      ],
+      "intended_subject": "Initialisms must not be split within a line break.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p17",
+      "kind": "positive",
+      "category": "orthography_forms",
+      "query": "В изречението „Това е ___ велосипед“ имам предвид, че собственичката е жена. При множествения вариант пиша нейни. Как трябва да изглежда основата в единствено число без член?",
+      "targets": [
+        "orth-v110-nein-neyn"
+      ],
+      "intended_subject": "Uninflected masculinized possessive neин versus inflected ней-.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p18",
+      "kind": "positive",
+      "category": "orthography_forms",
+      "query": "Someone suggested changing the root vowel in кафяв when describing several curtains, by analogy with голям/големи. Does that adjective actually have the same sound alternation?",
+      "targets": [
+        "orth-v100-kafyav-no-yat"
+      ],
+      "intended_subject": "Lexical exception; кафяв retains я.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p19",
+      "kind": "positive",
+      "category": "punctuation",
+      "query": "В диалога тя казва „Не гледай натам.“ Следва „затвори вратата“, което е действие, а после пак говори. Как да отделя движението от казаното, без да го представям като глагол за говорене?",
+      "targets": [
+        "dialog-action-diagnostic",
+        "action"
+      ],
+      "intended_subject": "Narrative action is a separate sentence, not a speech tag.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p20",
+      "kind": "positive",
+      "category": "punctuation",
+      "query": "I wrote “Лампата, както и двете стойки, са нови.” The two items are equally the subjects. Do both commas belong there?",
+      "targets": [
+        "punct-v100-kakto-i-coordination"
+      ],
+      "intended_subject": "Do not close coordinated second subject with a second comma.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p21",
+      "kind": "positive",
+      "category": "punctuation",
+      "query": "В служебен текст сравнявам „С цел подобряване на услугата …“ с „С цел да подобрим услугата …“. И в двата случая следва главното действие. Кога се появява запетаята?",
+      "targets": [
+        "punct-v110-purpose-intro-noun-clause"
+      ],
+      "intended_subject": "Initial purpose noun phrase vs да-clause.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p22",
+      "kind": "positive",
+      "category": "punctuation",
+      "query": "I know for sure the driver stopped; I only think the reason was a flat tyre. Where should the comma be in “Шофьорът спря може би защото гумата беше спукана”?",
+      "targets": [
+        "punct-v110-maybe-because-scope"
+      ],
+      "intended_subject": "Scope of uncertainty over cause rather than main event.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p23",
+      "kind": "positive",
+      "category": "punctuation",
+      "query": "В „Налей водата и млякото и разбъркай течността“ имам две „и“. Едното свързва продуктите, другото следващото действие. Нужно ли е автоматично да сложа запетая?",
+      "targets": [
+        "punct-v110-repeat-i-different-level"
+      ],
+      "intended_subject": "Coordinating conjunctions at different grammatical levels.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p24",
+      "kind": "positive",
+      "category": "punctuation",
+      "query": "The sentence “Той продаде билета (получи парите) но не отиде” contains an aside. Where should the missing comma go relative to the closing parenthesis?",
+      "targets": [
+        "punct-v080-parenthesis-external-comma"
+      ],
+      "intended_subject": "Main sentence comma remains outside parentheses.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p25",
+      "kind": "positive",
+      "category": "number_formatting",
+      "query": "„Четири са ___, които ще боядисаме.“ Ако думата е прозорец, трябва ли формата да е като след обикновено числително?",
+      "targets": [
+        "gram-count-broken"
+      ],
+      "intended_subject": "Count form not licensed across an intervening predicate.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p26",
+      "kind": "positive",
+      "category": "number_formatting",
+      "query": "I need to spell out 21,305 tickets in Bulgarian words. I know билет is masculine, but the thousands part seems to pull the number ending in a different direction. How do I split the gender agreement?",
+      "targets": [
+        "gram-v050-thousand-gender"
+      ],
+      "intended_subject": "Thousands segment has feminine gender independently of final counted noun.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p27",
+      "kind": "positive",
+      "category": "number_formatting",
+      "query": "В инструкцията началото е „За ремонта ще използваме:“ и следват думи за материали на отделни редове, не цели изречения. Трябва ли всяка да започва като ново изречение?",
+      "targets": [
+        "layout-list-grammar"
+      ],
+      "intended_subject": "Lowercase continuation list and final punctuation.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p28",
+      "kind": "positive",
+      "category": "number_formatting",
+      "query": "A chart caption on one line will read “Диаграма 7 Продажби по месеци”. What separates its identifying number from the descriptive name?",
+      "targets": [
+        "layout-caption-number"
+      ],
+      "intended_subject": "Punctuation between numbered figure identifier and caption title.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p29",
+      "kind": "positive",
+      "category": "number_formatting",
+      "query": "При оформление на бюджет стойността от 425000 лв. влиза в две колони и може да се пречупи на нов ред. Как да я направя четлива, без да се разделят частите на числото?",
+      "targets": [
+        "punct-v110-number-thousands-spacing"
+      ],
+      "intended_subject": "Group large numerals with spaces and prevent internal line breaks.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p30",
+      "kind": "positive",
+      "category": "number_formatting",
+      "query": "I am quoting the two lines of a poem in one paragraph separated by /, and elsewhere showing a numerical quotient. Do both uses need the same spacing?",
+      "targets": [
+        "punct-v110-slash-fraction-versus-verse"
+      ],
+      "intended_subject": "Slash spacing differs for ordinary fraction and verse break.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p31",
+      "kind": "positive",
+      "category": "compounding",
+      "query": "В разказа героят казва, че предпочита кафето пред чая: „Найобичам кафе“. Трябва ли сравнителната частица да се съедини с глагола както при прилагателно?",
+      "targets": [
+        "comp-v100-degree-nonadjective"
+      ],
+      "intended_subject": "Degree particle separated when modifying a verb.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p32",
+      "kind": "positive",
+      "category": "compounding",
+      "query": "A warehouse can store goods “свръх допустимия капацитет”, while an article discusses “свръхнатоварване” as a single phenomenon. Why is the spacing potentially different?",
+      "targets": [
+        "comp-v110-svrakh-prefix"
+      ],
+      "intended_subject": "Bound compound component versus independent preposition.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p33",
+      "kind": "positive",
+      "category": "compounding",
+      "query": "Описвам хора, които не са довършили задачата, и отделно съобщавам, че те не я довършили. Трябва ли „не“ да се запише по еднакъв начин при определението и при самия преразказан глагол?",
+      "targets": [
+        "comp-v100-negative-participle-function"
+      ],
+      "intended_subject": "Negative participle as attributive lexical unit vs predicate.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p34",
+      "kind": "positive",
+      "category": "compounding",
+      "query": "The label retains a Latin abbreviation and adds a Bulgarian definite article, as with “API_то”. Should the native ending attach straight to the Latin letters?",
+      "targets": [
+        "comp-v100-latin-inflection"
+      ],
+      "intended_subject": "Hyphen before Bulgarian inflection on Latin abbreviation.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p35",
+      "kind": "positive",
+      "category": "compounding",
+      "query": "В текст описвам нещо над мен, а после казвам, че съм пребоядисал стената от най-високата до най-ниската точка. Трябва ли във втория израз да събера предлозите с наречията както при една дума за място?",
+      "targets": [
+        "comp-v080-adverb-range"
+      ],
+      "intended_subject": "Compound directional adverb vs from-to directional range.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p36",
+      "kind": "positive",
+      "category": "compounding",
+      "query": "The source job title has a hyphen joining two parts. When creating an adjective from it, can the hyphen be dropped if the second part only qualifies the first, rather than denoting an equal role?",
+      "targets": [
+        "comp-v080-derived-adjective-hyphen"
+      ],
+      "intended_subject": "Dependent relationship in derived adjective versus equal parts.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p37",
+      "kind": "positive",
+      "category": "names_capitalization",
+      "query": "В единия раздел пиша, че стопанството е разположено в община Петрич, а в другия, че административният орган е издал удостоверение. И в двата ли случая думата пред Петрич започва с главна?",
+      "targets": [
+        "cap-v100-municipality-territory-body"
+      ],
+      "intended_subject": "Municipality as territory versus formal institution.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p38",
+      "kind": "positive",
+      "category": "names_capitalization",
+      "query": "The port’s officially designated “Кей 4” appears in a report alongside a list of four quays counted for maintenance. Is the type of facility part of the name in both uses?",
+      "targets": [
+        "cap-v110-numbered-facility"
+      ],
+      "intended_subject": "Numbered facility as proper designation vs ordinary count.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p39",
+      "kind": "positive",
+      "category": "names_capitalization",
+      "query": "В статия за вирусни заболявания едно название включва географско прилагателно, произлизащо от Крим. Задължително ли е това прилагателно да е с главна, когато назовава диагноза, а не територия?",
+      "targets": [
+        "cap-v110-geographic-medical-term"
+      ],
+      "intended_subject": "Geographical derivative as common medical term.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p40",
+      "kind": "positive",
+      "category": "names_capitalization",
+      "query": "When adapting the French place name Bourg-en-Bresse for Bulgarian narrative text, should I mechanically preserve the hyphens around the short connecting word?",
+      "targets": [
+        "name-v090-foreign-service-words-spacing"
+      ],
+      "intended_subject": "Spacing of independent foreign service words in Bulgarian rendering.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p41",
+      "kind": "positive",
+      "category": "names_capitalization",
+      "query": "В английското търговско название има апостроф пред притежателното s. Когато пиша името по звучене на кирилица, трябва ли този знак да остане, както в фамилия с апостроф?",
+      "targets": [
+        "name-v090-english-possessive-apostrophe"
+      ],
+      "intended_subject": "English possessive apostrophe versus intrinsic surname apostrophe.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p42",
+      "kind": "positive",
+      "category": "names_capitalization",
+      "query": "I write a Bulgarian review mentioning a single car by its brand-derived everyday name, then cite the official company name on a legal document. Can the two uses have different capitalization?",
+      "targets": [
+        "cap-v070-product-instance"
+      ],
+      "intended_subject": "Generic individual product vs official manufacturer or brand.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p43",
+      "kind": "positive",
+      "category": "lexical_context",
+      "query": "Пиша за преживяване, което не може да бъде заличено от паметта. Има дума, приличаща на тази за болест, която не може да се излекува. Коя идея определя избора?",
+      "targets": [
+        "usage-v090-incurable-indelible"
+      ],
+      "intended_subject": "Indelible memory versus incurable illness.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p44",
+      "kind": "positive",
+      "category": "lexical_context",
+      "query": "In a Bulgarian technical report about checking accuracy of pressure gauges, not predicting the weather, what kind of testing is intended by the similar-sounding “meteo/metrology” terms?",
+      "targets": [
+        "usage-v090-metrology-weather"
+      ],
+      "intended_subject": "Metrology versus meteorology.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p45",
+      "kind": "positive",
+      "category": "lexical_context",
+      "query": "За възпитан, внимателен начин на разговор и за официални документи между държави искам да използвам сродни прилагателни. Имат ли различни обичайни роли?",
+      "targets": [
+        "usage-v090-diplomatic-adjectives"
+      ],
+      "intended_subject": "Diplomatic tact versus institutional diplomacy; overlap caveat.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p46",
+      "kind": "positive",
+      "category": "lexical_context",
+      "query": "An English company profile says “our expertise”, meaning what employees know from years of practice. A Bulgarian customer might read експертиза as a commissioned assessment. How should I avoid that ambiguity?",
+      "targets": [
+        "usage-v090-expertise-ambiguity"
+      ],
+      "intended_subject": "Professional expertise versus specialist examination.",
+      "language": "en"
+    },
+    {
+      "id": "dev-p47",
+      "kind": "positive",
+      "category": "lexical_context",
+      "query": "В писмо искам да кажа, че имам естествена способност за езиците, без да им посвещавам цялото си време. Чувал съм две различни форми на израза — трябва ли непременно да поправя едната?",
+      "targets": [
+        "usage-v090-udava-otdava"
+      ],
+      "intended_subject": "Both variants allowed in reflexive ability sense, not other senses.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-p48",
+      "kind": "positive",
+      "category": "lexical_context",
+      "query": "A printer needs many sheets for a project, not foliage. Which plural family should I use when referring to the sheets collectively, with no numeral before them?",
+      "targets": [
+        "gram-v100-leaf-paper-plural"
+      ],
+      "intended_subject": "Paper plural versus plant-leaf plural.",
+      "language": "en"
+    },
+    {
+      "id": "dev-u01",
+      "kind": "unrelated",
+      "category": "unrelated",
+      "query": "Колко километра издържа батерията на електрически велосипед през зимата?",
+      "targets": [],
+      "intended_subject": "Engineering performance.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-u02",
+      "kind": "unrelated",
+      "category": "unrelated",
+      "query": "How do I restore a deleted PostgreSQL table from a backup without replacing the rest of the database?",
+      "targets": [],
+      "intended_subject": "Database recovery.",
+      "language": "en"
+    },
+    {
+      "id": "dev-u03",
+      "kind": "unrelated",
+      "category": "unrelated",
+      "query": "Защо листата на моето алое са омекнали след поливане?",
+      "targets": [],
+      "intended_subject": "Plant health rather than grammar.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-u04",
+      "kind": "unrelated",
+      "category": "unrelated",
+      "query": "What is the cheapest train fare between two cities for next Friday?",
+      "targets": [],
+      "intended_subject": "Travel fare lookup.",
+      "language": "en"
+    },
+    {
+      "id": "dev-u05",
+      "kind": "unrelated",
+      "category": "unrelated",
+      "query": "Изчисли ми площта на кръг с радиус 34 сантиметра.",
+      "targets": [],
+      "intended_subject": "Arithmetic.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-u06",
+      "kind": "unrelated",
+      "category": "unrelated",
+      "query": "How do I add an image layer in a Unity canvas that follows a VR controller?",
+      "targets": [],
+      "intended_subject": "Software implementation.",
+      "language": "en"
+    },
+    {
+      "id": "dev-u07",
+      "kind": "unrelated",
+      "category": "unrelated",
+      "query": "Кога да добавя солта, ако правя хляб със закваска?",
+      "targets": [],
+      "intended_subject": "Cooking.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-u08",
+      "kind": "unrelated",
+      "category": "unrelated",
+      "query": "What measures the pressure inside a sealed water line?",
+      "targets": [],
+      "intended_subject": "Physics/instrument identification not lexical advice.",
+      "language": "en"
+    },
+    {
+      "id": "dev-u09",
+      "kind": "unrelated",
+      "category": "unrelated",
+      "query": "Може ли да ми препоръчаш безплатна игра за двама?",
+      "targets": [],
+      "intended_subject": "Game recommendation.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-u10",
+      "kind": "unrelated",
+      "category": "unrelated",
+      "query": "How can I lower the electricity cost of heating a small bedroom?",
+      "targets": [],
+      "intended_subject": "Home energy advice.",
+      "language": "en"
+    },
+    {
+      "id": "dev-a01",
+      "kind": "ambiguous",
+      "category": "ambiguous",
+      "query": "Тук ми трябва пълен член, нали?",
+      "targets": [],
+      "intended_subject": "No noun or sentence given; syntactic and lexical context missing.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-a02",
+      "kind": "ambiguous",
+      "category": "ambiguous",
+      "query": "Can I put a comma after this?",
+      "targets": [],
+      "intended_subject": "No preceding or following text shown.",
+      "language": "en"
+    },
+    {
+      "id": "dev-a03",
+      "kind": "ambiguous",
+      "category": "ambiguous",
+      "query": "Това с „по“ с тире ли е?",
+      "targets": [],
+      "intended_subject": "Missing following word and semantic function.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-a04",
+      "kind": "ambiguous",
+      "category": "ambiguous",
+      "query": "Would it be correct to call it an expertise in Bulgarian?",
+      "targets": [],
+      "intended_subject": "Missing distinction between professional competence and assessment.",
+      "language": "en"
+    },
+    {
+      "id": "dev-a05",
+      "kind": "ambiguous",
+      "category": "ambiguous",
+      "query": "Кое е правилното местоимение тук?",
+      "targets": [],
+      "intended_subject": "No referent, construction, or role.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-a06",
+      "kind": "ambiguous",
+      "category": "ambiguous",
+      "query": "Should that abbreviation end in a dot?",
+      "targets": [],
+      "intended_subject": "The abbreviation, type, and context are not identified.",
+      "language": "en"
+    },
+    {
+      "id": "dev-a07",
+      "kind": "ambiguous",
+      "category": "ambiguous",
+      "query": "Да го напиша с главна буква или малка?",
+      "targets": [],
+      "intended_subject": "No named expression or function in a sentence.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-a08",
+      "kind": "ambiguous",
+      "category": "ambiguous",
+      "query": "Can I put the quotation mark before the punctuation?",
+      "targets": [],
+      "intended_subject": "No quote type, punctuation type, or sentence scope.",
+      "language": "en"
+    },
+    {
+      "id": "dev-a09",
+      "kind": "ambiguous",
+      "category": "ambiguous",
+      "query": "Как да разделя тази дума на края на реда?",
+      "targets": [],
+      "intended_subject": "Word not supplied.",
+      "language": "bg"
+    },
+    {
+      "id": "dev-a10",
+      "kind": "ambiguous",
+      "category": "ambiguous",
+      "query": "Does the noun after the number need the special Bulgarian plural?",
+      "targets": [],
+      "intended_subject": "No noun, numeral, or syntactic arrangement.",
+      "language": "en"
+    }
+  ]
+}

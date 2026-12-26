@@ -1,0 +1,713 @@
+{
+  "design": "Independent author composed 60 fresh practical positive questions covering all eight themes, with one adequate exact canonical target for each. 12 unrelated controls and 12 under-specified language controls have no targets; ambiguous cases lack enough text or context to choose a single answer. BG/EN balanced within each category. Author consulted only canonical IDs, titles, English titles, bodies, examples and groups; no aliases, scoring, prior test files, or query results. Subject is for analysis only, not a caller-provided retrieval scope. Evaluate unscoped, never tune to this fixture. Measures retrieval of relevant source-linked guidance, not normative correctness.",
+  "cases": [
+    {
+      "query": "В изречение за еднократно завършено действие някой е написал „намерейки ключа“. В книжовен текст бихте ли допуснали такава глаголна форма от намеря?",
+      "targets": [
+        "gram-v110-gerund-aspect"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "bg"
+    },
+    {
+      "query": "A coach calls to the boy wearing red directly: „Червения, застани отпред!“. Which masculine definite form is expected when the noun phrase is an address?",
+      "targets": [
+        "gram-v110-article-direct-address"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "en"
+    },
+    {
+      "query": "На таблото пише „Общинската избирателна комисия обявиха резултата“. Комисията се състои от няколко души. Това основание ли е за глагол в множествено число?",
+      "targets": [
+        "gram-v110-institution-number"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "bg"
+    },
+    {
+      "query": "The report is not performing the action in „Протокол__ беше одобрен“. Does its passive grammatical role still require the longer ending?",
+      "targets": [
+        "gram-article-passive"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "en"
+    },
+    {
+      "query": "В покана ще пиша „Господине Иванов, очакваме Ви“, а после ще се обърна към него само с уважителното название. Формата една и съща ли е?",
+      "targets": [
+        "gram-vocative-title"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "bg"
+    },
+    {
+      "query": "I need to enumerate several separate theories in Bulgarian. Does the plural of теория finish with one or two consecutive и?",
+      "targets": [
+        "gram-plural-double-i"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "en"
+    },
+    {
+      "query": "„Пет от тунел__ са затворени.“ Как завършва съществителното, след като числото не стои непосредствено пред него?",
+      "targets": [
+        "gram-count-broken"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "bg"
+    },
+    {
+      "query": "A woman is the only recipient of this formal email. Should „Вие сте назначена“ and „Вие сте подали“ use the same number agreement?",
+      "targets": [
+        "gram-polite-one-many"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "en"
+    },
+    {
+      "query": "Кметът с придружителите си влезе в залата, а не „влязоха“. Има ли два граматични подлога заради с?",
+      "targets": [
+        "gram-agree-with"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "bg"
+    },
+    {
+      "query": "I want to avoid repeating names in „Дадох молива на Мария“. Which two short Bulgarian pronouns replace both the pencil and its receiver?",
+      "targets": [
+        "syntax-v060-dative-accusative"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "en"
+    },
+    {
+      "query": "В изречението „Шофьор__ го болеше коляното“ кой е подлогът и с кой член се пише думата за човека, който изпитва болка?",
+      "targets": [
+        "syntax-v060-experiencer-not-subject"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "bg"
+    },
+    {
+      "query": "The speaker has packed his own suitcase. In „Стегнах куфара ми“, what short possessive should point back to the first-person grammatical subject?",
+      "targets": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "category": "positive",
+      "subject": "grammar",
+      "language": "en"
+    },
+    {
+      "query": "В складов отчет са описани два чисто нови филтъра и още няколко използвани филтри. Защо гласната пред р не се запазва навсякъде?",
+      "targets": [
+        "orth-schwa-loan-noun"
+      ],
+      "category": "positive",
+      "subject": "orthography",
+      "language": "bg"
+    },
+    {
+      "query": "When adding the Bulgarian definite ending to the word младост, my spellchecker highlights the doubled т. Should I delete one of them?",
+      "targets": [
+        "orth-double-t-article"
+      ],
+      "category": "positive",
+      "subject": "orthography",
+      "language": "en"
+    },
+    {
+      "query": "Редакторът е заменил „седяхте“ със „седехте“ по аналогия със седели. Надеждно ли е това сравнение при минала форма с -хте?",
+      "targets": [
+        "orth-yat-past-e-exception"
+      ],
+      "category": "positive",
+      "subject": "orthography",
+      "language": "bg"
+    },
+    {
+      "query": "On a Bulgarian package label, should 25 килограма be abbreviated with кг. including the full stop before the rest of the sentence?",
+      "targets": [
+        "orth-abbrev-units"
+      ],
+      "category": "positive",
+      "subject": "orthography",
+      "language": "en"
+    },
+    {
+      "query": "При тесен набор се налага да разделя предизборната. Допустимо ли е пред-изборната, дори съгласната да е между две гласни?",
+      "targets": [
+        "orth-v070-break-prefix-vowel"
+      ],
+      "category": "positive",
+      "subject": "orthography",
+      "language": "bg"
+    },
+    {
+      "query": "A legal firm has printed юристконсулт for its in-house adviser. Is the extra т from юрист part of the established spelling?",
+      "targets": [
+        "orth-v100-yuriskonsult-morpheme"
+      ],
+      "category": "positive",
+      "subject": "orthography",
+      "language": "en"
+    },
+    {
+      "query": "Рисунката е неина, а папката и рисунките са нейни. Как се изменя графично притежателната основа според формата?",
+      "targets": [
+        "orth-v110-nein-neyn"
+      ],
+      "category": "positive",
+      "subject": "orthography",
+      "language": "bg"
+    },
+    {
+      "query": "My Bulgarian typesetting software has split a syllable-pronounced acronym across lines, like ЮНЕ-СКО. Is this an allowed word break?",
+      "targets": [
+        "orth-v100-break-initialism"
+      ],
+      "category": "positive",
+      "subject": "orthography",
+      "language": "en"
+    },
+    {
+      "query": "Please punctuate this Bulgarian instruction: „Избери дрехите и обувките и ги сложи в сака“. The first joining word connects objects, the second actions.",
+      "targets": [
+        "punct-v110-repeat-i-different-level"
+      ],
+      "category": "positive",
+      "subject": "punctuation",
+      "language": "en"
+    },
+    {
+      "query": "За издателски каталог имам тираж 9834 екземпляра и общ продажбен брой 1076245. Къде е редно да сложа разделителите и могат ли да се окажат на различни редове?",
+      "targets": [
+        "punct-v110-number-thousands-spacing"
+      ],
+      "category": "positive",
+      "subject": "punctuation",
+      "language": "bg"
+    },
+    {
+      "query": "In „Тя спря при условие че вали“, I am not sure whether a comma belongs before при or between условие and че when the entire phrase introduces a clause.",
+      "targets": [
+        "punct-comma-complex-conjunction"
+      ],
+      "category": "positive",
+      "subject": "punctuation",
+      "language": "en"
+    },
+    {
+      "query": "Разликата е между „Опитах се да уредя да пристигнат по-рано“ и „Реших да снимам, да монтирам, да кача записа“. Защо запетаите не работят еднакво?",
+      "targets": [
+        "punct-comma-da-chain-list"
+      ],
+      "category": "positive",
+      "subject": "punctuation",
+      "language": "bg"
+    },
+    {
+      "query": "The Bulgarian sentence „Ще поръчаме каквото препоръчаш“ contains a subordinate clause. Does it need a comma when no noun is specified before каквото?",
+      "targets": [
+        "punct-comma-relative-object"
+      ],
+      "category": "positive",
+      "subject": "punctuation",
+      "language": "en"
+    },
+    {
+      "query": "В разговорен диалог героят вика „Иване бе стига толкова!“. Отделя ли се бе от името със собствена запетая?",
+      "targets": [
+        "punct-comma-address-particle"
+      ],
+      "category": "positive",
+      "subject": "punctuation",
+      "language": "bg"
+    },
+    {
+      "query": "I inserted a short parenthetical remark immediately before но, where a comma was already due. Should that comma go before or after the closing bracket?",
+      "targets": [
+        "punct-v080-parenthesis-external-comma"
+      ],
+      "category": "positive",
+      "subject": "punctuation",
+      "language": "en"
+    },
+    {
+      "query": "В писмо искам да напиша „Моля да изпратите удостоверението“ и в друга версия „Моля изпратете удостоверението“. Слага ли се запетаята на едно и също място?",
+      "targets": [
+        "punct-v100-molya-predicate-address"
+      ],
+      "category": "positive",
+      "subject": "punctuation",
+      "language": "bg"
+    },
+    {
+      "query": "„Петър остана вкъщи може би защото го болеше главата“ must communicate that the staying is uncertain, not that only the reason is uncertain. Can the punctuation express this?",
+      "targets": [
+        "punct-v110-maybe-because-scope"
+      ],
+      "category": "positive",
+      "subject": "punctuation",
+      "language": "en"
+    },
+    {
+      "query": "В началото на изречението сменям „С цел повишаване на сигурността“ със „С цел да повишим сигурността“. Ще се промени ли мястото, на което трябва знак?",
+      "targets": [
+        "punct-v110-purpose-intro-noun-clause"
+      ],
+      "category": "positive",
+      "subject": "punctuation",
+      "language": "bg"
+    },
+    {
+      "query": "There are three characters in a Bulgarian scene. Can two consecutive spoken lines by different characters remain in one paragraph separated merely by dashes?",
+      "targets": [
+        "turn"
+      ],
+      "category": "positive",
+      "subject": "formatting",
+      "language": "en"
+    },
+    {
+      "query": "След репликата „Забрави за мен“ авторът описва как героят гаси лампата. Това описание трябва ли да започне като отделно изречение, за разлика от промърмори?",
+      "targets": [
+        "dialog-action-diagnostic"
+      ],
+      "category": "positive",
+      "subject": "formatting",
+      "language": "bg"
+    },
+    {
+      "query": "A character ends one sentence, the narrator inserts a speaking tag, then the same character begins a new independent sentence. What determines capitalisation after the second dash?",
+      "targets": [
+        "dialog-new-thought"
+      ],
+      "category": "positive",
+      "subject": "formatting",
+      "language": "en"
+    },
+    {
+      "query": "Искам да разкажа как жена зададе кратък въпрос, без да започвам нов абзац с тире. Как да вмъкна точно думите ѝ в проза?",
+      "targets": [
+        "dialog-quoted-in-prose"
+      ],
+      "category": "positive",
+      "subject": "formatting",
+      "language": "bg"
+    },
+    {
+      "query": "For a Bulgarian illustrated report, how do I separate the object identifier Таблица 4 from a descriptive caption when both occupy the same line?",
+      "targets": [
+        "layout-caption-number"
+      ],
+      "category": "positive",
+      "subject": "formatting",
+      "language": "en"
+    },
+    {
+      "query": "Познавам мисълта на автора само от статия, която я препечатва. Как да обознача, че не съм проверил книгата, от която първоначално идва?",
+      "targets": [
+        "format-cite-secondary"
+      ],
+      "category": "positive",
+      "subject": "formatting",
+      "language": "bg"
+    },
+    {
+      "query": "In an academic quotation I italicised one word myself. How can the reader tell that the emphasis was added by me rather than appearing in the original?",
+      "targets": [
+        "format-quote-editor"
+      ],
+      "category": "positive",
+      "subject": "formatting",
+      "language": "en"
+    },
+    {
+      "query": "Въведох бележка за произхода на целия пасаж в кавичките, не за отделна дума от него. Към кое място спрямо затварящите кавички поставям индекса?",
+      "targets": [
+        "footnote-quote-scope"
+      ],
+      "category": "positive",
+      "subject": "formatting",
+      "language": "bg"
+    },
+    {
+      "query": "The story talks about somebody owning two Ferraris, not the manufacturer. Must the borrowed brand-derived plural ферарита still have an initial capital?",
+      "targets": [
+        "cap-v070-product-instance"
+      ],
+      "category": "positive",
+      "subject": "capitalization",
+      "language": "en"
+    },
+    {
+      "query": "Пиша за стил с романтични черти, но и за конкретния европейски културен период. И в двата случая ли означението „романтизъм“ започва с главна?",
+      "targets": [
+        "cap-v090-period-versus-style"
+      ],
+      "category": "positive",
+      "subject": "capitalization",
+      "language": "bg"
+    },
+    {
+      "query": "In a Bulgarian company document I refer to отдел „Продажби“. If only Продажби is the formal designation in quotes, does the generic word before it need a capital?",
+      "targets": [
+        "cap-v100-department-label"
+      ],
+      "category": "positive",
+      "subject": "capitalization",
+      "language": "en"
+    },
+    {
+      "query": "Сравнявам изразите „житието на свети Николай“ и „параклис „Свети Николай““. Защо началната буква на свети може да е различна?",
+      "targets": [
+        "cap-v100-saint-name-context"
+      ],
+      "category": "positive",
+      "subject": "capitalization",
+      "language": "bg"
+    },
+    {
+      "query": "An airport information page directs visitors to a named Terminal 3 but later counts three terminal buildings. How should the generic Bulgarian label differ between these references?",
+      "targets": [
+        "cap-v110-numbered-facility"
+      ],
+      "category": "positive",
+      "subject": "capitalization",
+      "language": "en"
+    },
+    {
+      "query": "В научнопопулярен текст написах, че клас земноводни е част от систематичната класификация, а в следващото изречение просто говоря за животните. Кога първата буква става главна?",
+      "targets": [
+        "cap-v110-taxon-rank"
+      ],
+      "category": "positive",
+      "subject": "capitalization",
+      "language": "bg"
+    },
+    {
+      "query": "For a Bulgarian directional expression meaning throughout the whole top-to-bottom range, should „от горе до долу“ follow the fused spelling of отгоре?",
+      "targets": [
+        "comp-v080-adverb-range"
+      ],
+      "category": "positive",
+      "subject": "compounds",
+      "language": "en"
+    },
+    {
+      "query": "Какво отличава „платих ги накуп“ от „сложи листата на куп“? Не искам редакторът механично да заличи всеки интервал.",
+      "targets": [
+        "comp-v080-fused-adverb-noun-sense"
+      ],
+      "category": "positive",
+      "subject": "compounds",
+      "language": "bg"
+    },
+    {
+      "query": "I am shortening a list of Bulgarian compounds with the same second element: двугодишни и тригодишни. How do I mark the omitted common element in the first item?",
+      "targets": [
+        "comp-v100-shared-ending-omission"
+      ],
+      "category": "positive",
+      "subject": "compounds",
+      "language": "en"
+    },
+    {
+      "query": "Сравнявам „неподалите заявление“ и „кандидатите не подали заявление“. Защо отрицателната частица е слята само в едната употреба?",
+      "targets": [
+        "comp-v100-negative-participle-function"
+      ],
+      "category": "positive",
+      "subject": "compounds",
+      "language": "bg"
+    },
+    {
+      "query": "An engineering text uses свръхзвуков but a contract says плащане свръх определената сума. Should both instances of свръх be written as prefixes?",
+      "targets": [
+        "comp-v110-svrakh-prefix"
+      ],
+      "category": "positive",
+      "subject": "compounds",
+      "language": "en"
+    },
+    {
+      "query": "Във фейлетон един местен хитрец е наречен байганьо, без да се говори за конкретния герой. Двете думи и главните букви от името Бай Ганьо запазват ли се?",
+      "targets": [
+        "comp-v110-literary-name-common"
+      ],
+      "category": "positive",
+      "subject": "compounds",
+      "language": "bg"
+    },
+    {
+      "query": "In an employment reference, I mean that someone handled a difficult conversation sensitively, not that they used military strategy. Which Bulgarian adjective describes that?",
+      "targets": [
+        "usage-v050-tact"
+      ],
+      "category": "positive",
+      "subject": "usage",
+      "language": "en"
+    },
+    {
+      "query": "В техническо описание срещам „една важна компонента“. Правилно ли е съществителното да се съгласува в женски род?",
+      "targets": [
+        "usage-v050-component-gender"
+      ],
+      "category": "positive",
+      "subject": "usage",
+      "language": "bg"
+    },
+    {
+      "query": "The appliance saves electricity, while the article also discusses the national economy. Which of икономичен and икономически describes each?",
+      "targets": [
+        "usage-v090-economical-economic"
+      ],
+      "category": "positive",
+      "subject": "usage",
+      "language": "en"
+    },
+    {
+      "query": "Кандидатът разбира добре от химия, но не познава хора в бранша. Дали в автобиографията да пише обширни познанства по химия?",
+      "targets": [
+        "usage-v090-knowledge-acquaintance"
+      ],
+      "category": "positive",
+      "subject": "usage",
+      "language": "bg"
+    },
+    {
+      "query": "The same person has moved permanently from Poland to Bulgaria. What changes if a newspaper describes them from the country of departure rather than the destination?",
+      "targets": [
+        "usage-v090-migration-perspective"
+      ],
+      "category": "positive",
+      "subject": "usage",
+      "language": "en"
+    },
+    {
+      "query": "В обществена поръчка думата експертиза може да значи умения на екипа или извършено специализирано изследване. Как да избегна двусмислието?",
+      "targets": [
+        "usage-v090-expertise-ambiguity"
+      ],
+      "category": "positive",
+      "subject": "usage",
+      "language": "bg"
+    },
+    {
+      "query": "In Bulgarian narration I must write the Russian surname Толстой in Cyrillic as it is conventionally rendered here. Should the last й from the Russian original be retained?",
+      "targets": [
+        "name-v090-russian-surname-ending"
+      ],
+      "category": "positive",
+      "subject": "names",
+      "language": "en"
+    },
+    {
+      "query": "Предавам на кирилица английска фамилия от вида O’Brian, а другаде има търговско название, чийто апостроф отбелязва притежание. Запазва ли се знакът еднакво?",
+      "targets": [
+        "name-v090-english-possessive-apostrophe"
+      ],
+      "category": "positive",
+      "subject": "names",
+      "language": "bg"
+    },
+    {
+      "query": "For Bulgarian-to-Latin transliteration, how does the ending of Мария differ from the internal sequence in Марияна? I have seen ia and iya.",
+      "targets": [
+        "name-v090-ia-position"
+      ],
+      "category": "positive",
+      "subject": "names",
+      "language": "en"
+    },
+    {
+      "query": "Трябва да изпиша името Бяла река на латиница за маршрутна табела, а не да превеждам смисъла му на английски. Запазва ли се общата дума река като част от името?",
+      "targets": [
+        "name-v090-latin-geo-common-word"
+      ],
+      "category": "positive",
+      "subject": "names",
+      "language": "bg"
+    },
+    {
+      "query": "Кой размер чорапи е подходящ за обувки номер 43?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "clothing",
+      "language": "bg"
+    },
+    {
+      "query": "Как да увелича температурата в аквариум с тропически риби?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "aquarium",
+      "language": "bg"
+    },
+    {
+      "query": "Защо фризерът натрупва лед около уплътнението?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "appliances",
+      "language": "bg"
+    },
+    {
+      "query": "Колко често се сменя задвижващ ремък на велоергометър?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "maintenance",
+      "language": "bg"
+    },
+    {
+      "query": "С какъв тор мога да подхраня мушкато след цъфтежа?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "gardening",
+      "language": "bg"
+    },
+    {
+      "query": "Колко време трябва да се зарежда електрическа отвертка?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "tools",
+      "language": "bg"
+    },
+    {
+      "query": "How long does a cast iron pan retain heat after switching off the stove?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "cookware",
+      "language": "en"
+    },
+    {
+      "query": "Which lunar phase gives the best view of crater shadows through binoculars?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "astronomy",
+      "language": "en"
+    },
+    {
+      "query": "What kind of roof rack fits a small hatchback?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "cars",
+      "language": "en"
+    },
+    {
+      "query": "How can I stop a smartwatch battery from draining overnight?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "wearables",
+      "language": "en"
+    },
+    {
+      "query": "What sort of sediment cartridge is useful in a household water filter?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "water",
+      "language": "en"
+    },
+    {
+      "query": "Why do my pancakes stick to a stainless steel pan?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "cooking",
+      "language": "en"
+    },
+    {
+      "query": "Тук се колебая между две окончания, но кое от тях е книжовно?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "grammar",
+      "language": "bg"
+    },
+    {
+      "query": "В този пасаж трябва ли да отделя думата с някакъв препинателен знак?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "punctuation",
+      "language": "bg"
+    },
+    {
+      "query": "Дали тук ще е правилно буквата да се промени?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "orthography",
+      "language": "bg"
+    },
+    {
+      "query": "Името в това изречение ще е с главна или малка?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "capitalization",
+      "language": "bg"
+    },
+    {
+      "query": "Как да предам това чуждо име на български?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "names",
+      "language": "bg"
+    },
+    {
+      "query": "Как се изписва това словосъчетание според правилата?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "compounds",
+      "language": "bg"
+    },
+    {
+      "query": "The expression seems wrong to me. Which version should I choose?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "usage",
+      "language": "en"
+    },
+    {
+      "query": "There is dialogue on this page. What should the layout be?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "formatting",
+      "language": "en"
+    },
+    {
+      "query": "What is the proper article for this expression?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "grammar",
+      "language": "en"
+    },
+    {
+      "query": "Does this need a hyphen or something else?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "compounds",
+      "language": "en"
+    },
+    {
+      "query": "Can the punctuation in that sentence be simplified?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "punctuation",
+      "language": "en"
+    },
+    {
+      "query": "Is the letter at the end of this word correct?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "orthography",
+      "language": "en"
+    }
+  ]
+}
