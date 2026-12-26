@@ -1,4 +1,4 @@
-# Quality and completeness roadmap — v0.13.0
+# Quality and completeness roadmap — v0.14.0
 
 Slovopis is an independent, offline Bulgarian language reference. It is not a copy of the complete official БЕРОН rulebook, a complete dictionary of Bulgarian, or an automatic proofreader. More source rows and overlapping notes are not evidence of normative correctness. v0.6.0 adds real descriptive valency frames with raw source provenance and bounded syntax guidance, not a grammar parser or automatic corrector. Independently validate any future correction/stress aid separately; it is deliberately not included in this stable release.
 
@@ -50,3 +50,10 @@ The UD Bulgarian BTB treebank's noncommercial licence is incompatible with a bro
 
 
 The current independent targeted sample found 39/44 classic, 40/44 fielded and 43/44 optional E5 intended new facts within the first five candidates. All eight unrelated prompts rejected; raw ambiguity abstention 0/6 in all three. New corpus retrieval can weaken older questions (prior fielded top-three/five −2 each). All predeclared historical guards passed. Keep the two search approaches and explicit context/source checks; do not assume semantic retrieval always wins. No further benchmark-tailored edits; use distinct development and independently frozen confirmation only. Once independently verified distinct facts become scarce, wait for the decisive source-access and validation gates rather than counting overlapping citations.
+
+
+## 0.14.0 — all observed terminal destinations reviewed, remaining factual limits
+
+The 23 prior uncited terminal IDs were independently assessed using public primary sources. Two distinct new factual notes (576 total) add three direct card citations; the other 20 are bridge-only exact source-to-note mappings. Of all 23, 18 are related, two partial (broad sign inventory, default count-ending context) and three new_note. Standard metrics stay 266/339 navigation, 262/321 content-bearing, 246/266 terminal, leaves the 20 bridge-only terminal IDs uncited structurally. 73 navigation and 59 content IDs are still uncited structurally. A bridge does not measure source fact depth, and many parent nodes overlap subtopics. Do not turn links into a false completeness percentage. No more mechanically duplicate cards for the same topic. The optional lookup is directly useful when an agent knows an exact official source ID; no change to formula/rank modes.
+
+The next material gates are authoritative reusable access to the actual official lexicon, detailed paradigms/type assignments, exception notes, current Q&A and official editorial content; independent language-specialist review and new clean/corrupt proofreading evidence; broad natural-concept retrieval misses on real questions (the fresh 12 prior-fact positives remain only 5/12 classic, 8/12 fielded, 5/12 E5 at top-five, even though exact bridges resolve). No automatic editing or semantic accuracy claim. Prefer validation and explicitly permitted source access to chasing residual citation totals or releases.

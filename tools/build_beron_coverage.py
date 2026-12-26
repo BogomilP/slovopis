@@ -46,6 +46,10 @@ def run(root=ROOT):
         if report['incremental_delta'].get('carry_forward_unchanged') is True:
             html=html.replace('Проверено спрямо публичната навигация на официалния източник на','Последна действителна проверка на официалните препратки:')
             detail=f'Full v{full} navigation snapshot from {base_date}; exact cumulative source checks through archived v{previous}, carried forward unchanged in retrieval-only v{report["edition"]}. No new source check, terminal references, pointer promotions, or full navigation enumeration. This is citation breadth, not a live check or reproduction of БЕРОН.'
+        if report.get('separate_source_crosswalk'):
+            cross=report['separate_source_crosswalk']
+            detail=f'Full v{full} navigation baseline from {base_date}; cumulative checks through archived v{previous}, then {nnew} newly cited exact terminal rule references verified individually in v{report["edition"]}. An independent in-memory metadata-only count consistency check confirms the inherited denominators, not a new retained outline or source body. This is citation breadth, not a live check or reproduction of БЕРОН.'
+            html=html.replace('<h2>Граници / Limitations</h2>',f'<h2>Separate source crosswalk / Отделен справочен указател</h2><p>{cross["reviewed_previously_uncited_terminal_ids"]} previously uncited terminal references reviewed; {cross["now_structured_card_ids"]} are now structured card citations and {cross["bridge_only_ids"]} are bridge-only evidence mappings. Bridge-only links are excluded from all counts above. <a href="SOURCE-CROSSWALK.html">Open the crosswalk</a> · <a href="{e(cross["file"])}">JSON data</a>.</p><h2>Граници / Limitations</h2>')
         html=html.replace(original,e(detail))
     (Path(root)/'BERON-COVERAGE.html').write_text(html,encoding='utf-8')
 

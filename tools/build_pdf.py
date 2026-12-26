@@ -117,6 +117,8 @@ if report.get('incremental_delta'):
   audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до архивираното v{previous} са пренесени без промяна във v{report["edition"]}. Няма нова проверка на източници, нови препратки или ново преброяване.'
  elif delta.get('previous_audit_was_carry_forward') is True:
   audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до v{delta["previous_source_check_edition"]} са запазени без промяна във v{previous}. Във v{report["edition"]} са проверени {len(delta["new_reference_ids"])} нови крайни препратки; няма ново пълно преброяване.'
+ elif report.get('separate_source_crosswalk'):
+  audit_note=f'Пазим навигационната основа от v{full} ({date}); в v{report["edition"]} три нови препратки са свързани с авторски карти. Отделна проверка само на публичните метаданни потвърди броя, без запазен оригинален списък или текст.'
  else:
   audit_note=f'Пълният навигационен обзор е от v{full} ({date}); натрупващи проверки през архивираното v{previous} и v{report["edition"]}: {len(delta["new_reference_ids"])} нови крайни препратки и {promotion_text}. Не е извършено ново пълно преброяване.'
  y=para(y,audit_note,size=9.0,leading=12)-9
@@ -126,6 +128,19 @@ link(L,y,'Публичен индекс на БЕРОН ↗',report['source']);y
 link(L,y,'Описание на официалните ресурси ↗',report['official_publisher_reported_scale']['source']);y-=17
 y=block(y,'Локален отчет','BERON-COVERAGE.html и командата beron-coverage показват числата по области. Агентът може да използва bg_beron_coverage. Отчетът е снимка към посочената дата, а не проверка в реално време.')
 assert y>28,y;C.showPage()
+crosspath=P/'references/BERON-SOURCE-CROSSWALK.json'
+if crosspath.is_file():
+ cross=json.loads(crosspath.read_text(encoding='utf-8'));rows=cross['rows'];C.bookmarkPage('source-bridge');C.addOutlineEntry('Проверени навигационни мостове','source-bridge',0,False)
+ y=pg('ИЗТОЧНИК ↔ БЕЛЕЖКА   /   SOURCE BRIDGE');y=para(y,'Мост към локална справка','SerifBold',20,26)-10
+ y=block(y,'23 прегледани крайни препратки','Три са свързани с две нови авторски бележки; 20 са само мостове към съществуващи, извън числата за цитирани ID. В режим „Правила“ или „Обхват“ въведи номера или точния адрес. Агент: bg_section или bg_coverage.')
+ y=para(y,'Свързани = релевантна бележка, не еквивалент; частична = ограничена опора; ново = ново авторско уточнение. Нито една връзка не удостоверява пълното официално правило или правилността на конкретно изречение.',size=9.0,leading=12,clr=muted)-12
+ names={'related':'Свързани','partial':'Частична','new_note':'Ново уточнение'}
+ for row in rows:
+  head=f"/{row['source_id']} · {row['topic_bg']}";body=row['scope_note_bg'];h=15*len(wrap(head,K,'Bold',10.4))+12*len(wrap(body,K,'Sans',8.9))+36
+  if y-h<30:C.showPage();y=pg('ИЗТОЧНИК ↔ БЕЛЕЖКА   /   SOURCE BRIDGE')
+  y=para(y,head,'Bold',10.4,15,clr=green)-2;y=para(y,body,'Sans',8.9,12)-2
+  link(L,y,f"{names[row['status']]} · {len(row['card_ids'])} локални бележки · Източник ↗",row['source_url']);y-=21
+ assert y>27,y;C.showPage()
 C.bookmarkPage('supplements');C.addOutlineEntry('Допълнителни речници','supplements',0,False)
 y=pg('РАЗШИРЕН РЕЧНИК   /   LEXICAL EVIDENCE');y=para(y,'Думите отблизо','SerifBold',22,28)-8
 y=block(y,'LibreOffice • GPL-2.0-only','78 238 речникови реда, 1626 наставъчни правила, 6622 модела за пренасяне. Синонимен речник: 22 889 заглавни форми и 51 763 групи. Източник за справка, не нормативно правописно решение.')

@@ -6,6 +6,7 @@ from html.parser import HTMLParser
 from urllib.parse import quote
 from intent import ask,SCOPE_GROUPS,RANKING_MODES
 from supplement import OPERATIONS
+from source_crosswalk import lookup as source_crosswalk_lookup
 BASE=Path(__file__).resolve().parents[1]
 DATA=BASE/'data'
 def norm(s):return unicodedata.normalize('NFC',''.join(c for c in unicodedata.normalize('NFD',s.lower().strip()) if c!='\u0301'))
@@ -91,6 +92,10 @@ def coverage(query=''):
     """Return the authored coverage matrix as independently browsable areas."""
     registry=json.loads((BASE/'references'/'LANGUAGE-COVERAGE.json').read_text(encoding='utf-8'))
     q=query.strip().rstrip('/');k=q.casefold()
+    mapped=source_crosswalk_lookup(registry,q)
+    if mapped is not None:
+        group=mapped['group'];g=registry['groups'][group]
+        return [dict(group=group,group_label=g['label'],area=mapped['topic_bg'],card_count=len(mapped['card_ids']),card_ids=mapped['card_ids'],source_urls=[mapped['source_url']],gaps=[mapped['scope_note_bg']],authority=mapped['authority'],source_crosswalk=mapped)]
     alias=q.rsplit('/',1)[-1] if q.startswith('https://beron.mon.bg/rechnik/') else k
     selected=registry['sections'].get(alias,{}).get('group')
     rows=[]
@@ -150,10 +155,16 @@ def main():
   return
  elif a.cmd=='section':
   c=load_file(DATA/'cards.js','cards');q=a.query.strip().rstrip('/')
-  scope=json.loads((BASE/'references'/'LANGUAGE-COVERAGE.json').read_text(encoding='utf-8'))['sections']; scope.update(json.loads((BASE/'references'/'FORMATTING-COVERAGE.json').read_text(encoding='utf-8'))['sections']); key=q.rsplit('/',1)[-1] if q.startswith('https://beron.mon.bg/rechnik/') else q.casefold()
-  if key in scope:
-   by_id={x['id']:x for x in c};ret=[by_id[id] for id in scope[key]['card_ids']]
-  else:ret=[x for x in c if x['id']==q.casefold() or any(u.rstrip('/')==q or (q.isdigit() and u.rstrip('/')=='https://beron.mon.bg/rechnik/'+q) for u in [x['url'],*x.get('supporting_urls',[])])]
+  registry=json.loads((BASE/'references'/'LANGUAGE-COVERAGE.json').read_text(encoding='utf-8')); mapped=source_crosswalk_lookup(registry,q)
+  if mapped is not None:
+   by_id={x['id']:x for x in c}
+   if any(i not in by_id for i in mapped['card_ids']):raise ValueError('Source crosswalk and canonical notes differ.')
+   ret=[{**by_id[i],'source_crosswalk':mapped} for i in mapped['card_ids']]
+  else:
+   scope=dict(registry['sections']); scope.update(json.loads((BASE/'references'/'FORMATTING-COVERAGE.json').read_text(encoding='utf-8'))['sections']); key=q.rsplit('/',1)[-1] if q.startswith('https://beron.mon.bg/rechnik/') else q.casefold()
+   if key in scope:
+    by_id={x['id']:x for x in c};ret=[by_id[id] for id in scope[key]['card_ids']]
+   else:ret=[x for x in c if x['id']==q.casefold() or any(u.rstrip('/')==q or (q.isdigit() and u.rstrip('/')=='https://beron.mon.bg/rechnik/'+q) for u in [x['url'],*x.get('supporting_urls',[])])]
  else:
   n={'rules':'cards','docs':'private','topics':'topics'}[a.cmd];ret=search(load_file(DATA/(n+'.js'),n),a.query)
  print(json.dumps(ret,ensure_ascii=False,indent=2))

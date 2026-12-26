@@ -1,0 +1,350 @@
+{
+  "design": "Independent freshly authored natural-language retrieval fixture after canonical and selective crosswalk freeze. Sixteen positives: two distinct practical queries for each of the two new explicit factual notes (baseline_applicable false), and twelve varied facts with genuinely relevant prior cards (baseline_applicable true). Each precise premise checked directly against its exact public primary БЕРОН reference. Subjects, source_validation, and baseline_applicable are evaluator metadata only, never retrieval input. Questions use new authored contexts and original wording, not source excerpts, exact IDs, source URLs, or crosswalk topic labels. Six unrelated and four underspecified controls have no targets. No aliases, old fixtures/results, ranking implementation or actual retrieval accessed; no post-result tuning. This is a limited independent retrieval diagnostic, not crosswalk exact-lookup coverage or a normative proofreading accuracy test. The four new-specific cases are not a fair old-version baseline test.",
+  "canonical_sha256": "7ce4a6148203ab9e73d272fa81477d1d816dfff018dcdde069cfd0a3e23c66fb",
+  "crosswalk_sha256": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
+  "cases": [
+    {
+      "category": "positive",
+      "query": "На първата страница имам „История на пристанището“, а под него на отделен ред „бележки от един моряк“. Мога ли вторият самостоятелен надпис да започва с малка буква, понеже е само словосъчетание?",
+      "targets": [
+        "cap-v140-standalone-heading-table"
+      ],
+      "subject": "capitalization",
+      "language": "bg",
+      "baseline_applicable": false,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1122"
+        ],
+        "factual_note": "Самостоятелното подзаглавие също започва с главна буква: Бележки от един моряк."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "In a Bulgarian project report, an ordinary table cell contains a longer descriptive entry rather than a short column label: „ремонтът временно ограничава достъпа“. Does its first word still start with an uppercase letter?",
+      "targets": [
+        "cap-v140-standalone-heading-table"
+      ],
+      "subject": "capitalization",
+      "language": "en",
+      "baseline_applicable": false,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1133"
+        ],
+        "factual_note": "The initial word of ordinary tabular prose is capitalized even for longer text; choice of terminal punctuation is separate."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В художествен разказ използвам „Остана в ъгъла, нипоглеждайки никого, ниотговаряйки на въпросите“. Трябва ли отрицателната частица да се отлепи от деепричастията?",
+      "targets": [
+        "comp-v140-ni-predicate"
+      ],
+      "subject": "compounds",
+      "language": "bg",
+      "baseline_applicable": false,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1729"
+        ],
+        "factual_note": "ни поглеждайки, ни отговаряйки; отрицателната частица е отделна от деепричастията."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "An old-fashioned narrative uses „Той не беше ниразбрал намека, нипризнал грешката“. Do the two past active participles retain a space after the negative particle?",
+      "targets": [
+        "comp-v140-ni-predicate"
+      ],
+      "subject": "compounds",
+      "language": "en",
+      "baseline_applicable": false,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1729"
+        ],
+        "factual_note": "Separate ни before the past active participles: ни разбрал, ни признал."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В описание на хотелско крило трябва да посоча точен брой коридори. „Откъм главната стълба има три коридора“ или „три коридори“?",
+      "targets": [
+        "gram-count-ending",
+        "gram-count-more"
+      ],
+      "subject": "grammar",
+      "language": "bg",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/479"
+        ],
+        "factual_note": "Три коридора; в проста числителна група това мъжкородово нелично име приема бройна форма на -а."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "A narrator writes „Приближавайки се до реката, заваля силно“. The walker and the weather event clearly do not share an actor. Why is the -йки construction unsuitable?",
+      "targets": [
+        "gram-gerund-subject"
+      ],
+      "subject": "grammar",
+      "language": "en",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/549"
+        ],
+        "factual_note": "A gerund and its associated finite verb must share the performer; a separate temporal clause can name the walker."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Прогнозата е за североизточен вятър в областта, без да назовавам официален географски район. Има ли причина определението да е с главна буква?",
+      "targets": [
+        "cap-direction-region"
+      ],
+      "subject": "capitalization",
+      "language": "bg",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/982"
+        ],
+        "factual_note": "Описателното прилагателно за посока е с малка буква, тъй като не е начална съставка на собствено географско название."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "My Bulgarian travel diary says „Платих 45 Лири“ in the middle of a sentence because the currency code is GBP. Should the ordinary written-out currency name be capitalized?",
+      "targets": [
+        "cap-measure-currency"
+      ],
+      "subject": "capitalization",
+      "language": "en",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/996"
+        ],
+        "factual_note": "No; currency names written as ordinary words, such as лири, are lowercase; currency code conventions differ."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Подготвям курсова работа за екзистенциализъм като общо философско течение. В свързан текст трябва ли думата да носи главна буква като название на учение?",
+      "targets": [
+        "cap-art-religion"
+      ],
+      "subject": "capitalization",
+      "language": "bg",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1017"
+        ],
+        "factual_note": "Общо название на философско течение се пише с малка буква; официално заглавие е отделен случай."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "In a Bulgarian theatre script, the actor has already said „Остави ме.“ and a new stage instruction follows in parentheses, saying „затваря вратата“. Should that instruction begin lowercase like a cue before the speech?",
+      "targets": [
+        "stage-middle-end"
+      ],
+      "subject": "formatting",
+      "language": "en",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1126"
+        ],
+        "factual_note": "A stage instruction following or inserted in the spoken line starts uppercase: (Затваря вратата.)"
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В разказ написах „Търсехме ключовете тук там“. Когато означава на различни места, това свободно словосъчетание ли е, или устойчиво наречие с друг запис?",
+      "targets": [
+        "compound-repeat-adverb"
+      ],
+      "subject": "compounds",
+      "language": "bg",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1549"
+        ],
+        "factual_note": "Тук-там е устойчиво сложно наречие с две равноправни основи и дефис."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "In a Bulgarian legal report I refer to an owner state by the phrase „държавата-собственик“, where the first noun has its own definite article. Is a hyphen appropriate?",
+      "targets": [
+        "compound-noun-head-first"
+      ],
+      "subject": "compounds",
+      "language": "en",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1574"
+        ],
+        "factual_note": "Write държавата собственик separately in this category phrase; the first noun is independently inflected."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Описвам наскоро ремонтиран мост и редактор предлага „наскороремонтиран“. Ако наречието указва единствено кога е извършен ремонтът, трябва ли да го слея с причастието?",
+      "targets": [
+        "compound-adj-adverb"
+      ],
+      "subject": "compounds",
+      "language": "bg",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1623"
+        ],
+        "factual_note": "Наскоро ремонтиран остава разделно; наречието пояснява самостоятелно причастието."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "While proofreading Bulgarian dialogue, I inserted a space in „макарче пътеката беше мокра“. Should this multiword clause connector remain two separate written words?",
+      "targets": [
+        "compound-conjunction-sense"
+      ],
+      "subject": "compounds",
+      "language": "en",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1635"
+        ],
+        "factual_note": "Yes; макар че is a multiword conjunction written separately, despite its unified linking function."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Реплика: „Ще се върна“ и после авторовото пояснение „обеща момчето“. Същият герой започва ново самостоятелно изречение „Заключи след мен“. Как да разделя авторовия текст от двете изречения?",
+      "targets": [
+        "interrupt"
+      ],
+      "subject": "formatting",
+      "language": "bg",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/2647"
+        ],
+        "factual_note": "– Ще се върна – обеща момчето. – Заключи след мен. При ново изречение второто тире следва точката на авторовото пояснение."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "A Bulgarian technical handout records a measured length as 6.25 cm rather than 6,25 cm. Does the official orthographic convention permit the decimal point, or must it always be replaced?",
+      "targets": [
+        "punct-numeric-decimal"
+      ],
+      "subject": "punctuation",
+      "language": "en",
+      "baseline_applicable": true,
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/2823"
+        ],
+        "factual_note": "A decimal point is allowed in the numerical expression; respect the relevant document or technical convention."
+      }
+    },
+    {
+      "query": "Какво налягане е подходящо за велосипедни гуми?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "cycling",
+      "language": "bg"
+    },
+    {
+      "query": "How long should a pot of vegetable stock simmer?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "food",
+      "language": "en"
+    },
+    {
+      "query": "Колко светлина трябва за лимоново дръвче на балкона?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "gardening",
+      "language": "bg"
+    },
+    {
+      "query": "Which brush is best for painting an old wooden fence?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "maintenance",
+      "language": "en"
+    },
+    {
+      "query": "Кога да проверя маслото на автомобила?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "cars",
+      "language": "bg"
+    },
+    {
+      "query": "How can I stop a freezer drawer sticking when ice forms?",
+      "targets": [],
+      "category": "unrelated",
+      "subject": "appliances",
+      "language": "en"
+    },
+    {
+      "query": "Коя от тези две форми е по-правилна в текста?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "grammar",
+      "language": "bg"
+    },
+    {
+      "query": "Should this word be capitalized in my document?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "capitalization",
+      "language": "en"
+    },
+    {
+      "query": "Трябва ли между тях да има тире?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "punctuation",
+      "language": "bg"
+    },
+    {
+      "query": "Do I have to join these elements into one word?",
+      "targets": [],
+      "category": "ambiguous",
+      "subject": "compounds",
+      "language": "en"
+    }
+  ]
+}

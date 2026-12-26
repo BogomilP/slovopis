@@ -10,7 +10,7 @@
 
 ## Coverage audit, not an official mirror
 
-Six exact new public terminal references: 558 (general rules); 1264, 1300, 1485, 1518 (compound writing); 2983 (punctuation). The full same-day v0.9 public-navigation metadata baseline and v0.10/v0.11 increments, followed by v0.12 unchanged carry-forward, are preserved. No new complete enumeration. Current 263/339 source IDs, 259/321 content-bearing, 243/266 leaves, 260 card-linked IDs. Remaining uncited 76 navigation, 62 content-bearing, 23 terminal IDs are **not a count of missing factual rules**. Many exact source nodes already have related original guidance; do not mechanically duplicate cards (for example 93 punctuation overview, 1122 headings, 1126 stage directions, 1133 table cell casing, 982 direction, 996 currency, 2823 decimals, 2830 ordinals, 2846 rubrics and 2398/2404 speech colons). [Current audit](BERON-COVERAGE.json) gives broad-area counts.
+Six exact new public terminal references: 558 (general rules); 1264, 1300, 1485, 1518 (compound writing); 2983 (punctuation). The full same-day v0.9 public-navigation metadata baseline and v0.10/v0.11 increments, followed by v0.12 unchanged carry-forward, are preserved. No new complete enumeration. Current 263/339 source IDs, 259/321 content-bearing, 243/266 leaves, 260 card-linked IDs. Remaining uncited 76 navigation, 62 content-bearing, 23 terminal IDs are **not a count of missing factual rules**. Many exact source nodes already have related original guidance; do not mechanically duplicate cards (for example 93 punctuation overview, 1122 headings, 1126 stage directions, 1133 table cell casing, 982 direction, 996 currency, 2823 decimals, 2830 ordinals, 2846 rubrics and 2398/2404 speech colons). [v0.13 audit](BERON-COVERAGE-v130.json) gives broad-area counts.
 
 | Area | Cited terminal IDs | Remaining terminal IDs | Important boundary |
 |---|---:|---:|---|
@@ -32,7 +32,7 @@ Actual official full dataset export/permission and independent linguistic valida
 
 ## Retrieval and safeguards
 
-All classic, optional fielded and optional E5 fusion formulas are unchanged. An expanded corpus affects rankings; preserve explicit scope, source qualification, context verification and classic default. New independently authored source-checked questions and repeated earlier fixture scores are separate; see the predeclared [evaluation protocol](../tests/V130-EVAL-PROTOCOL.md) and [validation](VALIDATION.json). No post-test tuning, automatic correction or completeness assertion.
+All classic, optional fielded and optional E5 fusion formulas are unchanged. An expanded corpus affects rankings; preserve explicit scope, source qualification, context verification and classic default. New independently authored source-checked questions and repeated earlier fixture scores are separate; see the predeclared [evaluation protocol](../tests/V130-EVAL-PROTOCOL.md) and [v0.13 validation](VALIDATION-v130.json). No post-test tuning, automatic correction or completeness assertion.
 
 
 ### Independent frozen targeted retrieval

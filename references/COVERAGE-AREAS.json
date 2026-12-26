@@ -1423,6 +1423,17 @@
           "gaps": [
             "Verified named-object distinctions and exact lexical uses; check established names, statutory status and specialty conventions."
           ]
+        },
+        {
+          "label": "Начални главни букви в заглавия и таблици · 0.14",
+          "new_card_ids": [
+            "cap-v140-standalone-heading-table"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "A narrow text-formatting clarification; the 73-note base formatting desk remains unchanged. Preserve literal codes and exact data."
+          ]
         }
       ]
     },
@@ -1680,6 +1691,17 @@
           "verified_reference_urls": [],
           "gaps": [
             "Selected word-boundary and graphical case distinctions; not all productive compounds or scientific notations."
+          ]
+        },
+        {
+          "label": "Отделно изписване на ни при действие и качество · 0.14",
+          "new_card_ids": [
+            "comp-v140-ni-predicate"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "Selected expansion of separate ni before predicates, participles and gerunds; verify particular negative pronoun/adverb forms."
           ]
         }
       ]

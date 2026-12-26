@@ -3,6 +3,7 @@ from pathlib import Path
 import hashlib
 import json
 import re
+from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 URL = re.compile(r'^https://beron\.mon\.bg/rechnik/([0-9]+)/?(?:#.*)?$')
@@ -198,6 +199,13 @@ def _validate_incremental(report, cards, topics, directory):
             or verification.get('inherited_full_navigation_snapshot') is not True
             or verification.get('source_response_sha256_is_baseline') is not True):
             raise ValueError('incremental verification summary differs')
+        if not carry_forward and report['checked_utc'] <= old['checked_utc']:
+            raise ValueError('incremental source check date did not advance')
+        crosswalk = report.get('separate_source_crosswalk')
+        if report['edition'] == '0.14.0' or crosswalk is not None:
+            if verification.get('independent_metadata_count_check') is not True:
+                raise ValueError('incremental independent metadata count check missing')
+            _validate_separate_crosswalk(crosswalk,report,old,ids,oldcombined,combined_ids,cards,directory)
         baseline_edition,baseline_date = _validate_incremental(old,cards[:n],topics,directory)
         if (report.get('source_navigation_snapshot_checked_utc') != baseline_date
             or (old.get('incremental_delta') is not None and report.get('full_navigation_baseline_edition') != baseline_edition)
@@ -206,3 +214,56 @@ def _validate_incremental(report, cards, topics, directory):
         return baseline_edition,baseline_date
     except (KeyError,TypeError,OSError) as exc:
         raise ValueError('invalid incremental audit metadata') from exc
+
+
+def _validate_separate_crosswalk(crosswalk, report, old, ids, oldcombined, combined_ids, cards, directory):
+    """Check the separately reviewed bridge links without counting them as canonical citations."""
+    if not isinstance(crosswalk,dict) or crosswalk.get('file') != 'references/BERON-SOURCE-CROSSWALK.json':
+        raise ValueError('incremental separate crosswalk metadata missing')
+    raw=(directory/'BERON-SOURCE-CROSSWALK.json').read_bytes()
+    if hashlib.sha256(raw).hexdigest()!=crosswalk.get('sha256'):
+        raise ValueError('incremental separate crosswalk checksum differs')
+    record=json.loads(raw)
+    observation=record['metadata_observation']
+    if (record['schema_version']!=1 or record['edition']!=report['edition']
+            or record['prior_card_citation_audit_edition']!=old['edition']
+            or observation!=crosswalk['metadata_observation']
+            or observation['source']!=report['source']
+            or not re.fullmatch(r'[0-9a-f]{64}',observation['response_sha256'])
+            or observation['response_sha256']==report['source_response_sha256']
+            or crosswalk['included_in_standard_audit'] is not False):
+        raise ValueError('incremental separate crosswalk metadata differs')
+    try:
+        start,end=[datetime.fromisoformat(observation['checked_date']+'T'+t).replace(tzinfo=timezone.utc) for t in observation['utc_observation_interval']]
+        report_time=datetime.fromisoformat(report['checked_utc'])
+        if not start<=end<=report_time or record['checked_date']!=observation['checked_date']:
+            raise ValueError
+    except (ValueError,TypeError):
+        raise ValueError('incremental separate crosswalk observation time differs')
+    for key in ('navigation_nodes','content_nodes','leaf_nodes'):
+        if observation[key]!=old['metrics'][key] or observation[key]!=report['metrics'][key]:
+            raise ValueError('incremental separate crosswalk denominators differ')
+    for k,v in (('v130_cited_navigation_nodes','cited_cards_or_topics_ids'),('v130_cited_content_nodes','cited_content_ids'),('v130_cited_leaf_nodes','cited_leaf_ids')):
+        if observation[k]!=old['metrics'][v]:
+            raise ValueError('incremental separate crosswalk prior citation totals differ')
+    all_ids=set(); linked=set(); known={c['id']:c for c in cards}
+    for row in record['rows']:
+        i=row['source_id'];targets=row['card_ids']
+        if (type(i) is not int or i in all_ids or i in oldcombined
+                or row['source_url']!=f'https://beron.mon.bg/rechnik/{i}'
+                or row['status'] not in ('new_note','related','partial')
+                or not targets or len(set(targets))!=len(targets) or not set(targets)<=known.keys()):
+            raise ValueError('incremental separate crosswalk mapping differs')
+        all_ids.add(i)
+        if row['status']=='new_note':
+            if i not in reference_ids([known[t] for t in targets]):
+                raise ValueError('incremental separate crosswalk new note citation differs')
+            linked.add(i)
+    bridge=all_ids-linked
+    if (linked!=ids or bridge&combined_ids
+            or len(all_ids)!=old['metrics']['leaf_nodes']-old['metrics']['cited_leaf_ids']
+            or crosswalk['reviewed_previously_uncited_terminal_ids']!=len(all_ids)
+            or crosswalk['now_structured_card_ids']!=len(linked)
+            or crosswalk['bridge_only_ids']!=len(bridge)
+            or report['metrics']['leaf_nodes']-report['metrics']['cited_leaf_ids']!=len(bridge)):
+        raise ValueError('incremental separate crosswalk must not inflate structured citations')

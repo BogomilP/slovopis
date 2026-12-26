@@ -1,0 +1,1762 @@
+{
+  "method": "Reproducible offline file:// acceptance for the v0.6 BVFL browser and prior modes.\n\nRequires Python 3, Playwright Python package, and an already installed local\nChromium executable (or Playwright's installed Chromium). No installation,\nremote calls, test fixture downloads or model access are performed. Example:\npython -B tests/evaluate_v060_browser.py --browser /path/to/local/chromium\nThe optional --output path defaults to the current edition's report; never\noverwrites historical v0.5 evidence. All CLI operations use the checkout root.\n",
+  "tested_sha256": {
+    "Lexicon.html": "187be015f4c1be7ec636d346e6977383aaec68f752a3719ffa47b84d6386fe10",
+    "scripts/supplement-web.js": "3d7bda0e6be853fd77b96857eca2325f0ddfd74f76e364693ce6949b6b003fff",
+    "scripts/bvfl-web.js": "00d6356c13040e3f17c190c2bd711751b858d06e4b8ca1301dca7e058ca9ac1b",
+    "scripts/bgref.py": "0a9482669fb9f516f954e0033b2916731f023f73f1f01a98ab60b5344158837e",
+    "scripts/valency.py": "6abf833938f914d604be7f301d5e7d6717497eac3fbc4aa4316a2807bb7facf7",
+    "data/supplements/bvfl/browser.js": "a71cc9caa7a2c687d32cd3110578dfd42365a584fbbd8479c3d8f5364e8245c4",
+    "data/supplements/bvfl/frames.json.gz": "fc5ccc8f89e2500c8903e4c6d185317caf59ddc17ea5e15d8a4372f01c888749"
+  },
+  "checks": [
+    {
+      "name": "Legacy mode synonyms",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy mode define",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy mode spelling",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy mode affix",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy mode hyphen",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy mode frequency",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy mode morphology",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy mode transliterate",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy mode sense-context",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy mode terminology",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy mode iate-terms",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL говоря None None",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Three pages expose all 35 rows",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL говоря за None",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL говоря None изричам",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL говоря за изричам",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL бавя се None None",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL разчитам None None",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL lick%2:35:00:: None None",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL LICK%2:35:00:: None None",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL вися под None",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL върна се None None",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL говоря несъществуващ None",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL zzqx__unattested__!? None None",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "BVFL ГОВОРЯ None None",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Raw tree expands",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "384 px narrow layout with expanded raw tree",
+      "passed": true,
+      "details": {
+        "width": 384,
+        "height": 800
+      }
+    },
+    {
+      "name": "CSP connect-src none",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Source attribution, catalogue and license links",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Zero HTTP(S) requests",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero JS errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero failed resource requests",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "old_modes": [
+    {
+      "mode": "synonyms",
+      "query": "красив",
+      "expected_substring": "красив",
+      "source_label": "GPL-2.0-only",
+      "rows": 4,
+      "content_found": true,
+      "source_found": true,
+      "valency_filters_hidden": true,
+      "passed": true
+    },
+    {
+      "mode": "define",
+      "query": "остров",
+      "expected_substring": "остров",
+      "source_label": "CC BY 3.0",
+      "rows": 1,
+      "content_found": true,
+      "source_found": true,
+      "valency_filters_hidden": true,
+      "passed": true
+    },
+    {
+      "mode": "spelling",
+      "query": "книгите",
+      "expected_substring": "книга",
+      "source_label": "GPL-2.0-only",
+      "rows": 1,
+      "content_found": true,
+      "source_found": true,
+      "valency_filters_hidden": true,
+      "passed": true
+    },
+    {
+      "mode": "affix",
+      "query": "книга",
+      "expected_substring": "книги",
+      "source_label": "GPL-2.0-only",
+      "rows": 1,
+      "content_found": true,
+      "source_found": true,
+      "valency_filters_hidden": true,
+      "passed": true
+    },
+    {
+      "mode": "hyphen",
+      "query": "литература",
+      "expected_substring": "–",
+      "source_label": "GPL-2.0-only",
+      "rows": 4,
+      "content_found": true,
+      "source_found": true,
+      "valency_filters_hidden": true,
+      "passed": true
+    },
+    {
+      "mode": "frequency",
+      "query": "книга",
+      "expected_substring": "rank",
+      "source_label": "CC BY-SA 3.0",
+      "rows": 1,
+      "content_found": true,
+      "source_found": true,
+      "valency_filters_hidden": true,
+      "passed": true
+    },
+    {
+      "mode": "morphology",
+      "query": "КНИ́ГИТЕ",
+      "expected_substring": "Ncfp-y",
+      "source_label": "CC BY-SA 4.0",
+      "rows": 2,
+      "content_found": true,
+      "source_found": true,
+      "valency_filters_hidden": true,
+      "passed": true
+    },
+    {
+      "mode": "transliterate",
+      "query": "БЪЛГАРИЯ, София; Щъркел!",
+      "expected_substring": "BULGARIA, Sofia; Shtarkel!",
+      "source_label": "Bulgarian Transliteration Act",
+      "rows": 1,
+      "content_found": true,
+      "source_found": true,
+      "valency_filters_hidden": true,
+      "passed": true
+    },
+    {
+      "mode": "sense-context",
+      "query": "книга",
+      "expected_substring": "10060130913",
+      "source_label": "BulSemCor • CC BY-SA 4.0",
+      "rows": 10,
+      "content_found": true,
+      "source_found": true,
+      "valency_filters_hidden": true,
+      "passed": true
+    },
+    {
+      "mode": "terminology",
+      "query": "artificial intelligence",
+      "expected_substring": "изкуствен интелект",
+      "source_label": "EuroVoc 4.24 • EU COM_REUSE",
+      "rows": 2,
+      "content_found": true,
+      "source_found": true,
+      "valency_filters_hidden": true,
+      "passed": true
+    },
+    {
+      "mode": "iate-terms",
+      "query": "artificial intelligence",
+      "expected_substring": "изкуствен интелект",
+      "source_label": "IATE historical 2019",
+      "rows": 1,
+      "content_found": true,
+      "source_found": true,
+      "valency_filters_hidden": true,
+      "passed": true
+    }
+  ],
+  "valency_cases": [
+    {
+      "query": "говоря",
+      "preposition": null,
+      "gloss_contains": null,
+      "cli_status": "found",
+      "candidate_rows": 35,
+      "matched_rows": 35,
+      "cli_row_ids_and_match_types": [
+        [
+          "bvfl-2020:01131",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01132",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01133",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01134",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01135",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01136",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01137",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01138",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01139",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01140",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01141",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01142",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01143",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01144",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01145",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01146",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01147",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01148",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01149",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01150",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01151",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01152",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01153",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01154",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01155",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01156",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01157",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01158",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01159",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01160",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01161",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01162",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01163",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01164",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01165",
+          "exact_source_lemma"
+        ]
+      ],
+      "browser_row_ids_and_match_types": [
+        [
+          "bvfl-2020:01131",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01132",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01133",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01134",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01135",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01136",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01137",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01138",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01139",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01140",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01141",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01142",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01143",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01144",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01145",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01146",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01147",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01148",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01149",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01150",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01151",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01152",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01153",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01154",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01155",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01156",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01157",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01158",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01159",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01160",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01161",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01162",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01163",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01164",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01165",
+          "exact_source_lemma"
+        ]
+      ],
+      "page_counts": [
+        12,
+        12,
+        11
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "говоря",
+      "preposition": "за",
+      "gloss_contains": null,
+      "cli_status": "found",
+      "candidate_rows": 35,
+      "matched_rows": 7,
+      "cli_row_ids_and_match_types": [
+        [
+          "bvfl-2020:01134",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01135",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01144",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01145",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01146",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01147",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01148",
+          "exact_source_lemma"
+        ]
+      ],
+      "browser_row_ids_and_match_types": [
+        [
+          "bvfl-2020:01134",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01135",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01144",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01145",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01146",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01147",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01148",
+          "exact_source_lemma"
+        ]
+      ],
+      "page_counts": [
+        7
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "говоря",
+      "preposition": null,
+      "gloss_contains": "изричам",
+      "cli_status": "found",
+      "candidate_rows": 35,
+      "matched_rows": 13,
+      "cli_row_ids_and_match_types": [
+        [
+          "bvfl-2020:01131",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01132",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01133",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01134",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01135",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01136",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01137",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01138",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01139",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01140",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01141",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01142",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01143",
+          "exact_source_lemma"
+        ]
+      ],
+      "browser_row_ids_and_match_types": [
+        [
+          "bvfl-2020:01131",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01132",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01133",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01134",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01135",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01136",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01137",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01138",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01139",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01140",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01141",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01142",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01143",
+          "exact_source_lemma"
+        ]
+      ],
+      "page_counts": [
+        12,
+        1
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "говоря",
+      "preposition": "за",
+      "gloss_contains": "изричам",
+      "cli_status": "found",
+      "candidate_rows": 35,
+      "matched_rows": 2,
+      "cli_row_ids_and_match_types": [
+        [
+          "bvfl-2020:01134",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01135",
+          "exact_source_lemma"
+        ]
+      ],
+      "browser_row_ids_and_match_types": [
+        [
+          "bvfl-2020:01134",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01135",
+          "exact_source_lemma"
+        ]
+      ],
+      "page_counts": [
+        2
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "бавя се",
+      "preposition": null,
+      "gloss_contains": null,
+      "cli_status": "found",
+      "candidate_rows": 11,
+      "matched_rows": 11,
+      "cli_row_ids_and_match_types": [
+        [
+          "bvfl-2020:00001",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00002",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00003",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00004",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00005",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00006",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00007",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00008",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00009",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00010",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00011",
+          "explicit_optional_reflexive_alias"
+        ]
+      ],
+      "browser_row_ids_and_match_types": [
+        [
+          "bvfl-2020:00001",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00002",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00003",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00004",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00005",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00006",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00007",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00008",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00009",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00010",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00011",
+          "explicit_optional_reflexive_alias"
+        ]
+      ],
+      "page_counts": [
+        11
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "разчитам",
+      "preposition": null,
+      "gloss_contains": null,
+      "cli_status": "found",
+      "candidate_rows": 13,
+      "matched_rows": 13,
+      "cli_row_ids_and_match_types": [
+        [
+          "bvfl-2020:07846",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07847",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07848",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07849",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07850",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07851",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07852",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07853",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07854",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:07855",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:07856",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:07857",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:07858",
+          "explicit_optional_reflexive_alias"
+        ]
+      ],
+      "browser_row_ids_and_match_types": [
+        [
+          "bvfl-2020:07846",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07847",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07848",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07849",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07850",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07851",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07852",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07853",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:07854",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:07855",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:07856",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:07857",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:07858",
+          "explicit_optional_reflexive_alias"
+        ]
+      ],
+      "page_counts": [
+        12,
+        1
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "lick%2:35:00::",
+      "preposition": null,
+      "gloss_contains": null,
+      "cli_status": "found",
+      "candidate_rows": 2,
+      "matched_rows": 2,
+      "cli_row_ids_and_match_types": [
+        [
+          "bvfl-2020:00061",
+          "exact_source_wordnet_key"
+        ],
+        [
+          "bvfl-2020:00062",
+          "exact_source_wordnet_key"
+        ]
+      ],
+      "browser_row_ids_and_match_types": [
+        [
+          "bvfl-2020:00061",
+          "exact_source_wordnet_key"
+        ],
+        [
+          "bvfl-2020:00062",
+          "exact_source_wordnet_key"
+        ]
+      ],
+      "page_counts": [
+        2
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "LICK%2:35:00::",
+      "preposition": null,
+      "gloss_contains": null,
+      "cli_status": "not_found",
+      "candidate_rows": 0,
+      "matched_rows": 0,
+      "cli_row_ids_and_match_types": [],
+      "browser_row_ids_and_match_types": [],
+      "page_counts": [
+        0
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "вися",
+      "preposition": "под",
+      "gloss_contains": null,
+      "cli_status": "found",
+      "candidate_rows": 12,
+      "matched_rows": 2,
+      "cli_row_ids_and_match_types": [
+        [
+          "bvfl-2020:00508",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:00509",
+          "exact_source_lemma"
+        ]
+      ],
+      "browser_row_ids_and_match_types": [
+        [
+          "bvfl-2020:00508",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:00509",
+          "exact_source_lemma"
+        ]
+      ],
+      "page_counts": [
+        2
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "върна се",
+      "preposition": null,
+      "gloss_contains": null,
+      "cli_status": "found",
+      "candidate_rows": 29,
+      "matched_rows": 29,
+      "cli_row_ids_and_match_types": [
+        [
+          "bvfl-2020:00972",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00973",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00974",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00975",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00976",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00977",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00978",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00979",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00980",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00981",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00982",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00983",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00984",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00985",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00986",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00987",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00988",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00989",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00990",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00991",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00992",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00993",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00994",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00995",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00996",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00997",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00998",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00999",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:01000",
+          "explicit_optional_reflexive_alias"
+        ]
+      ],
+      "browser_row_ids_and_match_types": [
+        [
+          "bvfl-2020:00972",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00973",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00974",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00975",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00976",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00977",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00978",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00979",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00980",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00981",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00982",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00983",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00984",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00985",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00986",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00987",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00988",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00989",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00990",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00991",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00992",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00993",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00994",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00995",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00996",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00997",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00998",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:00999",
+          "explicit_optional_reflexive_alias"
+        ],
+        [
+          "bvfl-2020:01000",
+          "explicit_optional_reflexive_alias"
+        ]
+      ],
+      "page_counts": [
+        12,
+        12,
+        5
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "говоря",
+      "preposition": "несъществуващ",
+      "gloss_contains": null,
+      "cli_status": "no_matching_frames",
+      "candidate_rows": 35,
+      "matched_rows": 0,
+      "cli_row_ids_and_match_types": [],
+      "browser_row_ids_and_match_types": [],
+      "page_counts": [
+        0
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "zzqx__unattested__!?",
+      "preposition": null,
+      "gloss_contains": null,
+      "cli_status": "not_found",
+      "candidate_rows": 0,
+      "matched_rows": 0,
+      "cli_row_ids_and_match_types": [],
+      "browser_row_ids_and_match_types": [],
+      "page_counts": [
+        0
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    },
+    {
+      "query": "ГОВОРЯ",
+      "preposition": null,
+      "gloss_contains": null,
+      "cli_status": "found",
+      "candidate_rows": 35,
+      "matched_rows": 35,
+      "cli_row_ids_and_match_types": [
+        [
+          "bvfl-2020:01131",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01132",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01133",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01134",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01135",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01136",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01137",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01138",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01139",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01140",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01141",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01142",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01143",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01144",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01145",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01146",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01147",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01148",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01149",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01150",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01151",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01152",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01153",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01154",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01155",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01156",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01157",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01158",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01159",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01160",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01161",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01162",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01163",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01164",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01165",
+          "exact_source_lemma"
+        ]
+      ],
+      "browser_row_ids_and_match_types": [
+        [
+          "bvfl-2020:01131",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01132",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01133",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01134",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01135",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01136",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01137",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01138",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01139",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01140",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01141",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01142",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01143",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01144",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01145",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01146",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01147",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01148",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01149",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01150",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01151",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01152",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01153",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01154",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01155",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01156",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01157",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01158",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01159",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01160",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01161",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01162",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01163",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01164",
+          "exact_source_lemma"
+        ],
+        [
+          "bvfl-2020:01165",
+          "exact_source_lemma"
+        ]
+      ],
+      "page_counts": [
+        12,
+        12,
+        11
+      ],
+      "raw_tree_attributes_match": true,
+      "row_id_and_match_types_match": true,
+      "status_counts_match": true,
+      "status_outcome_match": true,
+      "passed": true
+    }
+  ],
+  "offline_browser": true,
+  "browser_version": "158.0.8127.0",
+  "functional_passed": 32,
+  "functional_total": 32,
+  "old_modes_passed": 11,
+  "valency_cases_passed": 13
+}

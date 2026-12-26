@@ -1,0 +1,39 @@
+{
+  "status": "Two new independently authored targeted clarifications only. Other 20 residual source IDs are related or partial crosswalk evidence, not new cards or official full-page coverage. All 23 individual references checked. Prior 574 canonical cards and aliases exact preserved. The negative ni participle wording was narrowed to the exact source-supported class (past active participles) before any independent testing.",
+  "checked_date": "2026-12-26",
+  "new_count": 2,
+  "new_card_reviews": [
+    {
+      "id": "cap-v140-standalone-heading-table",
+      "validation": "Verified exact public primary БЕРОН /1122 §44, /1133 §46, cross-reference /3277 §126.3.1. Original practical clarification and example. Both 1122 and 1133 are terminal content references.",
+      "distinctness": "Existing layout-heading-period /3083 and layout-subtitle /3109 focus on punctuation/layout and do not state initial capital for independent title/subtitle. layout-table-cell /3277 explicitly covers short labels with capital but cautions about longer text, leaving narrow opportunity to separate initial capital from final-mark and data-preservation issues. One consolidated card, not separate duplicates.",
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/1122",
+        "https://beron.mon.bg/rechnik/1133",
+        "https://beron.mon.bg/rechnik/3083",
+        "https://beron.mon.bg/rechnik/3109",
+        "https://beron.mon.bg/rechnik/3277"
+      ]
+    },
+    {
+      "id": "comp-v140-ni-predicate",
+      "validation": {
+        "source_id": 1729,
+        "disposition": "new specific scope extension",
+        "existing_ids": [
+          "compound-ni-word"
+        ],
+        "new_id": "comp-v140-ni-predicate",
+        "scope": "Historical card only demonstrates noun names versus negative pronouns/adverbs; source explicitly extends separate particle to predicates, qualities, and verbal forms. New practical guidance isolates this missing non-nominal scope. No source example list reproduced.",
+        "checked_date": "2026-12-26",
+        "source_url": "https://beron.mon.bg/rechnik/1729",
+        "source_status": "Public individual rule page, actual terminal content verified."
+      },
+      "editorial_adjustment": "Precised past active participle class instead of unqualified participle; original added example. Independently checked source /1729.",
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/1729"
+      ]
+    }
+  ],
+  "crosswalk": "references/BERON-SOURCE-CROSSWALK.json"
+}

@@ -1,4 +1,4 @@
-# 0.13.0 — scope and road to a comprehensive reference
+# 0.14.0 — scope and road to a comprehensive reference
 
 ## Why focus on text formatting?
 The retained 0.2.0 formatting work makes the official [БЕРОН text-formatting landing page](https://beron.mon.bg/rechnik/3080) navigable offline through independently authored guidance. `section 3080` and `bg_section {"query":"3080"}` return all 73 local cards in its mapped scope, first the overview. The official landing page links 30 destinations; the project maps each of these plus five further rule pages. [FORMATTING-COVERAGE.json](FORMATTING-COVERAGE.json) gives exact mapping, card IDs and counts. Text-formatting authors' choice of paragraphing, editorial house style and type conventions are not all prescriptions; the notes identify particular circumstances and preserve examples. `Lexicon.html` is a separate offline view of the new open lexical evidence. `START.html` still provides all old and new editorial cards.
@@ -57,3 +57,8 @@ Substantive improvement to optional deterministic candidate retrieval; all 530 c
 ## 0.13.0 contextual writing and source access boundaries
 
 44 distinct source-checked original notes (574 total), 31 topic pointers and all nine licensed supplements unchanged. Grammar agreement/form and lexical exceptions, clause/conjunction boundaries, capitalization and compound-writing, allowed lexical variants. Cumulative citation audit 263/339, 259/321 content and 243/266 leaves; six new terminal references verified without fresh complete outline enumeration. Many unlinked official topics overlap already represented facts. Classic and explicit fielded ranking and optional classic E5 formulas are unchanged, though expanded corpus can shift rankings. No model-specific tuning or automatic edit authorization. No new source or benchmark body included. Separate source investigations identified UD Bulgarian BTB noncommercial license and BulEnAC open-license archive access gap; no source corpus acquired. Full official data and linguist validation remain material gates.
+
+
+## 0.14.0 exact-source bridge, not duplicate rules
+
+All 23 residual terminal references assessed; two distinct new original notes, 576 total and 3 new card-linked sources. Standard cumulative citation 266/339, 262/321 content, 246/266 leaves. Other 20 are separately verified related/partial bridges to prior notes for exact-source navigation. They are outside structured citation metrics. No complete source body, official title/outline list, lexicon, all inflections/audio, source exceptions or complete official rule content. Map status does not establish full normative coverage. Same nine independent licensed supplements and 22 read-only MCP tools; natural ranking formulas unchanged. The source and linguist-validation prerequisites remain decisive.

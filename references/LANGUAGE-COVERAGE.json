@@ -2494,10 +2494,11 @@
         "cap-v130-nobel-derived-use",
         "cap-v130-resort-settlement-name",
         "cap-v130-title-possessive-component",
-        "cap-v130-two-author-adjective"
+        "cap-v130-two-author-adjective",
+        "cap-v140-standalone-heading-table"
       ],
-      "count": 67,
-      "new_card_count": 43,
+      "count": 68,
+      "new_card_count": 44,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/821",
         "https://beron.mon.bg/rechnik/901",
@@ -2581,7 +2582,12 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nazvaniya-na-astronomicheski-obekti-i-prirodni-yavleniya-szvezdie-orion-uragant-katrina-6",
         "https://beron.mon.bg/rechnik/1100",
         "https://beron.mon.bg/rechnik/1485",
-        "https://beron.mon.bg/rechnik/1511"
+        "https://beron.mon.bg/rechnik/1511",
+        "https://beron.mon.bg/rechnik/1122",
+        "https://beron.mon.bg/rechnik/1133",
+        "https://beron.mon.bg/rechnik/3083",
+        "https://beron.mon.bg/rechnik/3109",
+        "https://beron.mon.bg/rechnik/3277"
       ],
       "areas": [
         {
@@ -2962,6 +2968,27 @@
             "cap-v130-two-author-adjective"
           ],
           "count": 7
+        },
+        {
+          "label": "Начални главни букви в заглавия и таблици · 0.14",
+          "new_card_ids": [
+            "cap-v140-standalone-heading-table"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/1122",
+            "https://beron.mon.bg/rechnik/1133",
+            "https://beron.mon.bg/rechnik/3083",
+            "https://beron.mon.bg/rechnik/3109",
+            "https://beron.mon.bg/rechnik/3277"
+          ],
+          "gaps": [
+            "A narrow text-formatting clarification; the 73-note base formatting desk remains unchanged. Preserve literal codes and exact data."
+          ],
+          "card_ids": [
+            "cap-v140-standalone-heading-table"
+          ],
+          "count": 1
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -3038,10 +3065,11 @@
         "comp-v130-future-adverbs",
         "comp-v130-language-speaking-participle",
         "comp-v130-omega-numeric-label",
-        "comp-v130-member-state-apposition"
+        "comp-v130-member-state-apposition",
+        "comp-v140-ni-predicate"
       ],
-      "count": 70,
-      "new_card_count": 43,
+      "count": 71,
+      "new_card_count": 44,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/1213",
         "https://beron.mon.bg/rechnik/1227",
@@ -3118,7 +3146,8 @@
         "https://beron.mon.bg/rechnik/1264",
         "https://beron.mon.bg/rechnik/1300",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/315",
-        "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/888"
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/888",
+        "https://beron.mon.bg/rechnik/1729"
       ],
       "areas": [
         {
@@ -3511,6 +3540,23 @@
             "comp-v130-member-state-apposition"
           ],
           "count": 8
+        },
+        {
+          "label": "Отделно изписване на ни при действие и качество · 0.14",
+          "new_card_ids": [
+            "comp-v140-ni-predicate"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/1729"
+          ],
+          "gaps": [
+            "Selected expansion of separate ni before predicates, participles and gerunds; verify particular negative pronoun/adverb forms."
+          ],
+          "card_ids": [
+            "comp-v140-ni-predicate"
+          ],
+          "count": 1
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -4753,9 +4799,10 @@
         "cap-v130-nobel-derived-use",
         "cap-v130-resort-settlement-name",
         "cap-v130-title-possessive-component",
-        "cap-v130-two-author-adjective"
+        "cap-v130-two-author-adjective",
+        "cap-v140-standalone-heading-table"
       ],
-      "count": 67,
+      "count": 68,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "818": {
@@ -4827,9 +4874,10 @@
         "cap-v130-nobel-derived-use",
         "cap-v130-resort-settlement-name",
         "cap-v130-title-possessive-component",
-        "cap-v130-two-author-adjective"
+        "cap-v130-two-author-adjective",
+        "cap-v140-standalone-heading-table"
       ],
-      "count": 67,
+      "count": 68,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "compounds": {
@@ -4904,9 +4952,10 @@
         "comp-v130-future-adverbs",
         "comp-v130-language-speaking-participle",
         "comp-v130-omega-numeric-label",
-        "comp-v130-member-state-apposition"
+        "comp-v130-member-state-apposition",
+        "comp-v140-ni-predicate"
       ],
-      "count": 70,
+      "count": 71,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "1213": {
@@ -4981,9 +5030,10 @@
         "comp-v130-future-adverbs",
         "comp-v130-language-speaking-participle",
         "comp-v130-omega-numeric-label",
-        "comp-v130-member-state-apposition"
+        "comp-v130-member-state-apposition",
+        "comp-v140-ni-predicate"
       ],
-      "count": 70,
+      "count": 71,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "names": {
@@ -5211,5 +5261,335 @@
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     }
   },
-  "unique_new_card_count": 276
+  "unique_new_card_count": 278,
+  "source_crosswalk": {
+    "93": {
+      "source_id": 93,
+      "source_url": "https://beron.mon.bg/rechnik/93",
+      "status": "partial",
+      "group": "punctuation",
+      "topic_bg": "Знаци: към коя конкретна функция да се насоча?",
+      "card_ids": [
+        "quote",
+        "question-exclaim",
+        "semicolon",
+        "parenthesis",
+        "terminal-ellipsis-combined",
+        "punct-comma-adversative",
+        "punct-dash-detached",
+        "punct-colon-clarifying-clause"
+      ],
+      "scope_note_bg": "Тази препратка е обща класификация, не правило за един определен контекст. Избери бележка според знака и синтактичната задача; тук няма пълен официален списък.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "479": {
+      "source_id": 479,
+      "source_url": "https://beron.mon.bg/rechnik/479",
+      "status": "partial",
+      "group": "grammar",
+      "topic_bg": "Обичайното -а в бройната форма",
+      "card_ids": [
+        "gram-count-ending",
+        "gram-v130-count-meter-instrument"
+      ],
+      "scope_note_bg": "При типично мъжко нелично съществително с основа на съгласна бройната форма има -а (два прозореца, три плика). За установените -я форми и други особености провери конкретната дума; примерите не са пълен речник на изключенията.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "549": {
+      "source_id": 549,
+      "source_url": "https://beron.mon.bg/rechnik/549",
+      "status": "related",
+      "group": "grammar",
+      "topic_bg": "Деепричастие: образуване, извършител, време",
+      "card_ids": [
+        "gram-gerund-subject",
+        "gram-gerund-time",
+        "gram-v110-gerund-aspect"
+      ],
+      "scope_note_bg": "Ориентирът съчетава образуване от несвършен глагол на -ейки или -айки с общ извършител и съпътстващо действие. Провери смисъла на конкретната конструкция; не поправяй всяка форма на -йки механично.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "982": {
+      "source_id": 982,
+      "source_url": "https://beron.mon.bg/rechnik/982",
+      "status": "related",
+      "group": "capitalization",
+      "topic_bg": "Обикновена посока като прилагателно",
+      "card_ids": [
+        "cap-direction-region"
+      ],
+      "scope_note_bg": "Различи обикновено прилагателно за посока от утвърдено географско собствено име.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "996": {
+      "source_id": 996,
+      "source_url": "https://beron.mon.bg/rechnik/996",
+      "status": "related",
+      "group": "capitalization",
+      "topic_bg": "Име на парична единица в обикновен текст",
+      "card_ids": [
+        "cap-measure-currency"
+      ],
+      "scope_note_bg": "Названието на единицата не е същото като условния ѝ код или знак; не налагай главни букви от кода върху думата.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "1017": {
+      "source_id": 1017,
+      "source_url": "https://beron.mon.bg/rechnik/1017",
+      "status": "related",
+      "group": "capitalization",
+      "topic_bg": "Общи названия на учения и движения",
+      "card_ids": [
+        "cap-art-religion",
+        "cap-v090-religious-sacred-name"
+      ],
+      "scope_note_bg": "Различи нарицателното название на философско, религиозно или обществено течение от собствено име на организация или документ. Провери точното име при конкретен случай.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "1122": {
+      "source_id": 1122,
+      "source_url": "https://beron.mon.bg/rechnik/1122",
+      "status": "new_note",
+      "group": "capitalization",
+      "topic_bg": "Начална буква на самостоятелно заглавие",
+      "card_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-heading-period",
+        "layout-subtitle",
+        "layout-heading-multiple"
+      ],
+      "scope_note_bg": "Новата бележка изрично уточнява главната начална буква при самостоятелно заглавие и подзаглавие; оформянето и крайните знаци са отделни решения.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "1126": {
+      "source_id": 1126,
+      "source_url": "https://beron.mon.bg/rechnik/1126",
+      "status": "related",
+      "group": "formatting",
+      "topic_bg": "Начална буква на сценично указание",
+      "card_ids": [
+        "stage-manner",
+        "stage-middle-end"
+      ],
+      "scope_note_bg": "Мястото на указанието спрямо името и произнесената реплика определя начина на оформяне; не използвай един шаблон за всички ремарки.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "1133": {
+      "source_id": 1133,
+      "source_url": "https://beron.mon.bg/rechnik/1133",
+      "status": "new_note",
+      "group": "capitalization",
+      "topic_bg": "Начална буква в табличен текст",
+      "card_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-table-cell"
+      ],
+      "scope_note_bg": "Новата бележка отделя началната буква на самостоятелния текст в таблично поле от крайната пунктуация и точното запазване на технически данни.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "1137": {
+      "source_id": 1137,
+      "source_url": "https://beron.mon.bg/rechnik/1137",
+      "status": "related",
+      "group": "formatting",
+      "topic_bg": "Етикет или обяснителен текст в графика",
+      "card_ids": [
+        "layout-diagram-label",
+        "layout-list-long-items",
+        "layout-list-grammar"
+      ],
+      "scope_note_bg": "Краткият графичен етикет и самостоятелното обяснително изречение не изискват един и същ модел за начална буква и краен знак.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "1549": {
+      "source_id": 1549,
+      "source_url": "https://beron.mon.bg/rechnik/1549",
+      "status": "related",
+      "group": "compounds",
+      "topic_bg": "Свързани наречия като установена дума",
+      "card_ids": [
+        "compound-repeat-adverb"
+      ],
+      "scope_note_bg": "Различи съчетание от равноправни наречни основи от свободно повторение в изречението; не поставяй дефис по слух.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "1574": {
+      "source_id": 1574,
+      "source_url": "https://beron.mon.bg/rechnik/1574",
+      "status": "related",
+      "group": "compounds",
+      "topic_bg": "Две съществителни: независима първа дума",
+      "card_ids": [
+        "compound-noun-head-first",
+        "comp-v130-member-state-apposition"
+      ],
+      "scope_note_bg": "Провери дали първото съществително е независимо, може да се изменя и се пояснява от второто; различи свободната група от установено сложно название.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "1619": {
+      "source_id": 1619,
+      "source_url": "https://beron.mon.bg/rechnik/1619",
+      "status": "related",
+      "group": "compounds",
+      "topic_bg": "Произнесени имена на букви в чуждо собствено название",
+      "card_ids": [
+        "cap-v070-spoken-initial-name"
+      ],
+      "scope_note_bg": "Различи словесното изписване на чуждите буквени имена в собствено название от обичайното графично инициално съкращение.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "1623": {
+      "source_id": 1623,
+      "source_url": "https://beron.mon.bg/rechnik/1623",
+      "status": "related",
+      "group": "compounds",
+      "topic_bg": "Свободно наречно пояснение към качество",
+      "card_ids": [
+        "compound-adj-adverb"
+      ],
+      "scope_note_bg": "Установено сложно прилагателно и независимо наречие пред прилагателно или причастие не се изписват задължително по един и същ начин.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "1635": {
+      "source_id": 1635,
+      "source_url": "https://beron.mon.bg/rechnik/1635",
+      "status": "related",
+      "group": "compounds",
+      "topic_bg": "Многословно свързващо съчетание",
+      "card_ids": [
+        "compound-conjunction-sense",
+        "usage-v050-temporal-conjunction",
+        "punct-comma-complex-conjunction"
+      ],
+      "scope_note_bg": "Провери дали цялото съчетание изпълнява съюзна функция, но не сливай частите само заради общата функция. Запетаите около съчетанието са отделен синтактичен въпрос.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "1729": {
+      "source_id": 1729,
+      "source_url": "https://beron.mon.bg/rechnik/1729",
+      "status": "new_note",
+      "group": "compounds",
+      "topic_bg": "Отрицателно ни при действие или качество",
+      "card_ids": [
+        "comp-v140-ni-predicate",
+        "compound-ni-word"
+      ],
+      "scope_note_bg": "Новата бележка изрично обхваща глаголни форми, качества, минали деятелни причастия и деепричастия; готовите отрицателни местоимения и наречия се проверяват отделно.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "2398": {
+      "source_id": 2398,
+      "source_url": "https://beron.mon.bg/rechnik/2398",
+      "status": "related",
+      "group": "punctuation",
+      "topic_bg": "Въвеждане на произнесена реплика",
+      "card_ids": [
+        "turn",
+        "format-quote-intro"
+      ],
+      "scope_note_bg": "Въведение, което действително обявява пряката реч, се отличава от самостоятелно приключило авторово действие.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "2404": {
+      "source_id": 2404,
+      "source_url": "https://beron.mon.bg/rechnik/2404",
+      "status": "related",
+      "group": "punctuation",
+      "topic_bg": "Повествование с полупряка мисъл след двоеточие",
+      "card_ids": [
+        "free-indirect-colon",
+        "speech-switch"
+      ],
+      "scope_note_bg": "Разграничавай полупряката мисъл, включена в авторовия текст, от самостоятелна дословна реплика. Не преобразувай механично едната в другата.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "2647": {
+      "source_id": 2647,
+      "source_url": "https://beron.mon.bg/rechnik/2647",
+      "status": "related",
+      "group": "punctuation",
+      "topic_bg": "Авторово пояснение след или между части на реплика",
+      "card_ids": [
+        "tag",
+        "interrupt"
+      ],
+      "scope_note_bg": "Двете бележки разграничават пояснение след репликата, вмъкване в едно изречение и вмъкване между две изречения. Позицията на тирето зависи от точната конструкция.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "2823": {
+      "source_id": 2823,
+      "source_url": "https://beron.mon.bg/rechnik/2823",
+      "status": "related",
+      "group": "punctuation",
+      "topic_bg": "Десетична стойност и цифров запис",
+      "card_ids": [
+        "punct-numeric-decimal"
+      ],
+      "scope_note_bg": "Точка е допустима в запис на десетична дроб; разгледай и конкретния конвенционален формат. Не подменяй автоматично знака в код, документ или числови данни.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "2830": {
+      "source_id": 2830,
+      "source_url": "https://beron.mon.bg/rechnik/2830",
+      "status": "related",
+      "group": "punctuation",
+      "topic_bg": "Точка, когато цифрата означава редност",
+      "card_ids": [
+        "punct-numeric-ordinal",
+        "comp-v100-numeric-inflection"
+      ],
+      "scope_note_bg": "При арабска цифра сравни графичното отбелязване на редност с модела за буквеното окончание; не отъждествявай редност с номер като идентификатор.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "2846": {
+      "source_id": 2846,
+      "source_url": "https://beron.mon.bg/rechnik/2846",
+      "status": "related",
+      "group": "formatting",
+      "topic_bg": "Пунктуационен маркер на рубрика",
+      "card_ids": [
+        "layout-list-marker"
+      ],
+      "scope_note_bg": "Съществуващата бележка обхваща маркери с арабски или римски цифри и малки или главни букви; избери последователен формат.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    },
+    "2957": {
+      "source_id": 2957,
+      "source_url": "https://beron.mon.bg/rechnik/2957",
+      "status": "related",
+      "group": "compounds",
+      "topic_bg": "Дефис при степенуване и установени сложни думи",
+      "card_ids": [
+        "compound-degree-emphasis",
+        "compound-noun-head-first",
+        "compound-equal-adj",
+        "orth-abbrev-space"
+      ],
+      "scope_note_bg": "Дефисът при сравнителни и превъзходни прилагателни и наречия е различна функция от дефиса в установени сложни думи. За конкретна сложна дума провери модела и речниковата форма.",
+      "checked_date": "2026-12-26",
+      "authority": "Independent, selective evidence mapping from a checked public reference to local original notes. Not an official source transcription or an assertion of complete factual coverage."
+    }
+  }
 }

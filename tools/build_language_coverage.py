@@ -1,8 +1,10 @@
 """Generate broad thematic coverage registry from independently reviewed source cards."""
 from pathlib import Path
-import json
+import json,sys
 P=Path(__file__).resolve().parents[1];R=P/'references';D=P/'data'
 def load(n):return json.loads((R/n).read_text(encoding='utf-8'))
+sys.path.insert(0,str(P/'scripts'))
+from source_crosswalk import compile_crosswalk
 source=load('COVERAGE-AREAS.json')
 cards={x['id']:x for x in load('editorial-cards.json')}
 groups={}; sections={}
@@ -22,6 +24,9 @@ for key,group in source['groups'].items():
         assert alias not in sections
         sections[alias]={'group':key,'card_ids':ids,'count':len(ids),'scope':entry['scope']}
 result={'edition':source['edition'],'status':source['scope'],'groups':groups,'sections':sections,'unique_new_card_count':len({i for g in groups.values() for a in g['areas'] for i in a['new_card_ids']})}
+crosswalk_path=R/'BERON-SOURCE-CROSSWALK.json'
+if crosswalk_path.is_file():
+    result['source_crosswalk']=compile_crosswalk(load('BERON-SOURCE-CROSSWALK.json'),cards,groups)
 (R/'LANGUAGE-COVERAGE.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 (D/'language-scope.js').write_text('BGLOAD("language-scope",'+json.dumps(result,ensure_ascii=False,separators=(',',':'))+');\n',encoding='utf-8')
 # Keep the release and browser stats in sync as editorial or supplemental inputs evolve.

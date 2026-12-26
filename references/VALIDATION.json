@@ -1,29 +1,35 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "checked_date": "2026-12-26",
   "unit_and_protocol_tests": {
-    "total": 133,
-    "passed_with_verified_optional_inputs": 133,
+    "total": 140,
+    "passed_with_verified_optional_inputs": 140,
     "failed": 0,
     "skipped_optional_inputs": 0,
-    "duration_seconds_all": 95.927,
+    "duration_seconds_all": 95.436,
+    "base_expected_optional_skips": 8,
     "command": "python -B -m unittest discover -s tests -p test_*.py -v",
-    "scope": "Cloud Linux x86-64, no provider or network calls, approved pinned local optional source archives and E5 model.",
-    "new_tests": 4,
-    "base_expected_optional_skips": 8
+    "scope": "Cloud Linux x86-64, no provider/network calls in test; local verified licensed raw test archives and pinned E5.",
+    "new_tests": 7,
+    "exact_source_crosswalk_contract_tests": 4,
+    "source_audit_dedicated_tests": 13,
+    "test_first": "Initial new crosswalk tests failed because no source_crosswalk runtime existed; implemented strictly exact additive mapping and all passed. Earlier assertions preserved against immutable archived reports/card prefixes."
   },
   "browser": {
     "ranking_acceptance": 21,
-    "source_audit_acceptance": 27,
+    "source_crosswalk_acceptance": 21,
+    "source_audit_acceptance": 28,
     "legacy_valency": 32,
-    "total_passed": 80,
-    "total_checks": 80,
-    "full_browser_python_rank_score_confidence_why_advisory_scope_and_mode_parity": 954,
-    "unscoped_classic": 403,
-    "unscoped_fielded": 403,
-    "scoped_classic": 58,
-    "scoped_fielded": 58,
+    "total_passed": 102,
+    "total_checks": 102,
+    "full_browser_python_rank_score_confidence_why_advisory_scope_and_mode_parity": 942,
+    "unscoped_classic": 429,
+    "unscoped_fielded": 429,
+    "scoped_classic": 26,
+    "scoped_fielded": 26,
     "technical_contract_probes_each_mode": 16,
+    "source_crosswalk_exact_id_and_url_rules_and_coverage_parity": 92,
+    "standalone_crosswalk_source_links_and_rows": 23,
     "live_dom_probes": 36,
     "prior_lexicon_modes": 11,
     "valency_full_row_and_tree_parity_cases": 13,
@@ -32,55 +38,61 @@
     "javascript_errors": 0,
     "narrow_px": 384,
     "report_sha256": {
-      "V130-BROWSER-RANKING-ACCEPTANCE.json": "37ea44f4c7e8104900e7d3fea319188c7a99dd4804fd9a8b785d4f442c7d8b96",
-      "V130-AUDIT-BROWSER-ACCEPTANCE.json": "bde73fcd102e15e9c208f9d0a93c0951a2971ceea9fe22a17164e69f21a5a59f",
-      "V130-BROWSER-VALENCY-REGRESSION.json": "06b3748ab992199bd4d9db449040d3a9d401e8f53fd74f75f96f71dfacf8cb0f"
+      "V140-BROWSER-RANKING-ACCEPTANCE.json": "1cc430cbff75004e629caf5edcafed5487668e4644193a00234de12f5a9f04a4",
+      "V140-CROSSWALK-BROWSER-ACCEPTANCE.json": "b07a4f22d86562d4f938c9281646f83fff64fa92dd714243378a252d2028bdff",
+      "V140-AUDIT-BROWSER-ACCEPTANCE.json": "b858621c1b0603a6b011336fbec1048e96ac7be46aec08c0b2310f13999fea5b",
+      "V140-BROWSER-VALENCY-REGRESSION.json": "fa8c5f45179028f83de2d72ec0b53aeb84c9428ef5f5ee39b80885dae4992cd7"
     },
     "runner_sha256": {
-      "evaluate_v130_browser_ranking.py": "798540fbc863d82b541ccd1a7659043ee3824764da015e04e9546d28fded39ef",
-      "evaluate_v130_audit_browser.py": "fc46caeba13af9eb930ca68882069a20e2b7372633bb2f07318a2bc4c7640925"
+      "evaluate_v140_browser_ranking.py": "481f260d9a70903fef19a662619c4a54d9dac40cc2ed3700249123393ccae2a6",
+      "evaluate_v140_crosswalk_browser.py": "45905220aa09e52b5b66a83311db597d9ef58f4b916c3a74755ccdebd4056864",
+      "evaluate_v140_audit_browser.py": "822996b782cdfad6075daec2119e120b39ca2e98a48a00b97a4bfa4a1fbc390b"
     },
-    "first_runs_passed": true
+    "initial_audit_assertion_correction": "Initial 27/28 passed; visible-text harness was overstrict about individually naming archived v0.10/0.11/0.12. Corrected QA-only expectation to the actually accurate cumulative v0.9 baseline/archived v0.13 wording, independently verifying all five exact archived increments. No runtime change.",
+    "initial_audit_report_sha256": "54baa911482ebce96bc027c09156a5e7ae292038028e512d31d2cc1416bf8e22"
   },
   "pdf": {
-    "pages": 277,
-    "link_annotations": 804,
-    "distinct_uris": 527,
-    "all_card_ids_and_same_page_main_and_supporting_urls_verified": 574,
-    "audit_page": 269,
+    "pages": 282,
+    "link_annotations": 833,
+    "distinct_uris": 550,
+    "all_card_ids_and_same_page_main_and_supporting_urls_verified": 576,
+    "audit_page": 270,
+    "source_crosswalk_pages": [
+      271,
+      272,
+      273,
+      274
+    ],
+    "source_crosswalk_exact_urls_verified": 23,
     "out_of_bounds_spans_or_links": 0,
     "embedded_notices": [
       "DejaVu-notice.txt",
       "Project-notices.txt",
       "BVFL-source-notice.md"
     ],
+    "bytes": 1118469,
+    "sha256": "808167f781bf2936e48a06561e0f6c9b72968b021b8f1085379ba4cacfcf264c",
     "visual_inspection": [
       "cover",
       "citation-audit",
-      "new-grammar",
-      "new-punct",
-      "new-caps-comp",
-      "new-usage"
-    ],
-    "bytes": 1099280,
-    "sha256": "8dc068be136fdc5c776d12792c8178c2f08e3eb54f0e9c3755b6907d6921166a"
+      "crosswalk-first",
+      "crosswalk-last",
+      "new-cap/comp shared page"
+    ]
   },
   "source_validation": {
-    "status": "44 new distinct original facts independently authored against selected primary public linguistic sources. Independent fixture author separately checked all 44 precise query premises; not a full linguistic peer review of all statements. Exact 530 prior canonical records and aliases, 31 pointers and 73 formatting/9 dialogue notes unchanged. All nine licensed supplemental datasets unchanged; no newly acquired or redistributed official or third-party corpus.",
+    "status": "Two distinct independently authored and source-checked targeted clarifications. All 23 prior residual exact terminal references independently checked individually and mapped to actual local notes with conservative scope. Independent fixture author separately verified all 16 precise question premises; not exhaustive linguistic peer review. No official source bodies or full outline persisted, no new licensed source dataset.",
     "sources": 9,
     "manifest_files_verified": 41,
-    "prior_cards_530_exact": true,
+    "prior_cards_574_exact": true,
     "prior_alias_records_exact": true,
-    "prior_canonical_cards_sha256": "a9ddcbe027c2ffa7c1a8a91e1867c8dbc32043fb49aa864e83bc410337750caa",
-    "canonical_cards_sha256": "a795e3aebbf2fa462ccbe115c4b020c0fc64fa176bd6f7a9ad1da6b187d125cc",
-    "total_independent_cards": 574,
-    "new_cards": 44,
+    "prior_canonical_cards_sha256": "a795e3aebbf2fa462ccbe115c4b020c0fc64fa176bd6f7a9ad1da6b187d125cc",
+    "canonical_cards_sha256": "7ce4a6148203ab9e73d272fa81477d1d816dfff018dcdde069cfd0a3e23c66fb",
+    "total_independent_cards": 576,
+    "new_cards": 2,
     "new_card_counts": {
-      "grammar": 12,
-      "punctuation": 10,
-      "compounds": 8,
-      "capitalization": 7,
-      "usage": 7
+      "capitalization": 1,
+      "compounds": 1
     },
     "topic_pointers": 31,
     "formatting_cards_unchanged": 73,
@@ -89,15 +101,13 @@
       "orthography": 76,
       "grammar": 139,
       "punctuation": 122,
-      "capitalization": 67,
-      "compounds": 70,
+      "capitalization": 68,
+      "compounds": 71,
       "names": 24,
       "formatting": 73,
       "usage": 26
     },
-    "editorial_review_sha256": "6eb02495fb4621d36c62e57d94b234f43030a247bf857adfd662b0d2f276b56c",
-    "source_candidates_sha256": "d7a46325321de6a7005fd9f62f1cb121b16ecdefcd7449f0ca6daf755be3c636",
-    "source_candidates_status": "UD Bulgarian BTB r2.19 CC BY-NC-SA 3.0 excluded for broad commercial reusability; BulEnAC CC BY-SA 4.0 metadata promising but exact artifact/release/access not verified. No raw candidate corpus acquired.",
+    "editorial_review_sha256": "fb2869282a7788feb03df476de2c74b14ba2cb80aa7c535a4d6cc919e942c2c9",
     "unchanged_input_sha256": {
       "references/TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
       "references/FORMATTING-COVERAGE.json": "ffb85d507e4f9d2477e0fb1ff261dd00ac6142e802d352a3070133f626f54506",
@@ -107,44 +117,45 @@
       "scripts/intent.py": "b46daa8f13d1c9cc23bb1b0567e9a5631feed485e8a97916f4c4c67bf8f10afe",
       "scripts/field_intent.py": "7cc40f711715e69b7918444d4a3b025e9da6f4b0ae3d17ccc798a51e5cb58eb3",
       "scripts/semantic_intent.py": "c87c3434fbb9ad8d67391613962e5d37b412d736e6b99c2337f8435cd75833ae",
-      "scripts/mcp_server.py": "4e34fb71e45859f2e5ba2d57908c538ec63f5bbefbd2887e44045fc01ee30318",
-      "START.html": "ef10dc860203570c687dfaaf5ee15c49d5a5b8c6cb8e3a2564be51cc7a1787cb",
       "Lexicon.html": "187be015f4c1be7ec636d346e6977383aaec68f752a3719ffa47b84d6386fe10"
     },
     "official_full_rule_pages_offline": 0,
     "full_official_dictionary_export_offline": false,
-    "prior_historical_snapshots_exact": true
+    "prior_historical_snapshots_exact": true,
+    "prior_candidate_sources_reused_without_new_acquisition": true
   },
   "official_navigation_citation_audit": {
-    "status": "Six individually checked exact terminal references. Full v0.9 same-day navigation baseline, v0.10/v0.11 increments and v0.12 zero-delta carry-forward preserved; not re-enumerated now. Citation breadth, not rule count or accuracy.",
+    "status": "Three additional exact terminal IDs cited by two new original notes. Earlier complete v0.9 metadata baseline/chronology preserved; separate independent in-memory metadata-only verification confirmed counts. 20 source bridge-only IDs deliberately excluded. No original full outline or source body retained.",
     "file": "references/BERON-COVERAGE.json",
-    "sha256": "bf160435cc722c15a5dab448510e55a888af97be68919c767d672c8d264a90fe",
-    "checked_utc": "2026-12-26T20:09:03.298677+00:00",
+    "sha256": "4f0be6c02ace83709055335a5c9a67dfc095b6c4d554fa19c48b32e5b890a5d7",
+    "checked_utc": "2026-12-26T20:31:18.201497+00:00",
     "source": "https://beron.mon.bg/rechnik/0",
     "inherited_complete_navigation_snapshot_edition": "0.9.0",
     "inherited_complete_navigation_snapshot_utc": "2026-12-26T18:19:43.882179+00:00",
-    "fresh_full_outline_enumeration": false,
+    "independent_metadata_count_observation": {
+      "source": "https://beron.mon.bg/rechnik/0",
+      "checked_date": "2026-12-26",
+      "utc_observation_interval": [
+        "20:25:46",
+        "20:28:17"
+      ],
+      "response_sha256": "e70f1d4d924d0dc2c9d9e46483b8a3224a2f52de83028a6e622fc4f0d4eb4265",
+      "method": "Single final in-memory decode of ordinary public navigation metadata; exact IDs and aggregate counts verified, no full outline or source body retained. Earlier full baseline retained for cumulative card-citation audit.",
+      "navigation_nodes": 339,
+      "content_nodes": 321,
+      "leaf_nodes": 266,
+      "v130_cited_navigation_nodes": 263,
+      "v130_cited_content_nodes": 259,
+      "v130_cited_leaf_nodes": 243
+    },
     "newly_checked_exact_terminal_reference_ids": [
-      558,
-      1264,
-      1300,
-      1485,
-      1518,
-      2983
+      1122,
+      1133,
+      1729
     ],
     "promoted_existing_pointer_to_card_ids": [],
-    "previous_edition": "0.12.0",
+    "previous_edition": "0.13.0",
     "previous_metrics": {
-      "navigation_nodes": 339,
-      "cited_cards_ids": 254,
-      "cited_cards_or_topics_ids": 257,
-      "content_nodes": 321,
-      "cited_content_ids": 253,
-      "leaf_nodes": 266,
-      "cited_leaf_ids": 237
-    },
-    "previous_audit_sha256": "7e7384ddd51ad48b34e4459eae83f1a342b393e824086862741097b790abaa66",
-    "current_metrics": {
       "navigation_nodes": 339,
       "cited_cards_ids": 260,
       "cited_cards_or_topics_ids": 263,
@@ -153,411 +164,880 @@
       "leaf_nodes": 266,
       "cited_leaf_ids": 243
     },
-    "remaining_uncited_navigation": 76,
-    "remaining_uncited_content": 62,
-    "remaining_uncited_terminal": 23,
-    "direct_card_main_url_count": 381
+    "previous_audit_sha256": "bf160435cc722c15a5dab448510e55a888af97be68919c767d672c8d264a90fe",
+    "current_metrics": {
+      "navigation_nodes": 339,
+      "cited_cards_ids": 263,
+      "cited_cards_or_topics_ids": 266,
+      "content_nodes": 321,
+      "cited_content_ids": 262,
+      "leaf_nodes": 266,
+      "cited_leaf_ids": 246
+    },
+    "remaining_uncited_navigation": 73,
+    "remaining_uncited_content": 59,
+    "remaining_uncited_terminal": 20,
+    "direct_card_main_url_count": 383
+  },
+  "separate_source_crosswalk": {
+    "file": "references/BERON-SOURCE-CROSSWALK.json",
+    "sha256": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
+    "html_sha256": "1babe6980dce3823942a80cb93b3d82fe65de9f4111648a229a9ce13653c8a1b",
+    "registry_sha256": "00355c7daf8ef2e5a9da236312c1d8254da23834d5df8ee874300d5f64309b96",
+    "reviewed_exact_residual_terminal_ids": 23,
+    "status_counts": {
+      "partial": 2,
+      "related": 18,
+      "new_note": 3
+    },
+    "new_structured_card_citation_ids": 3,
+    "bridge_only_ids": 20,
+    "bridge_only_included_in_standard_card_citation_audit": false,
+    "exact_cli_and_mcp_source_mappings_verified": 23,
+    "exact_browser_id_url_modes_cases_verified": 92,
+    "all_observed_terminal_destinations_cited_or_related_bridge": true,
+    "scope": "Navigation breadth only; partial/related means selectively relevant evidence, not equivalent official page or every rule. No ranking changes, official contents or automatic correction. Existing section and coverage list shapes retained, additive source_crosswalk metadata only on exact mapped IDs or URLs. Wrong locators and invalid mappings fail closed; no fetch."
   },
   "retrieval": {
     "status": "Fresh independent positive target coverage and repeated historical regression on expanded data; no route, rank algorithm or alias change after corpus freeze. Source checked by independent author, not proof of correct proofreading.",
     "independent_fixture_counts": {
-      "positive": 44,
-      "positive_bg": 22,
-      "positive_en": 22,
-      "unrelated": 8,
-      "ambiguous": 6
+      "positive": 16,
+      "positive_bg": 8,
+      "positive_en": 8,
+      "unrelated": 6,
+      "ambiguous": 4,
+      "new_specific_positives": 4,
+      "prior_applicable_positives": 12
     },
-    "independent_source_checked_query_premises": 44,
+    "independent_source_checked_query_premises": 16,
     "fresh": {
       "classic": {
         "metrics": {
-          "positive": 44,
-          "top1": 31,
-          "top3": 38,
-          "top5": 39,
-          "unrelated": 8,
-          "unrelated_rejected": 8,
-          "ambiguous": 6,
+          "positive": 16,
+          "top1": 3,
+          "top3": 6,
+          "top5": 9,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
           "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 8,
+          "unrelated_clarify_or_abstain": 6,
           "ambiguous_clarify_or_abstain": 2,
-          "elapsed_warm_seconds": 1.898
+          "elapsed_warm_seconds": 0.778
+        },
+        "prior_applicable_baseline": {
+          "positive": 12,
+          "top1": 2,
+          "top3": 2,
+          "top5": 5,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 2
+        },
+        "prior_applicable_current": {
+          "positive": 12,
+          "top1": 2,
+          "top3": 2,
+          "top5": 5,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 2
+        },
+        "new_fact_only": {
+          "positive": 4,
+          "top1": 1,
+          "top3": 4,
+          "top5": 4,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
         },
         "missed_top5_card_ids": [
-          "punct-v130-li-iterative",
-          "punct-v130-fronted-subordinate-object",
-          "punct-v130-hyphen-analytical-segments",
-          "cap-v130-two-author-adjective",
-          "usage-v130-purpose-cause"
+          [
+            "gram-count-ending",
+            "gram-count-more"
+          ],
+          [
+            "gram-gerund-subject"
+          ],
+          [
+            "cap-measure-currency"
+          ],
+          [
+            "compound-repeat-adverb"
+          ],
+          [
+            "compound-noun-head-first"
+          ],
+          [
+            "compound-adj-adverb"
+          ],
+          [
+            "compound-conjunction-sense"
+          ]
         ]
       },
       "fielded": {
         "metrics": {
-          "positive": 44,
-          "top1": 39,
-          "top3": 40,
-          "top5": 40,
-          "unrelated": 8,
-          "unrelated_rejected": 8,
-          "ambiguous": 6,
+          "positive": 16,
+          "top1": 8,
+          "top3": 10,
+          "top5": 12,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
           "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 8,
-          "ambiguous_clarify_or_abstain": 6,
-          "elapsed_warm_seconds": 1.943
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 4,
+          "elapsed_warm_seconds": 0.898
+        },
+        "prior_applicable_baseline": {
+          "positive": 12,
+          "top1": 5,
+          "top3": 7,
+          "top5": 8,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "prior_applicable_current": {
+          "positive": 12,
+          "top1": 5,
+          "top3": 7,
+          "top5": 8,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "new_fact_only": {
+          "positive": 4,
+          "top1": 3,
+          "top3": 3,
+          "top5": 4,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
         },
         "missed_top5_card_ids": [
-          "punct-v130-li-iterative",
-          "punct-v130-fronted-subordinate-object",
-          "punct-v130-hyphen-analytical-segments",
-          "usage-v130-purpose-cause"
+          [
+            "gram-gerund-subject"
+          ],
+          [
+            "stage-middle-end"
+          ],
+          [
+            "compound-repeat-adverb"
+          ],
+          [
+            "interrupt"
+          ]
         ]
       },
       "fused": {
         "metrics": {
-          "positive": 44,
-          "top1": 33,
-          "top3": 40,
-          "top5": 43,
-          "unrelated": 8,
-          "unrelated_rejected": 8,
-          "ambiguous": 6,
+          "positive": 16,
+          "top1": 3,
+          "top3": 6,
+          "top5": 9,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
           "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 8,
+          "unrelated_clarify_or_abstain": 6,
           "ambiguous_clarify_or_abstain": 4,
-          "elapsed_warm_seconds": 4.154
+          "elapsed_warm_seconds": 2.856
+        },
+        "prior_applicable_baseline": {
+          "positive": 12,
+          "top1": 2,
+          "top3": 3,
+          "top5": 5,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "prior_applicable_current": {
+          "positive": 12,
+          "top1": 2,
+          "top3": 3,
+          "top5": 5,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "new_fact_only": {
+          "positive": 4,
+          "top1": 1,
+          "top3": 3,
+          "top5": 4,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
         },
         "missed_top5_card_ids": [
-          "punct-v130-conjunction-vocative"
+          [
+            "gram-count-ending",
+            "gram-count-more"
+          ],
+          [
+            "gram-gerund-subject"
+          ],
+          [
+            "cap-measure-currency"
+          ],
+          [
+            "compound-repeat-adverb"
+          ],
+          [
+            "compound-noun-head-first"
+          ],
+          [
+            "compound-adj-adverb"
+          ],
+          [
+            "compound-conjunction-sense"
+          ]
         ]
       }
     },
-    "historical_repeated_metrics": {
-      "120": {
+    "historical_repeated_metrics_and_deltas": {
+      "130": {
         "classic": {
-          "positive": 60,
-          "top1": 29,
-          "top3": 39,
-          "top5": 42,
-          "unrelated": 12,
-          "unrelated_rejected": 10,
-          "ambiguous": 12,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 11,
-          "ambiguous_clarify_or_abstain": 5,
-          "elapsed_warm_seconds": 2.161
+          "metrics": {
+            "positive": 44,
+            "top1": 31,
+            "top3": 38,
+            "top5": 39,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 8,
+            "ambiguous_clarify_or_abstain": 2,
+            "elapsed_warm_seconds": 1.671
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fielded": {
-          "positive": 60,
-          "top1": 37,
-          "top3": 44,
-          "top5": 48,
-          "unrelated": 12,
-          "unrelated_rejected": 10,
-          "ambiguous": 12,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 12,
-          "ambiguous_clarify_or_abstain": 12,
-          "elapsed_warm_seconds": 2.143
+          "metrics": {
+            "positive": 44,
+            "top1": 39,
+            "top3": 40,
+            "top5": 40,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 8,
+            "ambiguous_clarify_or_abstain": 6,
+            "elapsed_warm_seconds": 1.798
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fused": {
-          "positive": 60,
-          "top1": 32,
-          "top3": 47,
-          "top5": 47,
-          "unrelated": 12,
-          "unrelated_rejected": 10,
-          "ambiguous": 12,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 12,
-          "ambiguous_clarify_or_abstain": 10,
-          "elapsed_warm_seconds": 5.189
+          "metrics": {
+            "positive": 44,
+            "top1": 33,
+            "top3": 40,
+            "top5": 43,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 8,
+            "ambiguous_clarify_or_abstain": 4,
+            "elapsed_warm_seconds": 3.025
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
+        }
+      },
+      "120": {
+        "classic": {
+          "metrics": {
+            "positive": 60,
+            "top1": 29,
+            "top3": 39,
+            "top5": 41,
+            "unrelated": 12,
+            "unrelated_rejected": 10,
+            "ambiguous": 12,
+            "ambiguous_rejected": 1,
+            "unrelated_clarify_or_abstain": 11,
+            "ambiguous_clarify_or_abstain": 5,
+            "elapsed_warm_seconds": 2.412
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": -1,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
+        },
+        "fielded": {
+          "metrics": {
+            "positive": 60,
+            "top1": 37,
+            "top3": 44,
+            "top5": 48,
+            "unrelated": 12,
+            "unrelated_rejected": 10,
+            "ambiguous": 12,
+            "ambiguous_rejected": 1,
+            "unrelated_clarify_or_abstain": 12,
+            "ambiguous_clarify_or_abstain": 12,
+            "elapsed_warm_seconds": 2.442
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
+        },
+        "fused": {
+          "metrics": {
+            "positive": 60,
+            "top1": 33,
+            "top3": 47,
+            "top5": 47,
+            "unrelated": 12,
+            "unrelated_rejected": 10,
+            "ambiguous": 12,
+            "ambiguous_rejected": 1,
+            "unrelated_clarify_or_abstain": 12,
+            "ambiguous_clarify_or_abstain": 10,
+            "elapsed_warm_seconds": 3.416
+          },
+          "v130_delta": {
+            "top1": 1,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         }
       },
       "110": {
         "classic": {
-          "positive": 36,
-          "top1": 17,
-          "top3": 20,
-          "top5": 25,
-          "unrelated": 8,
-          "unrelated_rejected": 8,
-          "ambiguous": 6,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 8,
-          "ambiguous_clarify_or_abstain": 2,
-          "elapsed_warm_seconds": 2.074
+          "metrics": {
+            "positive": 36,
+            "top1": 17,
+            "top3": 20,
+            "top5": 25,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 8,
+            "ambiguous_clarify_or_abstain": 2,
+            "elapsed_warm_seconds": 1.155
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fielded": {
-          "positive": 36,
-          "top1": 21,
-          "top3": 24,
-          "top5": 26,
-          "unrelated": 8,
-          "unrelated_rejected": 8,
-          "ambiguous": 6,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 8,
-          "ambiguous_clarify_or_abstain": 6,
-          "elapsed_warm_seconds": 1.496
+          "metrics": {
+            "positive": 36,
+            "top1": 21,
+            "top3": 25,
+            "top5": 26,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 8,
+            "ambiguous_clarify_or_abstain": 6,
+            "elapsed_warm_seconds": 0.968
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 1,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fused": {
-          "positive": 36,
-          "top1": 18,
-          "top3": 25,
-          "top5": 26,
-          "unrelated": 8,
-          "unrelated_rejected": 8,
-          "ambiguous": 6,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 8,
-          "ambiguous_clarify_or_abstain": 6,
-          "elapsed_warm_seconds": 5.159
+          "metrics": {
+            "positive": 36,
+            "top1": 18,
+            "top3": 25,
+            "top5": 26,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 8,
+            "ambiguous_clarify_or_abstain": 5,
+            "elapsed_warm_seconds": 2.78
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         }
       },
       "100": {
         "classic": {
-          "positive": 38,
-          "top1": 18,
-          "top3": 25,
-          "top5": 29,
-          "unrelated": 8,
-          "unrelated_rejected": 8,
-          "ambiguous": 6,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 8,
-          "ambiguous_clarify_or_abstain": 3,
-          "elapsed_warm_seconds": 2.332
+          "metrics": {
+            "positive": 38,
+            "top1": 18,
+            "top3": 25,
+            "top5": 28,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 1,
+            "unrelated_clarify_or_abstain": 8,
+            "ambiguous_clarify_or_abstain": 3,
+            "elapsed_warm_seconds": 1.25
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": -1,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fielded": {
-          "positive": 38,
-          "top1": 24,
-          "top3": 29,
-          "top5": 30,
-          "unrelated": 8,
-          "unrelated_rejected": 8,
-          "ambiguous": 6,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 8,
-          "ambiguous_clarify_or_abstain": 6,
-          "elapsed_warm_seconds": 2.034
+          "metrics": {
+            "positive": 38,
+            "top1": 24,
+            "top3": 29,
+            "top5": 30,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 1,
+            "unrelated_clarify_or_abstain": 8,
+            "ambiguous_clarify_or_abstain": 6,
+            "elapsed_warm_seconds": 1.206
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fused": {
-          "positive": 38,
-          "top1": 24,
-          "top3": 30,
-          "top5": 33,
-          "unrelated": 8,
-          "unrelated_rejected": 7,
-          "ambiguous": 6,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 8,
-          "ambiguous_clarify_or_abstain": 6,
-          "elapsed_warm_seconds": 4.718
+          "metrics": {
+            "positive": 38,
+            "top1": 24,
+            "top3": 31,
+            "top5": 33,
+            "unrelated": 8,
+            "unrelated_rejected": 7,
+            "ambiguous": 6,
+            "ambiguous_rejected": 1,
+            "unrelated_clarify_or_abstain": 8,
+            "ambiguous_clarify_or_abstain": 6,
+            "elapsed_warm_seconds": 2.894
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 1,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         }
       },
       "090": {
         "classic": {
-          "positive": 34,
-          "top1": 25,
-          "top3": 29,
-          "top5": 30,
-          "unrelated": 6,
-          "unrelated_rejected": 5,
-          "ambiguous": 3,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 5,
-          "ambiguous_clarify_or_abstain": 3,
-          "elapsed_warm_seconds": 1.71
+          "metrics": {
+            "positive": 34,
+            "top1": 25,
+            "top3": 29,
+            "top5": 30,
+            "unrelated": 6,
+            "unrelated_rejected": 5,
+            "ambiguous": 3,
+            "ambiguous_rejected": 1,
+            "unrelated_clarify_or_abstain": 5,
+            "ambiguous_clarify_or_abstain": 3,
+            "elapsed_warm_seconds": 1.202
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fielded": {
-          "positive": 34,
-          "top1": 31,
-          "top3": 31,
-          "top5": 31,
-          "unrelated": 6,
-          "unrelated_rejected": 5,
-          "ambiguous": 3,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 6,
-          "ambiguous_clarify_or_abstain": 3,
-          "elapsed_warm_seconds": 1.834
+          "metrics": {
+            "positive": 34,
+            "top1": 31,
+            "top3": 31,
+            "top5": 31,
+            "unrelated": 6,
+            "unrelated_rejected": 5,
+            "ambiguous": 3,
+            "ambiguous_rejected": 1,
+            "unrelated_clarify_or_abstain": 6,
+            "ambiguous_clarify_or_abstain": 3,
+            "elapsed_warm_seconds": 1.099
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fused": {
-          "positive": 34,
-          "top1": 29,
-          "top3": 32,
-          "top5": 32,
-          "unrelated": 6,
-          "unrelated_rejected": 5,
-          "ambiguous": 3,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 5,
-          "ambiguous_clarify_or_abstain": 3,
-          "elapsed_warm_seconds": 3.774
+          "metrics": {
+            "positive": 34,
+            "top1": 29,
+            "top3": 32,
+            "top5": 32,
+            "unrelated": 6,
+            "unrelated_rejected": 5,
+            "ambiguous": 3,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 5,
+            "ambiguous_clarify_or_abstain": 3,
+            "elapsed_warm_seconds": 2.508
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         }
       },
       "080": {
         "classic": {
-          "positive": 28,
-          "top1": 12,
-          "top3": 19,
-          "top5": 19,
-          "unrelated": 6,
-          "unrelated_rejected": 6,
-          "ambiguous": 2,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 6,
-          "ambiguous_clarify_or_abstain": 2,
-          "elapsed_warm_seconds": 1.403
+          "metrics": {
+            "positive": 28,
+            "top1": 12,
+            "top3": 19,
+            "top5": 19,
+            "unrelated": 6,
+            "unrelated_rejected": 6,
+            "ambiguous": 2,
+            "ambiguous_rejected": 1,
+            "unrelated_clarify_or_abstain": 6,
+            "ambiguous_clarify_or_abstain": 2,
+            "elapsed_warm_seconds": 0.887
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fielded": {
-          "positive": 28,
-          "top1": 16,
-          "top3": 17,
-          "top5": 20,
-          "unrelated": 6,
-          "unrelated_rejected": 6,
-          "ambiguous": 2,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 6,
-          "ambiguous_clarify_or_abstain": 2,
-          "elapsed_warm_seconds": 1.125
+          "metrics": {
+            "positive": 28,
+            "top1": 16,
+            "top3": 17,
+            "top5": 20,
+            "unrelated": 6,
+            "unrelated_rejected": 6,
+            "ambiguous": 2,
+            "ambiguous_rejected": 1,
+            "unrelated_clarify_or_abstain": 6,
+            "ambiguous_clarify_or_abstain": 2,
+            "elapsed_warm_seconds": 0.842
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fused": {
-          "positive": 28,
-          "top1": 13,
-          "top3": 20,
-          "top5": 24,
-          "unrelated": 6,
-          "unrelated_rejected": 5,
-          "ambiguous": 2,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 6,
-          "ambiguous_clarify_or_abstain": 2,
-          "elapsed_warm_seconds": 3.893
+          "metrics": {
+            "positive": 28,
+            "top1": 13,
+            "top3": 20,
+            "top5": 24,
+            "unrelated": 6,
+            "unrelated_rejected": 5,
+            "ambiguous": 2,
+            "ambiguous_rejected": 1,
+            "unrelated_clarify_or_abstain": 6,
+            "ambiguous_clarify_or_abstain": 2,
+            "elapsed_warm_seconds": 2.595
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         }
       },
       "070": {
         "classic": {
-          "positive": 23,
-          "top1": 13,
-          "top3": 19,
-          "top5": 20,
-          "unrelated": 4,
-          "unrelated_rejected": 3,
-          "ambiguous": 0,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 3,
-          "ambiguous_clarify_or_abstain": 0,
-          "elapsed_warm_seconds": 1.149
+          "metrics": {
+            "positive": 23,
+            "top1": 13,
+            "top3": 19,
+            "top5": 20,
+            "unrelated": 4,
+            "unrelated_rejected": 3,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 3,
+            "ambiguous_clarify_or_abstain": 0,
+            "elapsed_warm_seconds": 0.713
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fielded": {
-          "positive": 23,
-          "top1": 17,
-          "top3": 20,
-          "top5": 21,
-          "unrelated": 4,
-          "unrelated_rejected": 3,
-          "ambiguous": 0,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 0,
-          "elapsed_warm_seconds": 1.135
+          "metrics": {
+            "positive": 23,
+            "top1": 17,
+            "top3": 20,
+            "top5": 21,
+            "unrelated": 4,
+            "unrelated_rejected": 3,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 4,
+            "ambiguous_clarify_or_abstain": 0,
+            "elapsed_warm_seconds": 0.752
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fused": {
-          "positive": 23,
-          "top1": 17,
-          "top3": 20,
-          "top5": 21,
-          "unrelated": 4,
-          "unrelated_rejected": 3,
-          "ambiguous": 0,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 0,
-          "elapsed_warm_seconds": 3.152
+          "metrics": {
+            "positive": 23,
+            "top1": 17,
+            "top3": 20,
+            "top5": 21,
+            "unrelated": 4,
+            "unrelated_rejected": 3,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 4,
+            "ambiguous_clarify_or_abstain": 0,
+            "elapsed_warm_seconds": 2.647
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         }
       },
       "060": {
         "classic": {
-          "positive": 21,
-          "top1": 9,
-          "top3": 12,
-          "top5": 13,
-          "unrelated": 4,
-          "unrelated_rejected": 4,
-          "ambiguous": 0,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 0,
-          "elapsed_warm_seconds": 1.039
+          "metrics": {
+            "positive": 21,
+            "top1": 8,
+            "top3": 12,
+            "top5": 13,
+            "unrelated": 4,
+            "unrelated_rejected": 4,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 4,
+            "ambiguous_clarify_or_abstain": 0,
+            "elapsed_warm_seconds": 0.938
+          },
+          "v130_delta": {
+            "top1": -1,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fielded": {
-          "positive": 21,
-          "top1": 11,
-          "top3": 15,
-          "top5": 15,
-          "unrelated": 4,
-          "unrelated_rejected": 4,
-          "ambiguous": 0,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 0,
-          "elapsed_warm_seconds": 0.997
+          "metrics": {
+            "positive": 21,
+            "top1": 11,
+            "top3": 15,
+            "top5": 15,
+            "unrelated": 4,
+            "unrelated_rejected": 4,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 4,
+            "ambiguous_clarify_or_abstain": 0,
+            "elapsed_warm_seconds": 0.933
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fused": {
-          "positive": 21,
-          "top1": 12,
-          "top3": 15,
-          "top5": 16,
-          "unrelated": 4,
-          "unrelated_rejected": 4,
-          "ambiguous": 0,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 0,
-          "elapsed_warm_seconds": 2.794
+          "metrics": {
+            "positive": 21,
+            "top1": 12,
+            "top3": 15,
+            "top5": 16,
+            "unrelated": 4,
+            "unrelated_rejected": 4,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 4,
+            "ambiguous_clarify_or_abstain": 0,
+            "elapsed_warm_seconds": 2.553
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         }
       },
       "050": {
         "classic": {
-          "positive": 24,
-          "top1": 8,
-          "top3": 10,
-          "top5": 12,
-          "unrelated": 4,
-          "unrelated_rejected": 4,
-          "ambiguous": 0,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 0,
-          "elapsed_warm_seconds": 0.945
+          "metrics": {
+            "positive": 24,
+            "top1": 8,
+            "top3": 10,
+            "top5": 14,
+            "unrelated": 4,
+            "unrelated_rejected": 4,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 4,
+            "ambiguous_clarify_or_abstain": 0,
+            "elapsed_warm_seconds": 1.041
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 2,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fielded": {
-          "positive": 24,
-          "top1": 12,
-          "top3": 14,
-          "top5": 18,
-          "unrelated": 4,
-          "unrelated_rejected": 4,
-          "ambiguous": 0,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 0,
-          "elapsed_warm_seconds": 1.045
+          "metrics": {
+            "positive": 24,
+            "top1": 12,
+            "top3": 14,
+            "top5": 18,
+            "unrelated": 4,
+            "unrelated_rejected": 4,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 4,
+            "ambiguous_clarify_or_abstain": 0,
+            "elapsed_warm_seconds": 0.738
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         },
         "fused": {
-          "positive": 24,
-          "top1": 11,
-          "top3": 16,
-          "top5": 16,
-          "unrelated": 4,
-          "unrelated_rejected": 4,
-          "ambiguous": 0,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 0,
-          "elapsed_warm_seconds": 2.459
+          "metrics": {
+            "positive": 24,
+            "top1": 11,
+            "top3": 16,
+            "top5": 16,
+            "unrelated": 4,
+            "unrelated_rejected": 4,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 4,
+            "ambiguous_clarify_or_abstain": 0,
+            "elapsed_warm_seconds": 2.233
+          },
+          "v130_delta": {
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated_rejected": 0,
+            "ambiguous_rejected": 0
+          }
         }
       }
     },
@@ -565,99 +1045,96 @@
       "classic": {
         "passed": true,
         "criteria": {
-          "v120_top3_within_two": true,
-          "v120_top5_within_two": true,
+          "v130_top3_within_two": true,
+          "v130_top5_within_two": true,
           "historical_net_top5_within_five": true,
           "individual_top5_within_three": true,
-          "negative_abstention_within_one_per_fixture": true
+          "negative_abstention_within_one_per_fixture": true,
+          "applicable_fresh_top3_within_two": true,
+          "applicable_fresh_top5_within_two": true
         },
-        "net_top5_delta": -1
+        "net_top5_delta": 0
       },
       "fielded": {
         "passed": true,
         "criteria": {
-          "v120_top3_within_two": true,
-          "v120_top5_within_two": true,
+          "v130_top3_within_two": true,
+          "v130_top5_within_two": true,
           "historical_net_top5_within_five": true,
           "individual_top5_within_three": true,
-          "negative_abstention_within_one_per_fixture": true
+          "negative_abstention_within_one_per_fixture": true,
+          "applicable_fresh_top3_within_two": true,
+          "applicable_fresh_top5_within_two": true
         },
-        "net_top5_delta": -2
+        "net_top5_delta": 0
       },
       "fused": {
         "passed": true,
         "criteria": {
-          "v120_top3_within_two": true,
-          "v120_top5_within_two": true,
+          "v130_top3_within_two": true,
+          "v130_top5_within_two": true,
           "historical_net_top5_within_five": true,
           "individual_top5_within_three": true,
-          "negative_abstention_within_one_per_fixture": true
+          "negative_abstention_within_one_per_fixture": true,
+          "applicable_fresh_top3_within_two": true,
+          "applicable_fresh_top5_within_two": true
         },
         "net_top5_delta": 0
       }
     },
-    "prior_v120_metrics": {
-      "classic": [
-        29,
-        39,
-        41
-      ],
-      "fielded": [
-        37,
-        46,
-        50
-      ],
-      "fused": [
-        33,
-        48,
-        48
-      ]
+    "new_note_retrieval_gate": {
+      "cap-v140-standalone-heading-table": true,
+      "comp-v140-ni-predicate": true
     },
-    "protocol_sha256": "5c86c39529a8c279cd0d511abaf28aab0ec6812a03ac5549bf31aeec6d4b34f6",
-    "fixture_sha256": "76af9355e50c499cdb028e273ed0d74f8502105b2af98173b37f86761f9c3b49",
-    "evaluator_sha256": "2488ef48cfbe1be6098033ab0f7bd3be7e8911fb13016a6eb7d521540b4e18ca",
-    "frozen_report_sha256": "5b726791fb99b0b49b6306915991f08196b46abbc8a95052605dfbf2796009fc",
-    "browser_backend_cases_sha256": "78079196f16045457eced6d73b15788234d260f07c37e24419e184739f469492",
+    "protocol_sha256": "5d727f31438bdd1617df18acf3618a5c871828b9f9e85e1a32d4b7d90f39e3f3",
+    "fixture_sha256": "057772086602c71cc2bab117544185aab121bfc79354d5f0468782d0145fb30f",
+    "evaluator_sha256": "cdaf62d44766cd03632b74a91f03301cdd76b60c8a06cb6669cb93a8555e9d29",
+    "frozen_report_sha256": "c649314d89b72207b610823685e5dde1324d6cb91c5ce425af0faaef75b3666d",
+    "browser_backend_cases_sha256": "55b183ab785bf1edb383bae87bb00563f778cb2136dd3e5747d4e524b37e812e",
     "tested_files": {
-      "references/editorial-cards.json": "a795e3aebbf2fa462ccbe115c4b020c0fc64fa176bd6f7a9ad1da6b187d125cc",
+      "references/editorial-cards.json": "7ce4a6148203ab9e73d272fa81477d1d816dfff018dcdde069cfd0a3e23c66fb",
       "references/TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
-      "references/intent-aliases.json": "cd33930f9be86464384b08c4637d58680534db7b56081c1a02892ff3ee03c2e8",
-      "references/LANGUAGE-COVERAGE.json": "b279b2b8481079b6d70b23882d5243886bac63109ab6c8b59430de896686a127",
-      "data/intent.js": "5145939d6a9f17d565a57906ff9d55ae00e6eb6d8acadc9a2685dd0b0e52951f",
-      "data/field-intent.js": "c873a77116e19352d35810f240612167bbae5483ba2ecb5b2e5ed227f45f5d87",
+      "references/intent-aliases.json": "4d360f6c389ebffbdebf716d660db7f9021c784722ffd6f82bbd2fad19b9dd4b",
+      "references/LANGUAGE-COVERAGE.json": "00355c7daf8ef2e5a9da236312c1d8254da23834d5df8ee874300d5f64309b96",
+      "data/intent.js": "a4c79bb9095ef01799a42aba236b1e7d88c917e85f2e0c13a8995cbb7781b9cd",
+      "data/field-intent.js": "d229a5f4d27f031dcc747ebabbdfd7cb9e21b71741e52c58fbf9f63e691c35b7",
       "scripts/intent.py": "b46daa8f13d1c9cc23bb1b0567e9a5631feed485e8a97916f4c4c67bf8f10afe",
       "scripts/field_intent.py": "7cc40f711715e69b7918444d4a3b025e9da6f4b0ae3d17ccc798a51e5cb58eb3",
       "scripts/semantic_intent.py": "c87c3434fbb9ad8d67391613962e5d37b412d736e6b99c2337f8435cd75833ae",
-      "scripts/mcp_server.py": "4e34fb71e45859f2e5ba2d57908c538ec63f5bbefbd2887e44045fc01ee30318"
+      "scripts/mcp_server.py": "1c1e8b04d14b68c271db91ff61d7615b4b87a904ae44518d3caac7cf0e7498ed",
+      "scripts/bgref.py": "0a9482669fb9f516f954e0033b2916731f023f73f1f01a98ab60b5344158837e",
+      "scripts/source_crosswalk.py": "a3a472715fa7c24a1e646a86b5c1ccc5637c7fce0768d36c3af4eff9aef6084e",
+      "references/BERON-SOURCE-CROSSWALK.json": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05"
     },
-    "optional_model_status_all_403": {
-      "active": 340,
-      "abstained": 63
+    "optional_model_status_all_429": {
+      "active": 360,
+      "abstained": 69
     },
     "all_context_gates_preserved": true,
-    "cold_cli_exact_json_matches": 29,
-    "field_index_documents": 605,
-    "field_index_terms": 9232,
+    "cold_cli_exact_json_matches": 32,
+    "field_index_documents": 607,
+    "field_index_terms": 9265,
     "all_ranking_formulas_unchanged": true,
+    "crosswalk_metadata_not_ingested": true,
     "post_test_tuning": false,
-    "limitations": "Target retrieval on selected new facts; not general proofreading performance. The fresh sample has no prior baseline because targeted facts are new. No raw ambiguity abstention. Advisory is a conservative context check, not calibrated detection. Older queries may worsen."
+    "limitations": "Separate natural target retrieval, exact bridge navigation, and actual proofreading correctness. Prior fact thresholds equal on small fresh 12-positive subset; many indirect natural questions miss. No raw ambiguous abstention; context advisory not calibrated. Historical counts aggregate can hide per-case gains/losses. No automatic editing."
   },
-  "bulmmlu": "Not re-scored in v0.13; archived v0.9 and earlier mappings preserved; no question or answer keys in retrieval corpus.",
+  "bulmmlu": "Not re-scored in v0.14; archived v0.9 and earlier mappings preserved; no question or answer keys in retrieval corpus.",
   "optional_cpu_semantic_pack": {
-    "unchanged_weights_and_tokenizer_from": "0.11.0",
+    "unchanged_weights_and_tokenizer_from": "0.13.0",
     "compatible_without_vector_update": false,
-    "documents": 605,
-    "views": 1210,
-    "vectors_bytes": 1858688,
-    "vectors_sha256": "ceacf7ba05cadc3714ab26971a6abd50b99b1236e5fa9c7489295aa9097f775b",
-    "vector_update_zip_bytes": 1715995,
-    "vector_update_zip_sha256": "7985f7e74f6191cd2afd54c1bd237a56d8d70af958e4a07c7efb028dd37dc367",
-    "new_pack_manifest_sha256": "31410e59a3a75daa580867ac584cf8fd0c1260031024395e784b127b7b0a94ec",
+    "documents": 607,
+    "views": 1214,
+    "vectors_bytes": 1864832,
+    "vectors_sha256": "d63db2f6de2e090da9333313b69b61e684091dfbac6cd98142e30ee2e8250d67",
+    "vector_update_zip_bytes": 1721551,
+    "vector_update_zip_sha256": "4e007197063b7039dafb4209fc1a09e1b85d27d6749114c280d9e732217161cb",
+    "new_pack_manifest_sha256": "a1de019a4126935abbdc065f108fbd8f2f61328ba22cf0a3ef975ec7213c1668",
     "previous_nine_pack_files_exact_unchanged": true,
     "side_by_side_upgrade_verified": true,
     "new_model_weight_download_required": false,
-    "vector_rebuild_seconds": 18.511,
-    "model_startup_seconds": 2.207,
+    "vector_rebuild_seconds": 18.4,
+    "model_startup_seconds": 1.66,
     "windows_model_hardware_execution_verified": false
   },
   "historical_reports": [
@@ -672,15 +1149,16 @@
     "references/VALIDATION-v090.json",
     "references/VALIDATION-v100.json",
     "references/VALIDATION-v110.json",
-    "references/VALIDATION-v120.json"
+    "references/VALIDATION-v120.json",
+    "references/VALIDATION-v130.json"
   ],
-  "new_release_boundary": "No change to an installed or live client. Existing 22 read-only MCP tools retained; explicit scope/ranking and default classic/local optional model contracts unchanged. Expanded corpus can change ranks. No paid calls, service or dependency in core. Optional E5 vector update separate. Preserve older version and old pack.",
+  "new_release_boundary": "No change to an installed or live client. Existing 22 read-only MCP tools retained; source_crosswalk additive exact source lookup on existing section and coverage. Default classic, alternate fielded and optional E5 formulas unchanged; two new cards can change ranks. Optional E5 vector update separate. Preserve older version and old pack.",
   "limits": [
     "No complete official rule text, lexicon export, audio archive, full paradigms/type membership, exceptions or current Q&A.",
-    "Citation breadth not extraction, correctness or rule coverage depth. Many uncited leaves already overlap related notes; do not mechanically duplicate them.",
-    "Independent linguist validation and broader clean/corrupt proofreading evidence remain open.",
+    "Citation and bridge navigation breadth not extraction, correctness or rule coverage depth. 20 bridge-only terminal IDs are excluded from standard citation metrics.",
     "No automatic correction, automatic scope inference or approval to change text.",
-    "All methods still miss some targets; no post-test optimization.",
+    "Independent linguist validation and broader clean/corrupt proofreading evidence remain open.",
+    "Natural retrieval misses many real indirect questions even when exact source bridge is known. No post-test tuning.",
     "Optional model executed on Linux CPU; Windows hardware execution still unverified."
   ]
 }

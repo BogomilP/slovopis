@@ -6840,5 +6840,33 @@
     "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/441",
     "authority": "Original independent case-specific guidance grounded in a linked IBE consultation; terminology equivalence, not source text.",
     "supporting_urls": []
+  },
+  {
+    "id": "cap-v140-standalone-heading-table",
+    "title": "Начална главна буква без завършено изречение: заглавие и табличен текст",
+    "en": "Initial capital in independent headings, subtitles and table text",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Самостоятелното заглавие и самостоятелното подзаглавие започват с главна буква, дори да са само кратки словосъчетания. При пренасяне на едно заглавие на втори ред не възниква ново заглавие. В обикновена оформена таблица започвай текстовите полета на редовете и колоните с главна буква; това не означава, че всяка следваща дума става заглавна. Не променяй цифри, технически символи, кодове или буквални данни, които трябва да се запазят точно.",
+    "example": "Заглавие: Грижа за градските дървета\nПодзаглавие: Практически насоки\nТаблица: Вид дейност | Наблюдение\nПроверка на корените | Почвата е влажна\nНе: Грижа За Градските Дървета.",
+    "tags": "главна буква заглавие подзаглавие самостоятелен надпис колона ред таблица текст клетка начало словосъчетание sentence case heading subtitle table row column independent text capitalization",
+    "url": "https://beron.mon.bg/rechnik/1122",
+    "authority": "Independent, narrow practical clarification supported by the linked official spelling references; original examples, not official source text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1133",
+      "https://beron.mon.bg/rechnik/3083",
+      "https://beron.mon.bg/rechnik/3109",
+      "https://beron.mon.bg/rechnik/3277"
+    ]
+  },
+  {
+    "id": "comp-v140-ni-predicate",
+    "title": "Ни пред глагол или определение: остава ли интервалът?",
+    "en": "Separate negative particle ni before predicates and participles",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Когато с ни отричаш действие или качество, остави частицата отделно от глагол, прилагателно, минало деятелно причастие или деепричастие. Видът на следващата дума не превръща ни в представка. Не пренасяй този извод върху готовите отрицателни местоимения и наречия, за които се проверява цялата речникова форма.",
+    "example": "Той ни обещава, ни отказва. / Нито едно от двете палта не ѝ допадна: ни скъпото, ни евтиното. / Накрая остана на прага, ни пристъпвайки навътре, ни отстъпвайки назад. / Не беше ни закъснял, ни забравил часа.",
+    "tags": "ни глагол отрицателна частица прилагателно причастие деепричастие разделно отрицание predicate negative particle adjective participle gerund space",
+    "url": "https://beron.mon.bg/rechnik/1729",
+    "authority": "Original independently authored practical guidance informed by the linked normative source; not copied source text or an exhaustive official rule."
   }
 ]

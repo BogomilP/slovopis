@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.13.0
+# Versioned agent integration • v0.14.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -112,7 +112,7 @@ Once the separate verified E5 pack and local Python runtime are installed, the e
 
 - `bg_coverage {"query":"usage"}` returns the exact lexical usage group’s independently written areas and known limitations; `bg_section {"query":"usage"}` returns its 26 linked cards in v0.13 (19 in the initial v0.5 release). Exact supporting-source URLs resolve alongside primary card URLs.
 - `bg_iate_terms {"query":"renewable energy"}`: historical 2019 bilingual literal terminology and raw reliability/status/type; each concept remains separate. Do not replace current official terminology automatically.
-- Existing `bg_ask` optional explicit model pack must match the current v0.13 canonical vectors; the separately verified v0.13 update reuses the same immutable model/tokenizer from a prior verified pack in a new directory. Do not use the older corpus vectors in v0.13. Do not hot-swap another agent’s runtime.
+- Existing `bg_ask` optional explicit model pack must match the current v0.14 canonical vectors; the separately verified v0.14 update reuses the same immutable model/tokenizer from a prior verified pack in a new directory. Do not use the older corpus vectors in v0.14. Do not hot-swap another agent’s runtime.
 
 ### Additional 0.6.0 valency example
 
@@ -171,3 +171,13 @@ Only `bg_ask` accepts this optional argument. Exact choices: `classic` (same exi
 ### 0.13.0 — expanded original writing evidence
 
 574 original notes, including 44 new, and all 31 topic pointers. Same 22 read-only MCP tools, exact reference and explicit scope behavior, classic default and fielded opt-in ranking. Scoring formulas and optional classic model fusion are unchanged; additions to the corpus can affect candidate order, so verify your use case against the context and sources. Fielded remains optional and does not invoke a configured model. The same pinned optional model uses the new v0.13 version-bound vector update. See [WRITING-v130-NOTES.md](WRITING-v130-NOTES.md) and validation for evidence, remaining gaps and regression results. The source citation audit is a dated cumulative snapshot, not an authorized mirror or official complete rulebook.
+
+
+### 0.14.0 — exact-source crosswalk on existing tools
+
+```
+bg_section  {"query":"2647"}
+bg_coverage {"query":"https://beron.mon.bg/rechnik/2647"}
+```
+
+Equivalent CLI `python3 scripts/bgref.py section 2647` and `python3 scripts/bgref.py coverage https://beron.mon.bg/rechnik/2647`. The local reader's Rules and Coverage modes accept the same exact locators. A selected crosswalk record augments the normal result shape with `source_crosswalk` (source_id, source_url, status, group, original topic/scope note, related local card IDs, authority, checked date). Section returns the mapped original note records in order; Coverage returns one specific mapping row with source and limits. `related` means relevant, not equivalent or exhaustive; `partial` expressly narrower evidence; `new_note` a new independent clarification. No network request, automatic edit or official-text copy. All previous exact cards, scope, formatting 3080/3520, broad coverage and natural Ask remain compatible. The 20 bridge-only destinations are outside the separately retained card/pointer citation counts. See [the human bridge](../SOURCE-CROSSWALK.html), [JSON evidence](BERON-SOURCE-CROSSWALK.json), and [current validation](VALIDATION.json). Earlier versions keep their prior vectors and registrations; optional v0.14 vector update in a new directory only.

@@ -1,4 +1,4 @@
-# Optional local multilingual semantic pack — 0.13.0
+# Optional local multilingual semantic pack — 0.14.0
 
 The default retrieval engine remains fully offline and dependency-free. The optional encoder is not a universal proof of Bulgarian correctness; it is a candidate-ranking aid for a local Python 3.10+ process. No model or wheel is committed to this source repository, no online inference or API is used, and the optional setup never runs automatically as part of a query.
 
@@ -200,7 +200,7 @@ The exact 530-card/31-pointer/alias corpus is unchanged. The v0.11 pack, manifes
 
 Default fused and supplement behavior are the same as v0.11. On the newly frozen 60-positive sample classic E5 scored 33/48/48 top1/3/5. Experimental field+reciprocal fusion improved to 40/50/51 but missed the preregistered +3 top-three gate; it remains research code only. Explicit `ranking=fielded` is the accepted standalone deterministic alternative, bypassing model execution even on a model-configured server (metadata semantic.status not_needed). It achieved 37/46/50, compared with classic deterministic 29/39/41, with different strengths. No model correctness or automatic edit claim. See [retrieval validation](RETRIEVAL-v120-NOTES.md).
 
-## v0.13.0 vector-only update (current)
+## v0.13.0 vector-only update (historical)
 
 Reuse the same pinned MIT E5 AVX2 model and tokenizer, without re-downloading model weights. Version 0.13.0 encodes 605 documents (574 original notes +31 topic pointers) into 1210 views. Vector file: 1,858,688 bytes, SHA-256 `ceacf7ba05cadc3714ab26971a6abd50b99b1236e5fa9c7489295aa9097f775b`. Separate `Slovopis-v0.13.0-E5-vector-update.zip`: 1,715,995 bytes, SHA-256 `7985f7e74f6191cd2afd54c1bd237a56d8d70af958e4a07c7efb028dd37dc367`. Apply to a **NEW** local pack directory only:
 
@@ -210,4 +210,14 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v110-semanti
 Actual local offline side-by-side upgrade passed, all nine before-pack files unchanged; tested Linux CPU startup 2.207s, vector build 18.511s. Existing model rank-fusion algorithm unchanged; the new corpus changes candidate ordering, so compare fresh and repeated results documented in validation. Fielded alternate uses no model. Windows hardware execution still not verified. Do not hot-swap another client or modify its prior pack; verify the new local registration independently.
 
 
-On the independently frozen 44 new positive questions, the updated E5 pack found 33/40/43 targets in top 1/3/5 (classic 31/38/39, fielded 39/40/40); all eight unrelated controls were rejected, none of six ambiguous controls raw-abstained, four of those six received clarification/abstention advice. Across all 403 fresh and repeated unscoped queries, the optional engine ran or explicitly abstained (340 active, 63 abstained; no fallback). On the repeated v0.12 sample, E5 top-three and top-five each declined by one; aggregate top-five change across eight older fixtures was zero. All frozen regression guards passed. No fusion or ranking formula change. See [current validation](VALIDATION.json) and [full frozen report](../tests/V130-RETRIEVAL-RESULT.json).
+On the independently frozen 44 new positive questions, the updated E5 pack found 33/40/43 targets in top 1/3/5 (classic 31/38/39, fielded 39/40/40); all eight unrelated controls were rejected, none of six ambiguous controls raw-abstained, four of those six received clarification/abstention advice. Across all 403 fresh and repeated unscoped queries, the optional engine ran or explicitly abstained (340 active, 63 abstained; no fallback). On the repeated v0.12 sample, E5 top-three and top-five each declined by one; aggregate top-five change across eight older fixtures was zero. All frozen regression guards passed. No fusion or ranking formula change. See [v0.13 validation](VALIDATION-v130.json) and [full frozen report](../tests/V130-RETRIEVAL-RESULT.json).
+
+
+## v0.14.0 vector-only update (current)
+
+Reuse the same pinned MIT E5 AVX2 model/tokenizer without new weights. Version 0.14.0 encodes 607 documents (576 notes +31 pointers) into 1214 views. Vector file: 1,864,832 bytes SHA-256 `d63db2f6de2e090da9333313b69b61e684091dfbac6cd98142e30ee2e8250d67`. Separate `Slovopis-v0.14.0-E5-vector-update.zip`: 1,721,551 bytes SHA-256 `4e007197063b7039dafb4209fc1a09e1b85d27d6749114c280d9e732217161cb`. Crosswalk reference metadata is intentionally not indexed in vectors and does not modify natural ranking.
+
+```sh
+python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v130-semantic-pack" --vector-update "/absolute/local/Slovopis-v0.14.0-E5-vector-update.zip" --to-pack "/absolute/local/v140-semantic-pack" --sha256 4e007197063b7039dafb4209fc1a09e1b85d27d6749114c280d9e732217161cb
+```
+Actual offline side-by-side upgrade passed, all nine before-pack files unchanged; tested Linux CPU startup 1.66s, rebuild 18.4s. In the 16-positive fresh independently authored sample, E5 top1/3/5 3/6/9, compared with classic 3/6/9 and fielded 8/10/12. All four new-specific questions top-five in all modes; 12 prior-fact positives equal actual v0.13 counts in every mode. All six unrelated controls rejected; no raw ambiguous abstention. Aggregate historical top-five delta zero across nine old fixtures for all modes. No fusion or rank tuning; do not infer correct edits. Cloud Linux CPU only, not Windows hardware. New pack directory only, retain old model vectors and client registration for rollback. See [current validation](VALIDATION.json) and [frozen report](../tests/V140-RETRIEVAL-RESULT.json).
