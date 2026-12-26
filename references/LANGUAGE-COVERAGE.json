@@ -717,10 +717,14 @@
         "gram-v130-fern-gender",
         "gram-v130-gas-gender",
         "gram-v130-attache-gender",
-        "gram-v130-motion-perfective-standard"
+        "gram-v130-motion-perfective-standard",
+        "syntax-v150-numbered-referents",
+        "gram-v150-moga-mozhe",
+        "syntax-v150-modal-necessary",
+        "gram-v150-negative-future"
       ],
-      "count": 139,
-      "new_card_count": 89,
+      "count": 143,
+      "new_card_count": 93,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/288",
         "https://beron.mon.bg/rechnik/300",
@@ -859,7 +863,11 @@
         "https://ibl.bas.bg/pishi_pravilno/vlezna-ili-vlyaza/",
         "https://beron.mon.bg/leksema/54c2af0c34c1dc6e1bf53dd4a35ab130",
         "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=57",
-        "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=46"
+        "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=46",
+        "https://ibl.bas.bg/pishi_pravilno/nyakoi-trudnosti-pri-saglasuvaneto/",
+        "https://ibl.bas.bg/pishi_pravilno/moga-i-ili-mozhe/",
+        "https://ibl.bas.bg/pishi_pravilno/mozhe-da-e-neobhodim-roditelski-kontrol/",
+        "https://ibl.bas.bg/pishi_pravilno/kakvo-e-nyama/"
       ],
       "areas": [
         {
@@ -1585,6 +1593,32 @@
             "gram-v130-motion-perfective-standard"
           ],
           "count": 12
+        },
+        {
+          "label": "Практическо съгласуване, модалност и отрицателно бъдеще · 0.15",
+          "new_card_ids": [
+            "syntax-v150-numbered-referents",
+            "gram-v150-moga-mozhe",
+            "syntax-v150-modal-necessary",
+            "gram-v150-negative-future"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/nyakoi-trudnosti-pri-saglasuvaneto/",
+            "https://ibl.bas.bg/pishi_pravilno/moga-i-ili-mozhe/",
+            "https://ibl.bas.bg/pishi_pravilno/mozhe-da-e-neobhodim-roditelski-kontrol/",
+            "https://ibl.bas.bg/pishi_pravilno/kakvo-e-nyama/"
+          ],
+          "gaps": [
+            "Личната способност и вероятността, действителният подлог и контекстът не се установяват автоматично; описаните случаи са подбрани."
+          ],
+          "card_ids": [
+            "syntax-v150-numbered-referents",
+            "gram-v150-moga-mozhe",
+            "syntax-v150-modal-necessary",
+            "gram-v150-negative-future"
+          ],
+          "count": 4
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -1713,10 +1747,11 @@
         "punct-v130-interrupted-complex-conjunction",
         "punct-v130-inclusive-date",
         "punct-v130-conjunction-vocative",
-        "punct-v130-hyphen-analytical-segments"
+        "punct-v130-hyphen-analytical-segments",
+        "punct-v150-letter-signature"
       ],
-      "count": 122,
-      "new_card_count": 40,
+      "count": 123,
+      "new_card_count": 41,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/1944",
         "https://beron.mon.bg/rechnik/1947",
@@ -1820,7 +1855,8 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/v-slozhnoto-izrechenie-4/2688",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/1943",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/1164",
-        "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2477"
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2477",
+        "https://ibl.bas.bg/pishi_pravilno/pravila-pri-ofitsialna-korespondentsiya-ii-tchast/"
       ],
       "areas": [
         {
@@ -2421,6 +2457,23 @@
             "punct-v130-hyphen-analytical-segments"
           ],
           "count": 10
+        },
+        {
+          "label": "Официална кореспонденция: заключителна формула · 0.15",
+          "new_card_ids": [
+            "punct-v150-letter-signature"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/pravila-pri-ofitsialna-korespondentsiya-ii-tchast/"
+          ],
+          "gaps": [
+            "Институционалните образци могат да задават собствено оформление; това е независимо уточнение от ИБЕ, не нова препратка към БЕРОН /3080."
+          ],
+          "card_ids": [
+            "punct-v150-letter-signature"
+          ],
+          "count": 1
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -4060,10 +4113,11 @@
         "usage-v130-interest-doublet",
         "usage-v130-niece-doublet",
         "usage-v130-year-preposition",
-        "usage-v130-industrial-revolution"
+        "usage-v130-industrial-revolution",
+        "usage-v150-zaimstvam"
       ],
-      "count": 26,
-      "new_card_count": 26,
+      "count": 27,
+      "new_card_count": 27,
       "verified_reference_urls": [
         "https://ibl.bas.bg/rbe/%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0%D1%82",
         "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
@@ -4094,7 +4148,8 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/440",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/sinonimi-antonimi-omonimi-paronimi-2/2718",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1024",
-        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/441"
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/441",
+        "https://ibl.bas.bg/pishi_pravilno/zaimstvame-vzaimno/"
       ],
       "areas": [
         {
@@ -4237,6 +4292,23 @@
             "usage-v130-industrial-revolution"
           ],
           "count": 7
+        },
+        {
+          "label": "Заемане и взаимно действие · 0.15",
+          "new_card_ids": [
+            "usage-v150-zaimstvam"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/zaimstvame-vzaimno/"
+          ],
+          "gaps": [
+            "Не е изчерпателен лексикален справочник; провери конкретното значение."
+          ],
+          "card_ids": [
+            "usage-v150-zaimstvam"
+          ],
+          "count": 1
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -4467,9 +4539,13 @@
         "gram-v130-fern-gender",
         "gram-v130-gas-gender",
         "gram-v130-attache-gender",
-        "gram-v130-motion-perfective-standard"
+        "gram-v130-motion-perfective-standard",
+        "syntax-v150-numbered-referents",
+        "gram-v150-moga-mozhe",
+        "syntax-v150-modal-necessary",
+        "gram-v150-negative-future"
       ],
-      "count": 139,
+      "count": 143,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "punctuation": {
@@ -4596,9 +4672,10 @@
         "punct-v130-interrupted-complex-conjunction",
         "punct-v130-inclusive-date",
         "punct-v130-conjunction-vocative",
-        "punct-v130-hyphen-analytical-segments"
+        "punct-v130-hyphen-analytical-segments",
+        "punct-v150-letter-signature"
       ],
-      "count": 122,
+      "count": 123,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "1936": {
@@ -4725,9 +4802,10 @@
         "punct-v130-interrupted-complex-conjunction",
         "punct-v130-inclusive-date",
         "punct-v130-conjunction-vocative",
-        "punct-v130-hyphen-analytical-segments"
+        "punct-v130-hyphen-analytical-segments",
+        "punct-v150-letter-signature"
       ],
-      "count": 122,
+      "count": 123,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "capitalization": {
@@ -5255,13 +5333,14 @@
         "usage-v130-interest-doublet",
         "usage-v130-niece-doublet",
         "usage-v130-year-preposition",
-        "usage-v130-industrial-revolution"
+        "usage-v130-industrial-revolution",
+        "usage-v150-zaimstvam"
       ],
-      "count": 26,
+      "count": 27,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     }
   },
-  "unique_new_card_count": 278,
+  "unique_new_card_count": 284,
   "source_crosswalk": {
     "93": {
       "source_id": 93,

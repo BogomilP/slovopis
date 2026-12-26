@@ -1,0 +1,73 @@
+{
+  "edition": "0.15.0",
+  "checked_date": "2026-12-26",
+  "scope": "Independent practical factual clarifications from six individually checked official IBE–BAS explanatory articles; original wording/illustrations and overlap audit; no article bodies or source example lists stored. No fresh БЕРОН check.",
+  "reviewed_by": "Independent source reviewer plus coordinator read exact official primary articles; not formal professional language certification.",
+  "notes": [
+    {
+      "id": "syntax-v150-numbered-referents",
+      "url": "https://ibl.bas.bg/pishi_pravilno/nyakoi-trudnosti-pri-saglasuvaneto/",
+      "fact": "Multiple distinct objects identified by numeric/letter designations take a plural common noun and plural predicate if subject; not prenominal adjectives.",
+      "overlap_candidates": [
+        "gram-agree-separate",
+        "syntax-v060-coordinated-subjects"
+      ],
+      "why_distinct": "Specific condition not covered by the related general card(s); source and distinct scope independently checked.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v150-moga-mozhe",
+      "url": "https://ibl.bas.bg/pishi_pravilno/moga-i-ili-mozhe/",
+      "fact": "Personal ability/capability versus invariant impersonal possibility; third singular form coincides, word order only tendency.",
+      "overlap_candidates": [
+        "orth-verb-root-k-g",
+        "da"
+      ],
+      "why_distinct": "Specific condition not covered by the related general card(s); source and distinct scope independently checked.",
+      "original_example": true
+    },
+    {
+      "id": "syntax-v150-modal-necessary",
+      "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-da-e-neobhodim-roditelski-kontrol/",
+      "fact": "Impersonal possibility does not remove inflection of predicate adjective agreeing with embedded noun subject; da-clause or neutral noun differs.",
+      "overlap_candidates": [
+        "syntax-v060-predicative-adjective",
+        "syntax-v060-experiencer-not-subject"
+      ],
+      "why_distinct": "Specific condition not covered by the related general card(s); source and distinct scope independently checked.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v150-negative-future",
+      "url": "https://ibl.bas.bg/pishi_pravilno/kakvo-e-nyama/",
+      "fact": "Invariable negative future nyama da + inflected verb is one analytic tense; ne shte rare stylistic form, not categorically wrong.",
+      "overlap_candidates": [
+        "gram-v050-future-copula",
+        "gram-verb-aspect"
+      ],
+      "why_distinct": "Specific condition not covered by the related general card(s); source and distinct scope independently checked.",
+      "original_example": true
+    },
+    {
+      "id": "usage-v150-zaimstvam",
+      "url": "https://ibl.bas.bg/pishi_pravilno/zaimstvame-vzaimno/",
+      "fact": "Standard zaimstvam without initial v; borrowing has source and object, not inherent reciprocity; explicit context, preserve literal quote.",
+      "overlap_candidates": [
+        "syntax-v060-implicit-object"
+      ],
+      "why_distinct": "Specific condition not covered by the related general card(s); source and distinct scope independently checked.",
+      "original_example": true
+    },
+    {
+      "id": "punct-v150-letter-signature",
+      "url": "https://ibl.bas.bg/pishi_pravilno/pravila-pri-ofitsialna-korespondentsiya-ii-tchast/",
+      "fact": "Both comma and colon permitted before signature on following line; not opening salutation nor punctuation of molya.",
+      "overlap_candidates": [
+        "cap-v070-letter-start",
+        "punct-v100-molya-predicate-address"
+      ],
+      "why_distinct": "Specific condition not covered by the related general card(s); source and distinct scope independently checked.",
+      "original_example": true
+    }
+  ]
+}

@@ -6868,5 +6868,71 @@
     "tags": "ни глагол отрицателна частица прилагателно причастие деепричастие разделно отрицание predicate negative particle adjective participle gerund space",
     "url": "https://beron.mon.bg/rechnik/1729",
     "authority": "Original independently authored practical guidance informed by the linked normative source; not copied source text or an exhaustive official rule."
+  },
+  {
+    "id": "syntax-v150-numbered-referents",
+    "title": "Няколко номера или букви след едно общо название: число на названието и сказуемото",
+    "en": "Agreement for one common noun followed by several numbered or lettered referents",
+    "group": "Граматика / Съгласуване",
+    "body": "При общо название, последвано от няколко номера или букви, провери дали означенията назовават различни обекти. Ако е така, употреби общото съществително в множествено число. Когато групата е подлог, съгласувай и сказуемото в множествено число. Не пренасяй правилото върху един единствен обект с неделим идентификатор или върху конструкции с няколко определения пред съществителното.",
+    "example": "Раздели 4 и 7 са актуализирани. / Секторите Б и Г остават затворени. / Но: Модул А-17 е обновен.",
+    "tags": "съгласуване общо съществително номера букви приложение различни обекти множествено число подлог сказуемо обозначения идентификатори numbering labels plural agreement enumerated referents predicate",
+    "url": "https://ibl.bas.bg/pishi_pravilno/nyakoi-trudnosti-pri-saglasuvaneto/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist article; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v150-moga-mozhe",
+    "title": "Мога или може: способност, възможност и вероятност",
+    "en": "Personal ability versus invariant impersonal possibility mogа or mozhe",
+    "group": "Граматика / Глаголи",
+    "body": "Използвай личните форми на мога, когато говориш за способността на човек или друг участник да извърши действие. Когато изразяваш вероятност или възможно събитие без такъв изпълнител, може остава неизменяемо, а глаголът след да изразява съответното действие. В трето лице единствено число личната и безличната форма съвпадат. Словоредът може да насочи към едно тълкуване, но без контекст не е достатъчен за поправка.",
+    "example": "Умеем да ремонтираме машината и можем да го направим сами. / Може да ремонтираме машината утре, ако пристигнат частите. / „Той може да участва“ може да има повече от едно тълкуване.",
+    "tags": "мога може можем можете могат безличен глагол личен възможност вероятност способност умение спрежение трето лице съвпадение modality capability perhaps possibility personal impersonal verb ambiguous context",
+    "url": "https://ibl.bas.bg/pishi_pravilno/moga-i-ili-mozhe/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist article; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "syntax-v150-modal-necessary",
+    "title": "Може да е необходим или необходимо: съгласуване във вложена конструкция",
+    "en": "Agreement of necessary adjective under impersonal mozhe da e",
+    "group": "Граматика / Синтаксис",
+    "body": "Безличното може не налага среден род на всяко прилагателно след него. Когато във вложената конструкция съществително е подлог, съгласувай сказуемното прилагателно с рода и числото му. Безличната форма необходимо е естествена, когато следва да-изречение, което назовава необходимо действие, или при подлог в среден род. Разграничи действителния подлог от съществително, което е допълнение във вложеното да-изречение.",
+    "example": "Може да е необходим допълнителен оглед. / Може да са необходими нови ключове. / Може да е необходимо да огледаме покрива отново. / Може да е необходимо разрешение.",
+    "tags": "безлично може да е необходим необходима необходимо необходими граматически подлог среден род прилагателно сказуемно определение вложено изречение съгласуване necessary predicate gender modal clause agreement",
+    "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-da-e-neobhodim-roditelski-kontrol/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist article; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v150-negative-future",
+    "title": "Отрицателно бъдеще време: няма да остава неизменно",
+    "en": "Invariant nyama da in the negative future tense",
+    "group": "Глаголни форми",
+    "body": "За обичайно отрицателно бъдеще време употреби няма да независимо от лицето и числото на подлога; спрегни следващия глагол. Цялото образувание предава едно отрицателно бъдещо действие, а не две самостоятелни сказуеми само поради наличието на да. Отрицателните бъдещи конструкции с не пред ще се срещат рядко, предимно в поезията; запази умишлена стилистична форма, вместо автоматично да я обявяваш за грешка.",
+    "example": "Аз няма да отварям гаража. / Ние няма да забравим ключовете. / Те няма да чакат отвън.",
+    "tags": "няма да нямам отрицателно бъдеще време лице число неизменна форма глагол сложна форма сказуемо не ще поезия negative future negation invariant person conjugation verb tense",
+    "url": "https://ibl.bas.bg/pishi_pravilno/kakvo-e-nyama/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist article; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "usage-v150-zaimstvam",
+    "title": "Заимствам, не взаимствам: заемане на идея или взаимно действие",
+    "en": "Zaimstvam spelling and meaning; distinguish borrowing from mutual interaction",
+    "group": "Лексика / Съчетаемост и значение",
+    "body": "За глагола със значение да приемеш чужда идея, модел или продукт книжовното изписване е заимствам, без начално в-. При заемане има източник и нещо, което се усвоява; взаимност не е част от самото значение на глагола. Ако две страни заемат идеи една от друга, назови обменяния предмет или избери по-точен глагол за действието. Не поправяй дословен цитат или умишлено разговорна реч без отделно основание.",
+    "example": "Екипът заимства схема на осветление от партньорите си. / Двата екипа заимстват технически решения един от друг. / Двата екипа обменят идеи.",
+    "tags": "заимствам взаимствам заимстване взаимно заемам идеи обмен източник преходен глагол обект семантика правопис borrow borrowing reciprocal mutual interaction vocabulary",
+    "url": "https://ibl.bas.bg/pishi_pravilno/zaimstvame-vzaimno/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist article; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "punct-v150-letter-signature",
+    "title": "Завършек на официално писмо: запетая или двоеточие пред подписа",
+    "en": "Comma or colon after the closing formula before a letter signature",
+    "group": "Документи",
+    "body": "При оформяне на подписа в писмо са допустими запетая и двоеточие след заключителната формула, последвана от подпис на нов ред. Избери един последователен начин според документа или конкретния шаблон. Не поправяй валидната алтернатива само заради стилистично предпочитание; изискване на конкретна институция за собствен образец е отделен въпрос.",
+    "example": "С уважение,\nЕлена Радева\n\nили\n\nС уважение:\nЕлена Радева",
+    "tags": "заключителна формула официално писмо кореспонденция подпис запетая двоеточие нов ред с уважение closing signoff salutation sign-off letter email signature punctuation",
+    "url": "https://ibl.bas.bg/pishi_pravilno/pravila-pri-ofitsialna-korespondentsiya-ii-tchast/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist article; original explanation and examples, not a quotation or autonomous correction."
   }
 ]

@@ -1,0 +1,321 @@
+{
+  "design": "Independent frozen authority milestone retrieval test. Original BG and EN practical search prompts, no official examples copied or ranking calls. Twelve new-concept positives (two per new target), eight existing v0.14 positives for regressions, four unrelated and four deliberately underspecified ambiguous controls. Only positives have targets; baseline_applicable marks target present in old corpus, not whether an older broader response was impossible. Primary source fact checked individually, source_validation metadata is not the retrieval query and must never be scored or exposed as search input. This measures exact target retrieval, not correction accuracy or normative compliance.",
+  "cases": [
+    {
+      "query": "В техническия отчет се споменават две отделни схеми с номера 4 и 7. Мога ли да напиша „Схема 4 и 7 показва резултата“, без да повтарям думата?",
+      "targets": [
+        "syntax-v150-numbered-referents"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/nyakoi-trudnosti-pri-saglasuvaneto/",
+        "fact": "Multiple separate numbered designations require the shared common noun and its subject predicate in plural."
+      }
+    },
+    {
+      "query": "How should I refer to two different exhibits labelled B and D in one Bulgarian subject phrase, with a single shared noun and verb? Would „Експонат Б и Д се пази в музея“ work?",
+      "targets": [
+        "syntax-v150-numbered-referents"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/nyakoi-trudnosti-pri-saglasuvaneto/",
+        "fact": "More than one letter-labelled object requires plural common noun and plural predicate."
+      }
+    },
+    {
+      "query": "Умее да свири, но не е сигурно дали ще участва. Как да изразя тези две различни идеи за група хора: „могат да свирят“ и „може да свирят“?",
+      "targets": [
+        "gram-v150-moga-mozhe"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/moga-i-ili-mozhe/",
+        "fact": "Capability takes agreeing personal form; event probability can take invariant impersonal може."
+      }
+    },
+    {
+      "query": "In Bulgarian, could „Той може да намали шума“ mean either that he has the skill or that he might do it? How does the reader distinguish those meanings?",
+      "targets": [
+        "gram-v150-moga-mozhe"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/moga-i-ili-mozhe/",
+        "fact": "The two forms coincide in third person singular; context clarifies intended ability versus possibility."
+      }
+    },
+    {
+      "query": "В инструкцията пиша, че вероятно ще трябва допълнителна проверка. Да избера ли „Може да е необходима допълнителна проверка“ или „Може да е необходимо допълнителна проверка“?",
+      "targets": [
+        "syntax-v150-modal-necessary"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-da-e-neobhodim-roditelski-kontrol/",
+        "fact": "The embedded nominal grammatical subject is feminine, so necessary agrees in feminine despite the impersonal possibility expression."
+      }
+    },
+    {
+      "query": "A Bulgarian notice says some extra documents may be required: „Може да са необходими допълнителни документи“. Would the neuter singular expression instead be appropriate when the rest is an action, „да се подадат допълнителни документи“?",
+      "targets": [
+        "syntax-v150-modal-necessary"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-da-e-neobhodim-roditelski-kontrol/",
+        "fact": "Embedded plural nominal subject licenses plural, unlike necessary with a following action clause, which can retain impersonal neuter singular."
+      }
+    },
+    {
+      "query": "Става дума за утрешния ден и двама изпълнители: правилно ли е „Ние няма да репетираме“, или първата част трябва да е „нямаме“?",
+      "targets": [
+        "gram-v150-negative-future"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/kakvo-e-nyama/",
+        "fact": "The future negator is invariant; following verb carries first-person plural."
+      }
+    },
+    {
+      "query": "When translating “you will not forget” and “they will not forget” into Bulgarian, which part of the future negative changes with the person rather than staying fixed?",
+      "targets": [
+        "gram-v150-negative-future"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/kakvo-e-nyama/",
+        "fact": "Negative future uses invariant няма да followed by a person/number-inflected verb."
+      }
+    },
+    {
+      "query": "Два дизайнерски екипа вземат идеи един от друг. В изречението „Екипите взаимстват решения помежду си“ заради взаимността ли е нужна буквата в в началото?",
+      "targets": [
+        "usage-v150-zaimstvam"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/zaimstvame-vzaimno/",
+        "fact": "Reciprocal context does not introduce в- into заимствам; explicit borrowed object and reciprocal modifier can express exchange."
+      }
+    },
+    {
+      "query": "I am translating “the architects borrowed the motif from earlier buildings”. Should the Bulgarian verb start with за- or вза-, and is that verb suitable for borrowing something from a source rather than interacting?",
+      "targets": [
+        "usage-v150-zaimstvam"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/zaimstvame-vzaimno/",
+        "fact": "Заимствам is the spelling for adopting ideas/products from another source; interaction alone is a different meaning."
+      }
+    },
+    {
+      "query": "В края на делово писмо името ми е на отделен ред след „С почит“. Допустимо ли е да сложа двоеточие след финалния израз, или запетаята е единствената възможност?",
+      "targets": [
+        "punct-v150-letter-signature"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/pravila-pri-ofitsialna-korespondentsiya-ii-tchast/",
+        "fact": "Both comma and colon are available when the valediction precedes next-line signature."
+      }
+    },
+    {
+      "query": "For a Bulgarian business email ending with С уважение and the sender’s name on the following line, is a colon acceptable as well as a comma?",
+      "targets": [
+        "punct-v150-letter-signature"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/pravila-pri-ofitsialna-korespondentsiya-ii-tchast/",
+        "fact": "Either punctuation is valid before a next-line signature."
+      }
+    },
+    {
+      "query": "„Отложихме концерта и то само с ден.“ Има ли знак пред частта, която допълва вече завършеното съобщение?",
+      "targets": [
+        "punct-comma-addendum"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://beron.mon.bg/rechnik/2084",
+        "fact": "A supplemental comment after grammatical completion is marked by a comma."
+      }
+    },
+    {
+      "query": "In Bulgarian, if I say an actual painting by Picasso, „пикасов портрет“, does the adjective formed from his surname need a capital letter in ordinary prose?",
+      "targets": [
+        "cap-possessive-adjective"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "en",
+      "source_validation": {
+        "url": "https://beron.mon.bg/rechnik/946",
+        "fact": "A personal-name possessive adjective identifying an actual work starts uppercase, distinct from generic lexicalized qualities."
+      }
+    },
+    {
+      "query": "Ако в разказа героят предполага, че до края остават „осем девет стъпки“, как се свързват двете числителни, когато са написани с думи?",
+      "targets": [
+        "compound-hyphen-numbers"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://beron.mon.bg/rechnik/1537",
+        "fact": "Two number words expressing approximation are joined by hyphen."
+      }
+    },
+    {
+      "query": "In transcribing a French personal name into Bulgarian, how is a nasal vowel represented if a b or p sound follows? Is there a special nasal-consonant spelling?",
+      "targets": [
+        "names-foreign-nasal"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "en",
+      "source_validation": {
+        "url": "https://beron.mon.bg/rechnik/598",
+        "fact": "Nasal vowels use vowel-plus-nasal combinations; ом/ем before b or p where applicable."
+      }
+    },
+    {
+      "query": "В поканата написах „За всекиго има място“. Редакторът го смени на „За всеки има място“. Налага ли книжовната норма първоначалната форма?",
+      "targets": [
+        "gram-v050-optional-universal-oblique"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2159",
+        "fact": "Both variants are accepted; the oblique form всекиго is not mandatory."
+      }
+    },
+    {
+      "query": "A man arrives and a woman says „Добре дошъл“. In his Bulgarian reply, should the ending of заварил agree with him or with the woman he addresses?",
+      "targets": [
+        "gram-v050-greeting-gender"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1835",
+        "fact": "The responding speaker determines the masculine/feminine form."
+      }
+    },
+    {
+      "query": "В изречението „Дворът остана залян с дъждовна вода“ някой настоява за залят. Трябва ли да заменя първата форма, или и двете се приемат?",
+      "targets": [
+        "gram-v050-passive-doublet"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1847",
+        "fact": "Залян and залят are accepted doublets."
+      }
+    },
+    {
+      "query": "What plural ending does the Bulgarian language institute recommend for the borrowed word podcast in an advertisement listing audio series: -и or -ове?",
+      "targets": [
+        "usage-v050-podcast-plural"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/1322-chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove1/1657",
+        "fact": "The language consultation recommends подкасти; this is a recommendation rather than an invented prohibition of every alternative."
+      }
+    },
+    {
+      "query": "Къде се поставя филтърът в аквариум с външна помпа?",
+      "targets": [],
+      "category": "unrelated",
+      "baseline_applicable": false,
+      "language": "bg"
+    },
+    {
+      "query": "Колко време трябва да изстива керамична чаша след изпичане?",
+      "targets": [],
+      "category": "unrelated",
+      "baseline_applicable": false,
+      "language": "bg"
+    },
+    {
+      "query": "How can I estimate the bandwidth used by a home security camera?",
+      "targets": [],
+      "category": "unrelated",
+      "baseline_applicable": false,
+      "language": "en"
+    },
+    {
+      "query": "What temperature is needed to germinate pepper seeds?",
+      "targets": [],
+      "category": "unrelated",
+      "baseline_applicable": false,
+      "language": "en"
+    },
+    {
+      "query": "Тук май не е правилно окончанието. Какво да променя?",
+      "targets": [],
+      "category": "ambiguous",
+      "baseline_applicable": false,
+      "language": "bg"
+    },
+    {
+      "query": "В един текст има две точки. Трябва ли да махна едната?",
+      "targets": [],
+      "category": "ambiguous",
+      "baseline_applicable": false,
+      "language": "bg"
+    },
+    {
+      "query": "Can I use a different form of that Bulgarian word in this situation?",
+      "targets": [],
+      "category": "ambiguous",
+      "baseline_applicable": false,
+      "language": "en"
+    },
+    {
+      "query": "Do I need a different letter at the beginning of the phrase?",
+      "targets": [],
+      "category": "ambiguous",
+      "baseline_applicable": false,
+      "language": "en"
+    }
+  ]
+}

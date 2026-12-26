@@ -26,6 +26,25 @@ let exactCount=qs.filter(t=>Object.hasOwn(fe,t)&&Object.hasOwn(x.weights,t)).len
 r.push({...x,_exactCount:exactCount,_routed:!!routed.length||exact,why:terms.concat(routed.length?['domain context cues']:[]),score:Math.round(score*100)/100,confidence:exact||(exactCount>=2&&score>=10)||(routed.length&&score>=16)?'strong match':'possible match'})}
 r.sort((a,b)=>b.score-a.score||(a.id<b.id?-1:1));const domain=raw.some(t=>(d.domain_anchors||[]).some(c=>c.endsWith('*')?t.startsWith(c.slice(0,-1)):t===c));if(raw.length>=5&&!domain&&r.length&&!r[0]._routed&&r[0]._exactCount<2)return [];return r.slice(0,limit).map(({_exactCount,_routed,...x})=>x)}
 
+/* Exact primary URL family; descriptive provenance, not a normative verdict. */
+function iSourceFamily(url){
+ if(typeof url!=='string'||!url||/[\x00-\x20\x7f\\]/.test(url))return 'unclassified';
+ const m=/^https:\/\/(beron\.mon\.bg|ibl\.bas\.bg|dv\.parliament\.bg)(\/[^?#]*)?(?:\?[^#]*)?(?:#[^\n]*)?$/.exec(url);
+ if(!m)return 'unclassified';
+ const host=m[1],path=m[2]||'/';
+ if(/\/(?:\.|\.\.)(?:\/|$)|%(?:2e|2f|5c|25)|%(?![0-9a-f]{2})/i.test(path))return 'unclassified';
+ if(host==='dv.parliament.bg')return url==='https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16943'?'state_transliteration_act':'unclassified';
+ if(host==='beron.mon.bg'){
+  const section=/^\/rechnik\/([0-9]+)\/?$/.exec(path);
+  if(section)return section[1]==='0'?'beron_preface':'beron_codified_reference';
+  if(path.startsWith('/leksema/'))return 'beron_lexical_reference';
+  return 'beron_project_reference';
+ }
+ if(path.startsWith('/ezikovispravki/'))return 'ibe_consultation';
+ if(path.startsWith('/pishi_pravilno/'))return 'ibe_explainer';
+ if(path.startsWith('/rbe/'))return 'ibe_lexical_reference';
+ return 'ibe_research_or_other';
+}
 /* Advisory evidence metadata mirrors Python assess_query. No ranking changes. */
 function iAssess(q,results,scope=null){
  const strip=s=>String(s).replace(/\/+$/,'');const query=strip(iNorm(q));let exact=false;
@@ -36,7 +55,7 @@ function iAssess(q,results,scope=null){
   else if(Object.hasOwn(x,'lexical_rank'))basis=x.lexical_rank==null?'semantic_only':'lexical_and_model';
   const url=x.url||'';
   const source=url.startsWith('https://beron.mon.bg/')?'official_beron_pointer':url.startsWith('https://ibl.bas.bg/pishi_pravilno/')||url.startsWith('https://ibl.bas.bg/ezikovispravki/')?'ibe_language_pointer':'other_source_pointer';
-  return {id:x.id,match_basis:basis,source_kind:source,source_url:url,independent_note:x.kind==='card',online_pointer_only:x.kind==='topic',official_text_bundled:false,descriptive_scope:(x.authority||'').toLowerCase().includes('descriptive')}
+  return {id:x.id,match_basis:basis,source_kind:source,source_family:iSourceFamily(url),source_url:url,independent_note:x.kind==='card',online_pointer_only:x.kind==='topic',official_text_bundled:false,descriptive_scope:(x.authority||'').toLowerCase().includes('descriptive')}
  });
  let selection,action;
  if(!results.length){selection='no_candidates';action='abstain_request_context'}

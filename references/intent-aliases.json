@@ -282,5 +282,11 @@
   "usage-v130-year-preposition": "през в година календарна година конкретно време час предлог предпочитан през 1998 temporal preposition year time point",
   "usage-v130-industrial-revolution": "индустриална промишлена революция индустрия промишленост историческо понятие допустими названия industrial revolution accepted terms terminology",
   "cap-v140-standalone-heading-table": "главна буква заглавие подзаглавие самостоятелен надпис колона ред таблица текст клетка начало словосъчетание sentence case heading subtitle table row column independent text capitalization",
-  "comp-v140-ni-predicate": "ни говори ни мълчи ни пред глагол ни причастие ни прилагателно отрицание отделна дума писане negative ni before verb predicate participle adjective spacing"
+  "comp-v140-ni-predicate": "ни говори ни мълчи ни пред глагол ни причастие ни прилагателно отрицание отделна дума писане negative ni before verb predicate participle adjective spacing",
+  "syntax-v150-numbered-referents": "едно общо название два различни обозначени обекта номера буквени означения общо заглавие номер номер номерирани обекти съгласуване число на глагола общо име two separately identified things common noun multiple item numbers letter labels numbered designations plural agreement",
+  "gram-v150-moga-mozhe": "умея съм способен вероятно възможно събитие мога може можем можеш могат личен безличен глагол вероятност умение ability competence possible event personal verb invariant perhaps third person meaning",
+  "syntax-v150-modal-necessary": "необходим необходимо необходими може да е трябва нужен нужни нужда предикативно прилагателно род число среден род вътрешен подлог need necessary needed masculine feminine neuter plural agreement modal impersonal clause",
+  "gram-v150-negative-future": "няма да бъде няма да сме няма да ходят нямам да отричане бъдеще време отрицателно действие едно сказуемо ще не ще глаголни форми not going to will not negative future conjugation invariant no person change",
+  "usage-v150-zaimstvam": "заимствам взаимствам заемам чуждо взаимно идеи осиновявам модел заемане обмен взаимодействат borrow adopt ideas reciprocal mutual wrong prefix v correct Bulgarian spelling",
+  "punct-v150-letter-signature": "в края на имейл официално писмо подпис поздрав завършек пред име с уважение запетая двоеточие заключителна формула нов ред closing a letter ending email name signature sign off regards comma colon both acceptable"
 }

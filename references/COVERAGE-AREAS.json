@@ -784,6 +784,25 @@
           "gaps": [
             "Selected form diagnostics, lexical gender and historical exceptions; not comprehensive morphology or automatic parsing."
           ]
+        },
+        {
+          "label": "Практическо съгласуване, модалност и отрицателно бъдеще · 0.15",
+          "new_card_ids": [
+            "syntax-v150-numbered-referents",
+            "gram-v150-moga-mozhe",
+            "syntax-v150-modal-necessary",
+            "gram-v150-negative-future"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/nyakoi-trudnosti-pri-saglasuvaneto/",
+            "https://ibl.bas.bg/pishi_pravilno/moga-i-ili-mozhe/",
+            "https://ibl.bas.bg/pishi_pravilno/mozhe-da-e-neobhodim-roditelski-kontrol/",
+            "https://ibl.bas.bg/pishi_pravilno/kakvo-e-nyama/"
+          ],
+          "gaps": [
+            "Личната способност и вероятността, действителният подлог и контекстът не се установяват автоматично; описаните случаи са подбрани."
+          ]
         }
       ]
     },
@@ -1160,6 +1179,19 @@
           "verified_reference_urls": [],
           "gaps": [
             "Selected context-specific subordinate and coordinate boundaries and analytical marks; structure and meaning must be verified, not automatic punctuation."
+          ]
+        },
+        {
+          "label": "Официална кореспонденция: заключителна формула · 0.15",
+          "new_card_ids": [
+            "punct-v150-letter-signature"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/pravila-pri-ofitsialna-korespondentsiya-ii-tchast/"
+          ],
+          "gaps": [
+            "Институционалните образци могат да задават собствено оформление; това е независимо уточнение от ИБЕ, не нова препратка към БЕРОН /3080."
           ]
         }
       ],
@@ -1973,6 +2005,19 @@
           "verified_reference_urls": [],
           "gaps": [
             "Selected paronym/semantic and acceptable-variant guidance; not a full dictionary or universal register judgment."
+          ]
+        },
+        {
+          "label": "Заемане и взаимно действие · 0.15",
+          "new_card_ids": [
+            "usage-v150-zaimstvam"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/zaimstvame-vzaimno/"
+          ],
+          "gaps": [
+            "Не е изчерпателен лексикален справочник; провери конкретното значение."
           ]
         }
       ]

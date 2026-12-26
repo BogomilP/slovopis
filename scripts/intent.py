@@ -3,6 +3,7 @@ import json,re,math,unicodedata
 from pathlib import Path
 from functools import lru_cache
 from collections import Counter
+from source_authority import source_family
 ROOT=Path(__file__).resolve().parents[1]
 def normal(s):return unicodedata.normalize('NFC',str(s).lower().replace('’',"'").strip())
 def words(s):return re.findall(r'[^\W_]+',normal(s),re.UNICODE)
@@ -45,7 +46,7 @@ def assess_query(q,results):
   if url.startswith('https://beron.mon.bg/'):source='official_beron_pointer'
   elif url.startswith(('https://ibl.bas.bg/pishi_pravilno/','https://ibl.bas.bg/ezikovispravki/')):source='ibe_language_pointer'
   else:source='other_source_pointer'
-  evidence.append({'id':x['id'],'match_basis':basis,'source_kind':source,'source_url':url,
+  evidence.append({'id':x['id'],'match_basis':basis,'source_kind':source,'source_family':source_family(url),'source_url':url,
    'independent_note':x.get('kind')=='card','online_pointer_only':x.get('kind')=='topic',
    'official_text_bundled':False,'descriptive_scope':'descriptive' in x.get('authority','').lower()})
  if not results:selection='no_candidates';action='abstain_request_context'

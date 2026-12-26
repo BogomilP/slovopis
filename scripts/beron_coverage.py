@@ -111,7 +111,12 @@ def _validate_incremental(report, cards, topics, directory):
         n = delta['previous_card_count']
         prevpath = report['previous_audit_file']
         carry_forward = delta.get('carry_forward_unchanged') is True
-        if ('carry_forward_unchanged' in delta and not carry_forward
+        external_append = delta.get('non_beron_append_unchanged') is True
+        unchanged_check = carry_forward or external_append
+        if ('non_beron_append_unchanged' in delta and not external_append
+            or (report['edition'] == '0.15.0' and not external_append)
+            or (external_append and (carry_forward or report['edition'] != '0.15.0'))
+            or 'carry_forward_unchanged' in delta and not carry_forward
             or type(n) is not int or not 0 < n <= len(cards)
             or (n == len(cards)) != carry_forward
             or not re.fullmatch(r'references/BERON-COVERAGE-v[0-9]+\.json',prevpath)):
@@ -127,14 +132,14 @@ def _validate_incremental(report, cards, topics, directory):
             or tuple(map(int,old['edition'].split('.'))) >= tuple(map(int,report['edition'].split('.')))):
             raise ValueError('incremental baseline metadata differs')
         previous_delta = old.get('incremental_delta') or {}
-        previous_was_carry = previous_delta.get('carry_forward_unchanged') is True
-        if previous_was_carry and not carry_forward:
+        previous_was_carry = (previous_delta.get('carry_forward_unchanged') is True or previous_delta.get('non_beron_append_unchanged') is True)
+        if previous_was_carry and not unchanged_check:
             previous_check_edition = previous_delta.get('previous_source_check_edition',old['previous_edition'])
             if (delta.get('previous_audit_was_carry_forward') is not True
                 or delta.get('previous_source_check_edition') != previous_check_edition
                 or report['checked_utc'] <= old['checked_utc']):
                 raise ValueError('incremental audit after carry-forward lineage differs')
-        elif delta.get('previous_audit_was_carry_forward',False) is not previous_was_carry and not carry_forward:
+        elif delta.get('previous_audit_was_carry_forward',False) is not previous_was_carry and not unchanged_check:
             raise ValueError('incremental previous carry-forward marker differs')
         if carry_forward and (
                 delta['new_reference_ids'] != [] or delta.get('promoted_pointer_ids') != []
@@ -146,6 +151,35 @@ def _validate_incremental(report, cards, topics, directory):
                 or report['source'] != old['source']
                 or report['navigation_snapshot_validation'].get('no_fresh_source_check') is not True):
             raise ValueError('incremental zero-delta carry-forward metadata differs')
+        if external_append:
+            added = cards[n:]
+            ibl_url = re.compile(r'https://ibl\.bas\.bg/pishi_pravilno/[a-z0-9-]+/')
+            old_verification = old['navigation_snapshot_validation']
+            expected_verification = dict(old_verification, method='non_beron_append_unchanged',
+                newly_verified_exact_source_ids=0, promoted_pointer_ids=0, no_fresh_source_check=True,
+                independent_metadata_count_check=False, inherited_independent_metadata_count_check=True)
+            if (old['edition'] != '0.14.0' or prevpath != 'references/BERON-COVERAGE-v140.json'
+                or delta.get('previous_source_check_edition') != old['edition']
+                or len(added) != 6 or type(delta.get('appended_ibl_card_count')) is not int
+                or delta['appended_ibl_card_count'] != len(added)
+                or len({c['id'] for c in cards}) != len(cards)
+                or any(not ibl_url.fullmatch(u) for c in added
+                       for u in [c['url']] + c.get('supporting_urls', []))
+                or report['checked_utc'] != old['checked_utc']
+                or metrics != old['metrics'] or delta['new_reference_ids'] != []
+                or delta.get('promoted_pointer_ids') != []
+                or report['navigation_snapshot_validation'] != expected_verification
+                or old_verification.get('independent_metadata_count_check') is not True
+                or any(report[k] != old[k] for k in (
+                    'source_navigation_snapshot_checked_utc', 'full_navigation_baseline_edition',
+                    'official_data_offline', 'official_publisher_reported_scale', 'source',
+                    'baseline_0_6_0_metrics', 'baseline_audit_file',
+                    'cards_with_direct_beron_main_url', 'online_pointer_count',
+                    'cited_cards_and_topic_ids_unmatched', 'separate_source_crosswalk'))
+                or any({k:v for k,v in row.items() if k not in ('previous_delta','previous_cited_ids')}
+                       != {k:v for k,v in before.items() if k not in ('previous_delta','previous_cited_ids')}
+                       for row,before in zip(groups,old['items']))):
+                raise ValueError('incremental IBL-only carry-forward metadata differs')
         old_prefix = (json.dumps(cards[:n],ensure_ascii=False,indent=2)+'\n').encode('utf-8')
         if (hashlib.sha256(old_prefix).hexdigest() != old['input_sha256']['editorial-cards.json']
             or old['input_sha256']['TOPICS.json'] != report['input_sha256']['TOPICS.json']):
@@ -193,16 +227,16 @@ def _validate_incremental(report, cards, topics, directory):
                 or any(row[k] != previous[k]+gains.get(k,0) for k in METRICS)):
                 raise ValueError('incremental group counts differ')
         verification = report['navigation_snapshot_validation']
-        if (verification.get('no_fresh_source_check',False) is not carry_forward
+        if (verification.get('no_fresh_source_check',False) is not unchanged_check
             or verification.get('newly_verified_exact_source_ids') != len(ids)
             or verification.get('promoted_pointer_ids',0) != len(promoted_ids)
             or verification.get('inherited_full_navigation_snapshot') is not True
             or verification.get('source_response_sha256_is_baseline') is not True):
             raise ValueError('incremental verification summary differs')
-        if not carry_forward and report['checked_utc'] <= old['checked_utc']:
+        if not unchanged_check and report['checked_utc'] <= old['checked_utc']:
             raise ValueError('incremental source check date did not advance')
         crosswalk = report.get('separate_source_crosswalk')
-        if report['edition'] == '0.14.0' or crosswalk is not None:
+        if not external_append and (report['edition'] == '0.14.0' or crosswalk is not None):
             if verification.get('independent_metadata_count_check') is not True:
                 raise ValueError('incremental independent metadata count check missing')
             _validate_separate_crosswalk(crosswalk,report,old,ids,oldcombined,combined_ids,cards,directory)
@@ -211,6 +245,10 @@ def _validate_incremental(report, cards, topics, directory):
             or (old.get('incremental_delta') is not None and report.get('full_navigation_baseline_edition') != baseline_edition)
             or report.get('full_navigation_baseline_edition',baseline_edition) != baseline_edition):
             raise ValueError('incremental full navigation baseline differs')
+        if external_append and (hashlib.sha256(oldraw).hexdigest() !=
+                '4f0be6c02ace83709055335a5c9a67dfc095b6c4d554fa19c48b32e5b890a5d7'
+                or crosswalk['sha256'] != '31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05'):
+            raise ValueError('incremental immutable v0.14 audit/crosswalk checksum differs')
         return baseline_edition,baseline_date
     except (KeyError,TypeError,OSError) as exc:
         raise ValueError('invalid incremental audit metadata') from exc

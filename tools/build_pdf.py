@@ -113,7 +113,9 @@ y=para(y,'БЕРОН: какво е проверено?','SerifBold',20,26)-10
 y=block(y,'Препратки ≠ извлечени правила',f"Към {report['checked_utc'][:10]} г. има {m['cited_cards_or_topics_ids']} от {m['navigation_nodes']} различни навигационни ID, цитирани в нашите карти и онлайн препратки. В предходното издание са {base['cited_cards_or_topics_ids']}. Това не е процент на извлечени правила, тяхната пълнота или точност.")
 if report.get('incremental_delta'):
  delta=report['incremental_delta'];previous=report['previous_edition'];full=report.get('full_navigation_baseline_edition',previous);date=report['source_navigation_snapshot_checked_utc'][:10];promotions=len(delta.get('promoted_pointer_ids',[]));promotion_text='една съществуваща препратка, добавена и към карта' if promotions==1 else f'{promotions} съществуващи препратки, добавени и към карти'
- if delta.get('carry_forward_unchanged') is True:
+ if delta.get('non_beron_append_unchanged') is True:
+  audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до архивираното v{previous} са пренесени без промяна. Шестте нови бележки са от ИБЕ, без нови препратки към БЕРОН или нова проверка на неговата навигация.'
+ elif delta.get('carry_forward_unchanged') is True:
   audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до архивираното v{previous} са пренесени без промяна във v{report["edition"]}. Няма нова проверка на източници, нови препратки или ново преброяване.'
  elif delta.get('previous_audit_was_carry_forward') is True:
   audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до v{delta["previous_source_check_edition"]} са запазени без промяна във v{previous}. Във v{report["edition"]} са проверени {len(delta["new_reference_ids"])} нови крайни препратки; няма ново пълно преброяване.'
@@ -132,7 +134,7 @@ crosspath=P/'references/BERON-SOURCE-CROSSWALK.json'
 if crosspath.is_file():
  cross=json.loads(crosspath.read_text(encoding='utf-8'));rows=cross['rows'];C.bookmarkPage('source-bridge');C.addOutlineEntry('Проверени навигационни мостове','source-bridge',0,False)
  y=pg('ИЗТОЧНИК ↔ БЕЛЕЖКА   /   SOURCE BRIDGE');y=para(y,'Мост към локална справка','SerifBold',20,26)-10
- y=block(y,'23 прегледани крайни препратки','Три са свързани с две нови авторски бележки; 20 са само мостове към съществуващи, извън числата за цитирани ID. В режим „Правила“ или „Обхват“ въведи номера или точния адрес. Агент: bg_section или bg_coverage.')
+ y=block(y,'23 прегледани крайни препратки','Три са свързани с две авторски бележки от v0.14; 20 са само мостове към съществуващи, извън числата за цитирани ID. В режим „Правила“ или „Обхват“ въведи номера или точния адрес. Агент: bg_section или bg_coverage.')
  y=para(y,'Свързани = релевантна бележка, не еквивалент; частична = ограничена опора; ново = ново авторско уточнение. Нито една връзка не удостоверява пълното официално правило или правилността на конкретно изречение.',size=9.0,leading=12,clr=muted)-12
  names={'related':'Свързани','partial':'Частична','new_note':'Ново уточнение'}
  for row in rows:
@@ -203,6 +205,15 @@ y=block(y,'Пример','Щъркел → Shtarkel; София → Sofia; Бъ�
 y=block(y,'Какво НЕ прави операцията','Не превежда географски термини, не определя вече установеното изписване в личен документ, не проверява законовото приложение към отделния случай и не гарантира обратимо преобразуване. За юридически цели провери действащите разпоредби и официалните документи.')
 y=block(y,'Работа с различни азбуки','Неподдържаните кирилски знаци се отбелязват. Инструментът не е транслитератор за всички славянски езици. Предназначен е за практически справки, без изпращане на текст към външна услуга.')
 assert y>28,y;C.showPage()
+C.bookmarkPage('source-authority');C.addOutlineEntry('Източници и тяхната роля','source-authority',0,False)
+y=pg('ИЗТОЧНИЦИ   /   AUTHORITATIVE EVIDENCE');y=para(y,'Кой източник за какво?','SerifBold',20,27)-10
+for lab,txt,url in [
+ ('БЕРОН · официален речник','За кодифицираните правила по правопис и пунктуация и конкретните речникови форми. Провери точната справка и контекста.','https://beron.mon.bg/rechnik/0'),
+ ('ИБЕ–БАН · Езикови справки','Експертни отговори по конкретни граматични, правописни, лексикални и пунктуационни казуси.','https://ibl.bas.bg/ezikovispravki/'),
+ ('ИБЕ–БАН · Пиши правилно!','Разяснява приложението, ограниченията и допустимите варианти; не замества точния кодифициран източник.','https://ibl.bas.bg/pishi_pravilno/'),
+ ('ИБЕ–БАН · Речник на българския език','Значения, форми и регистри, включително историческа и диалектна лексика. Засвидетелстваната употреба не винаги е съвременна норма.','https://ibl.bas.bg/rbe/')]:
+  y=para(y,lab,'Bold',10.7,14,clr=green)-2;y=para(y,txt,'Sans',9.3,13)-1;link(L,y,'Отвори първоизточника ↗',url);y-=20
+y=block(y,'Ако източниците се разминават','Сравни изданието, областта, точните условия и смисъла. Няма автоматична правописна присъда. Модели, корпуси и честоти са описателна помощ.');assert y>23,y;C.showPage()
 C.bookmarkPage('provenance');C.addOutlineEntry('Произход и лицензи','provenance',0,False)
 y=pg('ПРОИЗХОД И ЛОКАЛНИ ФАЙЛОВЕ   /   PROVENANCE');y=para(y,'Проследима справка','SerifBold',21,27)-11
 for lab,txt,url in [

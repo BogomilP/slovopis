@@ -13,7 +13,7 @@ class TestV130(unittest.TestCase):
         cards=json.loads((ROOT/'references/editorial-cards.json').read_text(encoding='utf8'))
         prior=(json.dumps(cards[:530],ensure_ascii=False,indent=2)+'\n').encode()
         self.assertEqual(hashlib.sha256(prior).hexdigest(),'a9ddcbe027c2ffa7c1a8a91e1867c8dbc32043fb49aa864e83bc410337750caa')
-        self.assertEqual(len(cards),576);self.assertEqual(len({x['id'] for x in cards}),576)
+        self.assertEqual(len(cards),582);self.assertEqual(len({x['id'] for x in cards}),582)
         new=cards[530:574];self.assertTrue(all('-v130-' in x['id'] for x in new))
         self.assertEqual(Counter(x['id'].split('-v130-',1)[0] for x in new),{'gram':12,'punct':10,'comp':8,'cap':7,'usage':7})
         for card in new:
