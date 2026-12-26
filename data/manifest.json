@@ -9,13 +9,13 @@
     "wiktionary_ipa_records": 52130,
     "wiktionary_headword_strings": 56049,
     "reverse_surface_keys": 220214,
-    "original_cards": 346,
+    "original_cards": 367,
     "topic_map_entries": 31,
     "formatting_scope_cards": 73,
     "formatting_new_cards": 64,
     "formatting_direct_link_pages": 30,
     "formatting_additional_child_pages": 5,
-    "general_new_cards": 48,
+    "general_new_cards": 69,
     "language_scope_groups": 8
   },
   "official_beron_full_pages_offline": 0,
@@ -23,7 +23,7 @@
   "unimorph_raw_sha256": "bccdd8b4e279e1aa75c8c4667711270289fe15cf6b3c7ecde244a04eca126727",
   "unimorph_commit": "b60b78dbf1d65867419a260e91ca213dc355c2f3",
   "authority": "Open third-party lexical evidence + original usage notes. Not an official БЕРОН mirror.",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "supplements_manifest": "data/supplements/manifest.json",
   "supplements": {
     "libreoffice-bg": {
@@ -100,6 +100,35 @@
       "source_concepts_scanned": 934921,
       "labels_excluded_bg": 31,
       "labels_excluded_en": 126
+    },
+    "bvfl": {
+      "frame_description_rows": 9574,
+      "distinct_source_lemma_strings": 1895,
+      "distinct_normalized_lemmas": 1895,
+      "distinct_lemma_definition_groups_including_blank": 3371,
+      "distinct_nonempty_lemma_definition_groups": 3369,
+      "rows_with_blank_definition": 3,
+      "distinct_complete_row_content_excluding_formatting_whitespace": 9569,
+      "duplicate_complete_row_content_count": 5,
+      "distinct_top_level_frame_trees_including_semantics": 9447,
+      "distinct_tag_sequence_skeletons": 578,
+      "additional_F_elements_nested_inside_main_frames": 21,
+      "additional_F_elements_inside_definition_markup": 9,
+      "total_F_elements": 9604,
+      "rows_with_mixed_definition_markup": 9,
+      "rows_with_embedded_definition_preposition_labels": 9,
+      "rows_with_nonempty_text_after_top_level_frame": 0,
+      "rows_with_wordnet_mapping": 960,
+      "distinct_raw_mapping_values": 193,
+      "rows_with_multiple_wordnet_keys": 18,
+      "wordnet_links_including_repetition": 978,
+      "distinct_wordnet_sense_keys": 196,
+      "rows_with_explicit_preposition_labels": 3812,
+      "distinct_raw_preposition_labels": 67,
+      "optional_reflexive_source_lemma_count": 327,
+      "lookup_keys_including_explicit_reflexive_aliases": 2548,
+      "lookup_key_to_source_lemma_links": 2549,
+      "lookup_keys_with_exact_and_explicit_alias_collision": 1
     }
   },
   "language_coverage_manifest": "references/LANGUAGE-COVERAGE.json",
@@ -110,9 +139,9 @@
       "reference_urls": 40
     },
     "grammar": {
-      "cards": 87,
-      "new_cards": 37,
-      "reference_urls": 84
+      "cards": 108,
+      "new_cards": 58,
+      "reference_urls": 105
     },
     "punctuation": {
       "cards": 82,

@@ -9,3 +9,7 @@ for directory,code,files in [('libreoffice-bg','lo',['bg_BG.dic','bg_BG.aff','th
  # inherits the license of its one independent input dataset directory.
  out='SUPLOAD('+json.dumps(code)+','+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('\u2028','\\u2028').replace('\u2029','\\u2029')+');\n'
  (root/'browser.js').write_text(out,encoding='utf-8')
+# BVFL already uses a canonical structured JSON dataset, not a line table. Its
+# source-specific wrapper is byte-identical to tools/build_bvfl.py's output.
+p=ROOT/'bvfl';raw=gzip.open(p/'frames.json.gz','rt',encoding='utf-8').read()
+(p/'browser.js').write_text('SUPLOAD("bvfl",'+raw.replace('\u2028','\\u2028').replace('\u2029','\\u2029')+');\n',encoding='utf-8',newline='\n')

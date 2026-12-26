@@ -3,7 +3,7 @@
 Start from the release tag on a new branch. For a public contribution, open a pull request describing the observed issue, the exact source and the expected behavior. Offline contributors can exchange a patch or Git bundle instead. Never submit manuscript excerpts or private imported records without permission.
 
 ## A new usage note
-1. Add a stable ID to `references/editorial-cards.json`. Use a question a writer might actually ask, a short conditional explanation, an original Bulgarian example and a verified authoritative **pointer**. Distinguish a useful shortcut from a general rule and mention exceptions where necessary. Do not paste protected editorial prose or examples.
+1. Add a stable ID to `references/editorial-cards.json`. Use a question a writer might actually ask, a short conditional explanation, an original Bulgarian example and a verified source **pointer**. Clearly label an official normative consultation versus a descriptive research source; do not promote corpus/valency evidence to a mandatory rule. Distinguish a useful shortcut from a general rule and mention exceptions where necessary. Do not paste protected editorial prose or examples.
 2. Add natural English/Bulgarian cues in `references/intent-aliases.json` and update `references/TOPICS.json` only if coverage changed. Do not build test success by simply copying all the test prompts into the aliases.
 3. Rebuild the relevant artifacts following [BUILD.md](references/BUILD.md). Read the card in the browser and the PDF. Test at least one paraphrase and one near-miss that should *not* cite it.
 

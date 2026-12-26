@@ -337,6 +337,70 @@
           "sha256": "64ca4c043234203a2914ef2d2e2a569ee78a073a21dbbd62f1f2231d1888f62b"
         }
       }
+    },
+    {
+      "id": "bvfl",
+      "upstream": "https://clada-bg.eu/dictionaries-and-lexical-bases/",
+      "artifact": "https://clada.iict.bas.bg/LanguageResourcesBG/BVFL/ValencyLexicon-BG-ver1.0.zip",
+      "edition": "CLaDA public 2020 archive; BVFL ver1.0",
+      "license": "CC BY 3.0",
+      "copyright": "© 2020 BulTreeBank Group, IICT–BAS; no endorsement",
+      "license_reference": "https://creativecommons.org/licenses/by/3.0/legalcode",
+      "source_archive_bytes": 286110,
+      "source_archive_sha256": "607ebe2b8e630d4a87be34da92e94bd82552ca53a60479fa38458809a0771ec7",
+      "source_member": "ValencyLexicon-BG-ver1.0.xml",
+      "source_member_uncompressed_bytes": 3957833,
+      "source_member_sha256": "06c73c7c05ee2b2612c7a2cbfe28fb34fd6db59bcedf8348e9b114c332baae19",
+      "source_license_readme_member": "ReadMe-BVFL.docx",
+      "source_license_readme_sha256": "906f241c5b392ebf5a8d6728d9470f14ff4300554e01b6ec1a2a46cb911b98e4",
+      "counts": {
+        "frame_description_rows": 9574,
+        "distinct_source_lemma_strings": 1895,
+        "distinct_normalized_lemmas": 1895,
+        "distinct_lemma_definition_groups_including_blank": 3371,
+        "distinct_nonempty_lemma_definition_groups": 3369,
+        "rows_with_blank_definition": 3,
+        "distinct_complete_row_content_excluding_formatting_whitespace": 9569,
+        "duplicate_complete_row_content_count": 5,
+        "distinct_top_level_frame_trees_including_semantics": 9447,
+        "distinct_tag_sequence_skeletons": 578,
+        "additional_F_elements_nested_inside_main_frames": 21,
+        "additional_F_elements_inside_definition_markup": 9,
+        "total_F_elements": 9604,
+        "rows_with_mixed_definition_markup": 9,
+        "rows_with_embedded_definition_preposition_labels": 9,
+        "rows_with_nonempty_text_after_top_level_frame": 0,
+        "rows_with_wordnet_mapping": 960,
+        "distinct_raw_mapping_values": 193,
+        "rows_with_multiple_wordnet_keys": 18,
+        "wordnet_links_including_repetition": 978,
+        "distinct_wordnet_sense_keys": 196,
+        "rows_with_explicit_preposition_labels": 3812,
+        "distinct_raw_preposition_labels": 67,
+        "optional_reflexive_source_lemma_count": 327,
+        "lookup_keys_including_explicit_reflexive_aliases": 2548,
+        "lookup_key_to_source_lemma_links": 2549,
+        "lookup_keys_with_exact_and_explicit_alias_collision": 1
+      },
+      "changes": "every FD row retained; generated IDs are original 1-based position in this pinned archive; complete main/embedded-definition trees and original substantive text/attributes, whitespace-only nodes omitted; no source archive or administrative README contact details published; no inference",
+      "files": {
+        "README.md": {
+          "bytes": 5185,
+          "sha256": "85b1e259ea6852206411d2ba94785b093e377c96576e3f0234d35ee5a3324490"
+        },
+        "browser.js": {
+          "bytes": 8380331,
+          "sha256": "a71cc9caa7a2c687d32cd3110578dfd42365a584fbbd8479c3d8f5364e8245c4"
+        },
+        "build-report.json": {
+          "bytes": 4789,
+          "sha256": "ef724e5761ebc58a51182de0f0ab383ad1395758c21c92e1fce3c0acb6e2cbe4"
+        },
+        "frames.json.gz": {
+          "bytes": 337575,
+          "sha256": "fc5ccc8f89e2500c8903e4c6d185317caf59ddc17ea5e15d8a4372f01c888749"
+        }
+      }
     }
   ]
 }

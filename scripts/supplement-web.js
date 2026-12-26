@@ -1,7 +1,7 @@
 /* Slovopis local browser adapter. Data wrappers retain each source's license. */
 'use strict';
-const SUP=Object.create(null), promises=Object.create(null), catalogs={lo:'libreoffice-bg',wn:'omw-bg',freq:'frequency-bg',mul:'multext-bg',ape:'apertium-bg',bulsemcor:'bulsemcor',eurovoc:'eurovoc',iate:'iate'};
-const licenses={lo:'LibreOffice Bulgarian • GPL-2.0-only',wn:'BulTreeBank WordNet • CC BY 3.0',freq:'FrequencyWords 2018 • CC BY-SA 3.0',mul:'MULTEXT-East • CC BY-SA 4.0',ape:'Apertium finite forms • GPL-3.0',law:'Bulgarian Transliteration Act • arts. 4–6',bulsemcor:'BulSemCor • CC BY-SA 4.0',eurovoc:'EuroVoc 4.24 • EU COM_REUSE',iate:'IATE historical 2019 • EU COM_REUSE'};
+const SUP=Object.create(null), promises=Object.create(null), catalogs={lo:'libreoffice-bg',wn:'omw-bg',freq:'frequency-bg',mul:'multext-bg',ape:'apertium-bg',bulsemcor:'bulsemcor',eurovoc:'eurovoc',iate:'iate',bvfl:'bvfl'};
+const licenses={lo:'LibreOffice Bulgarian • GPL-2.0-only',wn:'BulTreeBank WordNet • CC BY 3.0',freq:'FrequencyWords 2018 • CC BY-SA 3.0',mul:'MULTEXT-East • CC BY-SA 4.0',ape:'Apertium finite forms • GPL-3.0',law:'Bulgarian Transliteration Act • arts. 4–6',bulsemcor:'BulSemCor • CC BY-SA 4.0',eurovoc:'EuroVoc 4.24 • EU COM_REUSE',iate:'IATE historical 2019 • EU COM_REUSE',bvfl:'Bulgarian Valency Frame Lexicon (BVFL) • CC BY 3.0'};
 function SUPLOAD(key,value){if(Object.hasOwn(catalogs,key))SUP[key]=value}
 async function source(key){if(SUP[key])return SUP[key];if(promises[key])return promises[key];return promises[key]=new Promise((res,rej)=>{const a=document.createElement('script');a.src='data/supplements/'+catalogs[key]+'/browser.js';a.onload=()=>SUP[key]?res(SUP[key]):rej(Error('Invalid data'));a.onerror=()=>rej(Error('Missing local source'));document.head.append(a)})}
 const clean=s=>s.trim().normalize('NFD').replace(/\u0301/g,'').normalize('NFC');
@@ -34,5 +34,41 @@ async function run(mode,q){if(mode==='iate-terms')return iateRows(await source('
  return []}
 const $=id=>document.getElementById(id);let seq=0; const add=(parent,tag,text)=>{const el=document.createElement(tag);el.textContent=text;parent.append(el);return el};
 const caveat={'iate-terms':'Historical 2019 specialist terminology, raw source statuses and reliability; verify current legal terminology separately.','sense-context':'Filtered historical annotations; raw sense labels are not definitions or normative rulings.',terminology:'Controlled vocabulary with source-labeled preferred/alternative words; not a legal translation or general synonym dictionary.',morphology:'Source-specific raw tags; see agent CLI for selected decoded features. Descriptive, not normative.',transliterate:'Letters only; check exact identity and geographical context.',spelling:'Attestation or suffix evidence, not official spelling.',affix:'Generated suffix forms, not complete labeled paradigms.',synonyms:'Select the sense and register before replacing a word.',define:'Exact lexical and simple keyword search here; use the Python/MCP adapter for fuzzy Bulgarian concept lookup.',hyphen:'Candidate line breaks, not phonetic syllabification.',frequency:'Historical subtitle usage, not literary norm or grammatical validity.'};
-async function search(){const n=++seq,m=$('mode').value,q=clean($('query').value);$('status').textContent='Търсене…';$('result').replaceChildren();try{const rows=q?await run(m,q):[];if(n!==seq)return;$('status').textContent=rows.length+' резултата / results. '+caveat[m]+(rows.length?'':' No match is inconclusive.');for(const r of rows.slice(0,500)){const a=add($('result'),'article','');add(a,'small',licenses[r.source]);add(a,'h2',r.title);if(r.label)add(a,'small',r.label);add(a,'p',r.body);if(r.url&&/^https?:\/\/(?:eurovoc\.europa\.eu\/|dcl\.bas\.bg\/|iate\.europa\.eu\/)/.test(r.url)){const link=add(a,'a','↗ Източник / Source');link.href=r.url}}}catch(e){if(n===seq)$('status').textContent='Local data error: '+e.message}}
-$('submit').onclick=search;$('mode').onchange=search;$('query').onkeydown=e=>{if(e.key==='Enter')search()};for(const [m,q] of [['synonyms','красив'],['define','остров'],['spelling','книгите'],['affix','книга'],['hyphen','литература'],['frequency','книга'],['morphology','книгите'],['transliterate','София'],['sense-context','ръка'],['terminology','artificial intelligence'],['iate-terms','renewable energy']]){const b=add($('samples'),'button',m==='affix'?'форми: '+q:m==='frequency'?'честота: '+q:m==='morphology'?'анализ: '+q:q);b.onclick=()=>{$('mode').value=m;$('query').value=q;search()}}search();
+let bvflPage=null,bvflOffset=0;
+function showBVFLPage(offset){
+ if(!bvflPage)return;
+ const page=BVFL_WEB.renderPage($('bvfl-pager'),bvflPage,$('result'),$('status'),offset);
+ bvflOffset=page.offset;
+ $('bvfl-prev').disabled=!page.hasPrevious;$('bvfl-next').disabled=!page.hasNext;
+ $('bvfl-page').textContent=page.total?String(Math.floor(page.offset/BVFL_WEB.PAGE_SIZE)+1)+' / '+String(Math.ceil(page.total/BVFL_WEB.PAGE_SIZE)):'0';
+}
+function updateBVFLMode(){
+ const active=$('mode').value==='valency';
+ $('bvfl-filters').hidden=!active;$('bvfl-pager').hidden=true;
+ $('query').placeholder=active?'Точна лема или WordNet ключ':'';
+}
+async function search(){
+ const n=++seq,m=$('mode').value,q=m==='valency'?$('query').value.trim():clean($('query').value);
+ bvflPage=null;bvflOffset=0;updateBVFLMode();
+ $('status').textContent='Търсене…';$('result').replaceChildren();
+ try{
+  if(m==='valency'){
+   if(!q){$('status').textContent='Въведи точна изходна лема или WordNet ключ. / Enter an exact source lemma or WordNet key. '+BVFL_WEB.NOTICE;return}
+   const prep=$('bvfl-prep').value,gloss=$('bvfl-gloss').value,raw=await source('bvfl');
+   if(n!==seq)return;
+   bvflPage=BVFL_WEB.lookup(raw,q,prep,gloss);showBVFLPage(0);return;
+  }
+  const rows=q?await run(m,q):[];if(n!==seq)return;
+  $('status').textContent=rows.length+' резултата / results. '+caveat[m]+(rows.length?'':' No match is inconclusive.');
+  for(const r of rows.slice(0,500)){const a=add($('result'),'article','');add(a,'small',licenses[r.source]);add(a,'h2',r.title);if(r.label)add(a,'small',r.label);add(a,'p',r.body);if(r.url&&/^https?:\/\/(?:eurovoc\.europa\.eu\/|dcl\.bas\.bg\/|iate\.europa\.eu\/)/.test(r.url)){const link=add(a,'a','↗ Източник / Source');link.href=r.url}}
+ }catch(e){if(n===seq)$('status').textContent='Local data error: '+e.message}
+}
+$('submit').onclick=search;$('mode').onchange=search;
+for(const id of ['query','bvfl-prep','bvfl-gloss'])$(id).onkeydown=e=>{if(e.key==='Enter')search()};
+$('bvfl-prev').onclick=()=>showBVFLPage(bvflOffset-BVFL_WEB.PAGE_SIZE);
+$('bvfl-next').onclick=()=>showBVFLPage(bvflOffset+BVFL_WEB.PAGE_SIZE);
+for(const [m,q] of [['synonyms','красив'],['define','остров'],['spelling','книгите'],['affix','книга'],['hyphen','литература'],['frequency','книга'],['morphology','книгите'],['transliterate','София'],['sense-context','ръка'],['terminology','artificial intelligence'],['iate-terms','renewable energy'],['valency','говоря']]){
+ const b=add($('samples'),'button',m==='affix'?'форми: '+q:m==='frequency'?'честота: '+q:m==='morphology'?'анализ: '+q:m==='valency'?'конструкции: '+q:q);
+ b.onclick=()=>{$('mode').value=m;$('query').value=q;if(m==='valency'){$('bvfl-prep').value='';$('bvfl-gloss').value=''}search()}
+}
+search();

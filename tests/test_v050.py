@@ -14,7 +14,7 @@ class TestV050(unittest.TestCase):
         self.assertEqual({r['id'] for r in ranked[:2]},ids)
         self.assertTrue(all(q in [r['url'],*r.get('supporting_urls',[])] for r in ranked[:2]))
         self.assertEqual(len(cli('section','usage')),7)
-        self.assertEqual(len(cli('section','grammar')),87)
+        self.assertEqual(len(cli('section','grammar')),108)
     def test_explicit_coverage_limitation(self):
         rows=cli('coverage','usage')
         self.assertEqual(len(rows),1)
@@ -38,8 +38,9 @@ class TestV050(unittest.TestCase):
     def test_source_stats_license_labels(self):
         s=json.loads(subprocess.check_output([sys.executable,'-B',str(ROOT/'scripts'/'bgref.py'),'stats'],encoding='utf-8'))
         src={v['id']:v for v in s['supplement_source_rights']}
-        self.assertEqual(len(src),8)
+        self.assertEqual(len(src),9)
         self.assertIn('COM_REUSE',src['iate']['license'])
+        self.assertEqual(src['bvfl']['license'],'CC BY 3.0')
         self.assertEqual(s['official_beron_full_pages_offline'],0)
     def test_update_rejects_bad_zip_and_leaves_old_untouched(self):
         sys.path.insert(0,str(ROOT/'tools'))

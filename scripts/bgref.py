@@ -108,6 +108,7 @@ def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--semantic-pack',help='Optional explicit absolute local pack; only used for ask');p.add_argument('--semantic-strategy',choices=['supplement','fused'],default='fused');sub=p.add_subparsers(dest='cmd',required=True)
  for m in ['word','forms','rules','docs','section','topics','coverage','ask','meaning',*OPERATIONS]:
   sp=sub.add_parser(m);sp.add_argument('query',nargs='?' if m in ('rules','docs','topics','coverage') else None,default='')
+ sp=sub.add_parser('valency');sp.add_argument('query');sp.add_argument('--preposition');sp.add_argument('--definition-contains');sp.add_argument('--offset',type=int,default=0);sp.add_argument('--limit',type=int,default=12)
  sp=sub.add_parser('dump');sp.add_argument('kind',choices=['words','rules','docs','topics'])
  sub.add_parser('stats')
  sp=sub.add_parser('import-file');sp.add_argument('path');sp.add_argument('--source',required=True);sp.add_argument('--rights',required=True)
@@ -122,6 +123,9 @@ def main():
  elif a.cmd=='meaning':
   from lexmean import meaning as meaning_search
   ret=meaning_search(a.query)
+ elif a.cmd=='valency':
+  from valency import lookup as valency_lookup
+  ret=valency_lookup(a.query,preposition=a.preposition,definition_contains=a.definition_contains,offset=a.offset,limit=a.limit)
  elif a.cmd=='coverage':ret=coverage(a.query)
  elif a.cmd=='stats':
   ret=json.loads((DATA/'manifest.json').read_text(encoding='utf-8'));ret['private_records']=len(load_file(DATA/'private.js','private'))

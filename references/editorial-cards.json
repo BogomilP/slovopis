@@ -3975,5 +3975,239 @@
     "tags": "initialism abbreviation acronym grammatical gender head noun expanded name agreement predicate абревиатура съкращение род съгласуване опорна дума разгърнато название",
     "url": "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=31",
     "authority": "Original descriptive guidance from published IBE monitoring of usage. Not an absolute codified orthographic rule; verify particular abbreviation."
+  },
+  {
+    "id": "syntax-v060-share-recipient",
+    "title": "Споделям с някого, но съобщавам на някого",
+    "en": "Different recipient constructions with share and inform",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "При споделяне на преживяване или съдържание употребявай с за човека, с когото го споделяш. При съобщаване на информация адресатът обичайно се въвежда с на. Не прехвърляй управлението от единия глагол към другия.",
+    "example": "Ще споделя чертежите с колегите. / Ще съобщя на колегите резултатите.",
+    "tags": "споделям с на съобщавам адресат получател получател на информация управление verb government share with inform recipient",
+    "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-signal-address",
+    "title": "Сигнализирам и сезирам: еднакъв адресат, различна конструкция",
+    "en": "Report to an authority versus formally refer a matter",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "Ако известяваш властите за проблем, при сигнализирам отбележи получателя с на или в според конкретната институция и употреба. Сезирам допуска институцията като пряко допълнение без предлог. Различавай съобщаването за нередност от формалното сезиране.",
+    "example": "Сигнализирах на инспектора за повредата. / Сигнализирах в общината за теча. / Сезирах комисията за нарушението.",
+    "tags": "сигнализирам сезирам сигнал адресат институция на в за преходен непреходен report notify authority preposition",
+    "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-appeal-sense",
+    "title": "Апелирам към хора или апелирам решение?",
+    "en": "Appeal to people or appeal a decision",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "При призив към участници използвай предложна група за адресата, напр. с към. В юридическия смисъл на обжалване може да има пряко допълнение — оспорваният акт. Ако искаш да назовеш човека без предлог, глаголът призовавам има различна съчетаемост.",
+    "example": "Апелираме към пътуващите да пазят тишина. / Адвокатът апелира постановеното решение. / Призоваваме пътуващите да пазят тишина.",
+    "tags": "апелирам призовавам обжалвам правен акт към адресат предлог appeal to people court appeal transitivity",
+    "url": "https://ibl.bas.bg/pishi_pravilno/koy-mozhe-da-bade-apeliran/",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-influence-case",
+    "title": "Влияе на нея или я влияе?",
+    "en": "Influence verbs and dative objects",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "При глаголите влияя и повлиявам за засегнатото лице или явление употребявай на или върху. При кратко лично местоимение към на използвай дателната форма, не винителната. Променям е друг глагол и може да се свърже пряко с обекта.",
+    "example": "Промяната повлия на решението. / Новината му повлия силно. / Новината го промени.",
+    "tags": "влияя повлияя повлиявам въздействам на върху му го ѝ я дателен influence affect dative accusative preposition",
+    "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-reply-object",
+    "title": "Отговарям на въпрос, но разглеждам въпрос",
+    "en": "Answer versus examine: matching object pronouns",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "Съчетаемостта зависи от глагола дори когато два глагола се отнасят за един и същ предмет. При отговарям на въпрос предложната група може да се представи с дателно му; при разглеждам въпрос прякото допълнение приема го.",
+    "example": "Получих запитването и го прочетох. Ще му отговоря следобед.",
+    "tags": "отговарям отговоря на въпрос запитване му го пряко непряко complement answer reply review examine dative accusative",
+    "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-thank-person",
+    "title": "Благодаря на човека и за помощта",
+    "en": "Thank someone: recipient and reason, not reflexive",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "В неутрален книжовен текст употребявай „благодаря“, без „се“, когато изразяваш признателност. Посочи получателя с на, а повода със за; кратката форма ми, ти, му и т.н. може да означава получателя. Разговорният израз за облекчение при благополучен изход може да се предаде с „радвам се, че“.",
+    "example": "Благодарих на съседката за цветята. / Благодарих ѝ за цветята. / Радвам се, че пристигнахме навреме.",
+    "tags": "благодаря благодаря се благодарност благодарих на за получател дателен thank gratitude reflexive recipient",
+    "url": "https://ibl.bas.bg/pishi_pravilno/da-se-blagodarim-tche-ne-e-neshto-po-slozhno/",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-smile-causative",
+    "title": "Усмихвам се и карам друг да се усмихне",
+    "en": "Smile versus make another person smile",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "В обичайния книжовен изказ усмихвам се назовава реакцията на извършителя. За причината за чужда усмивка избери конструкция с карам или друг точен израз. Преходната употреба усмихвам някого съществува като езикова мода, но не е подходяща за неутрално редактиран текст.",
+    "example": "Детето се усмихна. / Подаръкът накара детето да се усмихне.",
+    "tags": "усмихвам се усмихна ме усмихвам някого причинност каузативен causative smile make someone smile reflexive",
+    "url": "https://ibl.bas.bg/pishi_pravilno/tova-shte-vi-usmihne/",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-have-fixed",
+    "title": "Имам предвид, но имам на разположение",
+    "en": "Fixed HAVE constructions and unnecessary prepositions",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "Не добавяй на или в към предвид в устойчивото съчетание имам предвид. Подобни свободни или устойчиви съчетания с имам не задължават всички останали да имат същия предлог. Избирай според цялото словосъчетание.",
+    "example": "Имам предвид синия шкаф. / Имам на разположение два ключа. / Нямам идея къде са документите.",
+    "tags": "имам предвид в предвид на предвид идея имам устойчив израз съчетаемост have in mind idiom unnecessary preposition",
+    "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-nominalization-na",
+    "title": "Кога може да отпадне на след отглаголно съществително?",
+    "en": "Optional preposition after an indefinite deverbal noun",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "След нечленувано отглаголно съществително, построено от преходен глагол, на пред предмета на действието понякога може да се изпусне за стегнат стил. С членуваното съществително запази на. Не превръщай стилистичната възможност в правило за всеки съседен предлог.",
+    "example": "За архивиране на записи имаме нова програма; възможно е и за архивиране записи в сбит административен изказ. / Архивирането на записите приключи.",
+    "tags": "отглаголно съществително номинализация изпускане на предлог повторение на членуване архивиране verbal noun nominalization omit preposition",
+    "url": "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-location-activity",
+    "title": "Място или занимание: в киното и на кино",
+    "en": "Preposition for a location versus an activity",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "Една и съща лексема може да назовава помещение или вид занимание. При конкретно кино като място обичайно употребявай в с членуваната форма; при участие в заниманието — на с нечленуваната. Това е конкретна съчетаемост, а не универсално правило за всички сгради.",
+    "example": "Чакам приятел в киното до площада. / В събота ще ходим на кино.",
+    "tags": "в киното на кино предлог местоположение дейност кино посещение location activity preposition cinema",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-delay-measure",
+    "title": "Закъснях с пет минути или пет минути?",
+    "en": "Duration and amount of lateness",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "И двете конструкции са допустими. Без предлог се назовава непосредствено времевата продължителност; с предлога с може да се подчертае разликата спрямо очаквания час. Не поправяй едната като непременно погрешна.",
+    "example": "Куриерът закъсня двайсет минути. / Куриерът закъсня с двайсет минути.",
+    "tags": "закъсня с време минути продължителност разлика размер amount of delay late by duration preposition variant",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-arguments-adjuncts",
+    "title": "Допълнение или пояснение за време, място и начин?",
+    "en": "Verb-selected complements versus contextual adjuncts",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "Провери какви участници предполага точното значение на глагола. Една предложна група може да допълва самото действие или да добавя обстановка към вече разпознаваема ситуация. Изпускането помага за сравнение, но не решава въпроса само: допълнение може да е подразбрано, а обстановката — нужна за смисъла на конкретния текст.",
+    "example": "Доставчикът разчиташе на навременна помощ (на какво разчита). / Доставчикът работеше на покрива (къде работи).",
+    "tags": "валентност аргумент комплемент адюнкт допълнение обстоятелствено пояснение управление предлог valency argument complement adjunct optional omission",
+    "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=10",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied."
+  },
+  {
+    "id": "syntax-v060-implicit-object",
+    "title": "Възможно ли е допълнението да се подразбира?",
+    "en": "Unexpressed direct objects in a contextualized sentence",
+    "group": "Граматика / Глаголна съчетаемост",
+    "body": "Преходността описва възможността глаголът да се свърже с пряко допълнение. В изказ с ясен контекст обектът може да не е изразен; липсата на видимо допълнение не доказва непреходност. Провери и конкретното значение на глагола.",
+    "example": "Ще шофираш ли тази вечер? / Ще шофирам служебния автомобил.",
+    "tags": "преходен без допълнение неизразено нулево допълнение подразбиране аргумент контекст transitive implicit object omitted argument",
+    "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied."
+  },
+  {
+    "id": "syntax-v060-double-object",
+    "title": "Повтаря ли се допълнението с кратко местоимение?",
+    "en": "Clitic doubling and topicalized object",
+    "group": "Граматика / Синтаксис",
+    "body": "В българския е възможно вече назован предмет да се представи и с кратко местоимение. Особено при изнасяне на обекта отпред удвояването помага за установяване на граматичната му роля. При редакция не изтривай механично всеки такъв повтор, а провери контекста и регистъра.",
+    "example": "Куфара го оставих до вратата. / На съседката ѝ върнах ключа.",
+    "tags": "удвояване допълнение кратко местоимение топик обект изнесен отпред го ѝ clitic doubling topicalization object pronoun",
+    "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied."
+  },
+  {
+    "id": "syntax-v060-dative-accusative",
+    "title": "Кое е му и кое е го при два участника?",
+    "en": "Recipient versus direct object pronoun",
+    "group": "Граматика / Синтаксис",
+    "body": "Кратките местоименни форми не са взаимозаменяеми. При даване на предмет на човек използвай дателната форма за получателя и винителната за предмета. При мъжки род сравни му и го; при женски — ѝ и я. Не използвай само въпросите кой и какво: установи връзката с конкретния глагол.",
+    "example": "Подадох записката на Иван. → Подадох му я. / Подадох ключа на Ева. → Подадох ѝ го.",
+    "tags": "дателен винителен обект получател кратки местоимения му го ѝ я им ги clitic indirect direct object dative accusative recipient",
+    "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied."
+  },
+  {
+    "id": "syntax-v060-experiencer-not-subject",
+    "title": "Кога преживяващото лице не е подлог?",
+    "en": "Experiencer object versus grammatical subject",
+    "group": "Граматика / Синтаксис",
+    "body": "При безлични и сродни конструкции назованият човек може да бъде допълнение, въпреки че той изпитва състоянието. Провери дали сказуемото изменя число според човека или според друго съществително. Ако формата е членувано мъжкородово допълнение, в книжовното писане използвай кратък член.",
+    "example": "Пътника го втресе. / Пътниците ги втресе. / Спортиста го болеше глезенът. / Спортиста го боляха глезените.",
+    "tags": "безличен глагол преживяващо лице мързи боли втресе подлог допълнение кратък член experiencer impersonal subject object agreement",
+    "url": "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-coordinated-subjects",
+    "title": "Два отделни подлога с и: кое число на сказуемото?",
+    "en": "Plural agreement with independently coordinated subjects",
+    "group": "Граматика / Синтаксис",
+    "body": "Когато две самостоятелни именни групи, свързани с и, назовават два отделни участника, сказуемото обичайно е в множествено число. Не го съгласувай само с най-близката дума. При съставно именно сказуемо или смислово единство са възможни отделни решения.",
+    "example": "Принтерът и скенерът не работят. / Температурата и влажността се промениха.",
+    "tags": "два подлога и съчинени подлози съгласуване множествено число сказуемо coordinated subjects plural conjunction agreement",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493",
+    "authority": "Original editorial guidance based on the cited IBE language consultation; not a reproduction or official rule ID."
+  },
+  {
+    "id": "syntax-v060-predicative-adjective",
+    "title": "Предикатив или описание на допълнителен признак?",
+    "en": "Predicative complement versus secondary predication",
+    "group": "Граматика / Синтаксис",
+    "body": "При глагол за състояние, промяна или привидност прилагателното може да носи основната информация за подлога; при глагол със самостоятелно значение прилагателното понякога добавя характеристика на участник по време на действието. Синтактичните класификации не са напълно еднозначни; за редакция първо запази смисъла и съгласуването.",
+    "example": "Стаята остана празна. / Децата се прибраха уморени. / Неда поднесе супата топла.",
+    "tags": "сказуемно име сказуемно определение копула предикатив вторична предикация прилагателно complement predicative secondary predicate state",
+    "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=12",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied."
+  },
+  {
+    "id": "syntax-v060-clausal-content",
+    "title": "Съдържание на съобщение или цел на действието?",
+    "en": "Content clauses versus purpose clauses",
+    "group": "Граматика / Синтаксис",
+    "body": "Подчинената част може да изразява онова, което се съобщава, знае или желае, а може само да посочва цел на вече назовано действие. Разпознай връзката по смисъла на основния глагол и целия съюз, не по присъствието на една дума. Пунктуацията се проверява отделно.",
+    "example": "Мария каза, че ще донесе лаптопа (съдържание). / Мария отиде до склада, за да донесе лаптопа (цел). / Мария иска да донесе лаптопа (желание).",
+    "tags": "комплементно подчинено допълнително изречение цел съдържание че да за да verb content clause complement purpose clause subordination",
+    "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=18",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied."
+  },
+  {
+    "id": "syntax-v060-relative-reference",
+    "title": "Към коя дума се отнася относителната част?",
+    "en": "Relative antecedent and reference ambiguity",
+    "group": "Граматика / Синтаксис",
+    "body": "Относителното изречение може да уточни вече назован участник. Формата на който се избира според референта, а синтактичната му служба — според връзката във вложеното изречение. Ако две близки думи могат да бъдат референтът, пренареди текста или повтори назоваването.",
+    "example": "Видях сестрата на художничката, която ме поздрави. (Коя ме поздрави?) / Художничката ме поздрави, когато видях сестра ѝ.",
+    "tags": "относително изречение антецедент двусмислие референт който която относително местоимение relative clause antecedent ambiguous attachment reference",
+    "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied."
+  },
+  {
+    "id": "syntax-v060-indirect-question",
+    "title": "Питане в чуждо изречение или пряк въпрос?",
+    "en": "Indirect question as a complement",
+    "group": "Граматика / Синтаксис",
+    "body": "При непряк въпрос изречението предава съдържанието на нечие питане, без непременно целият изказ да е въпрос. Обикновено се запазва въпросителна дума, ли или конструкция с дали, но интонацията на целия изказ и подходящият краен знак се определят от основното изречение. Провери запетаите отделно.",
+    "example": "Кога отваря аптеката? / Попитах кога отваря аптеката. / Знаеш ли кога отваря аптеката?",
+    "tags": "непряк въпрос въпросително подчинено допълнително изречение питам дали ли кога indirect embedded question complement reported question",
+    "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/29_HKrasteva_Sbornik_tom_2.pdf#page=4",
+    "authority": "Original descriptive guidance; not a categorical normative requirement. Linked primary linguistic reference is online, not copied.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=23"
+    ]
   }
 ]

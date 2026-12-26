@@ -1,4 +1,4 @@
-# Optional local multilingual semantic pack — 0.5.0
+# Optional local multilingual semantic pack — 0.6.0
 
 The default retrieval engine remains fully offline and dependency-free. The optional encoder is not a universal proof of Bulgarian correctness; it is a candidate-ranking aid for a local Python 3.10+ process. No model or wheel is committed to this source repository, no online inference or API is used, and the optional setup never runs automatically as part of a query.
 
@@ -129,3 +129,15 @@ For the conditional MCP tool, point a *new* registration at the selected optiona
 ### v0.5.0 evidence
 
 Fresh independent natural questions: 24 in scope, four unrelated. Optional fusion found an acceptable intended card in the first three for 17/24 versus 11/24 built-in; top-one 11/24 vs 8/24; top-five 18/24 vs 15/24. Both rejected 3/4 unrelated questions. 28 standalone CLI launches took 36.619s with the local pack versus 2.810s base, including startup; no universal speed or accuracy claim. The separate repeated BulMMLU question-and-options diagnostic favours deterministic retrieval on direct-rule cases (25/25 top-five against 23/25 E5) and shows poor partial-rule hits. Use deterministic lookup or supplement strategy when useful; do not assume semantic fusion is always better. Neither provides a proofreading or answer solver.
+
+## v0.6.0 vector-only update (current)
+
+The publisher-pinned MIT AVX2 weights and tokenizer remain unchanged. Version 0.6.0 encodes 398 documents (367 original cards +31 topic pointers) into 796 views. The vectors are 1,222,784 bytes, SHA-256 `234114008179893d98d7cd43dbdbe82b583ac73f146b01eb2965aed2a7f924a9`. The separate `Slovopis-v0.6.0-E5-vector-update.zip` is 1,129,388 bytes, SHA-256 `4beb45d9a88dd5477982e82b8069422f2573560bc0e5f8e1b78cea8ab0dbf408`. Vectors are bound to this exact corpus; old or absent pack falls back explicitly. The previously verified v0.4/v0.5 immutable model and platform-specific offline wheelhouses can be reused. From the **v0.6.0** base, create a NEW pack (never modify the existing one):
+
+```sh
+python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v050-semantic-pack" --vector-update "/absolute/local/Slovopis-v0.6.0-E5-vector-update.zip" --to-pack "/absolute/local/v060-semantic-pack" --sha256 4beb45d9a88dd5477982e82b8069422f2573560bc0e5f8e1b78cea8ab0dbf408
+```
+
+Alternatively copy the reviewed immutable model files to a new local directory and run `tools/build_semantic_pack.py --pack /absolute/local/v060-semantic-pack` with the already installed model-enabled Python. The base repository includes no model weights, vector ZIP, credentials or runtime wheelhouses. Verified actual offline updater from v0.5.0, unchanged nine files in the prior pack, CPU inference and nine semantic/fallback/MCP tests. Startup ~1.871s, vector encoding 10.902s in the cloud. Windows model execution not verified. Use an explicit new MCP registration; never hot-swap another client or current writing workflow.
+
+Independent v0.6 syntax retrieval: 21 positives +4 unrelated; deterministic top1/3/5 10/12/14, fused 13/15/16; both rejected 4/4 unrelated. Repeated v0.5 sample: fused unchanged at 11/17/18; deterministic 8/11/14 (one prior top-five match lost); both 3/4 unrelated rejected. Source authority stays attached; this is candidate retrieval, not correctness.

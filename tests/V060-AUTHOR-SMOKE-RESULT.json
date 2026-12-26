@@ -1,0 +1,2690 @@
+{
+  "kind": "author-smoke",
+  "design": "Author-generated after writing cards. Not a held-out, independent or unbiased evaluation. Exact expected evidence ids, never an automatic correction verdict. Ambiguity/control cases are qualitative and may legitimately return several evidence cards.",
+  "fixture_name": "SYNTAX-v060-QUERIES.json",
+  "case_sha256": "1c08873a3a1e4b33b998c8488e1d59e8e497866a57c6f4328259a66a6b141995",
+  "scorer_sha256": "eee80a4775e64ffc59e375929b3ffb7cea0229bffc406ae98bec70ec6a548c7b",
+  "tested_files": {
+    "data/cards.js": "5172cc88994c9bb26743ca938308b4077fb1f41db75c9f6bdc67f6180dd806fc",
+    "data/intent.js": "7dd548896458b8bdee048157e836d02ee18df63d830e55d76a6b68075f5b52e3",
+    "scripts/intent.py": "d2406b413c233408f95539b6520b6c4cfdeb5e69306ec11d97b6d4a70ec026da",
+    "references/editorial-cards.json": "5906f52a4916e4de568dc09d2487cef66673fcb5a27a7e992b2a0a8c8706112c",
+    "references/TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+    "references/intent-aliases.json": "2966cafa1696c91e4597de980cbde9eb337a790afd55f068f6994eec7621b6cf"
+  },
+  "semantic_pack_vectors_sha256": "234114008179893d98d7cd43dbdbe82b583ac73f146b01eb2965aed2a7f924a9",
+  "metrics": {
+    "deterministic": {
+      "positive": 42,
+      "acceptable_top1": 22,
+      "acceptable_top3": 28,
+      "acceptable_top5": 29,
+      "negative": 0,
+      "unrelated_no_match": 0,
+      "qualitative_controls": 4
+    },
+    "fused": {
+      "positive": 42,
+      "acceptable_top1": 30,
+      "acceptable_top3": 37,
+      "acceptable_top5": 39,
+      "negative": 0,
+      "unrelated_no_match": 0,
+      "qualitative_controls": 4
+    }
+  },
+  "cases": [
+    {
+      "query": "На или със съседите се споделя снимка?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-share-recipient"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-share-recipient",
+            "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/"
+          },
+          {
+            "id": "punct-comma-adjacent-conjunctions",
+            "url": "https://beron.mon.bg/rechnik/2252"
+          },
+          {
+            "id": "gram-v050-one-of-relative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=33"
+          },
+          {
+            "id": "layout-caption-text",
+            "url": "https://beron.mon.bg/rechnik/3253"
+          },
+          {
+            "id": "gram-v050-whose-agreement",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/2232"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Which preposition introduces the person I share information with?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-share-recipient"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-share-recipient",
+            "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/"
+          },
+          {
+            "id": "address",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "gram-owner-speaker",
+            "url": "https://beron.mon.bg/rechnik/540"
+          },
+          {
+            "id": "map-02",
+            "url": "https://beron.mon.bg/rechnik/0"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Написах известие за опасност до служба, трябва ли предлог след сигнализирам?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-signal-address"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-signal-address",
+            "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/"
+          },
+          {
+            "id": "syntax-v060-nominalization-na",
+            "url": "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/"
+          },
+          {
+            "id": "gram-article-short-prep",
+            "url": "https://beron.mon.bg/rechnik/363"
+          },
+          {
+            "id": "gram-v050-uchasht-participle",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1172"
+          },
+          {
+            "id": "syntax-v060-location-activity",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-signal-address",
+            "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/"
+          },
+          {
+            "id": "syntax-v060-nominalization-na",
+            "url": "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/"
+          },
+          {
+            "id": "gram-article-short-prep",
+            "url": "https://beron.mon.bg/rechnik/363"
+          },
+          {
+            "id": "gram-polite-one-many",
+            "url": "https://beron.mon.bg/rechnik/566"
+          },
+          {
+            "id": "gram-v050-uchasht-participle",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1172"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Can I use a public institution as the direct object of the verb meaning send an alert?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-signal-address"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "syntax-v060-implicit-object",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8"
+          },
+          {
+            "id": "whom",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "gram-vocative-role",
+            "url": "https://beron.mon.bg/rechnik/453"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "map-28",
+            "url": "https://dcl.bas.bg/en/resources_list/bulsemcor/"
+          },
+          {
+            "id": "syntax-v060-implicit-object",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8"
+          },
+          {
+            "id": "whom",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "map-20",
+            "url": "https://beron.mon.bg/"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Когато моля публиката да направи нещо, как се свързва апелирам?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-appeal-sense"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-appeal-sense",
+            "url": "https://ibl.bas.bg/pishi_pravilno/koy-mozhe-da-bade-apeliran/"
+          },
+          {
+            "id": "gram-article-apposition",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "gram-polite-one-many",
+            "url": "https://beron.mon.bg/rechnik/566"
+          },
+          {
+            "id": "format-quote-mixed-signs",
+            "url": "https://beron.mon.bg/rechnik/3647"
+          },
+          {
+            "id": "question-exclaim",
+            "url": "https://beron.mon.bg/rechnik/3748"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Does appeal take a person directly when it means urging someone?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-appeal-sense"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-appeal-sense",
+            "url": "https://ibl.bas.bg/pishi_pravilno/koy-mozhe-da-bade-apeliran/"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "map-20",
+            "url": "https://beron.mon.bg/"
+          },
+          {
+            "id": "polite",
+            "url": "https://beron.mon.bg/rechnik/566"
+          },
+          {
+            "id": "gram-pronoun-person",
+            "url": "https://beron.mon.bg/rechnik/530"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Трябва ли да напиша, че новината я повлия, или че ѝ повлия?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-influence-case"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-influence-case",
+            "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "accent",
+            "url": "https://beron.mon.bg/rechnik/3007"
+          },
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "orth-abbrev-short",
+            "url": "https://beron.mon.bg/rechnik/1807"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-influence-case",
+            "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "accent",
+            "url": "https://beron.mon.bg/rechnik/3007"
+          },
+          {
+            "id": "footnote-scope",
+            "url": "https://beron.mon.bg/rechnik/3709"
+          },
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Which object pronoun is idiomatic after the verb influence in Bulgarian?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-influence-case"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "whom",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "gram-pronoun-person",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "predicate",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 5,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "whom",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "cap-derived-place",
+            "url": "https://beron.mon.bg/rechnik/959"
+          },
+          {
+            "id": "gram-pronoun-person",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "syntax-v060-influence-case",
+            "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Ще го отговоря ли е добре след като споменах въпроса?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-reply-object"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "test-answer-shape",
+            "url": "https://beron.mon.bg/rechnik/3608"
+          },
+          {
+            "id": "test-options",
+            "url": "https://beron.mon.bg/rechnik/3608"
+          },
+          {
+            "id": "gram-v050-greeting-gender",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1835"
+          },
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "test-answer-shape",
+            "url": "https://beron.mon.bg/rechnik/3608"
+          },
+          {
+            "id": "test-options",
+            "url": "https://beron.mon.bg/rechnik/3608"
+          },
+          {
+            "id": "gram-polite-one-many",
+            "url": "https://beron.mon.bg/rechnik/566"
+          },
+          {
+            "id": "gram-v050-greeting-gender",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1835"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "When referring back to a question, do I use go or mu with answer?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-reply-object"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "test-stem",
+            "url": "https://beron.mon.bg/rechnik/3608"
+          },
+          {
+            "id": "map-18",
+            "url": "https://beron.mon.bg/rechnik/3608"
+          },
+          {
+            "id": "terminal-ellipsis-combined",
+            "url": "https://beron.mon.bg/rechnik/3759"
+          },
+          {
+            "id": "indirect",
+            "url": "https://beron.mon.bg/rechnik/2166"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "punct-comma-yes-no",
+            "url": "https://beron.mon.bg/rechnik/2070"
+          },
+          {
+            "id": "test-stem",
+            "url": "https://beron.mon.bg/rechnik/3608"
+          },
+          {
+            "id": "map-18",
+            "url": "https://beron.mon.bg/rechnik/3608"
+          },
+          {
+            "id": "terminal-ellipsis-combined",
+            "url": "https://beron.mon.bg/rechnik/3759"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Благодаря се на някого за съдействието, има ли нужда от се?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-thank-person"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-thank-person",
+            "url": "https://ibl.bas.bg/pishi_pravilno/da-se-blagodarim-tche-ne-e-neshto-po-slozhno/"
+          },
+          {
+            "id": "gram-owner-speaker",
+            "url": "https://beron.mon.bg/rechnik/540"
+          },
+          {
+            "id": "map-20",
+            "url": "https://beron.mon.bg/"
+          },
+          {
+            "id": "syntax-v060-share-recipient",
+            "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/"
+          },
+          {
+            "id": "address",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "How do I express gratitude to a person and for a reason?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-thank-person"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-thank-person",
+            "url": "https://ibl.bas.bg/pishi_pravilno/da-se-blagodarim-tche-ne-e-neshto-po-slozhno/"
+          },
+          {
+            "id": "punct-colon-clarifying-clause",
+            "url": "https://beron.mon.bg/rechnik/2383"
+          },
+          {
+            "id": "map-09",
+            "url": "https://beron.mon.bg/rechnik/1213"
+          },
+          {
+            "id": "punct-dash-ellipsis",
+            "url": "https://beron.mon.bg/rechnik/2522"
+          },
+          {
+            "id": "compound-common-phrase",
+            "url": "https://beron.mon.bg/rechnik/1639"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-thank-person",
+            "url": "https://ibl.bas.bg/pishi_pravilno/da-se-blagodarim-tche-ne-e-neshto-po-slozhno/"
+          },
+          {
+            "id": "punct-colon-clarifying-clause",
+            "url": "https://beron.mon.bg/rechnik/2383"
+          },
+          {
+            "id": "map-09",
+            "url": "https://beron.mon.bg/rechnik/1213"
+          },
+          {
+            "id": "address",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29"
+          },
+          {
+            "id": "punct-dash-ellipsis",
+            "url": "https://beron.mon.bg/rechnik/2522"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Как да кажа, че филмът ме е накарал да се усмихна?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-smile-causative"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-smile-causative",
+            "url": "https://ibl.bas.bg/pishi_pravilno/tova-shte-vi-usmihne/"
+          },
+          {
+            "id": "orth-verb-root-k-g",
+            "url": "https://beron.mon.bg/rechnik/227"
+          },
+          {
+            "id": "gram-verb-me",
+            "url": "https://ibl.bas.bg/pishi_pravilno/zashto-vmekanetov-e-tolkova-zarazno/"
+          },
+          {
+            "id": "punct-quotes-names",
+            "url": "https://beron.mon.bg/rechnik/2719"
+          },
+          {
+            "id": "gram-pronoun-person",
+            "url": "https://beron.mon.bg/rechnik/530"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-smile-causative",
+            "url": "https://ibl.bas.bg/pishi_pravilno/tova-shte-vi-usmihne/"
+          },
+          {
+            "id": "orth-verb-root-k-g",
+            "url": "https://beron.mon.bg/rechnik/227"
+          },
+          {
+            "id": "gram-verb-me",
+            "url": "https://ibl.bas.bg/pishi_pravilno/zashto-vmekanetov-e-tolkova-zarazno/"
+          },
+          {
+            "id": "question-exclaim",
+            "url": "https://beron.mon.bg/rechnik/3748"
+          },
+          {
+            "id": "punct-quotes-names",
+            "url": "https://beron.mon.bg/rechnik/2719"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Can a thing directly smile a person, or should I use a causative phrase?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-smile-causative"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-smile-causative",
+            "url": "https://ibl.bas.bg/pishi_pravilno/tova-shte-vi-usmihne/"
+          },
+          {
+            "id": "punct-comma-detached-adjective",
+            "url": "https://beron.mon.bg/rechnik/1998"
+          },
+          {
+            "id": "gram-count-broken",
+            "url": "https://beron.mon.bg/rechnik/491"
+          },
+          {
+            "id": "punct-comma-gerund",
+            "url": "https://beron.mon.bg/rechnik/1998"
+          },
+          {
+            "id": "compound-common-phrase",
+            "url": "https://beron.mon.bg/rechnik/1639"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-smile-causative",
+            "url": "https://ibl.bas.bg/pishi_pravilno/tova-shte-vi-usmihne/"
+          },
+          {
+            "id": "gram-owner-speaker",
+            "url": "https://beron.mon.bg/rechnik/540"
+          },
+          {
+            "id": "punct-comma-detached-adjective",
+            "url": "https://beron.mon.bg/rechnik/1998"
+          },
+          {
+            "id": "gram-count-broken",
+            "url": "https://beron.mon.bg/rechnik/491"
+          },
+          {
+            "id": "punct-comma-gerund",
+            "url": "https://beron.mon.bg/rechnik/1998"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Не съм сигурен дали след имам трябва да пиша в предвид.",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-have-fixed"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-have-fixed",
+            "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/"
+          },
+          {
+            "id": "gram-gerund-impersonal",
+            "url": "https://ibl.bas.bg/pishi_pravilno/imayki-se-predvid/"
+          },
+          {
+            "id": "orth-r-schwa-verbs",
+            "url": "https://beron.mon.bg/rechnik/198"
+          },
+          {
+            "id": "predicate",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "gram-v050-nedey-construction",
+            "url": "https://ibl.bas.bg/pishi_pravilno/nedey-da-greshish-formi-s-nedey-nedeyte/"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-have-fixed",
+            "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/"
+          },
+          {
+            "id": "gram-gerund-impersonal",
+            "url": "https://ibl.bas.bg/pishi_pravilno/imayki-se-predvid/"
+          },
+          {
+            "id": "orth-r-schwa-verbs",
+            "url": "https://beron.mon.bg/rechnik/198"
+          },
+          {
+            "id": "format-quote-mixed-signs",
+            "url": "https://beron.mon.bg/rechnik/3647"
+          },
+          {
+            "id": "predicate",
+            "url": "https://beron.mon.bg/rechnik/331"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Is a preposition needed in the Bulgarian phrase meaning have in mind?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-have-fixed"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-have-fixed",
+            "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/"
+          },
+          {
+            "id": "gram-count-broken",
+            "url": "https://beron.mon.bg/rechnik/491"
+          },
+          {
+            "id": "syntax-v060-location-activity",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050"
+          },
+          {
+            "id": "syntax-v060-nominalization-na",
+            "url": "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/"
+          },
+          {
+            "id": "syntax-v060-delay-measure",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-have-fixed",
+            "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/"
+          },
+          {
+            "id": "gram-count-broken",
+            "url": "https://beron.mon.bg/rechnik/491"
+          },
+          {
+            "id": "syntax-v060-location-activity",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050"
+          },
+          {
+            "id": "prep",
+            "url": "https://beron.mon.bg/rechnik/231"
+          },
+          {
+            "id": "syntax-v060-nominalization-na",
+            "url": "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "След отглаголно име в делови текст задължително ли е второто на?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-nominalization-na"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-nominalization-na",
+            "url": "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/"
+          },
+          {
+            "id": "gram-owner-speaker",
+            "url": "https://beron.mon.bg/rechnik/540"
+          },
+          {
+            "id": "clauses",
+            "url": "https://beron.mon.bg/rechnik/2100"
+          },
+          {
+            "id": "gram-v050-control-possessor",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/mestoimeniya-1/2676"
+          },
+          {
+            "id": "interrupt",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-nominalization-na",
+            "url": "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/"
+          },
+          {
+            "id": "syntax-v060-coordinated-subjects",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493"
+          },
+          {
+            "id": "gram-owner-speaker",
+            "url": "https://beron.mon.bg/rechnik/540"
+          },
+          {
+            "id": "clauses",
+            "url": "https://beron.mon.bg/rechnik/2100"
+          },
+          {
+            "id": "compound-sub-noun",
+            "url": "https://beron.mon.bg/rechnik/1227"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "May I omit the second na after turning a transitive verb into a noun?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-nominalization-na"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 2,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "punct-dash-ellipsis",
+            "url": "https://beron.mon.bg/rechnik/2522"
+          },
+          {
+            "id": "syntax-v060-nominalization-na",
+            "url": "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/"
+          },
+          {
+            "id": "predicate",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "interrupt",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          },
+          {
+            "id": "syntax-v060-implicit-object",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 3,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "punct-dash-ellipsis",
+            "url": "https://beron.mon.bg/rechnik/2522"
+          },
+          {
+            "id": "orth-double-n-derived",
+            "url": "https://beron.mon.bg/rechnik/250"
+          },
+          {
+            "id": "syntax-v060-nominalization-na",
+            "url": "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/"
+          },
+          {
+            "id": "predicate",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "orth-double-n-nik",
+            "url": "https://beron.mon.bg/rechnik/259"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Как да различа дали съм в сградата или на занимание?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-location-activity"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-location-activity",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050"
+          },
+          {
+            "id": "gram-pronoun-thing",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "punct-comma-adjacent-conjunctions",
+            "url": "https://beron.mon.bg/rechnik/2252"
+          },
+          {
+            "id": "gram-verb-aspect",
+            "url": "https://ibl.bas.bg/rbe/lang/en/%D0%BD%D0%B5%D1%81%D0%B2%D1%8A%D1%80%D1%88%D0%B5%D0%BD"
+          },
+          {
+            "id": "format-quote-visual",
+            "url": "https://beron.mon.bg/rechnik/3302"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "What is the difference between at the cinema as an activity and inside a particular cinema?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-location-activity"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-location-activity",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050"
+          },
+          {
+            "id": "quote-dual-sign",
+            "url": "https://beron.mon.bg/rechnik/3647"
+          },
+          {
+            "id": "action",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          },
+          {
+            "id": "indirect",
+            "url": "https://beron.mon.bg/rechnik/2166"
+          },
+          {
+            "id": "interrupt",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-location-activity",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050"
+          },
+          {
+            "id": "quote-dual-sign",
+            "url": "https://beron.mon.bg/rechnik/3647"
+          },
+          {
+            "id": "action",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          },
+          {
+            "id": "stage-setting",
+            "url": "https://beron.mon.bg/rechnik/3581"
+          },
+          {
+            "id": "indirect",
+            "url": "https://beron.mon.bg/rechnik/2166"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Може ли да кажа закъснях десет минути без с?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-delay-measure"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-delay-measure",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649"
+          },
+          {
+            "id": "orth-verb-root-k-g",
+            "url": "https://beron.mon.bg/rechnik/227"
+          },
+          {
+            "id": "punct-numeric-decimal",
+            "url": "https://beron.mon.bg/rechnik/2279"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-delay-measure",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649"
+          },
+          {
+            "id": "orth-verb-root-k-g",
+            "url": "https://beron.mon.bg/rechnik/227"
+          },
+          {
+            "id": "punct-numeric-decimal",
+            "url": "https://beron.mon.bg/rechnik/2279"
+          },
+          {
+            "id": "orth-yat-past-e-exception",
+            "url": "https://beron.mon.bg/rechnik/145"
+          },
+          {
+            "id": "punct-comma-particles-no",
+            "url": "https://beron.mon.bg/rechnik/2029"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Are both late by ten minutes and late ten minutes valid?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-delay-measure"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-delay-measure",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649"
+          },
+          {
+            "id": "map-20",
+            "url": "https://beron.mon.bg/"
+          },
+          {
+            "id": "map-28",
+            "url": "https://dcl.bas.bg/en/resources_list/bulsemcor/"
+          },
+          {
+            "id": "punct-numeric-unit",
+            "url": "https://beron.mon.bg/rechnik/2853"
+          },
+          {
+            "id": "punct-dash-range",
+            "url": "https://beron.mon.bg/rechnik/2662"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Как да разбера дали предложната група е свързана с глагола, или просто казва къде се случва действието?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-arguments-adjuncts"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "compound-not-verb",
+            "url": "https://beron.mon.bg/rechnik/1706"
+          },
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "article",
+            "url": "https://beron.mon.bg/rechnik/281"
+          },
+          {
+            "id": "thought",
+            "url": "https://beron.mon.bg/rechnik/3566"
+          },
+          {
+            "id": "syntax-v060-clausal-content",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=18"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 4,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "compound-not-verb",
+            "url": "https://beron.mon.bg/rechnik/1706"
+          },
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "article",
+            "url": "https://beron.mon.bg/rechnik/281"
+          },
+          {
+            "id": "syntax-v060-arguments-adjuncts",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=10"
+          },
+          {
+            "id": "thought",
+            "url": "https://beron.mon.bg/rechnik/3566"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Is a prepositional phrase a verb argument or an extra circumstance?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-arguments-adjuncts"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-arguments-adjuncts",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=10"
+          },
+          {
+            "id": "punct-comma-detached-adjective",
+            "url": "https://beron.mon.bg/rechnik/1998"
+          },
+          {
+            "id": "gram-count-broken",
+            "url": "https://beron.mon.bg/rechnik/491"
+          },
+          {
+            "id": "gram-agree-with",
+            "url": "https://ibl.bas.bg/pishi_pravilno/saglasuvayte-pravilno/"
+          },
+          {
+            "id": "gram-v050-twoqual-one-two",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1221"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-arguments-adjuncts",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=10"
+          },
+          {
+            "id": "citation",
+            "url": "https://beron.mon.bg/rechnik/2709"
+          },
+          {
+            "id": "punct-comma-detached-adjective",
+            "url": "https://beron.mon.bg/rechnik/1998"
+          },
+          {
+            "id": "gram-count-broken",
+            "url": "https://beron.mon.bg/rechnik/491"
+          },
+          {
+            "id": "punct-comma-preposed-condition",
+            "url": "https://beron.mon.bg/rechnik/2100"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Мога ли да оставя обекта неназован, ако от разговора е ясно какво управлявам?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-implicit-object"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 2,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "dialog-action-diagnostic",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          },
+          {
+            "id": "syntax-v060-implicit-object",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8"
+          },
+          {
+            "id": "cap-common-or-name",
+            "url": "https://beron.mon.bg/rechnik/821"
+          },
+          {
+            "id": "punct-comma-particles-no",
+            "url": "https://beron.mon.bg/rechnik/2029"
+          },
+          {
+            "id": "gram-v050-self-pronoun",
+            "url": "https://ibl.bas.bg/pishi_pravilno/sebe-si-ili-mene-si/"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Can a transitive verb be used without stating its object?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-implicit-object"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-implicit-object",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8"
+          },
+          {
+            "id": "layout-epigraph",
+            "url": "https://beron.mon.bg/rechnik/3125"
+          },
+          {
+            "id": "footnote-scope",
+            "url": "https://beron.mon.bg/rechnik/3709"
+          },
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-implicit-object",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8"
+          },
+          {
+            "id": "layout-epigraph",
+            "url": "https://beron.mon.bg/rechnik/3125"
+          },
+          {
+            "id": "footnote-scope",
+            "url": "https://beron.mon.bg/rechnik/3709"
+          },
+          {
+            "id": "gram-v050-existential-object",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/296"
+          },
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Защо има го, макар че вече казах куфара?",
+      "category": "clitics",
+      "targets": [
+        "syntax-v060-double-object"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "compound-conjunction-sense",
+            "url": "https://beron.mon.bg/rechnik/1402"
+          },
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "syntax-v060-influence-case",
+            "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "punct-comma-particles-no",
+            "url": "https://beron.mon.bg/rechnik/2029"
+          },
+          {
+            "id": "compound-conjunction-sense",
+            "url": "https://beron.mon.bg/rechnik/1402"
+          },
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Is it redundant to use a short object pronoun when the object is already named?",
+      "category": "clitics",
+      "targets": [
+        "syntax-v060-double-object"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 3,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "article",
+            "url": "https://beron.mon.bg/rechnik/281"
+          },
+          {
+            "id": "whom",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "accent",
+            "url": "https://beron.mon.bg/rechnik/3007"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 2,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "article",
+            "url": "https://beron.mon.bg/rechnik/281"
+          },
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "whom",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "gram-count-person-object",
+            "url": "https://beron.mon.bg/rechnik/519"
+          },
+          {
+            "id": "accent",
+            "url": "https://beron.mon.bg/rechnik/3007"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Кое кратко местоимение замества човека и кое вещта, която му давам?",
+      "category": "clitics",
+      "targets": [
+        "syntax-v060-dative-accusative"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "syntax-v060-relative-reference",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21"
+          },
+          {
+            "id": "gram-v050-clitic-position",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=32"
+          },
+          {
+            "id": "owner",
+            "url": "https://beron.mon.bg/rechnik/540"
+          },
+          {
+            "id": "punct-comma-relative-clause",
+            "url": "https://beron.mon.bg/rechnik/2122"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "syntax-v060-double-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "syntax-v060-relative-reference",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21"
+          },
+          {
+            "id": "gram-v050-clitic-position",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=32"
+          },
+          {
+            "id": "owner",
+            "url": "https://beron.mon.bg/rechnik/540"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "How do I choose dative and accusative pronouns with a verb of giving?",
+      "category": "clitics",
+      "targets": [
+        "syntax-v060-dative-accusative"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 2,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "syntax-v060-influence-case",
+            "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/"
+          },
+          {
+            "id": "gram-v050-optional-universal-oblique",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2159"
+          },
+          {
+            "id": "gram-v050-existential-object",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/296"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 2,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "syntax-v060-influence-case",
+            "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/"
+          },
+          {
+            "id": "map-06",
+            "url": "https://beron.mon.bg/rechnik/281"
+          },
+          {
+            "id": "gram-v050-optional-universal-oblique",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2159"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Кой е подлогът, когато някого го боли част от тялото?",
+      "category": "agreement",
+      "targets": [
+        "syntax-v060-experiencer-not-subject"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-experiencer-not-subject",
+            "url": "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/"
+          },
+          {
+            "id": "gram-article-copula",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "gram-article-nested",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "gram-v050-existential-object",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/296"
+          },
+          {
+            "id": "syntax-v060-share-recipient",
+            "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-experiencer-not-subject",
+            "url": "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/"
+          },
+          {
+            "id": "gram-article-copula",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "gram-article-nested",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "gram-article-passive",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "gram-v050-existential-object",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/296"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Why does the person experiencing pain sometimes take the short article?",
+      "category": "agreement",
+      "targets": [
+        "syntax-v060-experiencer-not-subject"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "article",
+            "url": "https://beron.mon.bg/rechnik/281"
+          },
+          {
+            "id": "gram-article-hard",
+            "url": "https://beron.mon.bg/rechnik/288"
+          },
+          {
+            "id": "gram-article-short-prep",
+            "url": "https://beron.mon.bg/rechnik/363"
+          },
+          {
+            "id": "turn",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          },
+          {
+            "id": "orth-letter-a-ending",
+            "url": "https://beron.mon.bg/rechnik/22"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "article",
+            "url": "https://beron.mon.bg/rechnik/281"
+          },
+          {
+            "id": "map-15",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          },
+          {
+            "id": "gram-article-hard",
+            "url": "https://beron.mon.bg/rechnik/288"
+          },
+          {
+            "id": "gram-article-short-prep",
+            "url": "https://beron.mon.bg/rechnik/363"
+          },
+          {
+            "id": "map-20",
+            "url": "https://beron.mon.bg/"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Две отделни неща са подлогът, защо глаголът не е единствено число?",
+      "category": "agreement",
+      "targets": [
+        "syntax-v060-coordinated-subjects"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 3,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "compound-not-verb",
+            "url": "https://beron.mon.bg/rechnik/1706"
+          },
+          {
+            "id": "gram-agree-separate",
+            "url": "https://beron.mon.bg/rechnik/582"
+          },
+          {
+            "id": "syntax-v060-coordinated-subjects",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493"
+          },
+          {
+            "id": "polite",
+            "url": "https://beron.mon.bg/rechnik/566"
+          },
+          {
+            "id": "gram-agree-unit",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1267"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 2,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "compound-not-verb",
+            "url": "https://beron.mon.bg/rechnik/1706"
+          },
+          {
+            "id": "syntax-v060-coordinated-subjects",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493"
+          },
+          {
+            "id": "gram-agree-separate",
+            "url": "https://beron.mon.bg/rechnik/582"
+          },
+          {
+            "id": "gram-article-nested",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "polite",
+            "url": "https://beron.mon.bg/rechnik/566"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "How should the verb agree with two separate subjects connected by and?",
+      "category": "agreement",
+      "targets": [
+        "syntax-v060-coordinated-subjects"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 2,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "gram-v050-twoqual-one-two",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1221"
+          },
+          {
+            "id": "syntax-v060-coordinated-subjects",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493"
+          },
+          {
+            "id": "gram-agree-unit",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1267"
+          },
+          {
+            "id": "da",
+            "url": "https://beron.mon.bg/rechnik/2130"
+          },
+          {
+            "id": "negative",
+            "url": "https://beron.mon.bg/rechnik/1706"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 3,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "gram-v050-twoqual-one-two",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1221"
+          },
+          {
+            "id": "gram-agree-separate",
+            "url": "https://beron.mon.bg/rechnik/582"
+          },
+          {
+            "id": "syntax-v060-coordinated-subjects",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493"
+          },
+          {
+            "id": "gram-agree-unit",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1267"
+          },
+          {
+            "id": "map-06",
+            "url": "https://beron.mon.bg/rechnik/281"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Как да различа прилагателно като основна част на сказуемото от състояние, докато се извършва действие?",
+      "category": "agreement",
+      "targets": [
+        "syntax-v060-predicative-adjective"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-predicative-adjective",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=12"
+          },
+          {
+            "id": "gram-article-passive",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "article",
+            "url": "https://beron.mon.bg/rechnik/281"
+          },
+          {
+            "id": "orth-double-t-article",
+            "url": "https://beron.mon.bg/rechnik/263"
+          },
+          {
+            "id": "predicate",
+            "url": "https://beron.mon.bg/rechnik/331"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-predicative-adjective",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=12"
+          },
+          {
+            "id": "gram-article-passive",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "article",
+            "url": "https://beron.mon.bg/rechnik/281"
+          },
+          {
+            "id": "compound-participle",
+            "url": "https://beron.mon.bg/rechnik/1363"
+          },
+          {
+            "id": "orth-double-t-article",
+            "url": "https://beron.mon.bg/rechnik/263"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Is the adjective after a verb the main predicate or a secondary predication?",
+      "category": "agreement",
+      "targets": [
+        "syntax-v060-predicative-adjective"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-predicative-adjective",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=12"
+          },
+          {
+            "id": "predicate",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "gram-agree-gender",
+            "url": "https://ibl.bas.bg/pishi_pravilno/saglasuvayte-pravilno/"
+          },
+          {
+            "id": "gram-count-broken",
+            "url": "https://beron.mon.bg/rechnik/491"
+          },
+          {
+            "id": "tag",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-predicative-adjective",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=12"
+          },
+          {
+            "id": "predicate",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "gram-agree-gender",
+            "url": "https://ibl.bas.bg/pishi_pravilno/saglasuvayte-pravilno/"
+          },
+          {
+            "id": "gram-count-broken",
+            "url": "https://beron.mon.bg/rechnik/491"
+          },
+          {
+            "id": "tag",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Как да разбера дали вложеното изречение казва какво знам, или защо върша нещо?",
+      "category": "clauses",
+      "targets": [
+        "syntax-v060-clausal-content"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 5,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-relative-reference",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21"
+          },
+          {
+            "id": "negative",
+            "url": "https://beron.mon.bg/rechnik/1706"
+          },
+          {
+            "id": "thought",
+            "url": "https://beron.mon.bg/rechnik/3566"
+          },
+          {
+            "id": "compound-not-verb",
+            "url": "https://beron.mon.bg/rechnik/1706"
+          },
+          {
+            "id": "syntax-v060-clausal-content",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=18"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-relative-reference",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21"
+          },
+          {
+            "id": "format-quote-period",
+            "url": "https://beron.mon.bg/rechnik/3330"
+          },
+          {
+            "id": "negative",
+            "url": "https://beron.mon.bg/rechnik/1706"
+          },
+          {
+            "id": "thought",
+            "url": "https://beron.mon.bg/rechnik/3566"
+          },
+          {
+            "id": "test-answer-shape",
+            "url": "https://beron.mon.bg/rechnik/3608"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Is this subordinate clause the content of a verb or the purpose of the action?",
+      "category": "clauses",
+      "targets": [
+        "syntax-v060-clausal-content"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-clausal-content",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=18"
+          },
+          {
+            "id": "clauses",
+            "url": "https://beron.mon.bg/rechnik/2100"
+          },
+          {
+            "id": "action",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          },
+          {
+            "id": "coord",
+            "url": "https://beron.mon.bg/rechnik/2217"
+          },
+          {
+            "id": "gram-article-nested",
+            "url": "https://beron.mon.bg/rechnik/331"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-clausal-content",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=18"
+          },
+          {
+            "id": "clauses",
+            "url": "https://beron.mon.bg/rechnik/2100"
+          },
+          {
+            "id": "action",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          },
+          {
+            "id": "map-06",
+            "url": "https://beron.mon.bg/rechnik/281"
+          },
+          {
+            "id": "coord",
+            "url": "https://beron.mon.bg/rechnik/2217"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Две жени са споменати, но не разбирам за коя се отнася която.",
+      "category": "clauses",
+      "targets": [
+        "syntax-v060-relative-reference"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-relative-reference",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21"
+          },
+          {
+            "id": "gram-count-other-genders",
+            "url": "https://beron.mon.bg/rechnik/472"
+          },
+          {
+            "id": "gram-v050-shared-modifier-nearest",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/2240"
+          },
+          {
+            "id": "punct-comma-adjacent-conjunctions",
+            "url": "https://beron.mon.bg/rechnik/2252"
+          },
+          {
+            "id": "punct-comma-relative-clause",
+            "url": "https://beron.mon.bg/rechnik/2122"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-relative-reference",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "gram-count-other-genders",
+            "url": "https://beron.mon.bg/rechnik/472"
+          },
+          {
+            "id": "gram-v050-shared-modifier-nearest",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/2240"
+          },
+          {
+            "id": "punct-comma-adjacent-conjunctions",
+            "url": "https://beron.mon.bg/rechnik/2252"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "How can I resolve an ambiguous relative clause with two possible antecedents?",
+      "category": "clauses",
+      "targets": [
+        "syntax-v060-relative-reference"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-relative-reference",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21"
+          },
+          {
+            "id": "coord",
+            "url": "https://beron.mon.bg/rechnik/2217"
+          },
+          {
+            "id": "punct-comma-relative-clause",
+            "url": "https://beron.mon.bg/rechnik/2122"
+          },
+          {
+            "id": "gram-pronoun-person",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "gram-v050-one-of-relative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=33"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-relative-reference",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21"
+          },
+          {
+            "id": "coord",
+            "url": "https://beron.mon.bg/rechnik/2217"
+          },
+          {
+            "id": "punct-comma-relative-clause",
+            "url": "https://beron.mon.bg/rechnik/2122"
+          },
+          {
+            "id": "gram-pronoun-person",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "gram-v050-one-of-relative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=33"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Предавам въпрос, зададен от друг, но моето изречение е съобщително; как се различават?",
+      "category": "clauses",
+      "targets": [
+        "syntax-v060-indirect-question"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-indirect-question",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/29_HKrasteva_Sbornik_tom_2.pdf#page=4"
+          },
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "punct-comma-interrogative-middle",
+            "url": "https://beron.mon.bg/rechnik/2166"
+          },
+          {
+            "id": "format-quote-mixed-signs",
+            "url": "https://beron.mon.bg/rechnik/3647"
+          },
+          {
+            "id": "punct-comma-interrogative-preposed",
+            "url": "https://beron.mon.bg/rechnik/2166"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 1,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-indirect-question",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/29_HKrasteva_Sbornik_tom_2.pdf#page=4"
+          },
+          {
+            "id": "quote-dual-sign",
+            "url": "https://beron.mon.bg/rechnik/3647"
+          },
+          {
+            "id": "syntax-v060-reply-object",
+            "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/"
+          },
+          {
+            "id": "punct-comma-interrogative-middle",
+            "url": "https://beron.mon.bg/rechnik/2166"
+          },
+          {
+            "id": "punct-comma-interrogative-preposed",
+            "url": "https://beron.mon.bg/rechnik/2166"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "How is an indirect question embedded inside a statement versus a direct question?",
+      "category": "clauses",
+      "targets": [
+        "syntax-v060-indirect-question"
+      ],
+      "scored": true,
+      "deterministic": {
+        "rank": 2,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "indirect",
+            "url": "https://beron.mon.bg/rechnik/2166"
+          },
+          {
+            "id": "syntax-v060-indirect-question",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/29_HKrasteva_Sbornik_tom_2.pdf#page=4"
+          },
+          {
+            "id": "punct-comma-interrogative-middle",
+            "url": "https://beron.mon.bg/rechnik/2166"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "thought",
+            "url": "https://beron.mon.bg/rechnik/3566"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": 2,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "indirect",
+            "url": "https://beron.mon.bg/rechnik/2166"
+          },
+          {
+            "id": "syntax-v060-indirect-question",
+            "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/29_HKrasteva_Sbornik_tom_2.pdf#page=4"
+          },
+          {
+            "id": "punct-comma-interrogative-middle",
+            "url": "https://beron.mon.bg/rechnik/2166"
+          },
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "thought",
+            "url": "https://beron.mon.bg/rechnik/3566"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Когато спомена жена и друга жена, която ми е приятелка, коя е дошла?",
+      "category": "clauses",
+      "targets": [
+        "syntax-v060-relative-reference"
+      ],
+      "scored": false,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "syntax-v060-dative-accusative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          },
+          {
+            "id": "gram-polite-one-many",
+            "url": "https://beron.mon.bg/rechnik/566"
+          },
+          {
+            "id": "whom",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "gram-pronoun-thing",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "gram-v050-whose-agreement",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/2232"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Искам да пиша с или без предлог след непознат глагол, какъв е единственият правилен вариант?",
+      "category": "valency",
+      "targets": [
+        "syntax-v060-arguments-adjuncts"
+      ],
+      "scored": false,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "predicate",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "syntax-v060-nominalization-na",
+            "url": "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/"
+          },
+          {
+            "id": "gram-article-short-prep",
+            "url": "https://beron.mon.bg/rechnik/363"
+          },
+          {
+            "id": "gram-count-broken",
+            "url": "https://beron.mon.bg/rechnik/491"
+          },
+          {
+            "id": "tag",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "predicate",
+            "url": "https://beron.mon.bg/rechnik/331"
+          },
+          {
+            "id": "gram-polite-one-many",
+            "url": "https://beron.mon.bg/rechnik/566"
+          },
+          {
+            "id": "syntax-v060-nominalization-na",
+            "url": "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/"
+          },
+          {
+            "id": "gram-article-short-prep",
+            "url": "https://beron.mon.bg/rechnik/363"
+          },
+          {
+            "id": "gram-v050-nedey-construction",
+            "url": "https://ibl.bas.bg/pishi_pravilno/nedey-da-greshish-formi-s-nedey-nedeyte/"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Which preposition follows an unspecified verb?",
+      "category": "valency",
+      "targets": [],
+      "scored": false,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "gram-pronoun-person",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "whom",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "map-04",
+            "url": "https://beron.mon.bg/rechnik/99"
+          },
+          {
+            "id": "gram-agree-gender",
+            "url": "https://ibl.bas.bg/pishi_pravilno/saglasuvayte-pravilno/"
+          },
+          {
+            "id": "syntax-v060-delay-measure",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "gram-pronoun-person",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "syntax-v060-have-fixed",
+            "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/"
+          },
+          {
+            "id": "whom",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "map-04",
+            "url": "https://beron.mon.bg/rechnik/99"
+          },
+          {
+            "id": "terminal-ellipsis-combined",
+            "url": "https://beron.mon.bg/rechnik/3759"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    },
+    {
+      "query": "Tell me exactly which of two people I meant by the relative pronoun in a sentence I have not supplied.",
+      "category": "clauses",
+      "targets": [],
+      "scored": false,
+      "deterministic": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "gram-v050-corporate-relative",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/672"
+          },
+          {
+            "id": "count",
+            "url": "https://beron.mon.bg/rechnik/491"
+          },
+          {
+            "id": "turn",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          },
+          {
+            "id": "coord",
+            "url": "https://beron.mon.bg/rechnik/2217"
+          },
+          {
+            "id": "gram-v050-one-of-relative",
+            "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=33"
+          }
+        ],
+        "semantic_status": null
+      },
+      "fused": {
+        "rank": null,
+        "rejected": null,
+        "ranked": [
+          {
+            "id": "gram-v050-corporate-relative",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/672"
+          },
+          {
+            "id": "gram-pronoun-person",
+            "url": "https://beron.mon.bg/rechnik/530"
+          },
+          {
+            "id": "count",
+            "url": "https://beron.mon.bg/rechnik/491"
+          },
+          {
+            "id": "turn",
+            "url": "https://beron.mon.bg/rechnik/3520"
+          },
+          {
+            "id": "gram-pronoun-predicate",
+            "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2492"
+          }
+        ],
+        "semantic_status": "active"
+      }
+    }
+  ],
+  "caveat": "Selected evidence retrieval only; not answer correctness, automatic proofreading, normative completeness, or population accuracy."
+}

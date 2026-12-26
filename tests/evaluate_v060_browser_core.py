@@ -1,0 +1,77 @@
+"""Offline v0.6 writing-desk/browser parity. Requires local Playwright and Chromium; no model/Internet. Historical v0.5 tests untouched."""
+import argparse,hashlib,json,sys,subprocess
+from pathlib import Path
+from playwright.sync_api import sync_playwright,expect
+ROOT=Path(__file__).resolve().parents[1]
+def cli(*args):
+ return json.loads(subprocess.check_output([sys.executable,'-B',str(ROOT/'scripts/bgref.py'),*args]))
+def main():
+ p=argparse.ArgumentParser();p.add_argument('--browser',required=True);p.add_argument('--output',required=True,type=Path);args=p.parse_args()
+ baseline=json.loads((ROOT/'tests/V060-HELDOUT-RESULT.json').read_text());repeated=json.loads((ROOT/'tests/V060-V050-REGRESSION.json').read_text());baseline['cases']+=repeated['cases']
+ report={'checks':[],'scope_results':{},'case_parity':[],'lexicon':[]}
+ files=['START.html','Lexicon.html','data/cards.js','data/intent.js','scripts/intent.py','scripts/intent-web.js','scripts/supplement-web.js']
+ report['tested_sha256']={x:hashlib.sha256((ROOT/x).read_bytes()).hexdigest() for x in files}
+ if any(hashlib.sha256((ROOT/x).read_bytes()).hexdigest()!=v for x,v in baseline['tested_files'].items()):raise RuntimeError('Frozen deterministic corpus and browser build differ')
+ def check(name,passed,details=None):report['checks'].append({'name':name,'passed':bool(passed),'details':details})
+ remote=[];errors=[];failed=[]
+ with sync_playwright() as pw:
+  br=pw.chromium.launch(executable_path=args.browser,headless=True,args=['--no-sandbox','--disable-dev-shm-usage','--disable-background-networking'])
+  cx=br.new_context(offline=True,viewport={'width':1000,'height':920});pg=cx.new_page()
+  pg.on('request',lambda r:remote.append(r.url) if r.url.startswith(('http://','https://')) else None)
+  pg.on('pageerror',lambda e:errors.append(str(e)))
+  pg.on('console',lambda msg:errors.append(msg.text) if msg.type=='error' else None)
+  pg.on('requestfailed',lambda r:failed.append({'url':r.url,'failure':r.failure}))
+  pg.goto((ROOT/'START.html').as_uri());check('Ask by idea default',pg.locator('#mode').input_value()=='ask')
+  check('START connect-src none CSP', "connect-src 'none'" in pg.locator('meta[http-equiv="Content-Security-Policy"]').get_attribute('content'))
+  check('Lexicon navigation present',pg.locator('header a[href="Lexicon.html"]').count()>0)
+  for row in baseline['cases']:
+   pg.locator('#q').fill(row['query']);pg.locator('#go').click();expect(pg.locator('#status')).not_to_contain_text('Търсене')
+   actual=[r.split(' · ')[-2] for r in pg.locator('main article small').all_text_contents()];exp=[x['id'] for x in row['deterministic']['ranked']]
+   report['case_parity'].append({'query':row['query'],'browser':actual,'deterministic_cli':exp,'parity':actual==exp})
+  check('All frozen deterministic queries match browser',all(r['parity'] for r in report['case_parity']))
+  for scope,count in [('3080',73),('https://beron.mon.bg/rechnik/3080',73),('3520',9),('https://beron.mon.bg/rechnik/3520',9),('1936',82),('https://beron.mon.bg/rechnik/1936',82),('orthography',52),('grammar',108),('punctuation',82),('capitalization',24),('compounds',31),('names',13),('formatting',73),('usage',7)]:
+   rows=cli('section',scope);expected=[r['title'] for r in rows]
+   pg.locator('#mode').select_option('rules');pg.locator('#q').fill(scope);pg.locator('#go').click();expect(pg.locator('#status')).not_to_contain_text('Търсене')
+   got=pg.locator('main article h2').all_text_contents()
+   report['scope_results'][scope]={'expected_count':count,'cli':len(rows),'browser':len(got),'parity':got==expected and len(rows)==count}
+  check('All scopes equal CLI and expected count',all(r['parity'] for r in report['scope_results'].values()))
+  check('3080 starts with overview',cli('section','3080')[0]['id']=='formatting-map')
+  report['coverage_results']={}
+  for scope in ('orthography','grammar','punctuation','capitalization','compounds','names','formatting','usage'):
+   rows=cli('coverage',scope);pg.locator('#mode').select_option('coverage');pg.locator('#q').fill(scope);pg.locator('#go').click();expect(pg.locator('#status')).not_to_contain_text('Търсене')
+   actual=pg.locator('main article').all();browser=[{'area':a.locator('h2').inner_text(),'ids':a.locator('small').inner_text().removeprefix('Карти / IDs: ').split(', '),'urls':a.locator('details a').all_text_contents()} for a in actual]
+   expected=[{'area':x['area'],'ids':x['card_ids'],'urls':x['source_urls']} for x in rows]
+   report['coverage_results'][scope]={'areas':len(rows),'cards':sum(x['card_count'] for x in rows),'parity':browser==expected}
+  check('All eight coverage group views agree with CLI areas, exact IDs and source URLs',all(r['parity'] for r in report['coverage_results'].values()))
+  check('Usage coverage exact alias is one area and seven cards',report['coverage_results']['usage']['areas']==1 and report['coverage_results']['usage']['cards']==7 and report['coverage_results']['usage']['parity'])
+  cards=json.loads((ROOT/'references/editorial-cards.json').read_text());source_card=next(x for x in cards if x['id']=='gram-article-proper');url=source_card['supporting_urls'][0]
+  rows=cli('section',url);expected=[r['title'] for r in rows];pg.locator('#mode').select_option('rules');pg.locator('#q').fill(url);pg.locator('#go').click();expect(pg.locator('#status')).not_to_contain_text('Търсене')
+  check('Supporting URL exact section and visible reference',source_card['id'] in [r['id'] for r in rows] and pg.locator('main article h2').all_text_contents()==expected and pg.locator('main article a').evaluate_all('(es)=>es.map(e=>e.getAttribute("href"))').count(url)>0)
+  rows=cli('ask',url)['results'];pg.locator('#mode').select_option('ask');pg.locator('#q').fill(url);pg.locator('#go').click();expect(pg.locator('#status')).not_to_contain_text('Търсене')
+  actual=[r.split(' · ')[-2] for r in pg.locator('main article small').all_text_contents()]
+  check('Supporting URL exact ask selects linked card and agrees with CLI',source_card['id'] in [r['id'] for r in rows] and actual==[r['id'] for r in rows])
+  for mode in ('ask','rules'):
+   pg.locator('#mode').select_option(mode);pg.locator('#q').fill('syntax-v060-arguments-adjuncts');pg.locator('#go').click();expect(pg.locator('#status')).not_to_contain_text('Търсене')
+   first=pg.locator('main article').first
+   check('Descriptive research label '+mode,'Descriptive reference' in first.inner_text() and 'Официална справка онлайн' not in first.inner_text())
+  pg.locator('#mode').select_option('ask');pg.locator('#q').fill('syntax-v060-share-recipient');pg.locator('#go').click();expect(pg.locator('#status')).not_to_contain_text('Търсене');check('Consultation remains distinct','Официална справка онлайн' in pg.locator('main article').first.inner_text())
+  pg.set_viewport_size({'width':384,'height':800});check('START narrow layout',pg.evaluate('document.documentElement.scrollWidth <= window.innerWidth'))
+  pg.set_viewport_size({'width':1000,'height':920});pg.goto((ROOT/'Lexicon.html').as_uri())
+  check('Lexicon connect-src none CSP',"connect-src 'none'" in pg.locator('meta[http-equiv="Content-Security-Policy"]').get_attribute('content'))
+  samples=[('synonyms','красив','красив','GPL-2.0-only'),('define','остров','остров','CC BY 3.0'),('spelling','книгите','книга','GPL-2.0-only'),('affix','книга','книги','GPL-2.0-only'),('hyphen','литература','–','GPL-2.0-only'),('frequency','книга','rank','CC BY-SA 3.0'),('morphology','КНИ́ГИТЕ','Ncfp-y','CC BY-SA 4.0'),('transliterate','БЪЛГАРИЯ, София; Щъркел!','BULGARIA, Sofia; Shtarkel!','Bulgarian Transliteration Act'),('sense-context','книга','10060130913','BulSemCor • CC BY-SA 4.0'),('terminology','artificial intelligence','изкуствен интелект','EuroVoc 4.24 • EU COM_REUSE'),('iate-terms','artificial intelligence','изкуствен интелект','IATE historical 2019'),('morphology','zzqxv_unattested','',''),('sense-context','zzqxv_unattested','',''),('terminology','zzqxv_unattested','',''),('iate-terms','zzqxv_unattested','','')]
+  for mode,q,needle,label in samples:
+   pg.locator('#mode').select_option(mode);pg.locator('#query').fill(q);pg.locator('#submit').click();expect(pg.locator('#status')).not_to_contain_text('Търсене',timeout=20000)
+   status=pg.locator('#status').inner_text();out=pg.locator('#result').inner_text();count=pg.locator('#result article').count()
+   ok=bool(count and needle.casefold() in out.casefold() and label in out) if needle else not count and 'No match' in status
+   report['lexicon'].append({'mode':mode,'query':q,'needle':needle,'source_label':label,'count':count,'status':status,'passed':ok and 'Local data error' not in status})
+   if mode=='iate-terms' and needle and count:check('IATE separately labeled historical source, not EuroVoc', 'IATE historical 2019' in out and 'EuroVoc' not in out)
+   if mode=='terminology' and needle and count:check('EuroVoc separately labeled source, not IATE','EuroVoc' in out and 'IATE historical 2019' not in out)
+   if mode=='morphology' and needle and count:check('Morphology browser distinguishes both licenses','CC BY-SA 4.0' in out and 'GPL-3.0' in out)
+  check('All eleven modes + four missing-word probes',all(r['passed'] for r in report['lexicon']))
+  pg.set_viewport_size({'width':384,'height':800});check('Lexicon narrow layout',pg.evaluate('document.documentElement.scrollWidth <= window.innerWidth'))
+  check('Zero HTTP(S) requests',not remote,remote);check('Zero JS errors',not errors,errors);check('Zero failed resources',not failed,failed)
+  report['browser_version']=br.version;br.close()
+ report['browser_cli_parity']=sum(r['parity'] for r in report['case_parity']);report['functional_passed']=sum(r['passed'] for r in report['checks'])
+ args.output.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+ print(json.dumps({k:v for k,v in report.items() if k!='case_parity'},ensure_ascii=False,indent=2))
+if __name__=='__main__':main()

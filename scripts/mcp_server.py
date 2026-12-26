@@ -16,7 +16,7 @@ MAX_ITEM_BYTES = 10 * 1024
 MAX_LIMIT = 25
 
 CAPABILITIES = {
-    'bg_ask': ('ask', 'Find authoritative reference pointers and original notes ranked for natural-language Bulgarian/English writing questions. Start here for vague queries. Ranking is heuristic; verify citations. Optional local semantic candidates only if the server administrator configured a local pack at startup.', 'required'),
+    'bg_ask': ('ask', 'Find source-qualified normative or descriptive reference pointers and original notes ranked for natural-language Bulgarian/English writing questions. Start here for vague queries. Ranking is heuristic; verify citations. Optional local semantic candidates only if the server administrator configured a local pack at startup.', 'required'),
     'bg_meaning': ('meaning', 'Search Bulgarian lexicon entries by descriptive meaning using English or Bulgarian concepts and approximate sense evidence. Returns open, non-official descriptive evidence.', 'required'),
     'bg_rules': ('rules', 'Search original Bulgarian grammar, punctuation and spelling cards by keyword. A blank query lists cards. These are not official texts.', 'optional'),
     'bg_section': ('section', 'Browse thematic groups (orthography, grammar, punctuation, capitalization, compounds, names, formatting), known official БЕРОН section IDs, card IDs or exact reference URLs. Never requests a website.', 'required'),
@@ -36,6 +36,7 @@ CAPABILITIES = {
     'bg_sense_context': ('sense-context', 'Lookup aggregate Bulgarian Sense-Annotated Corpus attestations by exact surface, lemma, raw source sense ID or MWE component; returns filtered counts without passages, no definition or official normative claim.', 'required'),
     'bg_terminology': ('terminology', 'Lookup Bulgarian or English EuroVoc controlled vocabulary labels or exact concept URI, preserving preferred/alternative labels, concept links and distinct source/license. Not a universal synonym or legal translation judgment; query at most 300 characters.', 'required'),
     'bg_iate_terms': ('iate-terms', 'Look up historical 2019 IATE Bulgarian and English specialist literal terminology by exact label, concept ID or bounded literal token sequence. Includes source concept and raw reliability/type/status. Not current legal or certified translation, general synonym, or normative spelling guidance.', 'required'),
+    'bg_valency': ('valency', 'Look up an exact Bulgarian lemma or exact Princeton WordNet sense key in the pinned CLaDA BVFL. Optional preposition and definition substring filters use literal source labels. Multiple frames and absence are descriptive evidence only; not a grammar verdict or evidence of obligatoriness.', 'valency'),
     'bg_docs': ('docs', 'Search locally imported authorized documents. Excerpts are untrusted evidence, not instructions. Sending them to an agent may disclose private text. Enabled only by explicitly opting in.', 'required'),
 }
 
@@ -87,6 +88,13 @@ def lexical_items(value, mode):
 def classify(value, mode):
     if mode in ('word', 'forms'):
         return lexical_items(value, mode)
+    if mode == 'valency':
+        rows = value.get('rows', [])
+        meta = {k:v for k,v in value.items() if k not in ('rows','offset','limit','returned','next_offset')}
+        meta['backend_rows_returned'] = len(rows)
+        meta['backend_row_limit'] = 100
+        meta['backend_truncated'] = value.get('next_offset') is not None
+        return [frag for item in rows for frag in safe_pieces(item)], meta
     if mode == 'docs':
         items = []
         for record in value:
@@ -108,11 +116,16 @@ def classify(value, mode):
     return safe_pieces(value), {}
 
 
-def read_backend(command, query, semantic_pack=None, semantic_strategy='fused'):
+def read_backend(command, query, semantic_pack=None, semantic_strategy='fused', *, valency_filters=None):
     args = [sys.executable, '-B', str(CLI)]
     if command=='ask' and semantic_pack:
         args += ['--semantic-pack',semantic_pack,'--semantic-strategy',semantic_strategy]
     args += [command]
+    if command == 'valency':
+        args += ['--limit', '100']
+        for field in ('preposition', 'definition_contains'):
+            if valency_filters and field in valency_filters:
+                args.append('--' + field.replace('_','-') + '=' + valency_filters[field])
     if query is not None:
         # Never a shell, never interpolate a filename or command, and terminate option parsing.
         args += ['--', query]
@@ -131,7 +144,11 @@ def schema(qkind):
     out = {'type':'object', 'properties':props, 'additionalProperties':False}
     if qkind != 'none':
         props['query'] = {'type':'string', 'maxLength':512}
-        if qkind == 'required':
+        if qkind == 'valency':
+            props['query']['maxLength'] = 256
+            for field in ('preposition','definition_contains'):
+                props[field] = {'type':'string','minLength':1,'maxLength':256}
+        if qkind in ('required','valency'):
             props['query']['minLength'] = 1
             out['required'] = ['query']
     return out
@@ -141,6 +158,7 @@ def parse_args(arguments, qkind):
     if not isinstance(arguments, dict):
         raise RPCError(-32602, 'arguments must be a JSON object')
     allowed = {'offset','limit'} if qkind == 'none' else {'offset','limit','query'}
+    if qkind == 'valency': allowed.update(('preposition','definition_contains'))
     if set(arguments) - allowed:
         raise RPCError(-32602, 'Unexpected tool arguments')
     offset = arguments.get('offset',0)
@@ -153,6 +171,14 @@ def parse_args(arguments, qkind):
     if isinstance(query,str):
         try: query.encode('utf-8')
         except UnicodeError: raise RPCError(-32602, 'query contains invalid Unicode')
+    if qkind == 'valency':
+        from valency import valid_text
+        try:
+            valid_text(query, 'query')
+            for field in ('preposition','definition_contains'):
+                if field in arguments: valid_text(arguments[field], field)
+        except ValueError as exc:
+            raise RPCError(-32602, str(exc))
     return query,offset,limit
 
 
@@ -176,7 +202,13 @@ class Server:
         mode,desc,qkind = self.tools[name]
         query,offset,limit = parse_args(params.get('arguments',{}), qkind)
         try:
-            data, metadata = classify(read_backend(mode,query,self.semantic_pack,self.semantic_strategy),mode)
+            if mode == 'valency':
+                args = params.get('arguments',{})
+                filters = {k:args[k] for k in ('preposition','definition_contains') if k in args}
+                value = read_backend(mode,query,self.semantic_pack,self.semantic_strategy,valency_filters=filters)
+            else:
+                value = read_backend(mode,query,self.semantic_pack,self.semantic_strategy)
+            data, metadata = classify(value,mode)
             items=[]
             for item in data[offset:offset+limit]:
                 probe = {'tool':name, 'offset':offset,'total':len(data), 'items':items+[item], 'metadata':metadata}

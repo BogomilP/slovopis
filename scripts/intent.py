@@ -51,7 +51,7 @@ def ask(q,limit=5):
   exact_count=sum(t in x['weights'] for t in qs if t in features)
   confidence='strong match' if exact or (exact_count>=2 and base>=10) or (routed and base>=16) else 'possible match'
   if base<2.8:continue
-  o={k:v for k,v in x.items() if k not in ('weights','vector')};o.update(score=round(base,2),confidence=confidence,why=terms+(['domain context cues'] if routed else []),caveat='Original guidance, not the complete official text.' if x['kind']=='card' else 'Coverage map only; check whether local notes exist.');o['_exact_count']=exact_count;o['_routed']=bool(routed) or exact;out.append(o)
+  o={k:v for k,v in x.items() if k not in ('weights','vector')};o.update(score=round(base,2),confidence=confidence,why=terms+(['domain context cues'] if routed else []),caveat=('Original descriptive linguistic guidance; not a normative rule or grammaticality verdict.' if 'descriptive' in x.get('authority','').lower() else 'Original guidance, not the complete official text.') if x['kind']=='card' else 'Coverage map only; check whether local notes exist.');o['_exact_count']=exact_count;o['_routed']=bool(routed) or exact;out.append(o)
  out.sort(key=lambda x:(-x['score'],x['id']))
  domain=any((t.startswith(c[:-1]) if c.endswith('*') else t==c) for t in raw for c in d.get('domain_anchors',[]))
  if len(raw)>=5 and not domain and out and not out[0]['_routed'] and out[0]['_exact_count']<2:out=[]

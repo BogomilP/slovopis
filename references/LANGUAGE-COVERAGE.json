@@ -451,10 +451,31 @@
         "usage-v050-component-gender",
         "usage-v050-guru-gender",
         "usage-v050-initial-quotes",
-        "usage-v050-initial-gender"
+        "usage-v050-initial-gender",
+        "syntax-v060-share-recipient",
+        "syntax-v060-signal-address",
+        "syntax-v060-appeal-sense",
+        "syntax-v060-influence-case",
+        "syntax-v060-reply-object",
+        "syntax-v060-thank-person",
+        "syntax-v060-smile-causative",
+        "syntax-v060-have-fixed",
+        "syntax-v060-nominalization-na",
+        "syntax-v060-location-activity",
+        "syntax-v060-delay-measure",
+        "syntax-v060-arguments-adjuncts",
+        "syntax-v060-implicit-object",
+        "syntax-v060-double-object",
+        "syntax-v060-dative-accusative",
+        "syntax-v060-experiencer-not-subject",
+        "syntax-v060-coordinated-subjects",
+        "syntax-v060-predicative-adjective",
+        "syntax-v060-clausal-content",
+        "syntax-v060-relative-reference",
+        "syntax-v060-indirect-question"
       ],
-      "count": 87,
-      "new_card_count": 37,
+      "count": 108,
+      "new_card_count": 58,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/288",
         "https://beron.mon.bg/rechnik/300",
@@ -539,7 +560,28 @@
         "https://beron.mon.bg/rechnik/1910",
         "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=31",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2",
-        "https://beron.mon.bg/rechnik/1898"
+        "https://beron.mon.bg/rechnik/1898",
+        "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+        "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/",
+        "https://ibl.bas.bg/pishi_pravilno/koy-mozhe-da-bade-apeliran/",
+        "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/",
+        "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+        "https://ibl.bas.bg/pishi_pravilno/da-se-blagodarim-tche-ne-e-neshto-po-slozhno/",
+        "https://ibl.bas.bg/pishi_pravilno/tova-shte-vi-usmihne/",
+        "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/",
+        "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649",
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=10",
+        "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8",
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+        "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493",
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=12",
+        "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=18",
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
+        "https://ibl.bas.bg/wp-content/uploads/2021/06/29_HKrasteva_Sbornik_tom_2.pdf#page=4",
+        "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=23"
       ],
       "areas": [
         {
@@ -988,6 +1030,130 @@
             "usage-v050-initial-gender"
           ],
           "count": 4
+        },
+        {
+          "label": "Глаголна съчетаемост и валентност · допълнение v0.6",
+          "new_card_ids": [
+            "syntax-v060-share-recipient",
+            "syntax-v060-signal-address",
+            "syntax-v060-appeal-sense",
+            "syntax-v060-influence-case",
+            "syntax-v060-reply-object",
+            "syntax-v060-thank-person",
+            "syntax-v060-smile-causative",
+            "syntax-v060-have-fixed",
+            "syntax-v060-nominalization-na",
+            "syntax-v060-location-activity",
+            "syntax-v060-delay-measure",
+            "syntax-v060-arguments-adjuncts",
+            "syntax-v060-implicit-object"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+            "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/",
+            "https://ibl.bas.bg/pishi_pravilno/koy-mozhe-da-bade-apeliran/",
+            "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/",
+            "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+            "https://ibl.bas.bg/pishi_pravilno/da-se-blagodarim-tche-ne-e-neshto-po-slozhno/",
+            "https://ibl.bas.bg/pishi_pravilno/tova-shte-vi-usmihne/",
+            "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/",
+            "https://ibl.bas.bg/pishi_pravilno/kak-da-izbegnem-povtorenieto-na-predloga-na/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649",
+            "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=10",
+            "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8"
+          ],
+          "gaps": [
+            "Selected lexical government, optional argument realization and specific preposition variants; not a complete list of verb valencies or a grammaticality detector.",
+            "Original examples and editorial notes; descriptive linguistic accounts distinguished from direct IBE language consultations."
+          ],
+          "card_ids": [
+            "syntax-v060-share-recipient",
+            "syntax-v060-signal-address",
+            "syntax-v060-appeal-sense",
+            "syntax-v060-influence-case",
+            "syntax-v060-reply-object",
+            "syntax-v060-thank-person",
+            "syntax-v060-smile-causative",
+            "syntax-v060-have-fixed",
+            "syntax-v060-nominalization-na",
+            "syntax-v060-location-activity",
+            "syntax-v060-delay-measure",
+            "syntax-v060-arguments-adjuncts",
+            "syntax-v060-implicit-object"
+          ],
+          "count": 13
+        },
+        {
+          "label": "Допълнения и клитики · допълнение v0.6",
+          "new_card_ids": [
+            "syntax-v060-double-object",
+            "syntax-v060-dative-accusative"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+            "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8"
+          ],
+          "gaps": [
+            "Selected dative/accusative and doubling examples; complete clitic ordering, binding and discourse/register effects remain open.",
+            "Original examples and editorial notes; descriptive linguistic accounts distinguished from direct IBE language consultations."
+          ],
+          "card_ids": [
+            "syntax-v060-double-object",
+            "syntax-v060-dative-accusative"
+          ],
+          "count": 2
+        },
+        {
+          "label": "Предикативни отношения · допълнение v0.6",
+          "new_card_ids": [
+            "syntax-v060-experiencer-not-subject",
+            "syntax-v060-coordinated-subjects",
+            "syntax-v060-predicative-adjective"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493",
+            "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=12"
+          ],
+          "gaps": [
+            "Selected impersonal/experiencer, independent coordinated subjects and secondary predication; not a full inventory of quantifier/disjunction agreement.",
+            "Original examples and editorial notes; descriptive linguistic accounts distinguished from direct IBE language consultations."
+          ],
+          "card_ids": [
+            "syntax-v060-experiencer-not-subject",
+            "syntax-v060-coordinated-subjects",
+            "syntax-v060-predicative-adjective"
+          ],
+          "count": 3
+        },
+        {
+          "label": "Вложени изречения и референция · допълнение v0.6",
+          "new_card_ids": [
+            "syntax-v060-clausal-content",
+            "syntax-v060-relative-reference",
+            "syntax-v060-indirect-question"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=18",
+            "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
+            "https://ibl.bas.bg/wp-content/uploads/2021/06/29_HKrasteva_Sbornik_tom_2.pdf#page=4",
+            "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=23"
+          ],
+          "gaps": [
+            "Selected clause roles, relative ambiguity and indirect questions; complete clausal semantics and exhaustive syntax analysis remain open.",
+            "Original examples and editorial notes; descriptive linguistic accounts distinguished from direct IBE language consultations."
+          ],
+          "card_ids": [
+            "syntax-v060-clausal-content",
+            "syntax-v060-relative-reference",
+            "syntax-v060-indirect-question"
+          ],
+          "count": 3
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -2554,9 +2720,30 @@
         "usage-v050-component-gender",
         "usage-v050-guru-gender",
         "usage-v050-initial-quotes",
-        "usage-v050-initial-gender"
+        "usage-v050-initial-gender",
+        "syntax-v060-share-recipient",
+        "syntax-v060-signal-address",
+        "syntax-v060-appeal-sense",
+        "syntax-v060-influence-case",
+        "syntax-v060-reply-object",
+        "syntax-v060-thank-person",
+        "syntax-v060-smile-causative",
+        "syntax-v060-have-fixed",
+        "syntax-v060-nominalization-na",
+        "syntax-v060-location-activity",
+        "syntax-v060-delay-measure",
+        "syntax-v060-arguments-adjuncts",
+        "syntax-v060-implicit-object",
+        "syntax-v060-double-object",
+        "syntax-v060-dative-accusative",
+        "syntax-v060-experiencer-not-subject",
+        "syntax-v060-coordinated-subjects",
+        "syntax-v060-predicative-adjective",
+        "syntax-v060-clausal-content",
+        "syntax-v060-relative-reference",
+        "syntax-v060-indirect-question"
       ],
-      "count": 87,
+      "count": 108,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "punctuation": {
@@ -3070,5 +3257,5 @@
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     }
   },
-  "unique_new_card_count": 48
+  "unique_new_card_count": 69
 }

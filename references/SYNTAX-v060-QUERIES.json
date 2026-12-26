@@ -1,0 +1,416 @@
+{
+  "schema": "slovopis-authoring-smoke-v1",
+  "caveat": "Author-generated after writing cards. Not a held-out, independent or unbiased evaluation. Exact expected evidence ids, never an automatic correction verdict. Ambiguity/control cases are qualitative and may legitimately return several evidence cards.",
+  "cases": [
+    {
+      "query": "На или със съседите се споделя снимка?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-share-recipient"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Which preposition introduces the person I share information with?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-share-recipient"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Написах известие за опасност до служба, трябва ли предлог след сигнализирам?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-signal-address"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Can I use a public institution as the direct object of the verb meaning send an alert?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-signal-address"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Когато моля публиката да направи нещо, как се свързва апелирам?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-appeal-sense"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Does appeal take a person directly when it means urging someone?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-appeal-sense"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Трябва ли да напиша, че новината я повлия, или че ѝ повлия?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-influence-case"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Which object pronoun is idiomatic after the verb influence in Bulgarian?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-influence-case"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Ще го отговоря ли е добре след като споменах въпроса?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-reply-object"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "When referring back to a question, do I use go or mu with answer?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-reply-object"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Благодаря се на някого за съдействието, има ли нужда от се?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-thank-person"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "How do I express gratitude to a person and for a reason?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-thank-person"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Как да кажа, че филмът ме е накарал да се усмихна?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-smile-causative"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Can a thing directly smile a person, or should I use a causative phrase?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-smile-causative"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Не съм сигурен дали след имам трябва да пиша в предвид.",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-have-fixed"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Is a preposition needed in the Bulgarian phrase meaning have in mind?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-have-fixed"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "След отглаголно име в делови текст задължително ли е второто на?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-nominalization-na"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "May I omit the second na after turning a transitive verb into a noun?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-nominalization-na"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Как да различа дали съм в сградата или на занимание?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-location-activity"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "What is the difference between at the cinema as an activity and inside a particular cinema?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-location-activity"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Може ли да кажа закъснях десет минути без с?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-delay-measure"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Are both late by ten minutes and late ten minutes valid?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-delay-measure"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Как да разбера дали предложната група е свързана с глагола, или просто казва къде се случва действието?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-arguments-adjuncts"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Is a prepositional phrase a verb argument or an extra circumstance?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-arguments-adjuncts"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Мога ли да оставя обекта неназован, ако от разговора е ясно какво управлявам?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-implicit-object"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Can a transitive verb be used without stating its object?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-implicit-object"
+      ],
+      "expectation": "evidence",
+      "category": "valency"
+    },
+    {
+      "query": "Защо има го, макар че вече казах куфара?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-double-object"
+      ],
+      "expectation": "evidence",
+      "category": "clitics"
+    },
+    {
+      "query": "Is it redundant to use a short object pronoun when the object is already named?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-double-object"
+      ],
+      "expectation": "evidence",
+      "category": "clitics"
+    },
+    {
+      "query": "Кое кратко местоимение замества човека и кое вещта, която му давам?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-dative-accusative"
+      ],
+      "expectation": "evidence",
+      "category": "clitics"
+    },
+    {
+      "query": "How do I choose dative and accusative pronouns with a verb of giving?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-dative-accusative"
+      ],
+      "expectation": "evidence",
+      "category": "clitics"
+    },
+    {
+      "query": "Кой е подлогът, когато някого го боли част от тялото?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-experiencer-not-subject"
+      ],
+      "expectation": "evidence",
+      "category": "agreement"
+    },
+    {
+      "query": "Why does the person experiencing pain sometimes take the short article?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-experiencer-not-subject"
+      ],
+      "expectation": "evidence",
+      "category": "agreement"
+    },
+    {
+      "query": "Две отделни неща са подлогът, защо глаголът не е единствено число?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-coordinated-subjects"
+      ],
+      "expectation": "evidence",
+      "category": "agreement"
+    },
+    {
+      "query": "How should the verb agree with two separate subjects connected by and?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-coordinated-subjects"
+      ],
+      "expectation": "evidence",
+      "category": "agreement"
+    },
+    {
+      "query": "Как да различа прилагателно като основна част на сказуемото от състояние, докато се извършва действие?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-predicative-adjective"
+      ],
+      "expectation": "evidence",
+      "category": "agreement"
+    },
+    {
+      "query": "Is the adjective after a verb the main predicate or a secondary predication?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-predicative-adjective"
+      ],
+      "expectation": "evidence",
+      "category": "agreement"
+    },
+    {
+      "query": "Как да разбера дали вложеното изречение казва какво знам, или защо върша нещо?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-clausal-content"
+      ],
+      "expectation": "evidence",
+      "category": "clauses"
+    },
+    {
+      "query": "Is this subordinate clause the content of a verb or the purpose of the action?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-clausal-content"
+      ],
+      "expectation": "evidence",
+      "category": "clauses"
+    },
+    {
+      "query": "Две жени са споменати, но не разбирам за коя се отнася която.",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-relative-reference"
+      ],
+      "expectation": "evidence",
+      "category": "clauses"
+    },
+    {
+      "query": "How can I resolve an ambiguous relative clause with two possible antecedents?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-relative-reference"
+      ],
+      "expectation": "evidence",
+      "category": "clauses"
+    },
+    {
+      "query": "Предавам въпрос, зададен от друг, но моето изречение е съобщително; как се различават?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-indirect-question"
+      ],
+      "expectation": "evidence",
+      "category": "clauses"
+    },
+    {
+      "query": "How is an indirect question embedded inside a statement versus a direct question?",
+      "language": "en",
+      "expected_card_ids": [
+        "syntax-v060-indirect-question"
+      ],
+      "expectation": "evidence",
+      "category": "clauses"
+    },
+    {
+      "query": "Когато спомена жена и друга жена, която ми е приятелка, коя е дошла?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-relative-reference"
+      ],
+      "expectation": "ambiguity_do_not_resolve_without_context",
+      "category": "clauses"
+    },
+    {
+      "query": "Искам да пиша с или без предлог след непознат глагол, какъв е единственият правилен вариант?",
+      "language": "bg",
+      "expected_card_ids": [
+        "syntax-v060-arguments-adjuncts"
+      ],
+      "expectation": "ambiguous_no_universal_verdict",
+      "category": "valency"
+    },
+    {
+      "query": "Which preposition follows an unspecified verb?",
+      "language": "en",
+      "expected_card_ids": [],
+      "expectation": "abstain_from_exact_rule_or_request_verb",
+      "category": "valency"
+    },
+    {
+      "query": "Tell me exactly which of two people I meant by the relative pronoun in a sentence I have not supplied.",
+      "language": "en",
+      "expected_card_ids": [],
+      "expectation": "abstain_from_identity_inference",
+      "category": "clauses"
+    }
+  ]
+}

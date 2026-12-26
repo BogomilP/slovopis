@@ -55,7 +55,7 @@ def corpus(root=ROOT):
  docs=[];views=[]
  for c in cards:
   cid=c["id"]
-  docs.append(dict(kind="card",id=cid,title=c["title"],body=c["body"],example=c["example"],url=c["url"],supporting_urls=c.get("supporting_urls",[]),group=c["group"],caveat="Original guidance, not the complete official text."))
+  docs.append(dict(kind="card",id=cid,title=c["title"],body=c["body"],example=c["example"],url=c["url"],supporting_urls=c.get("supporting_urls",[]),group=c["group"],authority=c.get("authority","Original source-linked guidance; not the official text."),caveat="Original descriptive linguistic guidance; not a normative rule or grammaticality verdict." if "descriptive" in c.get("authority","").lower() else "Original guidance, not the complete official text."))
   topic=" • ".join(str(c.get(k,"")) for k in ("title","en","group") if c.get(k))
   cues=" ".join([topic,str(c.get("tags","")),str(aliases.get(cid,""))])
   views.append((cues," ".join((topic,c["body"],"Example / Пример: "+c["example"]))))
