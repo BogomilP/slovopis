@@ -1,0 +1,863 @@
+{
+  "checks": [
+    {
+      "name": "Ask by idea default",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START connect-src none CSP",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon navigation present",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All frozen deterministic queries match browser",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All scopes equal CLI and expected count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "3080 starts with overview",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START narrow layout",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon connect-src none CSP",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Morphology browser distinguishes both licenses",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All ten modes + three missing-word probes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon narrow layout",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Zero HTTP(S) requests",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero JS errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Zero failed resources",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "scope_results": {
+    "3080": {
+      "expected_count": 73,
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    },
+    "https://beron.mon.bg/rechnik/3080": {
+      "expected_count": 73,
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    },
+    "3520": {
+      "expected_count": 9,
+      "cli": 9,
+      "browser": 9,
+      "parity": true
+    },
+    "https://beron.mon.bg/rechnik/3520": {
+      "expected_count": 9,
+      "cli": 9,
+      "browser": 9,
+      "parity": true
+    },
+    "1936": {
+      "expected_count": 82,
+      "cli": 82,
+      "browser": 82,
+      "parity": true
+    },
+    "https://beron.mon.bg/rechnik/1936": {
+      "expected_count": 82,
+      "cli": 82,
+      "browser": 82,
+      "parity": true
+    },
+    "orthography": {
+      "expected_count": 52,
+      "cli": 52,
+      "browser": 52,
+      "parity": true
+    },
+    "grammar": {
+      "expected_count": 50,
+      "cli": 50,
+      "browser": 50,
+      "parity": true
+    },
+    "punctuation": {
+      "expected_count": 82,
+      "cli": 82,
+      "browser": 82,
+      "parity": true
+    },
+    "capitalization": {
+      "expected_count": 24,
+      "cli": 24,
+      "browser": 24,
+      "parity": true
+    },
+    "compounds": {
+      "expected_count": 27,
+      "cli": 27,
+      "browser": 27,
+      "parity": true
+    },
+    "names": {
+      "expected_count": 13,
+      "cli": 13,
+      "browser": 13,
+      "parity": true
+    },
+    "formatting": {
+      "expected_count": 73,
+      "cli": 73,
+      "browser": 73,
+      "parity": true
+    }
+  },
+  "case_parity": [
+    {
+      "query": "The narrator's aside cuts a speaker's sentence in two. I then want the character to finish the sentence they had already started. Do I begin with an upper case letter after the aside?",
+      "browser": [
+        "interrupt",
+        "thought",
+        "turn",
+        "stage",
+        "action"
+      ],
+      "deterministic_cli": [
+        "interrupt",
+        "thought",
+        "turn",
+        "stage",
+        "action"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Героят произнася две думи в средата на абзаца, а не в отделна реплика на нов ред. Има ли друг начин да обознача точните му думи?",
+      "browser": [
+        "layout-inline-heading",
+        "layout-paragraph-flow",
+        "dialog-quoted-in-prose",
+        "interrupt",
+        "stage-middle-end"
+      ],
+      "deterministic_cli": [
+        "layout-inline-heading",
+        "layout-paragraph-flow",
+        "dialog-quoted-in-prose",
+        "interrupt",
+        "stage-middle-end"
+      ],
+      "parity": true
+    },
+    {
+      "query": "The character is wondering privately why the stranger came, but the narrator hasn't used she thought or quotation marks. What kind of narration is this?",
+      "browser": [
+        "thought",
+        "action",
+        "interrupt",
+        "quote",
+        "tag"
+      ],
+      "deterministic_cli": [
+        "thought",
+        "action",
+        "interrupt",
+        "quote",
+        "tag"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Искам да сложа под името на глава кратко чуждо изречение, следвано от името на писателя. Още не е започнал първият абзац.",
+      "browser": [
+        "layout-epigraph",
+        "layout-numbered-section",
+        "layout-list-long-items",
+        "layout-caption-text",
+        "layout-paragraph-flow"
+      ],
+      "deterministic_cli": [
+        "layout-epigraph",
+        "layout-numbered-section",
+        "layout-list-long-items",
+        "layout-caption-text",
+        "layout-paragraph-flow"
+      ],
+      "parity": true
+    },
+    {
+      "query": "I pasted three lines of a poem as a short quotation inside a paragraph of literary criticism. How do I show the original line structure?",
+      "browser": [
+        "format-quote-poetry",
+        "layout-inline-heading",
+        "layout-paragraph-flow",
+        "turn",
+        "action"
+      ],
+      "deterministic_cli": [
+        "format-quote-poetry",
+        "layout-inline-heading",
+        "layout-paragraph-flow",
+        "turn",
+        "action"
+      ],
+      "parity": true
+    },
+    {
+      "query": "В книга на Иванов срещам цитат от труд на Петров, но нямам достъп до труда на Петров. Как да го посоча честно в моята статия?",
+      "browser": [
+        "orth-principle-tradition",
+        "punct-comma-parenthetical-function",
+        "format-quote-visual",
+        "formatting-map",
+        "punct-comma-conj-parenthetical"
+      ],
+      "deterministic_cli": [
+        "orth-principle-tradition",
+        "punct-comma-parenthetical-function",
+        "format-quote-visual",
+        "formatting-map",
+        "punct-comma-conj-parenthetical"
+      ],
+      "parity": true
+    },
+    {
+      "query": "I numbered a chart of symbols and put a list outside the image to explain what each numbered symbol stands for. How should those explanations be laid out?",
+      "browser": [
+        "layout-diagram-label",
+        "layout-caption-number",
+        "layout-caption-text",
+        "semicolon",
+        "layout-image-key"
+      ],
+      "deterministic_cli": [
+        "layout-diagram-label",
+        "layout-caption-number",
+        "layout-caption-text",
+        "semicolon",
+        "layout-image-key"
+      ],
+      "parity": true
+    },
+    {
+      "query": "В сценарий има кратко указание, че певицата прошепва последните думи в репликата. Къде да поставя указанието, ако то не описва началото?",
+      "browser": [
+        "stage-manner",
+        "stage",
+        "stage-middle-end",
+        "stage-setting",
+        "tag"
+      ],
+      "deterministic_cli": [
+        "stage-manner",
+        "stage",
+        "stage-middle-end",
+        "stage-setting",
+        "tag"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Изразът е „видяхме стария/старият мост“. Името е за допълнение, но окончанието трябва да стои на прилагателното, нали?",
+      "browser": [
+        "punct-comma-conj-parenthetical",
+        "punct-comma-interjection",
+        "gram-count-adjective",
+        "orth-yat-past-e-exception",
+        "article"
+      ],
+      "deterministic_cli": [
+        "punct-comma-conj-parenthetical",
+        "punct-comma-interjection",
+        "gram-count-adjective",
+        "orth-yat-past-e-exception",
+        "article"
+      ],
+      "parity": true
+    },
+    {
+      "query": "The Bulgarian plural of a noun for a device drops a vowel from the middle, but with a number I seem to hear it again. How do the forms differ?",
+      "browser": [
+        "count",
+        "orth-schwa-participle",
+        "orth-schwa-adjective",
+        "gram-count-ending",
+        "orth-schwa-loan-noun"
+      ],
+      "deterministic_cli": [
+        "count",
+        "orth-schwa-participle",
+        "orth-schwa-adjective",
+        "gram-count-ending",
+        "orth-schwa-loan-noun"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Когато кажа „пет от файловете“, защо не е същата форма като „пет файла“?",
+      "browser": [
+        "orth-verb-root-k-g",
+        "punct-comma-parenthetical-function",
+        "predicate",
+        "gram-count-ending",
+        "gram-count-approx-noun"
+      ],
+      "deterministic_cli": [
+        "orth-verb-root-k-g",
+        "punct-comma-parenthetical-function",
+        "predicate",
+        "gram-count-ending",
+        "gram-count-approx-noun"
+      ],
+      "parity": true
+    },
+    {
+      "query": "If the little child is a girl but the Bulgarian word for child is neuter, what should its descriptive adjective look like?",
+      "browser": [
+        "polite",
+        "gram-agree-gender",
+        "alphabet",
+        "paired",
+        "footnote-scope"
+      ],
+      "deterministic_cli": [
+        "polite",
+        "gram-agree-gender",
+        "alphabet",
+        "paired",
+        "footnote-scope"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Марин и аз искаме да отбележим, че ще приключим определена работа утре, а не само че ще работим по нея. Коя глаголна форма предава завършването?",
+      "browser": [
+        "compound-not-verb",
+        "accent",
+        "gram-owner-speaker",
+        "names-foreign-th",
+        "gram-gerund-time"
+      ],
+      "deterministic_cli": [
+        "compound-not-verb",
+        "accent",
+        "gram-owner-speaker",
+        "names-foreign-th",
+        "gram-gerund-time"
+      ],
+      "parity": true
+    },
+    {
+      "query": "I have to address a man whose name ends with й. Do I always need to change the ending of his first name in a greeting?",
+      "browser": [
+        "address",
+        "gram-vocative-fem-a",
+        "gram-vocative-title",
+        "article",
+        "orth-principle-prefix-assimilation"
+      ],
+      "deterministic_cli": [
+        "address",
+        "gram-vocative-fem-a",
+        "gram-vocative-title",
+        "article",
+        "orth-principle-prefix-assimilation"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Ако в печатния текст остане само една гласна преди пречупването на двусрична дума, мога ли да я оставя самостоятелно на стария ред?",
+      "browser": [
+        "orth-break-single-vowel",
+        "orth-break-y",
+        "yat",
+        "layout-paragraph-flow",
+        "orth-yat-diagnosis"
+      ],
+      "deterministic_cli": [
+        "orth-break-single-vowel",
+        "orth-break-y",
+        "yat",
+        "layout-paragraph-flow",
+        "orth-yat-diagnosis"
+      ],
+      "parity": true
+    },
+    {
+      "query": "When the ending for definiteness is added to a feminine noun ending in t, do I have to write a second letter t?",
+      "browser": [
+        "article",
+        "orth-double-t-article",
+        "gram-vocative-fem-a",
+        "gram-vocative-soft",
+        "gram-article-adjective"
+      ],
+      "deterministic_cli": [
+        "article",
+        "orth-double-t-article",
+        "gram-vocative-fem-a",
+        "gram-vocative-soft",
+        "gram-article-adjective"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Съкращавам наименованието на международна организация само до началните букви, не до части от думите. Нужни ли са точки?",
+      "browser": [
+        "orth-abbrev-short",
+        "orth-abbrev-latin-initial",
+        "orth-abbrev-units",
+        "quote",
+        "cap-short-institution"
+      ],
+      "deterministic_cli": [
+        "orth-abbrev-short",
+        "orth-abbrev-latin-initial",
+        "orth-abbrev-units",
+        "quote",
+        "cap-short-institution"
+      ],
+      "parity": true
+    },
+    {
+      "query": "I have j and d sounds in a Bulgarian word near the beginning. Can the two-character sound be split between lines?",
+      "browser": [
+        "action",
+        "map-09",
+        "map-10",
+        "map-19",
+        "sound-name"
+      ],
+      "deterministic_cli": [
+        "action",
+        "map-09",
+        "map-10",
+        "map-19",
+        "sound-name"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Как да напиша, че някой идва от град Бургас, като знам, че краят на името вече е с?",
+      "browser": [
+        "cap-derived-place",
+        "people",
+        "negative",
+        "compound-not-verb",
+        "punct-comma-appositive"
+      ],
+      "deterministic_cli": [
+        "cap-derived-place",
+        "people",
+        "negative",
+        "compound-not-verb",
+        "punct-comma-appositive"
+      ],
+      "parity": true
+    },
+    {
+      "query": "A character is a queen but has no personal name in the scene. The English edition prints Queen wherever she appears. Must I copy that convention into Bulgarian?",
+      "browser": [
+        "sound-name",
+        "stage",
+        "cap-common-or-name",
+        "tag",
+        "names-foreign-th"
+      ],
+      "deterministic_cli": [
+        "sound-name",
+        "stage",
+        "cap-common-or-name",
+        "tag",
+        "names-foreign-th"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Ще пожелавам весело прекарване на празника в края на декември, а на друго място говоря просто за следващите дванадесет месеца. Трябва ли навсякъде буквата да е голяма?",
+      "browser": [
+        "cap-calendar-dates",
+        "format-quote-period",
+        "orth-schwa-ism",
+        "quote-nesting",
+        "article"
+      ],
+      "deterministic_cli": [
+        "cap-calendar-dates",
+        "format-quote-period",
+        "orth-schwa-ism",
+        "quote-nesting",
+        "article"
+      ],
+      "parity": true
+    },
+    {
+      "query": "An article says east to indicate the direction of travel but uses the same word for a geopolitical bloc. Are the capitals different?",
+      "browser": [
+        "cap-geopolitical",
+        "casing",
+        "predicate",
+        "stage-manner",
+        "polite"
+      ],
+      "deterministic_cli": [
+        "cap-geopolitical",
+        "casing",
+        "predicate",
+        "stage-manner",
+        "polite"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Буквата h в технически термин е отделен символ пред името на обект. Същото ли е, когато пред обекта стои много-буквено съкращение като DVD?",
+      "browser": [
+        "abbrev",
+        "compound-letters-abbr",
+        "punct-quotes-names",
+        "layout-caption-number",
+        "cap-common-or-name"
+      ],
+      "deterministic_cli": [
+        "abbrev",
+        "compound-letters-abbr",
+        "punct-quotes-names",
+        "layout-caption-number",
+        "cap-common-or-name"
+      ],
+      "parity": true
+    },
+    {
+      "query": "A draft says вече приключила in front of a Bulgarian noun, but a colleague keeps joining such adverbs with participles. How do I recognize that it's a free phrase?",
+      "browser": [
+        "thought",
+        "degree",
+        "gram-article-adjective",
+        "polite",
+        "prep"
+      ],
+      "deterministic_cli": [
+        "thought",
+        "degree",
+        "gram-article-adjective",
+        "polite",
+        "prep"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Редактирам текст с прилагателно, което определя хора от населено място с две думи в името, например Горна Оряховица.",
+      "browser": [
+        "orth-double-n-adjective",
+        "orth-double-n-derived",
+        "gram-count-person",
+        "compound-adj-country",
+        "cap-derived-place"
+      ],
+      "deterministic_cli": [
+        "orth-double-n-adjective",
+        "orth-double-n-derived",
+        "gram-count-person",
+        "compound-adj-country",
+        "cap-derived-place"
+      ],
+      "parity": true
+    },
+    {
+      "query": "A French name includes a vowel with nasal resonance that Bulgarian cannot reproduce exactly. How should I spell that sound in a transliterated novel?",
+      "browser": [
+        "names-foreign-nasal",
+        "names-original-identity",
+        "names-latin-law",
+        "orth-principle-phonetic",
+        "sound-name"
+      ],
+      "deterministic_cli": [
+        "names-foreign-nasal",
+        "names-original-identity",
+        "names-latin-law",
+        "orth-principle-phonetic",
+        "sound-name"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Как да предам първата съгласна в английското име Theodore, като не е просто т или х при оригиналния изговор?",
+      "browser": [
+        "names-foreign-th",
+        "orth-principle-sound-check",
+        "names-foreign-shch",
+        "elision",
+        "cap-name-prefix"
+      ],
+      "deterministic_cli": [
+        "names-foreign-th",
+        "orth-principle-sound-check",
+        "names-foreign-shch",
+        "elision",
+        "cap-name-prefix"
+      ],
+      "parity": true
+    },
+    {
+      "query": "The first clause is followed by a much shorter remark beginning with ‘and moreover’, which adds a detail after the thought was complete. What separates it?",
+      "browser": [
+        "punct-comma-conj-detached",
+        "punct-comma-conj-parenthetical",
+        "abbrev",
+        "gram-vocative-unmarked",
+        "gram-article-short-prep"
+      ],
+      "deterministic_cli": [
+        "punct-comma-conj-detached",
+        "punct-comma-conj-parenthetical",
+        "abbrev",
+        "gram-vocative-unmarked",
+        "gram-article-short-prep"
+      ],
+      "parity": true
+    },
+    {
+      "query": "Някой ми пише „Тези книги, тези картини, тези писма ... всичко ще прибера“. Искам да подчертая, че последната дума обобщава предишния списък.",
+      "browser": [
+        "format-quote-editor",
+        "format-cite-author-year",
+        "layout-list-intro",
+        "gram-count-other-genders",
+        "list"
+      ],
+      "deterministic_cli": [
+        "format-quote-editor",
+        "format-cite-author-year",
+        "layout-list-intro",
+        "gram-count-other-genders",
+        "list"
+      ],
+      "parity": true
+    },
+    {
+      "query": "question mark in a quote",
+      "browser": [
+        "indirect",
+        "question-exclaim",
+        "tag",
+        "test-stem",
+        "format-quote-mixed-signs"
+      ],
+      "deterministic_cli": [
+        "indirect",
+        "question-exclaim",
+        "tag",
+        "test-stem",
+        "format-quote-mixed-signs"
+      ],
+      "parity": true
+    },
+    {
+      "query": "How do I measure the dimensions of a sofa for delivery?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true
+    },
+    {
+      "query": "Колко струва да сменя батерия на телефон в сервиз?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true
+    },
+    {
+      "query": "Which path to take between Sofia airport and the bus station?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true
+    },
+    {
+      "query": "Кои са съставките за крем карамел с ванилия?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true
+    },
+    {
+      "query": "Why does my cat wake me up at sunrise?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true
+    },
+    {
+      "query": "Кога има пълнолуние по астрономически календар?",
+      "browser": [],
+      "deterministic_cli": [],
+      "parity": true
+    }
+  ],
+  "lexicon": [
+    {
+      "mode": "synonyms",
+      "query": "красив",
+      "needle": "красив",
+      "source_label": "GPL-2.0-only",
+      "count": 4,
+      "status": "4 резултата / results. Select the sense and register before replacing a word.",
+      "passed": true
+    },
+    {
+      "mode": "define",
+      "query": "остров",
+      "needle": "остров",
+      "source_label": "CC BY 3.0",
+      "count": 1,
+      "status": "1 резултата / results. Exact lexical and simple keyword search here; use the Python/MCP adapter for fuzzy Bulgarian concept lookup.",
+      "passed": true
+    },
+    {
+      "mode": "spelling",
+      "query": "книгите",
+      "needle": "книга",
+      "source_label": "GPL-2.0-only",
+      "count": 1,
+      "status": "1 резултата / results. Attestation or suffix evidence, not official spelling.",
+      "passed": true
+    },
+    {
+      "mode": "affix",
+      "query": "книга",
+      "needle": "книги",
+      "source_label": "GPL-2.0-only",
+      "count": 1,
+      "status": "1 резултата / results. Generated suffix forms, not complete labeled paradigms.",
+      "passed": true
+    },
+    {
+      "mode": "hyphen",
+      "query": "литература",
+      "needle": "–",
+      "source_label": "GPL-2.0-only",
+      "count": 4,
+      "status": "4 резултата / results. Candidate line breaks, not phonetic syllabification.",
+      "passed": true
+    },
+    {
+      "mode": "frequency",
+      "query": "книга",
+      "needle": "rank",
+      "source_label": "CC BY-SA 3.0",
+      "count": 1,
+      "status": "1 резултата / results. Historical subtitle usage, not literary norm or grammatical validity.",
+      "passed": true
+    },
+    {
+      "mode": "morphology",
+      "query": "КНИ́ГИТЕ",
+      "needle": "Ncfp-y",
+      "source_label": "CC BY-SA 4.0",
+      "count": 2,
+      "status": "2 резултата / results. Source-specific raw tags; see agent CLI for selected decoded features. Descriptive, not normative.",
+      "passed": true
+    },
+    {
+      "mode": "transliterate",
+      "query": "БЪЛГАРИЯ, София; Щъркел!",
+      "needle": "BULGARIA, Sofia; Shtarkel!",
+      "source_label": "Bulgarian Transliteration Act",
+      "count": 1,
+      "status": "1 резултата / results. Letters only; check exact identity and geographical context.",
+      "passed": true
+    },
+    {
+      "mode": "sense-context",
+      "query": "книга",
+      "needle": "10060130913",
+      "source_label": "BulSemCor • CC BY-SA 4.0",
+      "count": 10,
+      "status": "10 резултата / results. Filtered historical annotations; raw sense labels are not definitions or normative rulings.",
+      "passed": true
+    },
+    {
+      "mode": "terminology",
+      "query": "artificial intelligence",
+      "needle": "изкуствен интелект",
+      "source_label": "EuroVoc 4.24 • EU COM_REUSE",
+      "count": 2,
+      "status": "2 резултата / results. Controlled vocabulary with source-labeled preferred/alternative words; not a legal translation or general synonym dictionary.",
+      "passed": true
+    },
+    {
+      "mode": "morphology",
+      "query": "zzqxv_unattested",
+      "needle": "",
+      "source_label": "",
+      "count": 0,
+      "status": "0 резултата / results. Source-specific raw tags; see agent CLI for selected decoded features. Descriptive, not normative. No match is inconclusive.",
+      "passed": true
+    },
+    {
+      "mode": "sense-context",
+      "query": "zzqxv_unattested",
+      "needle": "",
+      "source_label": "",
+      "count": 0,
+      "status": "0 резултата / results. Filtered historical annotations; raw sense labels are not definitions or normative rulings. No match is inconclusive.",
+      "passed": true
+    },
+    {
+      "mode": "terminology",
+      "query": "zzqxv_unattested",
+      "needle": "",
+      "source_label": "",
+      "count": 0,
+      "status": "0 резултата / results. Controlled vocabulary with source-labeled preferred/alternative words; not a legal translation or general synonym dictionary. No match is inconclusive.",
+      "passed": true
+    }
+  ],
+  "tested_sha256": {
+    "START.html": "7d43926a58f969fff13ad1a3f1844f7a0e8b20faefbc4992c6065db18046cd65",
+    "Lexicon.html": "93932fe3e99d563a68f14f5125d7a65f3cc6c591a5dbf716ec9cf8455ff2be60",
+    "data/cards.js": "72dfd6ae39d2624e998101c647fa9ade818a62dbe66e58e5914c9fc15a2e57b1",
+    "data/intent.js": "da462353c7a89b8d37576fb66899e86d90d03b386068e990c0843045f0393a05",
+    "scripts/intent.py": "84b2fe6bf3a4795ab0775981c49d545981195e3b4efacfdf1cab241c2ce0d2cb",
+    "scripts/intent-web.js": "3fdd4053afe6d33bebce04a5d1f29e36ab4e2b02971de2187d6f6fe086f359e7",
+    "scripts/supplement-web.js": "2199343ada5c4557fab461655b8136ef7891fa42c499a6e297d7fa05865b0170"
+  },
+  "browser_version": "158.0.8127.0",
+  "browser_cli_parity": 36,
+  "functional_passed": 14
+}

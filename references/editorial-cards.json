@@ -3112,5 +3112,191 @@
     "tags": "Bulgarian transliteration Latin Latin script Cyrillic streamlined transliteration final iya ia names ъ zh sht dzh dz yo закон за транслитерация български имена латиница",
     "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16943",
     "authority": "Original editorial guidance; source pointer, not a verbatim or exhaustive official rule."
+  },
+  {
+    "id": "orth-break-single-consonant",
+    "title": "Къде остава единичната съгласна между гласни?",
+    "en": "Carry an intervocalic single consonant to next line",
+    "group": "Правопис / Пренасяне и графика",
+    "body": "При пренасяне на дума единичната съгласна между две гласни принадлежи към началото на следващия ред. Не избирай произволно позиция между буквите. Провери също дали в края или началото на реда няма да се окаже изолирана една-единствена гласна.",
+    "example": "ле-кар, за-хар, си-ла; не „лек-ар“, „зах-ар“ или „сил-а“.",
+    "tags": "line wrap single consonant between vowels syllable hyphenate breaking пренасяне една съгласна две гласни нов ред",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2118"
+    ]
+  },
+  {
+    "id": "orth-break-single-vowel",
+    "title": "Защо кратката двусрична дума не се пренася?",
+    "en": "Avoid a lone vowel on either line",
+    "group": "Правопис / Пренасяне и графика",
+    "body": "Броят на сричките не е достатъчен за разрешено пренасяне. Не оставяй самостоятелна буква за гласна нито в края на стария ред, нито в началото на следващия. Кратката дума може да остане неделима за печатни цели.",
+    "example": "Премести цялата дума „пее“ или „око“ на следващия ред, вместо „пе-е“ или „о-ко“.",
+    "tags": "orphan letter vowel isolation two syllables line break wrap short words пренасяне самотна гласна една буква ред двусрична",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2118",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7"
+    ]
+  },
+  {
+    "id": "orth-break-consonant-cluster",
+    "title": "Как се дели група от съгласни?",
+    "en": "Split consonant cluster between vowels",
+    "group": "Правопис / Пренасяне и графика",
+    "body": "При повече съгласни между гласни основното графично ограничение изисква съгласна и в първата, и във втората част. Ясна морфемна граница може да даде допълнителен допустим вариант (виж следващата справка).",
+    "example": "кар-та, лис-то, прозор-че. При по-дълги групи сравни и словния състав.",
+    "tags": "consonant cluster line break more than one consonant vowels split clusters пренасяне група съгласни между гласни",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/1541",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2146",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2143"
+    ]
+  },
+  {
+    "id": "orth-break-morpheme-boundary",
+    "title": "Може ли да се запази представката при пренасяне?",
+    "en": "Preserve morpheme boundary in line wrapping",
+    "group": "Правопис / Пренасяне и графика",
+    "body": "Не всяко пренасяне следва единствено сричковия модел. Допустимо е да запазиш части на думата като представката, когато общите условия са изпълнени. Ако не можеш надеждно да разпознаеш морфемите, предпочети сигурно деление или премести цялата дума.",
+    "example": "При „по-стройка“ може да запазиш представката по-, а „пост-ройка“ не е единствената възможност.",
+    "tags": "morpheme preservation prefix line break hyphenation morphology boundary представка морфема цялост пренасяне",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2143",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "names-foreign-double",
+    "title": "Трябва ли чуждата фамилия да запази двойните букви?",
+    "en": "Foreign surname doubled consonants and morpheme boundary",
+    "group": "Имена / Транскрипция",
+    "body": "При фонетично предаване не копирай автоматично всяко удвояване от чуждия правопис. Предпоставка за две букви е граница между съставни части с еднакви съгласни, освен установени по традиция изписвания. Провери вече утвърдената форма на конкретното име.",
+    "example": "Miller → Милър: две букви ll не означават автоматично двойно л в българския запис. Разгледай действителната морфемна граница отделно.",
+    "tags": "foreign surname doubled letters double consonants name transliteration phonetic transcription морфема двойни съгласни фамилия чужд език",
+    "url": "https://beron.mon.bg/rechnik/649",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "names-foreign-th",
+    "title": "Как се предава английското th в лично име?",
+    "en": "English th in foreign proper names",
+    "group": "Имена / Транскрипция",
+    "body": "Провери как се произнася съчетанието в конкретното име. При беззвучния звук /θ/ българският ориентир е т, а при звучния /ð/ — д. Ако в името има друго произношение или установена форма, звуковата проверка е решаваща.",
+    "example": "Сравни /θ/ → т и /ð/ → д, преди да избереш български запис на непознатото име.",
+    "tags": "English th theta eth voiced unvoiced transcription proper name английски th звук т д звучна беззвучна транскрипция",
+    "url": "https://beron.mon.bg/rechnik/649",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "names-foreign-shch",
+    "title": "Шт, щ или шч при име от чужд език?",
+    "en": "Distinguish Bulgarian sht from Russian shch",
+    "group": "Имена / Транскрипция",
+    "body": "Не приемай еднакви кирилски букви за еднакво произношение. При предавано последователно ш+т се използва щ; руското щ се предава с шч. При вече утвърдено лично или географско име провери традиционния запис.",
+    "example": "Звукова схема: [ш]+[т] → щ; руско щ → шч. Това не е таблица за паспортна транслитерация.",
+    "tags": "Russian щ shch sht Cyrillic names transcription Bulgarian Russian звук ш т шч руски чужди имена",
+    "url": "https://beron.mon.bg/rechnik/649",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "names-foreign-spanish",
+    "title": "Как се изписва испанско c или z в име?",
+    "en": "Spanish C before E/I and Z in Bulgarian name transcription",
+    "group": "Имена / Транскрипция",
+    "body": "Разграничавай звуковата стойност на буквата в испанския от тази на буквата в други езици. За c пред e/i и за z ориентирът при предаване на испански имена е с; другите позиции на c не се обхващат от това правило.",
+    "example": "Celia → Селия; условно Zarena → Сарена, ако се предават по испанския модел.",
+    "tags": "Spanish name c z soft c before e i transcribe испански имена c z транскрипция",
+    "url": "https://beron.mon.bg/rechnik/649",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "names-foreign-soft-ending",
+    "title": "Как да отбележа мекостта в чуждо лично име?",
+    "en": "Foreign consonant palatalization in Cyrillic rendering",
+    "group": "Имена / Транскрипция",
+    "body": "Изборът зависи от съседната гласна. Пред о се използва ь, пред а и у — я и ю; пред е или и и в края на името не добавяй самостоятелен знак за мекост. Не преписвай механично чуждата графика.",
+    "example": "Сравни условната звукова схема /ньо/, /ня/, /ню/ с финална мека съгласна, за която не добавяме ь.",
+    "tags": "soft consonant palatalization foreign name final soft sign foreign Cyrillic мекост чуждо име ер малък йотация",
+    "url": "https://beron.mon.bg/rechnik/649",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "names-foreign-vowel-length",
+    "title": "Запазва ли се дължината на чуждата гласна?",
+    "en": "Long vowels in Bulgarian name transcription",
+    "group": "Имена / Транскрипция",
+    "body": "Не удвоявай гласната само заради дължината ѝ в изходния език. За английско дълго /iː/ има специално предаване с ий; в други случаи две гласни могат да отразяват съставна граница. Провери и утвърдените изписвания.",
+    "example": "При измислено име с /uː/ не удвоявай у само заради звуковата дължина; за английско /iː/ отчети правилото за ий.",
+    "tags": "long vowel length double vowels foreign name transcription doubled vowel дълга гласна чуждо име двойна буква",
+    "url": "https://beron.mon.bg/rechnik/598",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "names-foreign-nasal",
+    "title": "Как се предават носовите гласни?",
+    "en": "Nasal vowels in foreign proper names",
+    "group": "Имена / Транскрипция",
+    "body": "Българският запис предава носовостта чрез съчетание на гласна и носова съгласна. В типичните модели се срещат ан, он, ен; пред б и п съответните варианти включват ом и ем. Първо установи звука от изходния език.",
+    "example": "Чужда носова гласна не е указание да се прочете буквално всяка буква от оригиналната дума.",
+    "tags": "nasal vowel French Polish name transcription an on en om em носови гласни чужди собствени имена",
+    "url": "https://beron.mon.bg/rechnik/598",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "names-foreign-iotation",
+    "title": "Йотувани гласни и крайно ia при чужди имена",
+    "en": "Yodated vowels and final ia in name transcription",
+    "group": "Имена / Транскрипция",
+    "body": "Не разлагай я и ю на йа и йу при запис на съответните звукови съчетания. При краесловно ia нормата предвижда изписване ия. За йотувано е в средисловие на славянско име има отделно ограничение; сверявай произношението и традицията.",
+    "example": "Схема: /ja/ → я, /ju/ → ю, краесловно ia → ия; не е универсален обратим алгоритъм.",
+    "tags": "iotated vowel glide ja ju ia foreign name transliteration pronunciation final ia йотувано йа йу ия чуждо име",
+    "url": "https://beron.mon.bg/rechnik/598",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-dash-summary",
+    "title": "Тире пред заключението след поредица части",
+    "en": "Dash before concluding summary",
+    "group": "Пунктуация / Разширени граници",
+    "body": "След поредица от конкретни елементи тирето може да въведе общото заключение. Ако поредицата е вметната между части на изречението и започва с тире, краят ѝ може да се означи с тире или запетая според синтаксиса.",
+    "example": "Писмата, картите, бележките – всичко беше прибрано.\nВзех необходимите вещи – ключовете и телефона – и излязох.",
+    "tags": "dash summary list concluding enumeration enclosing dashes тире обобщение изброяване заключение еднородни части",
+    "url": "https://beron.mon.bg/rechnik/2579",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-dash-explanatory-question",
+    "title": "Тире между общ въпрос и неговото уточнение",
+    "en": "Dash before an explanatory interrogative clause",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато това, този или онова въвежда общо назован въпрос, съмнение или колебание, изписвай тире пред изречението, което разкрива конкретното питане. Ако след него се връщаш към главната структура, отдели този преход със запетая.",
+    "example": "Това съмнение – кой бе оставил ключовете, не ни даваше покой.",
+    "tags": "dash interrogative embedded question explanatory clause тире въпросителна дума уточнение показателно местоимение",
+    "url": "https://beron.mon.bg/rechnik/2604",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-dash-expansion-da",
+    "title": "Общо намерение, последвано от конкретно да-изречение",
+    "en": "Dash before a specifying da clause",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато едното просто изречение съдържа общо назовано намерение, а следващото го конкретизира, отдели с тире. Обикновено зависимо да-изречение след глагол не е такъв случай.",
+    "example": "Оставаше ни само една цел – да стигнем до хижата преди бурята.\nИсках да стигнем до хижата преди бурята.",
+    "tags": "dash da clause specify general intention colon alternative тире да изречение конкретизира общо намерение",
+    "url": "https://beron.mon.bg/rechnik/2604",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "punct-semicolon-expanded-items",
+    "title": "Кога точката и запетаята е полезна в едно изречение?",
+    "en": "Semicolon between elaborate coordinate phrases",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато изброените части са сложни и вече имат вътрешни запетаи, използвай точка и запетая за разграничаване на групите. Така малките вътрешни граници не се смесват с главното деление на поредицата.",
+    "example": "Купихме плат, син и здрав; въже, тънко и дълго; дърво, сухо и леко.",
+    "tags": "semicolon list with internal commas extended homogeneous phrases groups сложни изброени части точка и запетая еднородни части",
+    "url": "https://beron.mon.bg/rechnik/2304",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
   }
 ]

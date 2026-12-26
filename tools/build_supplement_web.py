@@ -2,7 +2,7 @@
 from pathlib import Path
 import json,gzip
 ROOT=Path(__file__).resolve().parents[1]/'data'/'supplements'
-for directory,code,files in [('libreoffice-bg','lo',['bg_BG.dic','bg_BG.aff','th_bg_BG_v2.dat','hyph_bg_BG.dic']),('omw-bg','wn',['lemmas-defs.tab']),('frequency-bg','freq',['bg_50k.txt']),('multext-bg','mul',['wfl-bg.txt.gz']),('apertium-bg','ape',['finite-forms.tsv.gz'])]:
+for directory,code,files in [('libreoffice-bg','lo',['bg_BG.dic','bg_BG.aff','th_bg_BG_v2.dat','hyph_bg_BG.dic']),('omw-bg','wn',['lemmas-defs.tab']),('frequency-bg','freq',['bg_50k.txt']),('multext-bg','mul',['wfl-bg.txt.gz']),('apertium-bg','ape',['finite-forms.tsv.gz']),('bulsemcor','bulsemcor',['sense-attestations.tsv.gz'])]:
  root=ROOT/directory
  data={f:(gzip.open(root/f,'rt',encoding='utf-8').read() if f.endswith('.gz') else (root/f).read_text(encoding='utf-8')) for f in files}
  # Source data stays data: quote all strings, including JS line separators. Each output

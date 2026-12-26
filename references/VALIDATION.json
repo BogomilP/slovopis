@@ -1,123 +1,141 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "checked_date": "2026-12-26",
   "unit_and_protocol_tests": {
-    "passed": 38,
+    "total": 64,
+    "passed_dependency_free": 61,
+    "skipped_optional_model": 3,
     "failed": 0,
+    "actual_optional_semantic_suite_passed": 9,
     "command": "python -B -m unittest discover -s tests -p test_*.py -v",
-    "scope": "Legacy, new scope, licensed morphology, direction, statutory transliteration and MCP pagination"
+    "scope": "All legacy and added source/CLI/MCP tests, actual semantic tests opt-in. Actual pack tests include both semantic MCP strategies, default fallback and exact IDs."
   },
   "functional_offline_browser_checks": {
-    "passed_per_final_suite": 12,
+    "passed": 14,
     "failed": 0,
-    "retrieval_rank_parity": 46,
+    "deterministic_cli_browser_parity": 36,
     "http_requests": 0,
     "resource_errors": 0,
     "javascript_errors": 0,
-    "all_named_scope_counts": {
+    "lexicon_modes": 10,
+    "negative_lexicon_checks": 3,
+    "all_scope_counts": {
       "3080": 73,
       "https://beron.mon.bg/rechnik/3080": 73,
       "3520": 9,
       "https://beron.mon.bg/rechnik/3520": 9,
-      "orthography": 48,
+      "1936": 82,
+      "https://beron.mon.bg/rechnik/1936": 82,
+      "orthography": 52,
       "grammar": 50,
-      "punctuation": 78,
+      "punctuation": 82,
       "capitalization": 24,
       "compounds": 27,
-      "names": 5,
+      "names": 13,
       "formatting": 73
     },
-    "lexicon_modes": 8,
-    "negative_lexicon_check_passed": true,
-    "reports": [
-      "../tests/V030-REGRESSION.json",
-      "../tests/V030-FINAL-EVAL.json"
-    ]
+    "report": "../tests/V040-BROWSER-ACCEPTANCE.json"
   },
   "pdf": {
-    "pages": 134,
-    "card_ids_checked": 282,
-    "unique_card_outlines_checked": 282,
-    "outline_entries": 291,
-    "link_annotations": 328,
-    "all_card_sources_present": true,
-    "blank_pages": 0,
-    "replacement_characters": 0,
-    "out_of_page_bounds": 0,
-    "sha256": "e7d13a4cf1d19a20d660484e3573c208dac10a5b07a4a7fc82c091aafe32ca3a",
-    "report": "../tests/V030-PDF-ACCEPTANCE.json"
+    "pages": 141,
+    "card_bookmarks_verified": 298,
+    "clickable_source_uris": 358,
+    "all_298_card_ids_and_main_sources_verified": true,
+    "all_eight_supporting_links_verified": true,
+    "all_page_versions_0_4_0": true,
+    "out_of_bounds_spans": 0,
+    "notice_attachments_byte_match": true,
+    "sha256": "3fab4299805837718f7301c5fd8434a4c789e9e076c38554bebbe8a0043453c7"
   },
   "source_validation": {
     "status": "pass",
-    "original_lexical_shards": 256,
-    "original_lexical_shards_and_semantic_index_byte_identical_to_v020": true,
-    "source_file_count_verified": 25,
-    "new_sources": "Publisher MD5 verified for MULTEXT and README; Apertium original dix/COPYING/AUTHORS upstream Git-blob verified at pinned commit; generated TSV reproduced byte-for-byte; both new browser wrappers match gzip plaintext. Separate notices and no official corpus."
+    "supplement_sources": 7,
+    "stored_supplement_files_verified": 33,
+    "original_shards_and_semantic_lex_index_byte_identical_to_v030": true,
+    "new_sources": "Pinned BAS BulSemCor filtered aggregate-only data, original archive excluded, 6 dedicated tests and byte-identical rebuild; official EuroVoc COM_REUSE BG/EN subset, original archive excluded, 8 dedicated tests incl DTD rejection and exact wrapper equality. No official BERON corpus."
   },
   "retrieval": {
-    "initial_held_out": {
-      "in_scope": 22,
-      "target_top1": 7,
-      "target_top3": 14,
-      "out_of_scope": 2,
-      "unrelated_no_match": 0,
-      "browser_cli_parity": 24,
-      "target_top5": 18,
-      "report": "../tests/V030-INITIAL-EVAL.json",
-      "index_sha256": "0a0a3424b1b6d78407cae06bb6586b86589caea1e87092e2ec1d8a41c822bb79"
+    "design": "Third independent purposeful bilingual retrieval sample. Created using only the 298 editorial card IDs and titles; no aliases, model implementation, route rules, rankings, or prior test wording inspected. Each target is fixed before scoring; listed alternatives are independently defensible responses, not post hoc matches. Coverage is deliberately varied, not statistically representative. Out-of-domain prompts count as rejected only for empty result arrays; any result is a false positive, even if weakly related words occur. No model or search configuration should be tuned to this sample.",
+    "case_sha256": "ad742b4f2587ba11ad49afd9c28e8779535e3976349ceafef0c89c738b74be4e",
+    "default_independent": {
+      "positive": 30,
+      "acceptable_top1": 10,
+      "acceptable_top3": 16,
+      "acceptable_top5": 20,
+      "negative": 6,
+      "unrelated_no_match": 6,
+      "report": "../tests/V040-HELDOUT-BASELINE.json"
     },
-    "first_sample_tuned_regression_before_legacy_fix": {
-      "in_scope": 22,
-      "target_top1": 20,
-      "target_top3": 21,
-      "out_of_scope": 2,
-      "unrelated_no_match": 2,
-      "browser_cli_parity": 24,
-      "target_top5": 21,
-      "report": "../tests/V030-REGRESSION-BEFORE-LEGACY-FIX.json",
-      "index_sha256": "031f2d55fb20f6c7c9bde696f5d4c7db6f8c60abfb639cfdfcdf079d20d1a394"
+    "optional_fused_independent": {
+      "positive": 30,
+      "acceptable_top1": 17,
+      "acceptable_top3": 25,
+      "acceptable_top5": 25,
+      "negative": 6,
+      "unrelated_no_match": 6,
+      "report": "../tests/V040-HELDOUT-FUSED.json"
     },
-    "new_second_held_out_before_legacy_fix": {
-      "in_scope": 20,
-      "target_top1": 4,
-      "target_top3": 12,
-      "out_of_scope": 2,
-      "unrelated_no_match": 2,
-      "browser_cli_parity": 22,
-      "target_top5": 12,
-      "report": "../tests/V030-FINAL-EVAL-BEFORE-LEGACY-FIX.json",
-      "index_sha256": "031f2d55fb20f6c7c9bde696f5d4c7db6f8c60abfb639cfdfcdf079d20d1a394"
+    "optional_fused_final_loader_recheck": {
+      "positive": 30,
+      "acceptable_top1": 17,
+      "acceptable_top3": 25,
+      "acceptable_top5": 25,
+      "negative": 6,
+      "unrelated_no_match": 6,
+      "report": "../tests/V040-HELDOUT-FUSED-RECHECK.json",
+      "ranked_lists_equal_all_36": true,
+      "role": "same prompt recheck, not independent; hardened local loader, no ranking changes"
     },
-    "final_first_sample_regression": {
-      "in_scope": 22,
-      "target_top1": 20,
-      "target_top3": 21,
-      "out_of_scope": 2,
-      "unrelated_no_match": 2,
-      "browser_cli_parity": 24,
-      "target_top5": 21,
-      "report": "../tests/V030-REGRESSION.json",
-      "index_sha256": "5aa4e20e7bce695fa1fe4ab275810caf0f0df19353807ee8e6c561e2766a21ff"
+    "caution": "Small, separately frozen targeted sample, acceptable intended/equivalent card IDs predeclared, not a population-wide accuracy claim. Secondary citation, adjective article, count-of-set contexts and some title/dash questions remain problematic. Semantic scores are not probabilities; neither engine is official authority."
+  },
+  "optional_cpu_semantic_pack": {
+    "included_in_base_release": false,
+    "model": "deepfile/multilingual-e5-small-onnx-qint8",
+    "model_revision": "953f3cbda2dea51e7e2845d697366e0f65925958",
+    "model_sha256": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610",
+    "tokenizer_sha256": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932",
+    "passage_vectors_sha256": "5bdd40ef705a4359799c50d88fd3ee049c0d3c06b04a53724648df498df4ec5c",
+    "documents": 327,
+    "passage_views": 2,
+    "vector_dimensions": 384,
+    "verified_bilingual_tokenizer_samples": 14,
+    "model_and_tokenizer_bytes": 135471096,
+    "vector_file_bytes": 1004672,
+    "test_platform": "Cloud Linux x86_64 CPU; ONNX Runtime 1.22.1, tokenizers 0.22.1, numpy 2.3.5; Windows model runtime NOT executed",
+    "measured_isolated_warm_query_median_ms": 12.14,
+    "measured_cold_first_query_seconds": 0.954,
+    "measured_isolated_peak_rss_kib": 599512,
+    "independent_cli_process_average_seconds": {
+      "default": 0.088,
+      "optional_fused": 1.141
     },
-    "final_second_sample_recheck": {
-      "in_scope": 20,
-      "target_top1": 4,
-      "target_top3": 12,
-      "out_of_scope": 2,
-      "unrelated_no_match": 2,
-      "browser_cli_parity": 22,
-      "target_top5": 12,
-      "report": "../tests/V030-FINAL-EVAL.json",
-      "index_sha256": "5aa4e20e7bce695fa1fe4ab275810caf0f0df19353807ee8e6c561e2766a21ff"
+    "recheck_total_seconds_36_queries": 38.496,
+    "network": "No online inference. Optional setup only with explicit verified download/transfer; requests use local files and CPU, ORT telemetry disabled. Model and wheelhouse separate opt-in assets.",
+    "separate_archive_artifacts": {
+      "Slovopis-v0.4.0-E5-AVX2-model-pack.zip": {
+        "bytes": 88675387,
+        "sha256": "b118602219ebb86d4ee9a4153bbc248dbd59ed918ee70914899bab17253a8c37"
+      },
+      "Slovopis-v0.4.0-Linux-x64-CP312-offline-dependencies.zip": {
+        "bytes": 51208943,
+        "sha256": "6a65c0cdf10b9a8401f32de800cf3da624244eccf89332244c6e19913d04b321"
+      },
+      "Slovopis-v0.4.0-Windows-x64-CP312-offline-dependencies.zip": {
+        "bytes": 42314025,
+        "sha256": "ff53fe4352bf2a6b1fb42c2c6e17def286d077644ce816ade021fac9f1633c90"
+      }
     },
-    "caution": "Small deliberately targeted samples, not a population benchmark. Exact intended card is stricter than a related card. First sample used to calibrate, then rerun; second held-out sample first run was not used for tuning. Final repeated second sample tests legacy known-case fix, not independent. Semantic ranking still incomplete: novel prompts about compound conjunctions, foreign-name doubled letters and agreement with a comitative phrase can be missed. Do not equate heuristic ranking with normative authority."
+    "dependency_wheelhouses": {
+      "windows_x64_cp312_wheels": 26,
+      "linux_x64_cp312_wheels": 24,
+      "target_abi_and_dependency_marker_closure_verified": true,
+      "both_pip_no_index_require_hashes_dry_run_pass": true,
+      "windows_model_execution_tested": false
+    }
   },
   "historical_reports": [
     "VALIDATION-v011.json",
     "VALIDATION-v020.json",
-    "INDEPENDENT-EVAL.json",
-    "FORMATTING-ACCEPTANCE.json",
-    "FORMATTING-REGRESSION.json",
-    "FORMATTING-FINAL-EVAL.json"
+    "VALIDATION-v030.json"
   ]
 }

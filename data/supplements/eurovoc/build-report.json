@@ -1,0 +1,32 @@
+{
+  "source": "Publications Office of the European Union, EuroVoc SKOS_CORE distribution 4.24",
+  "catalog_version": "4.24",
+  "catalog_distribution_id": "ef668325-8a5d-45a2-9db8-163c3fb32ce1",
+  "catalog_distribution_issued": "2026-07-08",
+  "license_id": "COM_REUSE",
+  "license_url": "https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng",
+  "download_url": "https://op.europa.eu/o/opportal-service/euvoc-download-handler?cellarURI=http%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcellar%2F9f2bd600-ae7b-11e7-837e-01aa75ed71a1.0001.09%2FDOC_1&fileName=eurovoc_in_skos_core_concepts.zip",
+  "source_zip_sha256": "91bdb24e833ba431707f3980a19f475434ea8dcddb2b4d5e32e79e9fc1a0ca2f",
+  "source_rdf_sha256": "6c362f79ad03e325ba1b4818f1ca3a847bb6167c2a8f7167e2e4df91305b6620",
+  "source_zip_bytes": 8567290,
+  "source_rdf_bytes": 60691531,
+  "records": 7536,
+  "concept_schemes_excluded": 129,
+  "concepts_with_preferred_bg": 7499,
+  "concepts_with_preferred_en": 7536,
+  "labels": {
+    "bg": {
+      "preferred": 7499,
+      "alternative": 2929
+    },
+    "en": {
+      "preferred": 7536,
+      "alternative": 9916
+    }
+  },
+  "broader_links": 7749,
+  "scheme_links": 15438,
+  "subset_sha256": "0e3a633f7fa557142c146726facd85e7404fb46981a891ea3bc04c8f83382314",
+  "uncompressed_sha256": "c4488b28a99ef1386edd7f6d463dd4a931675da74b3ca4309ff17a3b4778d6d7",
+  "scope": "BG and EN raw preferred/alternative labels, original concept URIs, explicit broader and inScheme URI links. Other languages, schemes as records, notes, definitions, other properties, media and translations not included. No modification of label wording; no official spelling or translation judgment."
+}

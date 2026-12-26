@@ -202,4 +202,6 @@ def frequency(query):
 
 from advanced_morphology import morphology
 from transliteration import transliterate
-OPERATIONS={'morphology':morphology,'transliterate':transliterate,'spelling':spelling,'affix-forms':affixes,'synonyms':synonyms,'define-bg':define_bg,'hyphenate':hyphenate,'frequency':frequency}
+from sense_context import sense_context
+from terminology import terminology
+OPERATIONS={'sense-context':sense_context,'terminology':terminology,'morphology':morphology,'transliterate':transliterate,'spelling':spelling,'affix-forms':affixes,'synonyms':synonyms,'define-bg':define_bg,'hyphenate':hyphenate,'frequency':frequency}

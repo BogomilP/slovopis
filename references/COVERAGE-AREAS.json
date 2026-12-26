@@ -7,15 +7,14 @@
       "areas": [
         {
           "label": "Букви и графика",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "orth-letter-sound",
             "orth-letter-a-ending",
             "orth-letter-ya-glide",
             "orth-letter-soft-sign",
             "orth-letter-final-hard-sign",
-            "orth-letter-dzh-boundary"
-          ],
-          "existing_card_ids": [
+            "orth-letter-dzh-boundary",
             "alphabet",
             "soft"
           ],
@@ -33,14 +32,14 @@
         },
         {
           "label": "Правописни принципи",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "orth-principle-sound-check",
             "orth-principle-prefix-assimilation",
             "orth-principle-phonetic",
             "orth-principle-syntax",
             "orth-principle-tradition"
           ],
-          "existing_card_ids": [],
           "verified_reference_urls": [
             "https://beron.mon.bg/rechnik/102",
             "https://beron.mon.bg/rechnik/107",
@@ -53,15 +52,14 @@
         },
         {
           "label": "Я и гласни",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "orth-yat-diagnosis",
             "orth-yat-unstressed",
             "orth-yat-next-vowel",
             "orth-yat-palatal-cluster",
             "orth-yat-past-e-exception",
-            "orth-yat-derived-exception"
-          ],
-          "existing_card_ids": [
+            "orth-yat-derived-exception",
             "yat"
           ],
           "verified_reference_urls": [
@@ -75,7 +73,8 @@
         },
         {
           "label": "Вметнати гласни и групи",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "orth-schwa-adjective",
             "orth-schwa-participle",
             "orth-schwa-loan-noun",
@@ -85,9 +84,7 @@
             "orth-foreign-vowels",
             "orth-ski-cluster",
             "orth-verb-root-k-g",
-            "orth-preposition-enlarged"
-          ],
-          "existing_card_ids": [
+            "orth-preposition-enlarged",
             "prep"
           ],
           "verified_reference_urls": [
@@ -104,7 +101,8 @@
         },
         {
           "label": "Двойни съгласни",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "orth-double-n-adjective",
             "orth-double-n-derived",
             "orth-double-n-nik",
@@ -113,7 +111,6 @@
             "orth-double-prefix",
             "orth-foreign-double"
           ],
-          "existing_card_ids": [],
           "verified_reference_urls": [
             "https://beron.mon.bg/rechnik/250",
             "https://beron.mon.bg/rechnik/259",
@@ -128,12 +125,12 @@
         },
         {
           "label": "Пренасяне на ред",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "orth-break-y",
             "orth-break-dzh-dz",
             "orth-break-soft-sign"
           ],
-          "existing_card_ids": [],
           "verified_reference_urls": [
             "https://beron.mon.bg/rechnik/1758",
             "https://beron.mon.bg/rechnik/1780",
@@ -145,14 +142,13 @@
         },
         {
           "label": "Съкращения и ударение",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "orth-abbrev-short",
             "orth-abbrev-units",
             "orth-abbrev-space",
             "orth-abbrev-latin-initial",
-            "orth-stress-disambiguation"
-          ],
-          "existing_card_ids": [
+            "orth-stress-disambiguation",
             "abbrev",
             "accent"
           ],
@@ -165,6 +161,25 @@
           "gaps": [
             "Selected graphic abbreviations, unit punctuation, spacing, initialisms and disambiguating stress. Full abbreviation lists, foreign scripts, title/style conventions, and comprehensive word-by-word stress/IPA recording remain incomplete."
           ]
+        },
+        {
+          "label": "Пренасяне и морфемни граници – допълнение",
+          "new_card_ids": [
+            "orth-break-single-consonant",
+            "orth-break-single-vowel",
+            "orth-break-consonant-cluster",
+            "orth-break-morpheme-boundary"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2118",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/1541",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2143"
+          ],
+          "gaps": [
+            "Remaining graph-specific cases (e.g. all vowel and й combinations) and lexical exceptions still require checking."
+          ]
         }
       ]
     },
@@ -173,7 +188,8 @@
       "areas": [
         {
           "label": "Членуване",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "gram-article-hard",
             "gram-article-soft",
             "gram-article-adjective",
@@ -182,9 +198,7 @@
             "gram-article-apposition",
             "gram-article-copula",
             "gram-article-short-prep",
-            "gram-article-proper"
-          ],
-          "existing_card_ids": [
+            "gram-article-proper",
             "article",
             "predicate"
           ],
@@ -201,15 +215,14 @@
         },
         {
           "label": "Обръщения",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "gram-vocative-masc",
             "gram-vocative-fem-a",
             "gram-vocative-soft",
             "gram-vocative-title",
             "gram-vocative-unmarked",
-            "gram-vocative-role"
-          ],
-          "existing_card_ids": [
+            "gram-vocative-role",
             "address"
           ],
           "verified_reference_urls": [
@@ -226,11 +239,11 @@
         },
         {
           "label": "Множествено число",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "gram-plural-double-i",
             "gram-plural-vowel-drop"
           ],
-          "existing_card_ids": [],
           "verified_reference_urls": [
             "https://beron.mon.bg/rechnik/462",
             "https://beron.mon.bg/rechnik/486"
@@ -241,7 +254,8 @@
         },
         {
           "label": "Бройна форма",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "gram-count-ending",
             "gram-count-other-genders",
             "gram-count-adjective",
@@ -250,9 +264,7 @@
             "gram-count-more",
             "gram-count-person-object",
             "gram-count-approx-noun",
-            "gram-count-person"
-          ],
-          "existing_card_ids": [
+            "gram-count-person",
             "count"
           ],
           "verified_reference_urls": [
@@ -269,14 +281,13 @@
         },
         {
           "label": "Местоимения",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "gram-pronoun-person",
             "gram-pronoun-predicate",
             "gram-pronoun-thing",
             "gram-owner-nested",
-            "gram-owner-speaker"
-          ],
-          "existing_card_ids": [
+            "gram-owner-speaker",
             "owner",
             "whom"
           ],
@@ -291,15 +302,14 @@
         },
         {
           "label": "Съгласуване",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "gram-polite-one-many",
             "gram-agree-separate",
             "gram-agree-gender",
             "gram-agree-with",
             "gram-agree-title",
-            "gram-agree-unit"
-          ],
-          "existing_card_ids": [
+            "gram-agree-unit",
             "polite",
             "polite-letter"
           ],
@@ -316,14 +326,14 @@
         },
         {
           "label": "Глаголни форми",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "gram-gerund-subject",
             "gram-gerund-time",
             "gram-gerund-impersonal",
             "gram-verb-me",
             "gram-verb-aspect"
           ],
-          "existing_card_ids": [],
           "verified_reference_urls": [
             "https://ibl.bas.bg/pishi_pravilno/vnimavayki-v-kartinkata/",
             "https://ibl.bas.bg/pishi_pravilno/imayki-se-predvid/",
@@ -341,7 +351,8 @@
       "areas": [
         {
           "label": "Запетая в простото изречение",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "punct-comma-adversative",
             "punct-comma-alternative",
             "punct-comma-detached-adjective",
@@ -355,9 +366,7 @@
             "punct-comma-address-particle",
             "punct-comma-yes-no",
             "punct-comma-interjection",
-            "punct-comma-addendum"
-          ],
-          "existing_card_ids": [
+            "punct-comma-addendum",
             "list",
             "paired",
             "repeat",
@@ -380,7 +389,8 @@
         },
         {
           "label": "Запетая в сложното изречение",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "punct-comma-asyndetic",
             "punct-comma-preposed-condition",
             "punct-comma-complex-conjunction",
@@ -393,9 +403,7 @@
             "punct-comma-only-when",
             "punct-comma-adjacent-conjunctions",
             "punct-comma-conj-detached",
-            "punct-comma-conj-parenthetical"
-          ],
-          "existing_card_ids": [
+            "punct-comma-conj-parenthetical",
             "coord",
             "clauses",
             "da",
@@ -421,12 +429,11 @@
         },
         {
           "label": "Точка и запетая и двоеточие",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "punct-semicolon-clause",
             "punct-colon-clarifying-clause",
-            "punct-colon-numeric"
-          ],
-          "existing_card_ids": [
+            "punct-colon-numeric",
             "semicolon",
             "layout-list-intro",
             "format-quote-intro",
@@ -449,13 +456,12 @@
         },
         {
           "label": "Тире и интервали",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "punct-dash-ellipsis",
             "punct-dash-detached",
             "punct-dash-instead-conjunction",
-            "punct-dash-range"
-          ],
-          "existing_card_ids": [
+            "punct-dash-range",
             "turn",
             "tag",
             "interrupt",
@@ -481,11 +487,10 @@
         },
         {
           "label": "Кавички и скоби",
-          "new_card_ids": [
-            "punct-quotes-names",
-            "punct-quotes-figurative"
-          ],
+          "new_card_ids": [],
           "existing_card_ids": [
+            "punct-quotes-names",
+            "punct-quotes-figurative",
             "quote",
             "parenthesis",
             "parenthesis-internal-tone",
@@ -510,10 +515,9 @@
         },
         {
           "label": "Точка и край на изречението",
-          "new_card_ids": [
-            "punct-period-mood"
-          ],
+          "new_card_ids": [],
           "existing_card_ids": [
+            "punct-period-mood",
             "question-exclaim",
             "terminal-ellipsis-combined",
             "editorial-question-mark",
@@ -534,15 +538,14 @@
         },
         {
           "label": "Непунктуационни знаци, цифри и техническо изписване",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "punct-numeric-decimal",
             "punct-numeric-dates",
             "punct-numeric-ordinal",
             "punct-numeric-unit",
             "punct-hyphen-vs-dash",
-            "punct-slash-pairs"
-          ],
-          "existing_card_ids": [
+            "punct-slash-pairs",
             "abbrev",
             "degree",
             "accent",
@@ -569,7 +572,28 @@
             "Техническите формати, SI означения, телефонни номера и специализирана научна нотация имат допълнителни стандарти.",
             "Означенията за всички видове мерни единици и дефисите в собствените имена и сложни думи не са изчерпани."
           ]
+        },
+        {
+          "label": "Тире и точка и запетая – конкретизиране",
+          "new_card_ids": [
+            "punct-dash-summary",
+            "punct-dash-explanatory-question",
+            "punct-dash-expansion-da",
+            "punct-semicolon-expanded-items"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/2579",
+            "https://beron.mon.bg/rechnik/2604",
+            "https://beron.mon.bg/rechnik/2304"
+          ],
+          "gaps": [
+            "Syntax and style affect punctuation; other nuanced cases remain."
+          ]
         }
+      ],
+      "aggregate_section_ids": [
+        "1936"
       ]
     },
     "capitalization": {
@@ -580,7 +604,8 @@
       "areas": [
         {
           "label": "Собствени имена, организации и титули",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "cap-common-or-name",
             "cap-title-multiword",
             "cap-embedded-name",
@@ -588,9 +613,7 @@
             "cap-roles-character-names",
             "cap-holiday-calendar",
             "cap-name-prefix",
-            "cap-o-apostrophe"
-          ],
-          "existing_card_ids": [
+            "cap-o-apostrophe",
             "casing",
             "polite-letter"
           ],
@@ -608,7 +631,8 @@
         },
         {
           "label": "География, време, история, култура",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "cap-calendar-dates",
             "cap-direction-region",
             "cap-geopolitical",
@@ -618,9 +642,7 @@
             "cap-measure-currency",
             "cap-art-religion",
             "cap-history",
-            "cap-profession-qualification"
-          ],
-          "existing_card_ids": [
+            "cap-profession-qualification",
             "lang",
             "people"
           ],
@@ -642,11 +664,11 @@
         },
         {
           "label": "Марки, родови названия и условности",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "cap-brand-generic",
             "cap-writing-emphasis"
           ],
-          "existing_card_ids": [],
           "verified_reference_urls": [
             "https://beron.mon.bg/rechnik/1070",
             "https://beron.mon.bg/rechnik/1200"
@@ -665,7 +687,8 @@
       "areas": [
         {
           "label": "Начални части, подчинени и равноправни съставки",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "compound-overview",
             "compound-sub-noun",
             "compound-noun-head-first",
@@ -674,9 +697,7 @@
             "compound-prefix-borrowed",
             "compound-letters-abbr",
             "compound-third-word",
-            "compound-number-noun"
-          ],
-          "existing_card_ids": [
+            "compound-number-noun",
             "colors"
           ],
           "verified_reference_urls": [
@@ -693,7 +714,8 @@
         },
         {
           "label": "Прилагателни, числителни и наречия",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "compound-adj-numeral",
             "compound-equal-adj",
             "compound-adj-country",
@@ -705,7 +727,6 @@
             "compound-repeat-adverb",
             "compound-common-phrase"
           ],
-          "existing_card_ids": [],
           "verified_reference_urls": [
             "https://beron.mon.bg/rechnik/1506",
             "https://beron.mon.bg/rechnik/1511",
@@ -724,14 +745,13 @@
         },
         {
           "label": "Частици, съюзи, отрицания и степени",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "compound-conjunction-sense",
             "compound-not-adjective",
             "compound-not-verb",
             "compound-ni-word",
-            "compound-degree-emphasis"
-          ],
-          "existing_card_ids": [
+            "compound-degree-emphasis",
             "negative",
             "degree"
           ],
@@ -753,12 +773,11 @@
       "areas": [
         {
           "label": "Идентичност, предаване на имена и законова транслитерация",
-          "new_card_ids": [
+          "new_card_ids": [],
+          "existing_card_ids": [
             "names-translation-or-script",
             "names-original-identity",
-            "names-latin-law"
-          ],
-          "existing_card_ids": [
+            "names-latin-law",
             "sound-name",
             "translit"
           ],
@@ -769,6 +788,27 @@
           ],
           "gaps": [
             "Not a complete language-specific name transcription atlas; official documents or accepted foreign spelling may require a different authority."
+          ]
+        },
+        {
+          "label": "Транскрипция по звуков състав – допълнение",
+          "new_card_ids": [
+            "names-foreign-double",
+            "names-foreign-th",
+            "names-foreign-shch",
+            "names-foreign-spanish",
+            "names-foreign-soft-ending",
+            "names-foreign-vowel-length",
+            "names-foreign-nasal",
+            "names-foreign-iotation"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/649",
+            "https://beron.mon.bg/rechnik/598"
+          ],
+          "gaps": [
+            "Selected cross-language correspondences, not an exhaustive language-by-language atlas or identity verification."
           ]
         }
       ]

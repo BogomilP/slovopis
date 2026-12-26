@@ -38,7 +38,7 @@
   {
     "title": "07 · Предаване на собствени имена / names",
     "coverage": "expanded original notes",
-    "detail": "Transcription, translation or retained spelling; statutory transliteration and identity limitations. Scope alias names.",
+    "detail": "Transcription, translation or retained spelling; statutory transliteration and identity limitations. Scope alias names. Added selected cross-language name transcription patterns.",
     "url": "https://beron.mon.bg/rechnik/588"
   },
   {
@@ -56,7 +56,7 @@
   {
     "title": "10 · Пренасяне / line breaks",
     "coverage": "expanded original notes + open hyphenation",
-    "detail": "Selected official line-break questions plus open hyphen patterns; not exhaustive.",
+    "detail": "Selected official line-break questions plus open hyphen patterns; not exhaustive. Includes single-consonant, cluster, isolated-vowel and morpheme-boundary examples.",
     "url": "https://beron.mon.bg/rechnik/1758"
   },
   {
@@ -68,7 +68,7 @@
   {
     "title": "12 · Запетая и граници / clauses",
     "coverage": "expanded original notes",
-    "detail": "Comma in simple and complex sentences, other signs and numerical conventions. Scope alias punctuation.",
+    "detail": "Comma in simple and complex sentences, other signs and numerical conventions. Scope alias punctuation. Added specified dash and grouped semicolon contexts.",
     "url": "https://beron.mon.bg/rechnik/1936"
   },
   {
@@ -160,5 +160,17 @@
     "coverage": "original guidance + deterministic utility",
     "detail": "Bulgarian letter correspondence under arts. 4–6, with final -ия and Bulgaria; no passport or certified identity claim.",
     "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16943"
+  },
+  {
+    "title": "28 · Корпусни смислови свидетелства / Sense attestations",
+    "coverage": "open annotated aggregates · BulSemCor",
+    "detail": "Source-labeled observed lemma/surface/sense counts and contiguous MWE component sequences. Not definitions, not general frequency, no source passages.",
+    "url": "https://dcl.bas.bg/en/resources_list/bulsemcor/"
+  },
+  {
+    "title": "29 · Контролирана терминология / EuroVoc",
+    "coverage": "official EU controlled vocabulary · BG/EN subset",
+    "detail": "Find EuroVoc preferred and alternative Bulgarian and English labels by concept or exact term. Not official Bulgarian spelling or universal/legal translation.",
+    "url": "https://data.europa.eu/data/datasets/eurovoc"
   }
 ]

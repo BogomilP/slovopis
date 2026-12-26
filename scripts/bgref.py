@@ -89,7 +89,7 @@ def import_file(a):
  return {'added':added,'already_present':len(rows)-added,'source_file_unchanged':True,'file_sha256':sha,'private_total':len(prior)}
 def main():
  if hasattr(sys.stdout,'reconfigure'):sys.stdout.reconfigure(encoding='utf-8')
- p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='cmd',required=True)
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--semantic-pack',help='Optional explicit absolute local pack; only used for ask');p.add_argument('--semantic-strategy',choices=['supplement','fused'],default='fused');sub=p.add_subparsers(dest='cmd',required=True)
  for m in ['word','forms','rules','docs','section','topics','ask','meaning',*OPERATIONS]:
   sp=sub.add_parser(m);sp.add_argument('query',nargs='?' if m in ('rules','docs','topics') else None,default='')
  sp=sub.add_parser('dump');sp.add_argument('kind',choices=['words','rules','docs','topics'])
@@ -97,7 +97,11 @@ def main():
  sp=sub.add_parser('import-file');sp.add_argument('path');sp.add_argument('--source',required=True);sp.add_argument('--rights',required=True)
  a=p.parse_args()
  if a.cmd in ('word','forms'):ret=lookup(a.query,a.cmd=='forms')
- elif a.cmd=='ask':ret=ask(a.query)
+ elif a.cmd=='ask':
+  if a.semantic_pack:
+   from semantic_intent import ask as semantic_ask
+   ret=semantic_ask(a.query,a.semantic_pack,strategy=a.semantic_strategy)
+  else:ret=ask(a.query)
  elif a.cmd in OPERATIONS:ret=OPERATIONS[a.cmd](a.query)
  elif a.cmd=='meaning':
   from lexmean import meaning as meaning_search

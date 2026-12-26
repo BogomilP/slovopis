@@ -1,0 +1,10 @@
+{
+  "command": "/absolute/path/to/optional-venv/bin/python",
+  "args": [
+    "/absolute/path/to/bg-writing-offline/scripts/mcp_server.py",
+    "--semantic-pack",
+    "/absolute/local/path/to/semantic-pack",
+    "--semantic-strategy",
+    "fused"
+  ]
+}

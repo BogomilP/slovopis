@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.0] - 2026-12-26
+- Added 16 independently written, source-reviewed notes on line breaks, foreign-name transcription and specific punctuation boundaries: 298 original cards, 29 topic pointers in total.
+- Added filtered aggregate-only Bulgarian Sense-Annotated Corpus attestations (25,540 distinct rows; no passages, authors/documents or annotation-system metadata) under CC BY-SA 4.0.
+- Added EuroVoc 4.24 Bulgarian and English controlled-term labels and exact concept relations (7,536 concepts, 27,880 labels), under the European Commission reuse notice COM_REUSE. Distinct from a normative dictionary or legal translation.
+- Added `bg_sense_context` and `bg_terminology`, now 18 default MCP tools, with matching offline CLI and browser lookup. The private import tool remains explicitly opt-in.
+- Retained separate source licenses, exact hashes, deterministic rebuilding, old tags and fixed formatting scope. No official corpus copy or automatic app migration.
+- Added optional E5 AVX2 local CPU model pack configuration for `bg_ask`; separate pinned MIT weights/dependencies, no runtime downloads, verified fallback. New independent targeted test: 17/30 acceptable top-one and 25/30 top-three with E5, compared with 10/30 and 16/30 default; both reject all six unrelated questions. No general accuracy guarantee.
+
 ## [0.3.0] - 2026-12-26
 - Added 174 independently authored and source-linked notes: 282 total. Expanded orthography, grammar, punctuation, capitalization, compounds and names; retained the 73-note text-formatting desk.
 - Added aggregate section aliases (`orthography`, `grammar`, `punctuation`, `capitalization`, `compounds`, `names`, `formatting`) and broadened English/Bulgarian intent search.

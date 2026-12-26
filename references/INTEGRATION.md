@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.3.0
+# Versioned agent integration • v0.4.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -33,9 +33,11 @@ On Windows use the actual Python executable path; e.g., JSON `"C:\\Users\\me\\Ap
 | `bg_frequency` | Word frequency within pinned historical top-50k subtitles | `query` |
 | `bg_morphology` | Exact form/lemma and direction-aware independent analyses; selected decoded tags plus raw tags | `query` |
 | `bg_transliterate` | Bulgarian statutory letter correspondences; not personal-name certification | `query` |
+| `bg_sense_context` | BulSemCor filtered observed forms and raw sense labels; no corpus passages | `query` |
+| `bg_terminology` | EuroVoc BG/EN controlled labels and concept URI | `query` |
 | `bg_docs` | Locally imported documents, **only with explicit opt-in via server argument `--include-private`** | `query` |
 
-`section 3080` maps the entire text-formatting topic to 73 local cards across its mapped pages; follow `next_offset` for all. Aggregate section aliases: `orthography`, `grammar`, `punctuation`, `capitalization`, `compounds`, `names`, `formatting`. There are 16 default tools and an explicit private-docs opt-in. The new tools are additive and source-labeled. They do not change the existing protocol or expose owner imports. Preserve version pinning until a consuming application elects a safe upgrade.
+`section 3080` maps the entire text-formatting topic to 73 local cards across its mapped pages; follow `next_offset` for all. Aggregate section aliases: `orthography`, `grammar`, `punctuation`, `capitalization`, `compounds`, `names`, `formatting`. There are 18 default tools and an explicit private-docs opt-in. The new tools are additive and source-labeled. They do not change the existing protocol or expose owner imports. Preserve version pinning until a consuming application elects a safe upgrade.
 
 Every tool also accepts optional `offset` (0..1,000,000) and `limit` (1..25, default 10). Repeat the same query with `offset=next_offset` until `next_offset` is null. Offsets refer to response items in the backend’s returned candidate set, not source pages; conceptual search may return only the top ranked candidates. morphology separates headword metadata and individual form rows to make even long paradigms accessible. In rare cases very large records are split into numbered `serialized_record_fragment` pieces (reassemble consecutively to recover the original record JSON); the result page aims for a ~56 KiB payload. An MCP response also contains the JSON text representation, so the wire message may be roughly twice that size. Private document text, when enabled, is split into local character ranges with source metadata. A missing result is not proof of incorrect writing; semantic ranking is heuristic. Source URL and evidence tier are more important than relevance score.
 
@@ -89,3 +91,13 @@ python3 scripts/bgref.py section compounds
 ```
 
 For MCP call `bg_morphology` or `bg_transliterate` with the same `query` string. Do not merge two sources' tag categories into an invented consensus. Respect source-specific direction flags and raw codes; missing/conflicting data cannot alone prove a word wrong. Transliteration does not confirm passport spelling, resolve non-Bulgarian names or translate terms.
+
+### Additional 0.4.0 examples
+
+- `bg_sense_context {"query":"ръка"}`: exact surface or lemma or raw source sense ID, plus source-marked contiguous MWE component lookup. Filtered sample counts, not definitions or normative rulings.
+- `bg_terminology {"query":"artificial intelligence"}`: EuroVoc 4.24 preferred/alternative Bulgarian and English terms and original concept URI. Query limit 300 characters; returns top 20 candidates, exact concept URI retrieves a specific record. All data are also in the local source files.
+- `bg_section {"query":"1936"}`: aggregate punctuation reference.
+
+### Optional enhanced intent search
+
+Once the separate verified E5 pack and local Python runtime are installed, the existing `bg_ask` tool can use it without changing the tool schema. Register the model-enabled interpreter and arguments `scripts/mcp_server.py --semantic-pack /absolute/local/pack --semantic-strategy fused`. This is explicit client startup configuration; no model download or installation occurs on query. Use `supplement` for lexical order with added semantic metadata. See [SEMANTIC-PACK.md](SEMANTIC-PACK.md). The base runtime does not need these packages.

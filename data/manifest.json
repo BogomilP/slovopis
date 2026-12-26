@@ -9,13 +9,13 @@
     "wiktionary_ipa_records": 52130,
     "wiktionary_headword_strings": 56049,
     "reverse_surface_keys": 220214,
-    "original_cards": 282,
-    "topic_map_entries": 27,
+    "original_cards": 298,
+    "topic_map_entries": 29,
     "formatting_scope_cards": 73,
     "formatting_new_cards": 64,
     "formatting_direct_link_pages": 30,
     "formatting_additional_child_pages": 5,
-    "general_new_cards": 174,
+    "general_new_cards": 16,
     "language_scope_groups": 7
   },
   "official_beron_full_pages_offline": 0,
@@ -23,7 +23,7 @@
   "unimorph_raw_sha256": "bccdd8b4e279e1aa75c8c4667711270289fe15cf6b3c7ecde244a04eca126727",
   "unimorph_commit": "b60b78dbf1d65867419a260e91ca213dc355c2f3",
   "authority": "Open third-party lexical evidence + original usage notes. Not an official БЕРОН mirror.",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "supplements_manifest": "data/supplements/manifest.json",
   "supplements": {
     "libreoffice-bg": {
@@ -67,39 +67,59 @@
         "excluded_main_entries:unsupported symbol g": 53,
         "excluded_paradigm_variants:unsupported symbol j": 2
       }
+    },
+    "bulsemcor": {
+      "aggregate_rows": 25540,
+      "single_rows": 23147,
+      "mwe_rows": 2393,
+      "count_sum": 75098,
+      "distinct_component_lemmas_or_sequences": 11308,
+      "distinct_surfaces_or_sequences": 19427,
+      "distinct_sense_ids": 12276,
+      "distinct_wordnet_ids": 12249
+    },
+    "eurovoc": {
+      "concepts": 7536,
+      "bg_preferred_labels": 7499,
+      "bg_alternative_labels": 2929,
+      "en_preferred_labels": 7536,
+      "en_alternative_labels": 9916,
+      "broader_links": 7749,
+      "scheme_links": 15438,
+      "concept_schemes_excluded": 129
     }
   },
   "language_coverage_manifest": "references/LANGUAGE-COVERAGE.json",
   "language_scopes": {
     "orthography": {
-      "cards": 48,
-      "new_cards": 42,
-      "reference_urls": 34
+      "cards": 52,
+      "new_cards": 4,
+      "reference_urls": 40
     },
     "grammar": {
       "cards": 50,
-      "new_cards": 42,
+      "new_cards": 0,
       "reference_urls": 35
     },
     "punctuation": {
-      "cards": 78,
-      "new_cards": 43,
+      "cards": 82,
+      "new_cards": 4,
       "reference_urls": 73
     },
     "capitalization": {
       "cards": 24,
-      "new_cards": 20,
+      "new_cards": 0,
       "reference_urls": 22
     },
     "compounds": {
       "cards": 27,
-      "new_cards": 24,
+      "new_cards": 0,
       "reference_urls": 21
     },
     "names": {
-      "cards": 5,
-      "new_cards": 3,
-      "reference_urls": 4
+      "cards": 13,
+      "new_cards": 8,
+      "reference_urls": 6
     },
     "formatting": {
       "cards": 73,

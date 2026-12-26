@@ -1,0 +1,5 @@
+# Optional; only after installing verified CPU model and matching offline dependencies.
+# Use a NEW server registration to test alongside the existing pinned version.
+[mcp_servers.bg_writing_offline_semantic]
+command = "/absolute/path/to/optional-venv/bin/python"
+args = ["/absolute/path/to/bg-writing-offline/scripts/mcp_server.py", "--semantic-pack", "/absolute/local/path/to/semantic-pack", "--semantic-strategy", "fused"]

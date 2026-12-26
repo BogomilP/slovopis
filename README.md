@@ -2,19 +2,19 @@
 
 # Slovopis · Словопис
 
-**Edition 0.3.0 · Offline runtime · 16 read-only tools**
+**Edition 0.4.0 · Offline runtime · 18 read-only tools**
 
 **A Bulgarian writing desk for people and agents.** Ask about Bulgarian writing in the words you have, not the name of the rule you’re trying to remember. Look up a dialogue convention, find a word from its meaning, or inspect a word’s inflected forms. The data, search indexes and interfaces stay in one offline folder.
 
 [Open the Bulgarian field guide (PDF)](Guide-BG.pdf) · [Connect an agent](references/INTEGRATION.md) · [See exactly what’s included](references/SOURCES.md) · [Changes](CHANGELOG.md)
 
-> **What this is:** an independent working companion to [БЕРОН](https://beron.mon.bg/). The 282 original notes and examples are available offline. The official pages are source pointers, **not** bundled copies. Community dictionary entries are not official spelling rulings.
+> **What this is:** an independent working companion to [БЕРОН](https://beron.mon.bg/). The 298 original notes and examples are available offline. The official pages are source pointers, **not** bundled copies. Community dictionary entries are not official spelling rulings.
 
 ## Try it in a minute
 
-**For a person:** extract the **entire** release ZIP, then double-click `START.html`. No app install, Python, account or local server. Open `Lexicon.html` for the additional synonym, definition, spelling, affix, hyphenation, frequency, morphology and transliteration tools. On a phone, use a browser that can open neighboring local files. If the file preview blocks scripts, the PDF still gives you all 282 notes. GitHub’s source viewer does not run the HTML app.
+**For a person:** extract the **entire** release ZIP, then double-click `START.html`. No app install, Python, account or local server. Open `Lexicon.html` for the additional synonym, definition, spelling, affix, hyphenation, frequency, morphology, transliteration, sense attestations and EuroVoc terminology tools. On a phone, use a browser that can open neighboring local files. If the file preview blocks scripts, the PDF still gives you all 298 notes. GitHub’s source viewer does not run the HTML app.
 
-**For an agent:** point a local, file-capable agent to [SKILL.md](SKILL.md). A client with stdio MCP support can discover sixteen read-only tools. Any agent that can run Python 3.8+ can use the JSON CLI instead. A cloud-only chat does not gain access to your computer just by receiving the ZIP.
+**For an agent:** point a local, file-capable agent to [SKILL.md](SKILL.md). A client with stdio MCP support can discover eighteen read-only tools. Any agent that can run Python 3.8+ can use the JSON CLI instead. A cloud-only chat does not gain access to your computer just by receiving the ZIP.
 
 ```bash
 # From the extracted bg-writing-offline/ directory. On Windows, use py -3.
@@ -27,6 +27,8 @@ python3 scripts/bgref.py define-bg "сграда за книги"
 python3 scripts/bgref.py morphology книгите
 python3 scripts/bgref.py transliterate "Велико Търново"
 python3 scripts/bgref.py section grammar
+python3 scripts/bgref.py sense-context ръка
+python3 scripts/bgref.py terminology "artificial intelligence"
 ```
 
 | If you know… | Try… | What comes back |
@@ -53,7 +55,7 @@ Both examples are part of the offline guide. The official [БЕРОН section](h
 
 | Layer | Included locally | Use it for |
 | :-- | :-- | :-- |
-| **Writing desk** | 282 independently written cards; multilingual topic routes; Bulgarian PDF | Dialogue, commas, agreement, articles, capitalization, compounds, sources and more. Broader selected coverage, not a complete grammar. |
+| **Writing desk** | 298 independently written cards; multilingual topic routes; Bulgarian PDF | Dialogue, commas, agreement, articles, capitalization, compounds, sources and more. Broader selected coverage, not a complete grammar. |
 | **Wiktionary via Kaikki** | 56,049 distinct headword strings; 58,435 records; 76,441 senses; 323,848 selected inflection-table rows | English glosses, tags, available IPA and descriptive word forms. Historical/dialectal entries can occur. |
 | **UniMorph Bulgarian** | 55,730 lemma/form/feature rows for 2,468 lemmas | Compare grammatical analyses without guessing a paradigm. |
 | **Meaning index** | 35,280 substantive senses, bilingual lexical links and concept cues | Find candidate Bulgarian words by description. The exact dictionary search retains more records. |
@@ -64,6 +66,8 @@ Both examples are part of the offline guide. The official [БЕРОН section](h
 | **MULTEXT-East v4** | 55,199 unique form/lemma/MSD rows; 40,909 surfaces; 22,981 raw lemma strings | Independent descriptive morphosyntax and available raw labels. CC BY-SA 4.0. |
 | **Apertium Bulgarian** | 93,226 unique finite rows; 75,565 surfaces; 8,178 source lexical strings | Direction-aware finite morphology evidence; not a full transducer or normative headword list. GPL-3.0. |
 | **Transliteration** | Letter mapping under the Bulgarian Transliteration Act, arts. 4–6 | Deterministic spelling aid, not identity certification or name translation. |
+| **BulSemCor** | 25,540 filtered aggregate lexical/sense rows, including 2,393 contiguous MWE rows | Source sense IDs and observed counts, without corpus passages or definitions; CC BY-SA 4.0. |
+| **EuroVoc 4.24** | 7,536 concepts · 10,428 BG / 17,452 EN preferred and alternative labels | Multilingual controlled terms from the EU, with original concept URIs; COM_REUSE. Not a general or legally certified translation dictionary. |
 | **Your imports** | Empty in a fresh copy; local text/OCR-ready sources can be added later | Search material you are entitled to use, with source, locator and hash. |
 
 **Not on disk:** the full БЕРОН rulebook, original dictionary and official paradigms, official audio, daily Q&A or original site UI. The requested [home page](https://beron.mon.bg/), [preface](https://beron.mon.bg/rechnik/0) and [dialogue page](https://beron.mon.bg/rechnik/3520) each have an offline orientation or usage card. The [topic map](references/TOPICS.json) labels web-only topics explicitly; the [language coverage matrix](references/LANGUAGE-COVERAGE.json) lists the available broad groups, source pointers and explicit gaps. See [the road to broader official coverage](references/EXPANSION-NOTES.md) and a [licensed data request template](references/REQUEST-BG.md).
@@ -78,7 +82,7 @@ Both examples are part of the offline guide. The official [БЕРОН section](h
 | **Agent skill** | You want the assistant to choose the right kind of evidence | [SKILL.md](SKILL.md) explains routing, provenance and how to handle uncertain results. |
 | **Readable files** | No code execution is available | [Bulgarian field guide](Guide-BG.pdf), [cards as JSON](references/editorial-cards.json), [topic map](references/TOPICS.json). |
 
-The MCP server exposes the original **`bg_ask`, `bg_meaning`, `bg_word`, `bg_forms`, `bg_section`, `bg_rules`, `bg_topics`, `bg_stats`** plus **`bg_synonyms`, `bg_define_bg`, `bg_spelling`, `bg_affix_forms`, `bg_hyphenate`, `bg_frequency`, `bg_morphology`, `bg_transliterate`**. The optional seventeenth tool, `bg_docs`, requires explicit `--include-private` when starting the server. It never writes to the collection. Client configuration examples are templates, not evidence that any product is installed or connected. [Optional Windows setup and rollback →](references/WINDOWS.md)
+The MCP server exposes the original **`bg_ask`, `bg_meaning`, `bg_word`, `bg_forms`, `bg_section`, `bg_rules`, `bg_topics`, `bg_stats`** plus **`bg_synonyms`, `bg_define_bg`, `bg_spelling`, `bg_affix_forms`, `bg_hyphenate`, `bg_frequency`, `bg_morphology`, `bg_transliterate`, `bg_sense_context`, `bg_terminology`**. The optional nineteenth tool, `bg_docs`, requires explicit `--include-private` when starting the server. It never writes to the collection. Client configuration examples are templates, not evidence that any product is installed or connected. [Optional Windows setup and rollback →](references/WINDOWS.md)
 
 ## How the offline search works
 
@@ -92,7 +96,22 @@ Cyrillic spelling or name      → statutory letter correspondence              
 
 No external inference calls, paid API, browser tracking, keys or background services. The intent index was built from the project’s own material, not a general pretrained language model. Results carry enough evidence to inspect them: examples and links for notes; grammatical tags and provenance for words. A relevance score is **not** a probability of correctness.
 
-**How dependable is “search by idea”?** In the v0.1.1 baseline of 24 previously unseen, in-scope prompts, the intended topic was first for **15** and in the top three for **20**. Of two unrelated questions, one was rejected and one produced a false positive. This was not a representative benchmark. See the [baseline](references/INDEPENDENT-EVAL.json), [0.2.0 initial formatting evaluation](references/FORMATTING-ACCEPTANCE.json), [repeated-prompt regression after tuning](references/FORMATTING-REGRESSION.json), and [0.2.0 independent final evaluation](references/FORMATTING-FINAL-EVAL.json). On a separate fresh 0.2.0 sample, target sections were first on **9/12** and in the top three on **10/12**; exact target cards first on 6/12, top three 9/12. One of two unrelated prompts was rejected. Repeated-prompt scores after tuning are not independent. In 0.3.0’s broader writing test, the initial 22 unseen prompts scored **7/22** exact top-one and **14/22** top-three; after calibration the same prompts improved to **20/22** and **21/22** (regression only). A *different* frozen set of 20 unseen positive prompts yielded **4/20** exact top-one, **12/20** top-three, with both unrelated prompts rejected. The subsequent legacy-fix recheck preserved these scores. The new evaluation is not a representative benchmark: some specific queries about compound conjunctions, foreign surnames and agreement still miss, and related valid notes can rank instead of the intended exact card. [Full evaluation and versioned validation](references/VALIDATION.json). Read the alternatives, especially on ambiguous wording.
+**How dependable is “search by idea”?** In the v0.1.1 baseline of 24 previously unseen, in-scope prompts, the intended topic was first for **15** and in the top three for **20**. Of two unrelated questions, one was rejected and one produced a false positive. This was not a representative benchmark. See the [baseline](references/INDEPENDENT-EVAL.json), [0.2.0 initial formatting evaluation](references/FORMATTING-ACCEPTANCE.json), [repeated-prompt regression after tuning](references/FORMATTING-REGRESSION.json), and [0.2.0 independent final evaluation](references/FORMATTING-FINAL-EVAL.json). On a separate fresh 0.2.0 sample, target sections were first on **9/12** and in the top three on **10/12**; exact target cards first on 6/12, top three 9/12. One of two unrelated prompts was rejected. Repeated-prompt scores after tuning are not independent. In 0.3.0’s broader writing test, the initial 22 unseen prompts scored **7/22** exact top-one and **14/22** top-three; after calibration the same prompts improved to **20/22** and **21/22** (regression only). A *different* frozen set of 20 unseen positive prompts yielded **4/20** exact top-one, **12/20** top-three, with both unrelated prompts rejected. The subsequent legacy-fix recheck preserved these scores. These earlier evaluations are not representative benchmarks: some specific queries about compound conjunctions, foreign surnames and agreement still miss, and related valid notes can rank instead of the intended exact card. [v0.3.0 validation](references/VALIDATION-v030.json) and [current version validation](references/VALIDATION.json). Read the alternatives, especially on ambiguous wording.
+
+## Optional: stronger conceptual search with local E5
+
+The complete default kit works without any model or Python package installation. For difficult bilingual writing questions, a **separate opt-in** quantized multilingual encoder can improve candidate ranking on a CPU. It does not generate prose, contact a model API, or know whether an answer is officially correct.
+
+In a newly frozen independent 36-question evaluation (30 in-scope, 6 unrelated) using predeclared acceptable card matches:
+
+| Engine | Top 1 | Top 3 | Top 5 | Unrelated rejected |
+| :-- | --: | --: | --: | --: |
+| Built-in deterministic | 10/30 | 16/30 | 20/30 | 6/6 |
+| Optional local E5 fusion | **17/30** | **25/30** | **25/30** | 6/6 |
+
+This is a small targeted sample, not a population-wide accuracy claim. Some wrong and missed results remain, including secondary-source citation and article choice in adjective phrases. The model was tested locally on a cloud x86-64 CPU, not on all Windows hardware. Mean whole CLI time for each independently launched query was about 1.14s with E5 versus 0.088s without; warm model query median 12ms, peak isolated process memory about 586 MiB. The optional model and tokenizer occupy 135.5 MB uncompressed; additional Python dependencies are required. No installation or download is performed during queries.
+
+To enable it deliberately, follow [the separate model-pack instructions](references/SEMANTIC-PACK.md). Select the local model-enabled Python interpreter and start the existing MCP server with an absolute verified `--semantic-pack` directory. Fused ranking is used when configured; `--semantic-strategy supplement` preserves the old result order and exposes additional semantic candidates separately. Without the pack or on verification failure the tool falls back to the built-in engine. The HTML reader remains dependency-free and deterministic; optional E5 is available via CLI and MCP only.
 
 ## Bring your own authorized material
 

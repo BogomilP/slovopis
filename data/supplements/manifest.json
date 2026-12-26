@@ -206,6 +206,90 @@
           "sha256": "6f5063f03e0e87989f7fec0dd21e71f40cf945edb4c4d16ccf411d7b669ecb6d"
         }
       }
+    },
+    {
+      "id": "bulsemcor",
+      "upstream": "https://dcl.bas.bg/en/resources_list/bulsemcor/",
+      "artifact": "https://dcl.bas.bg/resources/BulSemCor-20230103.zip",
+      "edition": "2023-01-03 distribution",
+      "license": "CC BY-SA 4.0",
+      "copyright": "DCL, Institute for Bulgarian Language, BAS; see README.md and source citation",
+      "license_reference": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_archive_bytes": 1686550,
+      "source_archive_sha256": "ac54c6454f8e6f47365a350ed255181328d1825ec72c8be411753ce326d48555",
+      "counts": {
+        "aggregate_rows": 25540,
+        "single_rows": 23147,
+        "mwe_rows": 2393,
+        "count_sum": 75098,
+        "distinct_component_lemmas_or_sequences": 11308,
+        "distinct_surfaces_or_sequences": 19427,
+        "distinct_sense_ids": 12276,
+        "distinct_wordnet_ids": 12249
+      },
+      "changes": "Aggregate-only deterministic derivative: normalized NFC/lower surface; ordinary Cyrillic lexical strings only; removed proper-title-like capitalized lemmas, symbols, numbers, all context and per-document annotation metadata; only independently verified contiguous MWE groups of 2–6 components with consistent identifiers; no sense definitions or ordered corpus excerpts. Raw ZIP and text excluded; browser.js contains the same aggregate TSV only.",
+      "files": {
+        "README.md": {
+          "bytes": 3215,
+          "sha256": "bc9aa9525c2a2eb22ad549161251699ea88b48ff7b65a794e2084dad996b4fc3"
+        },
+        "browser.js": {
+          "bytes": 1984230,
+          "sha256": "bf85773f6fdb4a2153c9f205d2cc2d20db5634b617f21b4844a32feb1d4918e0"
+        },
+        "build-report.json": {
+          "bytes": 2218,
+          "sha256": "e60275f863abd08a786e6c7260276c41097b3e88a441c6a9589d0a338f96e863"
+        },
+        "sense-attestations.tsv.gz": {
+          "bytes": 335956,
+          "sha256": "eb65e859bac184a0d97de72c17a7e703e9167bf0b41a93933b288a5692f28b5b"
+        }
+      }
+    },
+    {
+      "id": "eurovoc",
+      "upstream": "https://data.europa.eu/data/datasets/eurovoc",
+      "catalog": "https://data.europa.eu/api/hub/search/datasets/eurovoc",
+      "artifact": "https://op.europa.eu/o/opportal-service/euvoc-download-handler?cellarURI=http%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcellar%2F9f2bd600-ae7b-11e7-837e-01aa75ed71a1.0001.09%2FDOC_1&fileName=eurovoc_in_skos_core_concepts.zip",
+      "catalog_distribution_id": "ef668325-8a5d-45a2-9db8-163c3fb32ce1",
+      "edition": "4.24",
+      "issued": "2026-07-08",
+      "license": "European Commission reuse notice COM_REUSE",
+      "copyright": "© European Union, Publications Office, EuroVoc 4.24; reuse per Decision 2011/833/EU",
+      "license_reference": "https://eur-lex.europa.eu/eli/dec/2011/833/oj/eng",
+      "source_zip_bytes": 8567290,
+      "source_zip_sha256": "91bdb24e833ba431707f3980a19f475434ea8dcddb2b4d5e32e79e9fc1a0ca2f",
+      "source_rdf_sha256": "6c362f79ad03e325ba1b4818f1ca3a847bb6167c2a8f7167e2e4df91305b6620",
+      "counts": {
+        "concepts": 7536,
+        "bg_preferred_labels": 7499,
+        "bg_alternative_labels": 2929,
+        "en_preferred_labels": 7536,
+        "en_alternative_labels": 9916,
+        "broader_links": 7749,
+        "scheme_links": 15438,
+        "concept_schemes_excluded": 129
+      },
+      "changes": "BG and EN raw preferred/alternative labels, original concept URIs, explicit broader and inScheme URI links. Other languages, schemes as records, notes, definitions, other properties, media and translations not included. No modification of label wording; no official spelling or translation judgment. Raw ZIP/catalog excluded; retain original source identifiers and label wording. Browser wrapper is the same subset.",
+      "files": {
+        "NOTICE.md": {
+          "bytes": 1776,
+          "sha256": "b4d9cde9019d4648a301652f78b97dd4e467e3e1877f829a6b61e196bfc6775c"
+        },
+        "browser.js": {
+          "bytes": 2968236,
+          "sha256": "c4abdd7741145d640b515bbe4315c827f7274917f28282485dd41550f5289831"
+        },
+        "build-report.json": {
+          "bytes": 1666,
+          "sha256": "5f69b353a99745e60083f0297238b9cca3aa4b9f6dc602fcfcfbfa6548d9af3d"
+        },
+        "concepts-bg-en.jsonl.gz": {
+          "bytes": 356666,
+          "sha256": "0e3a633f7fa557142c146726facd85e7404fb46981a891ea3bc04c8f83382314"
+        }
+      }
     }
   ]
 }

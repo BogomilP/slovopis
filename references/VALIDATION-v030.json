@@ -1,0 +1,123 @@
+{
+  "version": "0.3.0",
+  "checked_date": "2026-12-26",
+  "unit_and_protocol_tests": {
+    "passed": 38,
+    "failed": 0,
+    "command": "python -B -m unittest discover -s tests -p test_*.py -v",
+    "scope": "Legacy, new scope, licensed morphology, direction, statutory transliteration and MCP pagination"
+  },
+  "functional_offline_browser_checks": {
+    "passed_per_final_suite": 12,
+    "failed": 0,
+    "retrieval_rank_parity": 46,
+    "http_requests": 0,
+    "resource_errors": 0,
+    "javascript_errors": 0,
+    "all_named_scope_counts": {
+      "3080": 73,
+      "https://beron.mon.bg/rechnik/3080": 73,
+      "3520": 9,
+      "https://beron.mon.bg/rechnik/3520": 9,
+      "orthography": 48,
+      "grammar": 50,
+      "punctuation": 78,
+      "capitalization": 24,
+      "compounds": 27,
+      "names": 5,
+      "formatting": 73
+    },
+    "lexicon_modes": 8,
+    "negative_lexicon_check_passed": true,
+    "reports": [
+      "../tests/V030-REGRESSION.json",
+      "../tests/V030-FINAL-EVAL.json"
+    ]
+  },
+  "pdf": {
+    "pages": 134,
+    "card_ids_checked": 282,
+    "unique_card_outlines_checked": 282,
+    "outline_entries": 291,
+    "link_annotations": 328,
+    "all_card_sources_present": true,
+    "blank_pages": 0,
+    "replacement_characters": 0,
+    "out_of_page_bounds": 0,
+    "sha256": "e7d13a4cf1d19a20d660484e3573c208dac10a5b07a4a7fc82c091aafe32ca3a",
+    "report": "../tests/V030-PDF-ACCEPTANCE.json"
+  },
+  "source_validation": {
+    "status": "pass",
+    "original_lexical_shards": 256,
+    "original_lexical_shards_and_semantic_index_byte_identical_to_v020": true,
+    "source_file_count_verified": 25,
+    "new_sources": "Publisher MD5 verified for MULTEXT and README; Apertium original dix/COPYING/AUTHORS upstream Git-blob verified at pinned commit; generated TSV reproduced byte-for-byte; both new browser wrappers match gzip plaintext. Separate notices and no official corpus."
+  },
+  "retrieval": {
+    "initial_held_out": {
+      "in_scope": 22,
+      "target_top1": 7,
+      "target_top3": 14,
+      "out_of_scope": 2,
+      "unrelated_no_match": 0,
+      "browser_cli_parity": 24,
+      "target_top5": 18,
+      "report": "../tests/V030-INITIAL-EVAL.json",
+      "index_sha256": "0a0a3424b1b6d78407cae06bb6586b86589caea1e87092e2ec1d8a41c822bb79"
+    },
+    "first_sample_tuned_regression_before_legacy_fix": {
+      "in_scope": 22,
+      "target_top1": 20,
+      "target_top3": 21,
+      "out_of_scope": 2,
+      "unrelated_no_match": 2,
+      "browser_cli_parity": 24,
+      "target_top5": 21,
+      "report": "../tests/V030-REGRESSION-BEFORE-LEGACY-FIX.json",
+      "index_sha256": "031f2d55fb20f6c7c9bde696f5d4c7db6f8c60abfb639cfdfcdf079d20d1a394"
+    },
+    "new_second_held_out_before_legacy_fix": {
+      "in_scope": 20,
+      "target_top1": 4,
+      "target_top3": 12,
+      "out_of_scope": 2,
+      "unrelated_no_match": 2,
+      "browser_cli_parity": 22,
+      "target_top5": 12,
+      "report": "../tests/V030-FINAL-EVAL-BEFORE-LEGACY-FIX.json",
+      "index_sha256": "031f2d55fb20f6c7c9bde696f5d4c7db6f8c60abfb639cfdfcdf079d20d1a394"
+    },
+    "final_first_sample_regression": {
+      "in_scope": 22,
+      "target_top1": 20,
+      "target_top3": 21,
+      "out_of_scope": 2,
+      "unrelated_no_match": 2,
+      "browser_cli_parity": 24,
+      "target_top5": 21,
+      "report": "../tests/V030-REGRESSION.json",
+      "index_sha256": "5aa4e20e7bce695fa1fe4ab275810caf0f0df19353807ee8e6c561e2766a21ff"
+    },
+    "final_second_sample_recheck": {
+      "in_scope": 20,
+      "target_top1": 4,
+      "target_top3": 12,
+      "out_of_scope": 2,
+      "unrelated_no_match": 2,
+      "browser_cli_parity": 22,
+      "target_top5": 12,
+      "report": "../tests/V030-FINAL-EVAL.json",
+      "index_sha256": "5aa4e20e7bce695fa1fe4ab275810caf0f0df19353807ee8e6c561e2766a21ff"
+    },
+    "caution": "Small deliberately targeted samples, not a population benchmark. Exact intended card is stricter than a related card. First sample used to calibrate, then rerun; second held-out sample first run was not used for tuning. Final repeated second sample tests legacy known-case fix, not independent. Semantic ranking still incomplete: novel prompts about compound conjunctions, foreign-name doubled letters and agreement with a comitative phrase can be missed. Do not equate heuristic ranking with normative authority."
+  },
+  "historical_reports": [
+    "VALIDATION-v011.json",
+    "VALIDATION-v020.json",
+    "INDEPENDENT-EVAL.json",
+    "FORMATTING-ACCEPTANCE.json",
+    "FORMATTING-REGRESSION.json",
+    "FORMATTING-FINAL-EVAL.json"
+  ]
+}
