@@ -1,0 +1,11 @@
+"""Generate separate local browser data wrappers, never merge different licenses."""
+from pathlib import Path
+import json
+ROOT=Path(__file__).resolve().parents[1]/'data'/'supplements'
+for directory,code,files in [('libreoffice-bg','lo',['bg_BG.dic','bg_BG.aff','th_bg_BG_v2.dat','hyph_bg_BG.dic']),('omw-bg','wn',['lemmas-defs.tab']),('frequency-bg','freq',['bg_50k.txt'])]:
+ root=ROOT/directory
+ data={f:(root/f).read_text(encoding='utf-8') for f in files}
+ # Source data stays data: quote all strings, including JS line separators. Each output
+ # inherits the license of its one independent input dataset directory.
+ out='SUPLOAD('+json.dumps(code)+','+json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('\u2028','\\u2028').replace('\u2029','\\u2029')+');\n'
+ (root/'browser.js').write_text(out,encoding='utf-8')

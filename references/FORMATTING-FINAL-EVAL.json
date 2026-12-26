@@ -1,0 +1,1462 @@
+{
+  "scope": "14 fresh unseen natural-language formatting prompts (12 in scope and 2 unrelated), manually targeted without reading retrieval routes, aliases or regression results. Prior QA prompts were not reused. Nonrandom and not a representative benchmark; section matches are broader than exact intended card matches. Negative prompts deliberately outside writing domain.",
+  "tested_sha256": {
+    "START.html": "cf41a76dc082a110c48a715c25c794cc6ecea9c2e070d269838b8ba056958907",
+    "Lexicon.html": "1aaf34d71c3583100c79967ed3a7afabc17b51c141240434ffc0fd258b1608ad",
+    "data/cards.js": "296447a353dbfac3b7522f30baf7409e819f143c14de986b30f88bc7d6bb2dc0",
+    "data/intent.js": "294cfbb778a719e0be87460721436ef4b6328a7c9cb2aaaecd5c6ea5852f0cdc",
+    "data/formatting-scope.js": "3d016d77a64764d1f2c19b04514a497dac24ba6c9dc7673d351ab518dd05320a",
+    "scripts/intent.py": "81d33dd3540afe0e97ca0ed8928e9c45eb733b0a4252ef38998aae6a2a5eff52",
+    "scripts/intent-web.js": "f78aef9dede4c175f02ff62293fc058b7efeca8eb215b6ff389bcfd289cd73ae",
+    "scripts/supplement-web.js": "7e77888325a05bf7f7d5a271f4fbf1f4b067e1db7327098cbc0f1c250ce71d65"
+  },
+  "intent_cases": [
+    {
+      "query": "В едно заглавие има две отделни изречения, свършват ли и двете без пунктуация?",
+      "expected_section": "3083",
+      "expected_card": "layout-heading-multiple",
+      "ranked": [
+        {
+          "id": "layout-heading-multiple",
+          "section": "3083",
+          "score": 36.39,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-heading-period",
+          "section": "3083",
+          "score": 23.96,
+          "confidence": "strong match"
+        },
+        {
+          "id": "clauses",
+          "section": "2100",
+          "score": 11.42,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-numbered-section",
+          "section": "3144",
+          "score": 10.27,
+          "confidence": "strong match"
+        },
+        {
+          "id": "format-cite-author-year",
+          "section": "3506",
+          "score": 10.2,
+          "confidence": "strong match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "layout-heading-multiple",
+        "layout-heading-period",
+        "clauses",
+        "layout-numbered-section",
+        "format-cite-author-year"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "I put the chart number on one line and its description on the next; where should these two lines be aligned?",
+      "expected_section": "3253",
+      "expected_card": "layout-caption-number",
+      "ranked": [
+        {
+          "id": "layout-caption-number",
+          "section": "3253",
+          "score": 30.26,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-diagram-label",
+          "section": "3277",
+          "score": 29.07,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-caption-text",
+          "section": "3253",
+          "score": 22.31,
+          "confidence": "strong match"
+        },
+        {
+          "id": "count",
+          "section": "491",
+          "score": 14.33,
+          "confidence": "strong match"
+        },
+        {
+          "id": "turn",
+          "section": "3520",
+          "score": 13.71,
+          "confidence": "strong match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "layout-caption-number",
+        "layout-diagram-label",
+        "layout-caption-text",
+        "count",
+        "turn"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "Номерираните точки са на един ред, но вторият елемент има свои три подточки. Четливо ли е така?",
+      "expected_section": "3175",
+      "expected_card": "layout-list-consistency",
+      "ranked": [
+        {
+          "id": "layout-list-consistency",
+          "section": "3175",
+          "score": 28.33,
+          "confidence": "strong match"
+        },
+        {
+          "id": "semicolon",
+          "section": "2304",
+          "score": 14.68,
+          "confidence": "strong match"
+        },
+        {
+          "id": "paired",
+          "section": "1947",
+          "score": 14.07,
+          "confidence": "strong match"
+        },
+        {
+          "id": "map-01",
+          "section": "beron.mon.bg",
+          "score": 8.52,
+          "confidence": "possible match"
+        },
+        {
+          "id": "layout-image-key",
+          "section": "3277",
+          "score": 8.42,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "layout-list-consistency",
+        "semicolon",
+        "paired",
+        "map-01",
+        "layout-image-key"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "When I add emphasis to a word from an article quoted verbatim, how do I make clear it is my emphasis, not the writer’s?",
+      "expected_section": "3401",
+      "expected_card": "format-quote-editor",
+      "ranked": [
+        {
+          "id": "format-quote-accuracy",
+          "section": "3319",
+          "score": 31.84,
+          "confidence": "strong match"
+        },
+        {
+          "id": "sound-name",
+          "section": "588",
+          "score": 14.75,
+          "confidence": "strong match"
+        },
+        {
+          "id": "article",
+          "section": "281",
+          "score": 14.35,
+          "confidence": "strong match"
+        },
+        {
+          "id": "format-quote-editor",
+          "section": "3401",
+          "score": 14.06,
+          "confidence": "strong match"
+        },
+        {
+          "id": "action",
+          "section": "3520",
+          "score": 12.99,
+          "confidence": "strong match"
+        }
+      ],
+      "section_rank": 4,
+      "card_rank": 4,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "format-quote-accuracy",
+        "sound-name",
+        "article",
+        "format-quote-editor",
+        "action"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "Подреждам списък на прочетените изследвания; къде поставям труд без посочен автор?",
+      "expected_section": "3486",
+      "expected_card": "format-cite-alpha",
+      "ranked": [
+        {
+          "id": "format-cite-alpha",
+          "section": "3486",
+          "score": 15.47,
+          "confidence": "strong match"
+        },
+        {
+          "id": "article",
+          "section": "281",
+          "score": 9.57,
+          "confidence": "possible match"
+        },
+        {
+          "id": "format-cite-author-year",
+          "section": "3506",
+          "score": 9.51,
+          "confidence": "possible match"
+        },
+        {
+          "id": "bibliography",
+          "section": "3476",
+          "score": 9.46,
+          "confidence": "possible match"
+        },
+        {
+          "id": "format-cite-secondary",
+          "section": "3443",
+          "score": 9.08,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "format-cite-alpha",
+        "article",
+        "format-cite-author-year",
+        "bibliography",
+        "format-cite-secondary"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "What information belongs in the second footnote if I already gave the complete publication details the first time?",
+      "expected_section": "3443",
+      "expected_card": "format-cite-footnotes",
+      "ranked": [
+        {
+          "id": "format-cite-footnotes",
+          "section": "3443",
+          "score": 16.27,
+          "confidence": "strong match"
+        },
+        {
+          "id": "format-cite-time",
+          "section": "3496",
+          "score": 13.38,
+          "confidence": "possible match"
+        },
+        {
+          "id": "footnote-scope",
+          "section": "3709",
+          "score": 10.2,
+          "confidence": "possible match"
+        },
+        {
+          "id": "footnote-quote-scope",
+          "section": "3723",
+          "score": 9.98,
+          "confidence": "possible match"
+        },
+        {
+          "id": "footnote-parenthesis-scope",
+          "section": "3735",
+          "score": 9.67,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "format-cite-footnotes",
+        "format-cite-time",
+        "footnote-scope",
+        "footnote-quote-scope",
+        "footnote-parenthesis-scope"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "След думите на героя има отделно изречение, в което другият човек поклаща глава. Главна буква ли трябва?",
+      "expected_section": "3520",
+      "expected_card": "dialog-action-diagnostic",
+      "ranked": [
+        {
+          "id": "dialog-new-thought",
+          "section": "3520",
+          "score": 12.38,
+          "confidence": "strong match"
+        },
+        {
+          "id": "tag",
+          "section": "3520",
+          "score": 12.02,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-list-grammar",
+          "section": "3175",
+          "score": 11.43,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-numbered-section",
+          "section": "3144",
+          "score": 10.16,
+          "confidence": "strong match"
+        },
+        {
+          "id": "polite",
+          "section": "566",
+          "score": 9.99,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": null,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "dialog-new-thought",
+        "tag",
+        "layout-list-grammar",
+        "layout-numbered-section",
+        "polite"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "My narrator is in the third person but the sentence sounds like the heroine is thinking to herself. Is that a spoken quotation?",
+      "expected_section": "3566",
+      "expected_card": "thought",
+      "ranked": [
+        {
+          "id": "interrupt",
+          "section": "3520",
+          "score": 22.38,
+          "confidence": "strong match"
+        },
+        {
+          "id": "thought",
+          "section": "3566",
+          "score": 18.6,
+          "confidence": "strong match"
+        },
+        {
+          "id": "action",
+          "section": "3520",
+          "score": 14.87,
+          "confidence": "strong match"
+        },
+        {
+          "id": "turn",
+          "section": "3520",
+          "score": 11.21,
+          "confidence": "strong match"
+        },
+        {
+          "id": "elision",
+          "section": "3027",
+          "score": 10.14,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 2,
+      "card_rank": 2,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "interrupt",
+        "thought",
+        "action",
+        "turn",
+        "elision"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "Пиесата преминава към друг час и място, указанието е за цялата сцена, а не само за един актьор.",
+      "expected_section": "3581",
+      "expected_card": "stage-setting",
+      "ranked": [
+        {
+          "id": "stage",
+          "section": "3581",
+          "score": 38.96,
+          "confidence": "strong match"
+        },
+        {
+          "id": "stage-setting",
+          "section": "3581",
+          "score": 33.73,
+          "confidence": "strong match"
+        },
+        {
+          "id": "stage-manner",
+          "section": "3581",
+          "score": 21.58,
+          "confidence": "strong match"
+        },
+        {
+          "id": "stage-middle-end",
+          "section": "3581",
+          "score": 19.35,
+          "confidence": "strong match"
+        },
+        {
+          "id": "yat",
+          "section": "120",
+          "score": 9.17,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 2,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "stage",
+        "stage-setting",
+        "stage-manner",
+        "stage-middle-end",
+        "yat"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "In a quiz, the stem is missing its final piece and the answers finish that statement; do I use a colon?",
+      "expected_section": "3608",
+      "expected_card": "test-stem",
+      "ranked": [
+        {
+          "id": "test-stem",
+          "section": "3608",
+          "score": 18.85,
+          "confidence": "strong match"
+        },
+        {
+          "id": "indirect",
+          "section": "2166",
+          "score": 16.69,
+          "confidence": "strong match"
+        },
+        {
+          "id": "elision",
+          "section": "3027",
+          "score": 9.42,
+          "confidence": "possible match"
+        },
+        {
+          "id": "layout-epigraph",
+          "section": "3125",
+          "score": 8.08,
+          "confidence": "possible match"
+        },
+        {
+          "id": "free-indirect-colon",
+          "section": "3566",
+          "score": 7.89,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "test-stem",
+        "indirect",
+        "elision",
+        "layout-epigraph",
+        "free-indirect-colon"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "Краят на изречението е в скоби, в тях има възклицание. Трябва ли точка след затварянето?",
+      "expected_section": "3676",
+      "expected_card": "parenthesis-internal-tone",
+      "ranked": [
+        {
+          "id": "parenthesis",
+          "section": "3676",
+          "score": 34.16,
+          "confidence": "strong match"
+        },
+        {
+          "id": "parenthesis-internal-tone",
+          "section": "3676",
+          "score": 26.68,
+          "confidence": "strong match"
+        },
+        {
+          "id": "parenthesis-citation",
+          "section": "3676",
+          "score": 21.96,
+          "confidence": "strong match"
+        },
+        {
+          "id": "format-quote-period",
+          "section": "3330",
+          "score": 12.82,
+          "confidence": "strong match"
+        },
+        {
+          "id": "quote-dual-sign",
+          "section": "3647",
+          "score": 12.13,
+          "confidence": "strong match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 2,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "parenthesis",
+        "parenthesis-internal-tone",
+        "parenthesis-citation",
+        "format-quote-period",
+        "quote-dual-sign"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "My footnote relates to a single expression inside a passage I am quoting, not the source of the quotation. Where should its number go?",
+      "expected_section": "3723",
+      "expected_card": "footnote-quote-scope",
+      "ranked": [
+        {
+          "id": "format-quote-source",
+          "section": "3302",
+          "score": 18.67,
+          "confidence": "strong match"
+        },
+        {
+          "id": "footnote-scope",
+          "section": "3709",
+          "score": 16.62,
+          "confidence": "strong match"
+        },
+        {
+          "id": "bibliography",
+          "section": "3476",
+          "score": 14.05,
+          "confidence": "strong match"
+        },
+        {
+          "id": "footnote-quote-scope",
+          "section": "3723",
+          "score": 14.01,
+          "confidence": "strong match"
+        },
+        {
+          "id": "citation",
+          "section": "2709",
+          "score": 13.5,
+          "confidence": "strong match"
+        }
+      ],
+      "section_rank": 4,
+      "card_rank": 4,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "format-quote-source",
+        "footnote-scope",
+        "bibliography",
+        "footnote-quote-scope",
+        "citation"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "What capacity battery is needed to power a refrigerator for six hours?",
+      "expected_section": null,
+      "expected_card": null,
+      "ranked": [],
+      "section_rank": null,
+      "card_rank": null,
+      "negative_rejected": true,
+      "browser_ranked_ids": [],
+      "browser_cli_parity": true,
+      "browser_no_match_caveat": true
+    },
+    {
+      "query": "защо зелените домати не узряват в оранжерията през зимата",
+      "expected_section": null,
+      "expected_card": null,
+      "ranked": [
+        {
+          "id": "layout-epigraph",
+          "section": "3125",
+          "score": 3.45,
+          "confidence": "possible match"
+        },
+        {
+          "id": "layout-heading-multiple",
+          "section": "3083",
+          "score": 3.45,
+          "confidence": "possible match"
+        },
+        {
+          "id": "layout-caption-text",
+          "section": "3253",
+          "score": 3.41,
+          "confidence": "possible match"
+        },
+        {
+          "id": "format-quote-omission",
+          "section": "3401",
+          "score": 3.09,
+          "confidence": "possible match"
+        },
+        {
+          "id": "footnote-parenthesis-scope",
+          "section": "3735",
+          "score": 3.06,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": null,
+      "card_rank": null,
+      "negative_rejected": false,
+      "browser_ranked_ids": [
+        "layout-epigraph",
+        "layout-heading-multiple",
+        "layout-caption-text",
+        "format-quote-omission",
+        "footnote-parenthesis-scope"
+      ],
+      "browser_cli_parity": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "CLI section 3080 contains 73 mapped unique cards with overview first",
+      "passed": true,
+      "details": {
+        "count": 73,
+        "first": "formatting-map"
+      }
+    },
+    {
+      "name": "CLI full URL section request is equivalent",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Direct file opening uses Ask by idea by default",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Top-level expanded lexicon navigation is discoverable",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All 14 offline Ask cases return the same ranked IDs in CLI and browser",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START.html exact 3080 scope matches full CLI order and overview first",
+      "passed": true,
+      "details": {
+        "count": 73,
+        "first": "Как да оформя текст на български?"
+      }
+    },
+    {
+      "name": "START.html full official URL works offline",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START.html narrow screen does not overflow horizontally",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon quick buttons distinguish affix and frequency requests",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Six Lexicon.html modes render expected result content offline",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon.html narrow screen does not overflow horizontally",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "No HTTP(S) requests attempted in browser session",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "No uncaught JavaScript page errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "No JavaScript console errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "No failed resource requests in browser session",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "lexicon_modes": [
+    {
+      "mode": "synonyms",
+      "query": "красив",
+      "expected_substring": "красив",
+      "count": 4,
+      "status": "4 резултата / results. Select the sense and register before replacing a word.",
+      "first_results": [
+        "красив",
+        "красив",
+        "красив"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "define",
+      "query": "остров",
+      "expected_substring": "остров",
+      "count": 1,
+      "status": "1 резултата / results. Exact lexical and simple keyword search here; use the Python/MCP adapter for fuzzy Bulgarian concept lookup.",
+      "first_results": [
+        "остров"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "spelling",
+      "query": "книгите",
+      "expected_substring": "книга",
+      "count": 1,
+      "status": "1 резултата / results. Attestation or suffix evidence, not official spelling.",
+      "first_results": [
+        "книга"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "affix",
+      "query": "книга",
+      "expected_substring": "книги",
+      "count": 1,
+      "status": "1 резултата / results. Generated suffix forms, not complete labeled paradigms.",
+      "first_results": [
+        "книга"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "hyphen",
+      "query": "литература",
+      "expected_substring": "–",
+      "count": 4,
+      "status": "4 резултата / results. Candidate line breaks, not phonetic syllabification.",
+      "first_results": [
+        "ли–тература",
+        "лите–ратура",
+        "литера–тура"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "frequency",
+      "query": "книга",
+      "expected_substring": "rank",
+      "count": 1,
+      "status": "1 резултата / results. Historical subtitle usage, not literary norm or grammatical validity.",
+      "first_results": [
+        "книга"
+      ],
+      "passed": true
+    }
+  ],
+  "browser_version": "158.0.8127.0",
+  "metrics": {
+    "in_scope": 12,
+    "section_top1": 9,
+    "section_top3": 10,
+    "target_card_top1": 6,
+    "target_card_top3": 9,
+    "out_of_scope": 2,
+    "unrelated_no_match": 1,
+    "browser_cli_rank_parity": 14,
+    "browser_offline_mode": true
+  },
+  "caveat": "Semantic ranking provides candidates, not an assurance of correct linguistic advice. Manual targets can be ambiguous; source section rank is a permissive criterion (a related card under the same official URL can still fail the exact user need). Negative rejections are not guaranteed. Supplemental lexical sources are descriptive, not official. Browser screenshots checked separately.",
+  "status": "pass",
+  "pdf_review": {
+    "pdf_sha256": "44763090bee91ebfff31f039536bb03ba3977897b182c9277f7f228ac216bfe8",
+    "pages": 55,
+    "card_count": 108,
+    "unique_card_outline_entries": 108,
+    "card_outline_mismatches": [],
+    "missing_official_card_links": [],
+    "outline_entries": 114,
+    "bad_outline_destinations": [],
+    "link_count": 141,
+    "offpage_link_rectangles": [],
+    "word_boundary_violations": [],
+    "no_text_pages": [],
+    "replacement_characters": 0,
+    "selected_visual_pages": [
+      1,
+      19,
+      22,
+      25,
+      30,
+      32,
+      34,
+      39,
+      47,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "page_geometry": [
+      {
+        "page": 1,
+        "words": 153,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 0
+      },
+      {
+        "page": 2,
+        "words": 163,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 4
+      },
+      {
+        "page": 3,
+        "words": 177,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 4,
+        "words": 203,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 5,
+        "words": 150,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 6,
+        "words": 167,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 7,
+        "words": 160,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 8,
+        "words": 161,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 9,
+        "words": 157,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 10,
+        "words": 176,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 4
+      },
+      {
+        "page": 11,
+        "words": 148,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 12,
+        "words": 148,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 13,
+        "words": 150,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 14,
+        "words": 170,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 15,
+        "words": 187,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 16,
+        "words": 140,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 17,
+        "words": 153,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 18,
+        "words": 159,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 19,
+        "words": 157,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 20,
+        "words": 181,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 21,
+        "words": 167,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 22,
+        "words": 183,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 23,
+        "words": 181,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 24,
+        "words": 158,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 25,
+        "words": 178,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 26,
+        "words": 168,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 27,
+        "words": 199,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 28,
+        "words": 168,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 29,
+        "words": 158,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 30,
+        "words": 200,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 31,
+        "words": 178,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 32,
+        "words": 177,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 33,
+        "words": 173,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 34,
+        "words": 226,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 35,
+        "words": 180,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 36,
+        "words": 181,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 37,
+        "words": 172,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 38,
+        "words": 189,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 39,
+        "words": 181,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 40,
+        "words": 163,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 41,
+        "words": 155,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 42,
+        "words": 109,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 1
+      },
+      {
+        "page": 43,
+        "words": 176,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 44,
+        "words": 158,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 45,
+        "words": 166,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 46,
+        "words": 174,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 47,
+        "words": 175,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 48,
+        "words": 161,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 49,
+        "words": 95,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 1
+      },
+      {
+        "page": 50,
+        "words": 205,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 7
+      },
+      {
+        "page": 51,
+        "words": 210,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 7
+      },
+      {
+        "page": 52,
+        "words": 239,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 7
+      },
+      {
+        "page": 53,
+        "words": 155,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 4
+      },
+      {
+        "page": 54,
+        "words": 165,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 0
+      },
+      {
+        "page": 55,
+        "words": 172,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 4
+      }
+    ],
+    "structural_pass": true,
+    "visual_observations": "All 55 pages passed word-boundary, valid outline destination and exact per-card source-link checks. Rendered example-heavy pages 1, 19, 22, 25, 30, 32, 34, 39 and 47 were pixel-identical to earlier visually inspected samples. Fresh visual inspection of changed coverage pages 50–53 and end pages 54–55 confirmed legibility, no clipping, and revised 25th scope map item with 73 mapped notes. Epigraph, multi-line examples, lists, tables, citation and footnote layout retain formatting."
+  },
+  "visual_review": "Final desktop START shows top-level expanded Lexicon link and 73 results; final Lexicon labels both forms and frequency quick controls distinctly. Browser layout/no overflow checks passed. Source link arrow may not render in test browser’s stripped font environment; no loss of readable source label."
+}

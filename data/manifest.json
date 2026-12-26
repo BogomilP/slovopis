@@ -9,11 +9,38 @@
     "wiktionary_ipa_records": 52130,
     "wiktionary_headword_strings": 56049,
     "reverse_surface_keys": 220214,
-    "original_cards": 44
+    "original_cards": 108,
+    "topic_map_entries": 25,
+    "formatting_scope_cards": 73,
+    "formatting_new_cards": 64,
+    "formatting_direct_link_pages": 30,
+    "formatting_additional_child_pages": 5
   },
   "official_beron_full_pages_offline": 0,
   "kaikki_raw_sha256": "eff1e84e80fb566ac1a350915ed24b0473b7cf39914efe50ecc3f13eac99cb5b",
   "unimorph_raw_sha256": "bccdd8b4e279e1aa75c8c4667711270289fe15cf6b3c7ecde244a04eca126727",
   "unimorph_commit": "b60b78dbf1d65867419a260e91ca213dc355c2f3",
-  "authority": "Open third-party lexical evidence + original usage notes. Not an official БЕРОН mirror."
+  "authority": "Open third-party lexical evidence + original usage notes. Not an official БЕРОН mirror.",
+  "version": "0.2.0",
+  "supplements_manifest": "data/supplements/manifest.json",
+  "supplements": {
+    "libreoffice-bg": {
+      "spelling_dictionary_rows": 78238,
+      "suffix_groups": 26,
+      "suffix_rules": 1626,
+      "hyphenation_patterns": 6622,
+      "thesaurus_headwords": 22889,
+      "synonym_groups": 51763,
+      "synonym_slots": 208935
+    },
+    "omw-bg": {
+      "synset_ids": 4959,
+      "lemma_rows": 8936,
+      "bulgarian_definition_rows": 4969,
+      "excluded_example_rows": 14473
+    },
+    "frequency-bg": {
+      "token_rows": 50000
+    }
+  }
 }

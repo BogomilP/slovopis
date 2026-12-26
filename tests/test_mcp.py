@@ -70,7 +70,7 @@ class TestMCP(unittest.TestCase):
         self.assertEqual(c.request('ping')['result'],{})
         tools=c.request('tools/list')['result']['tools']
         names={t['name'] for t in tools}
-        self.assertEqual(names,{'bg_ask','bg_meaning','bg_rules','bg_section','bg_word','bg_forms','bg_topics','bg_stats'})
+        self.assertEqual(names,{'bg_ask','bg_meaning','bg_rules','bg_section','bg_word','bg_forms','bg_topics','bg_stats','bg_spelling','bg_affix_forms','bg_synonyms','bg_define_bg','bg_hyphenate','bg_frequency'})
         self.assertTrue(all(t['annotations']['readOnlyHint'] and not t['annotations']['openWorldHint'] for t in tools))
         self.assertNotIn('bg_docs',names)
         self.assertEqual(c.request('initialize',{'protocolVersion':'2025-06-18'})['error']['code'],-32600)
@@ -115,6 +115,15 @@ class TestMCP(unittest.TestCase):
         c=self.client()
         p=self.payload(c.call('bg_meaning',query='book',limit=3))
         self.assertTrue(p['items'])
+    def test_open_supplement(self):
+        c=self.client()
+        for tool,q,license in [('bg_spelling','книгите','GPL-2.0-only'),('bg_affix_forms','книга','GPL-2.0-only'),('bg_synonyms','красив','GPL-2.0-only'),('bg_define_bg','остров','CC BY 3.0'),('bg_hyphenate','литература','GPL-2.0-only'),('bg_frequency','книга','CC BY-SA 3.0')]:
+            with self.subTest(tool=tool):
+                p=self.payload(c.call(tool,query=q))
+                self.assertTrue(p['items'])
+                self.assertEqual(p['items'][0]['provenance']['license'],license)
+                self.assertFalse(p['items'][0]['provenance']['official_beron'])
+        self.assertEqual(self.payload(c.call('bg_spelling',query='../../script'))['items'],[])
     def test_argument_validation(self):
         c=self.client()
         for name,args in [('bg_word',{'query':None}),('bg_word',{}),('bg_word',{'query':42}),('bg_word',{'query':' '}),('bg_word',{'query':'x'*513}),('bg_word',{'query':'\x00'}),('bg_word',{'query':'книга','offset':True}),('bg_word',{'query':'книга','offset':-1}),('bg_word',{'query':'книга','offset':1000001}),('bg_word',{'query':'книга','limit':26}),('bg_word',{'query':'книга','limit':False}),('bg_stats',{'query':'--help'}),('bg_docs',{'query':'anything'}),('bg_word',{'query':'книга','path':'/etc/passwd'}),('shell',{}),('bg_word',[])]:

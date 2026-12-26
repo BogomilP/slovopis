@@ -55,8 +55,8 @@
   },
   {
     "title": "10 · Пренасяне / line breaks",
-    "coverage": "online pointer",
-    "detail": "Примерна официална страница за пренасяне при й между гласна и съгласна; не е местно ръководство по сричкопренасяне.",
+    "coverage": "official pointer + open hyphenation patterns",
+    "detail": "Отделна справка за възможно пренасяне от отворени модели на LibreOffice: hyphenate, bg_hyphenate. Няма пълно официално ръководство или надеждна фонетична сричковка.",
     "url": "https://beron.mon.bg/rechnik/1758"
   },
   {
@@ -79,32 +79,32 @@
   },
   {
     "title": "14 · Пунктуационни комбинации / paired signs",
-    "coverage": "selected notes",
-    "detail": "parenthesis и question-exclaim. За кавички с други крайни знаци виж и официалния раздел.",
+    "coverage": "expanded original notes",
+    "detail": "Авторски бележки за кавички, скоби, индекси, въпросителен знак, удивителен знак и многоточие в text-formatting desk. Не са всички оригинални подточки и примери.",
     "url": "https://beron.mon.bg/rechnik/3647"
   },
   {
     "title": "15 · Реплики и думи на разказвача / direct speech",
-    "coverage": "section 131: practical coverage, original examples",
-    "detail": "turn, tag, interrupt, action покриват смяна на говорител, въведение, авторово пояснение, прекъсване, отделно действие и възможност за цитиране.",
+    "coverage": "expanded original dialogue notes",
+    "detail": "Девет авторски карти за нов говорител, авторово пояснение, прекъсване, запетая, действие, интонация и цитирана реплика. section 3520.",
     "url": "https://beron.mon.bg/rechnik/3520"
   },
   {
     "title": "16 · Мисли и сценично слово / fiction",
-    "coverage": "selected notes",
-    "detail": "thought и stage. Не всички видове ремарки и сценични указания са разгледани.",
+    "coverage": "expanded original fiction notes",
+    "detail": "Местни бележки за полупряка и косвена реч, сценични ремарки, персонажи и указания. Не са пълни официални правила.",
     "url": "https://beron.mon.bg/rechnik/3566"
   },
   {
     "title": "17 · Цитиране и библиография / scholarly writing",
-    "coverage": "selected notes",
-    "detail": "citation и bibliography; тук няма пълно ръководство за библиографско описание.",
+    "coverage": "expanded original citation notes",
+    "detail": "Местни бележки за точно цитиране, знак накрая, редакторска намеса, поезия, източници, бележки и библиографски списъци.",
     "url": "https://beron.mon.bg/rechnik/3476"
   },
   {
     "title": "18 · Оформление на задачи / tests",
-    "coverage": "online pointer",
-    "detail": "Официална страница за задачи с избираем отговор. Няма местна глава.",
+    "coverage": "expanded original test-formatting notes",
+    "detail": "Карти за разполагане на варианти, отрицание в условието, пунктуация и главна/малка буква; официална справка за допълнителните случаи.",
     "url": "https://beron.mon.bg/rechnik/3608"
   },
   {
@@ -118,5 +118,35 @@
     "coverage": "online pointer",
     "detail": "Динамичната рубрика на началната страница не е архивирана и не се обновява автоматично.",
     "url": "https://beron.mon.bg/"
+  },
+  {
+    "title": "21 · Лексикални алтернативи / synonyms",
+    "coverage": "open data",
+    "url": "https://github.com/LibreOffice/dictionaries/tree/612bdcc5364508e3fb7795c9b95559ca6e328570/bg_BG",
+    "detail": "22 889 заглавни форми / 51 763 групи в OOo-thes-bg. Синонимите са по значения, не непременно взаимозаменяеми. GPL-2.0-only."
+  },
+  {
+    "title": "22 · Български тълкувания / WordNet",
+    "coverage": "open data",
+    "url": "https://omwn.org/omw1.html",
+    "detail": "4 959 синсета, 8 936 лемни връзки и 4 969 български тълкувания. CC BY 3.0. Не са официални записи."
+  },
+  {
+    "title": "23 · Правописни свидетелства / spelling and forms",
+    "coverage": "open data",
+    "url": "https://github.com/LibreOffice/dictionaries/tree/612bdcc5364508e3fb7795c9b95559ca6e328570/bg_BG",
+    "detail": "78 238 речникови реда и 1 626 наставъчни правила. Непълна проверка на нормата; липса не е доказателство за грешка."
+  },
+  {
+    "title": "24 · Честота / frequency",
+    "coverage": "open corpus aggregate",
+    "url": "https://github.com/hermitdave/FrequencyWords/blob/cdd980291e6cd9ab0e5b3b78b0fe1d1f64385c23/content/2018/bg/bg_50k.txt",
+    "detail": "50 000 честотни токена от субтитри, не балансиран корпус за литературния език. Лиценз CC BY-SA 3.0 за фиксираната версия."
+  },
+  {
+    "title": "25 · Оформяне на текст / text formatting",
+    "coverage": "73 mapped original notes",
+    "url": "https://beron.mon.bg/rechnik/3080",
+    "detail": "Всички 30 непосредствено свързани страници и 5 по-дълбоки страници са свързани с оригинални практически бележки. section 3080 дава пълния местен подбор. Не е пълна транскрипция на нормата."
   }
 ]

@@ -1,0 +1,4 @@
+# Preserve exact UTF-8 data and source bytes, including upstream CRLF files.
+# The release's integrity manifest must work on Windows and POSIX checkouts.
+* -text
+*.pdf binary

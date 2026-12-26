@@ -1,0 +1,642 @@
+[
+  {
+    "groups": [
+      [
+        "motto",
+        "epigraph",
+        "epigraphs",
+        "мото",
+        "епиграф*"
+      ]
+    ],
+    "targets": [
+      "layout-epigraph"
+    ],
+    "boost": 22
+  },
+  {
+    "groups": [
+      [
+        "heading*",
+        "headline*",
+        "title*",
+        "заглав*"
+      ],
+      [
+        "punctuation",
+        "fullstop",
+        "period",
+        "point",
+        "question",
+        "въпрос*",
+        "точк*",
+        "пунктуац*",
+        "dot",
+        "stop"
+      ]
+    ],
+    "targets": [
+      "layout-heading-period",
+      "layout-heading-multiple"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "chapter*",
+        "section*",
+        "глав*",
+        "раздел*"
+      ],
+      [
+        "number*",
+        "numeral*",
+        "номер*",
+        "числ*"
+      ],
+      [
+        "title*",
+        "heading*",
+        "заглав*"
+      ]
+    ],
+    "targets": [
+      "layout-numbered-section"
+    ],
+    "boost": 25
+  },
+  {
+    "groups": [
+      [
+        "paragraph*",
+        "абзац*"
+      ],
+      [
+        "line*",
+        "new",
+        "ред*",
+        "пренос*"
+      ]
+    ],
+    "targets": [
+      "layout-paragraph-flow",
+      "layout-inline-heading"
+    ],
+    "boost": 15
+  },
+  {
+    "groups": [
+      [
+        "list*",
+        "bullet*",
+        "рубрик*",
+        "подрубри*",
+        "спис*",
+        "подточ*"
+      ],
+      [
+        "nest*",
+        "sub*",
+        "indent*",
+        "подни*",
+        "влож*",
+        "подточ*"
+      ]
+    ],
+    "targets": [
+      "layout-list-consistency"
+    ],
+    "boost": 22
+  },
+  {
+    "groups": [
+      [
+        "list*",
+        "bullet*",
+        "спис*",
+        "рубрик*",
+        "избро*"
+      ],
+      [
+        "colon",
+        "introduc*",
+        "intro",
+        "двоеточ*",
+        "въвеж*"
+      ]
+    ],
+    "targets": [
+      "layout-list-intro"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "graphic*",
+        "chart*",
+        "figure*",
+        "diagram*",
+        "caption*",
+        "график*",
+        "диаграм*",
+        "надпис*",
+        "фигур*",
+        "снимк*",
+        "picture*",
+        "photo*",
+        "image*",
+        "illustrat*",
+        "рисунк*",
+        "изображен*"
+      ],
+      [
+        "label*",
+        "caption*",
+        "number*",
+        "title*",
+        "означ*",
+        "номер*",
+        "заглав*",
+        "надпис*",
+        "stop",
+        "period",
+        "dot",
+        "punctuation",
+        "описан*",
+        "точк*",
+        "пояснен*"
+      ]
+    ],
+    "targets": [
+      "layout-caption-number",
+      "layout-caption-text",
+      "layout-diagram-label"
+    ],
+    "boost": 20
+  },
+  {
+    "groups": [
+      [
+        "quote*",
+        "quotation*",
+        "citation*",
+        "цитат*",
+        "цитиран*",
+        "чужд*"
+      ],
+      [
+        "archaic*",
+        "historic*",
+        "spelling",
+        "verbatim",
+        "faithful*",
+        "архаич*",
+        "историчес*",
+        "правопис*",
+        "дослов*"
+      ]
+    ],
+    "targets": [
+      "format-quote-accuracy"
+    ],
+    "boost": 23
+  },
+  {
+    "groups": [
+      [
+        "quote*",
+        "quotation*",
+        "citation*",
+        "цитат*",
+        "цитиран*",
+        "чужд*"
+      ],
+      [
+        "omission*",
+        "omit*",
+        "shorten*",
+        "skip*",
+        "пропус*",
+        "съкращ*",
+        "изпус*"
+      ]
+    ],
+    "targets": [
+      "format-quote-omission"
+    ],
+    "boost": 20
+  },
+  {
+    "groups": [
+      [
+        "quote*",
+        "quotation*",
+        "citation*",
+        "цитат*",
+        "цитиран*",
+        "чужд*"
+      ],
+      [
+        "edit*",
+        "annotat*",
+        "editorial",
+        "added",
+        "пояснен*",
+        "добав*",
+        "редактор*",
+        "подчерта*"
+      ]
+    ],
+    "targets": [
+      "format-quote-editor",
+      "format-quote-omission"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "quote*",
+        "quotation*",
+        "quotationmark*",
+        "кавичк*",
+        "цитат*",
+        "цитиран*"
+      ],
+      [
+        "question",
+        "exclamation",
+        "въпрос*",
+        "удивител*"
+      ],
+      [
+        "period",
+        "ends",
+        "end",
+        "punctuation",
+        "точк*",
+        "кра*",
+        "завърш*"
+      ]
+    ],
+    "targets": [
+      "quote-dual-sign",
+      "format-quote-mixed-signs",
+      "quote-scope"
+    ],
+    "boost": 21
+  },
+  {
+    "groups": [
+      [
+        "parenthes*",
+        "bracket*",
+        "скоба",
+        "скоби",
+        "скобите"
+      ],
+      [
+        "question",
+        "exclamation",
+        "period",
+        "въпрос*",
+        "удивител*",
+        "точк*"
+      ]
+    ],
+    "targets": [
+      "parenthesis-internal-tone",
+      "parenthesis"
+    ],
+    "boost": 18
+  },
+  {
+    "groups": [
+      [
+        "footnote*",
+        "superscript*",
+        "index",
+        "индекс*",
+        "бележк*"
+      ],
+      [
+        "sentence*",
+        "assertion*",
+        "statement*",
+        "изречен*",
+        "твърден*"
+      ]
+    ],
+    "targets": [
+      "footnote-scope"
+    ],
+    "boost": 17
+  },
+  {
+    "groups": [
+      [
+        "bibliograph*",
+        "reference*",
+        "list",
+        "библиограф*",
+        "литератур*",
+        "източниц*"
+      ],
+      [
+        "alphabet*",
+        "surname*",
+        "family",
+        "азбуч*",
+        "фамил*"
+      ]
+    ],
+    "targets": [
+      "format-cite-alpha"
+    ],
+    "boost": 20
+  },
+  {
+    "groups": [
+      [
+        "stage",
+        "script*",
+        "screenplay*",
+        "теат*",
+        "сценар*",
+        "пиес*",
+        "ремарк*"
+      ],
+      [
+        "direction*",
+        "actor*",
+        "character*",
+        "указан*",
+        "актьор*",
+        "персонаж*"
+      ]
+    ],
+    "targets": [
+      "stage-manner",
+      "stage-middle-end",
+      "stage-setting",
+      "stage"
+    ],
+    "boost": 14
+  },
+  {
+    "groups": [
+      [
+        "multiple",
+        "choice",
+        "option*",
+        "тест*",
+        "отговор*"
+      ],
+      [
+        "option*",
+        "answers",
+        "choice",
+        "тест*",
+        "отговор*"
+      ]
+    ],
+    "targets": [
+      "test-options",
+      "test-answer-shape"
+    ],
+    "boost": 12
+  },
+  {
+    "groups": [
+      [
+        "verse*",
+        "poetry",
+        "poem*",
+        "стих*",
+        "лирич*"
+      ],
+      [
+        "quote*",
+        "quotation*",
+        "prose",
+        "цитат*",
+        "цитиран*",
+        "проза*"
+      ]
+    ],
+    "targets": [
+      "format-quote-poetry"
+    ],
+    "boost": 20
+  },
+  {
+    "groups": [
+      [
+        "format*",
+        "typeset*",
+        "оформ*",
+        "формат*",
+        "типограф*"
+      ],
+      [
+        "text",
+        "manuscript*",
+        "book*",
+        "текст*",
+        "ръкопис*",
+        "книг*"
+      ]
+    ],
+    "targets": [
+      "formatting-map"
+    ],
+    "boost": 12
+  },
+  {
+    "groups": [
+      [
+        "subtitle*",
+        "subheading*",
+        "подзаглав*"
+      ]
+    ],
+    "targets": [
+      "layout-subtitle"
+    ],
+    "boost": 22
+  },
+  {
+    "groups": [
+      [
+        "author*",
+        "writer*",
+        "писател*",
+        "автор*"
+      ],
+      [
+        "title*",
+        "heading*",
+        "headline*",
+        "заглав*",
+        "подзаглав*"
+      ],
+      [
+        "below",
+        "under",
+        "second",
+        "пояснен*",
+        "втори*",
+        "под"
+      ]
+    ],
+    "targets": [
+      "layout-subtitle"
+    ],
+    "boost": 22
+  },
+  {
+    "groups": [
+      [
+        "picture*",
+        "photo*",
+        "image*",
+        "illustrat*",
+        "caption*",
+        "снимк*",
+        "рисунк*",
+        "изображен*"
+      ],
+      [
+        "period",
+        "dot",
+        "stop",
+        "punctuation",
+        "точк*",
+        "препинател*"
+      ]
+    ],
+    "targets": [
+      "layout-caption-text"
+    ],
+    "boost": 30
+  },
+  {
+    "groups": [
+      [
+        "remove*",
+        "omit*",
+        "skip*",
+        "cut",
+        "shorten*",
+        "пропус*",
+        "изпус*",
+        "съкращ*"
+      ],
+      [
+        "writer*",
+        "author*",
+        "another",
+        "source",
+        "чужд*",
+        "автор*",
+        "писател*",
+        "източник*"
+      ]
+    ],
+    "targets": [
+      "format-quote-omission"
+    ],
+    "boost": 25
+  },
+  {
+    "groups": [
+      [
+        "subpoint*",
+        "subitem*",
+        "number*",
+        "numeral*",
+        "подточ*",
+        "подрубрик*",
+        "цифр*",
+        "номерац*"
+      ],
+      [
+        "space*",
+        "spacing",
+        "интервал*",
+        "шпац*"
+      ]
+    ],
+    "targets": [
+      "layout-list-marker"
+    ],
+    "boost": 30
+  },
+  {
+    "groups": [
+      [
+        "list*",
+        "bullet*",
+        "items",
+        "точк*",
+        "рубрик*",
+        "спис*"
+      ],
+      [
+        "lowercase",
+        "capital*",
+        "букв*",
+        "малка"
+      ],
+      [
+        "phrase*",
+        "continu*",
+        "part*",
+        "продълж*",
+        "част",
+        "предход*"
+      ]
+    ],
+    "targets": [
+      "layout-list-grammar"
+    ],
+    "boost": 16
+  },
+  {
+    "groups": [
+      [
+        "test*",
+        "question*",
+        "option*",
+        "answer*",
+        "тест*",
+        "отговор*",
+        "условие*"
+      ],
+      [
+        "not",
+        "except",
+        "negative",
+        "negation",
+        "не",
+        "изключ*",
+        "отриц*"
+      ],
+      [
+        "bold",
+        "emphasis",
+        "underline",
+        "highlight*",
+        "подчерта*",
+        "откро*",
+        "удебел*"
+      ]
+    ],
+    "targets": [
+      "test-negative"
+    ],
+    "boost": 25
+  }
+]

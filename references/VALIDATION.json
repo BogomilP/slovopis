@@ -1,367 +1,74 @@
 {
-  "checks_passed": 74,
-  "passed": [
-    "All 256 lexical shards parse; word records and senses match source",
-    "All source UniMorph rows and lemmas retained",
-    "Retained Wiktionary table row and reverse-key counts",
-    "Private corpus ships empty",
-    "Word, inflected form and provenance",
-    "Original headword and forms",
-    "Dynamic lookup returns all homographic entries",
-    "Capitalization and combining acute search",
-    "Distinction и/й/ѝ, combining grave, NFC",
-    "Negative result does not imply misspelling",
-    "Three requested scope records, four direct-speech cards",
-    "Rule search and offline topic matrix",
-    "Streamed JSONL complete",
-    "CLI concept acceptance: when do I put the long version of the article on a masculine noun",
-    "CLI concept acceptance: punctuation when someone speaks",
-    "CLI concept acceptance: how to write compound expressions",
-    "CLI concept acceptance: пълната форма на думата след глагол",
-    "CLI concept acceptance: quasars neutrinos",
-    "CLI concept candidates include relevance evidence and provenance",
-    "CLI reverse meaning lookup: суша заобиколена от вода",
-    "CLI meaning evidence marked descriptive and sourced: суша заобиколена от вода",
-    "CLI reverse meaning lookup: land surrounded by water",
-    "CLI meaning evidence marked descriptive and sourced: land surrounded by water",
-    "CLI reverse meaning lookup: zzzzzzzzzzzzzzzzzzzz",
-    "CLI meaning evidence marked descriptive and sourced: zzzzzzzzzzzzzzzzzzzz",
-    "Local import with source/locator, hash and idempotence",
-    "Private overlay is created separately and baseline remains byte-identical",
-    "Imported HTML only indexed as text",
-    "Malformed import rejected atomically",
-    "All 44 card IDs in PDF selectable text",
-    "All PDF pages fit, have text and clicking source links is optional",
-    "All PDF word bounding boxes stay in page margins",
-    "Ask by idea is default UI",
-    "Offline browser and CLI semantic rank parity: when do I put the long version of the article on a masculine noun",
-    "Offline browser and CLI semantic rank parity: punctuation when someone speaks",
-    "Offline browser and CLI semantic rank parity: how to write compound expressions",
-    "Offline browser and CLI semantic rank parity: пълната форма на думата след глагол",
-    "Offline browser and CLI semantic rank parity: quasars neutrinos",
-    "Offline browser explicit no-match message",
-    "Offline browser and CLI semantic rank parity: does each speaker start a separate paragraph",
-    "Offline browser and CLI semantic rank parity: He said after a spoken sentence; do I use uppercase?",
-    "Offline browser and CLI semantic rank parity: Bulgarian quotation marks placed at the bottom and top",
-    "Offline browser and CLI semantic rank parity: hello Elena how are you do I separate the name",
-    "Offline browser and CLI semantic rank parity: купих три или четири стола, защо е стола а не столове",
-    "Offline browser and CLI semantic rank parity: трябва да напиша на кой или на кого",
-    "Offline browser and CLI semantic rank parity: писмо до жена с учтиво обръщение, сте готови или готова",
-    "Offline browser and CLI semantic rank parity: кое местоимение е за собственото палто на действащия човек",
-    "Offline browser and CLI semantic rank parity: пиша в или във пред дума с ф",
-    "Offline browser and CLI semantic rank parity: plural stems where ya becomes e",
-    "Offline browser and CLI semantic rank parity: same actor interrupts a line of dialogue in the middle",
-    "Offline browser and CLI semantic rank parity: when I abbreviate an existing title to letters",
-    "Offline browser and CLI semantic rank parity: слагам скоби и после точка или обратното",
-    "Offline browser and CLI semantic rank parity: the name of a country and another word how to capitalize",
-    "Offline browser and CLI semantic rank parity: how to handle a nested bibliography reference",
-    "Offline browser and CLI semantic rank parity: за имената на народите с начална голяма буква ли",
-    "Offline browser and CLI semantic rank parity: как се изписва тъмносиня или тъмно синя",
-    "Offline browser and CLI semantic rank parity: следва ли пунктуация пред да ако отивам да ям",
-    "Offline browser and CLI semantic rank parity: how to write a question inside another sentence",
-    "Offline browser and CLI semantic rank parity: I want to say cannot but do I join not to verb",
-    "Offline browser and CLI semantic rank parity: звукът и буквата как се предават на български при чужди имена",
-    "Offline browser and CLI semantic rank parity: българско име в латиница без да знам как се произнася",
-    "Offline browser and CLI semantic rank parity: synthetic diamond electron microscope",
-    "Browser meaning quick sample identifies остров",
-    "Offline browser and CLI meaning rank parity: суша заобиколена от вода",
-    "Offline browser and CLI meaning rank parity: land surrounded by water",
-    "Offline browser and CLI meaning rank parity: zzzzzzzzzzzzzzzzzzzz",
-    "Meaning no-match message shown",
-    "File URL loads all cards with Chromium offline",
-    "HTML official section lookup",
-    "HTML reverse lookup on disk",
-    "HTML distinguishes official audio only online",
-    "HTML empty private state",
-    "Mobile layout fits available width",
-    "No HTTP(S) requests or JS errors during offline UI tests"
-  ],
-  "pdf_pages": 21,
-  "intent_observations": {
-    "in_scope_cases": 22,
-    "top1": 18,
-    "top3": 20,
-    "out_of_scope_no_match": 1,
-    "out_of_scope_cases": 1,
-    "cases": [
-      {
-        "query": "does each speaker start a separate paragraph",
-        "expected": "turn",
-        "ranked_ids": [
-          "turn",
-          "semicolon",
-          "stage",
-          "interrupt",
-          "action"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "He said after a spoken sentence; do I use uppercase?",
-        "expected": "tag",
-        "ranked_ids": [
-          "tag",
-          "interrupt",
-          "parenthesis",
-          "predicate",
-          "owner"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "Bulgarian quotation marks placed at the bottom and top",
-        "expected": "quote",
-        "ranked_ids": [
-          "quote",
-          "citation",
-          "question-exclaim",
-          "turn",
-          "map-13"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "hello Elena how are you do I separate the name",
-        "expected": "address",
-        "ranked_ids": [
-          "address",
-          "polite-letter",
-          "polite",
-          "sound-name",
-          "stage"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "купих три или четири стола, защо е стола а не столове",
-        "expected": "count",
-        "ranked_ids": [
-          "count",
-          "map-01"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "трябва да напиша на кой или на кого",
-        "expected": "whom",
-        "ranked_ids": [
-          "whom"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "писмо до жена с учтиво обръщение, сте готови или готова",
-        "expected": "polite",
-        "ranked_ids": [
-          "polite-letter",
-          "polite",
-          "address",
-          "owner",
-          "action"
-        ],
-        "top1": false,
-        "top3": true
-      },
-      {
-        "query": "кое местоимение е за собственото палто на действащия човек",
-        "expected": "owner",
-        "ranked_ids": [
-          "owner",
-          "polite",
-          "polite-letter"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "пиша в или във пред дума с ф",
-        "expected": "prep",
-        "ranked_ids": [
-          "prep",
-          "da",
-          "coord",
-          "degree",
-          "clauses"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "plural stems where ya becomes e",
-        "expected": "yat",
-        "ranked_ids": [
-          "yat",
-          "predicate",
-          "polite",
-          "count"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "same actor interrupts a line of dialogue in the middle",
-        "expected": "interrupt",
-        "ranked_ids": [
-          "interrupt",
-          "turn",
-          "article",
-          "map-10",
-          "elision"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "when I abbreviate an existing title to letters",
-        "expected": "abbrev",
-        "ranked_ids": [
-          "casing",
-          "abbrev",
-          "elision",
-          "alphabet",
-          "translit"
-        ],
-        "top1": false,
-        "top3": true
-      },
-      {
-        "query": "слагам скоби и после точка или обратното",
-        "expected": "parenthesis",
-        "ranked_ids": [
-          "parenthesis",
-          "tag",
-          "abbrev",
-          "semicolon",
-          "clauses"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "the name of a country and another word how to capitalize",
-        "expected": "casing",
-        "ranked_ids": [
-          "lang",
-          "sound-name",
-          "indirect",
-          "translit",
-          "stage"
-        ],
-        "top1": false,
-        "top3": false
-      },
-      {
-        "query": "how to handle a nested bibliography reference",
-        "expected": "bibliography",
-        "ranked_ids": [
-          "bibliography",
-          "home",
-          "map-17"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "за имената на народите с начална голяма буква ли",
-        "expected": "people",
-        "ranked_ids": [
-          "people",
-          "casing",
-          "tag",
-          "lang",
-          "translit"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "как се изписва тъмносиня или тъмно синя",
-        "expected": "colors",
-        "ranked_ids": [
-          "colors"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "следва ли пунктуация пред да ако отивам да ям",
-        "expected": "da",
-        "ranked_ids": [
-          "da",
-          "prep",
-          "coord",
-          "clauses",
-          "degree"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "how to write a question inside another sentence",
-        "expected": "indirect",
-        "ranked_ids": [
-          "indirect",
-          "parenthesis",
-          "tag",
-          "translit",
-          "question-exclaim"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "I want to say cannot but do I join not to verb",
-        "expected": "negative",
-        "ranked_ids": [
-          "negative",
-          "indirect",
-          "polite",
-          "paired",
-          "action"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "звукът и буквата как се предават на български при чужди имена",
-        "expected": "sound-name",
-        "ranked_ids": [
-          "sound-name",
-          "citation",
-          "lang",
-          "article",
-          "quote"
-        ],
-        "top1": true,
-        "top3": true
-      },
-      {
-        "query": "българско име в латиница без да знам как се произнася",
-        "expected": "translit",
-        "ranked_ids": [
-          "alphabet",
-          "sound-name",
-          "negative",
-          "stage",
-          "casing"
-        ],
-        "top1": false,
-        "top3": false
-      },
-      {
-        "query": "synthetic diamond electron microscope",
-        "expected": null,
-        "ranked_ids": [],
-        "top1": true,
-        "top3": true
-      }
-    ]
+  "version": "0.2.0",
+  "checked_date": "2026-12-26",
+  "unit_and_protocol_tests": {
+    "passed": 31,
+    "failed": 0,
+    "command": "python -B -m unittest discover -s tests -p test_*.py -v",
+    "scope": "existing intent/lexical/protocol tests plus formatting scope, source-specific parsing/MCP test, and supplemental data validation"
   },
-  "environment": "Python 3 + Chromium set offline; all lookups used file://; 0 HTTP(S) requests during UI tests."
+  "functional_offline_browser_checks": {
+    "passed": 15,
+    "failed": 0,
+    "http_requests": 0,
+    "resource_errors": 0,
+    "javascript_errors": 0,
+    "report": "FORMATTING-FINAL-EVAL.json"
+  },
+  "pdf": {
+    "pages": 55,
+    "card_ids_checked": 108,
+    "card_outline_links_checked": 108,
+    "outline_entries": 114,
+    "link_annotations": 141,
+    "word_boundary_violations": 0,
+    "empty_pages": 0,
+    "replacement_characters": 0,
+    "sha256": "44763090bee91ebfff31f039536bb03ba3977897b182c9277f7f228ac216bfe8"
+  },
+  "source_validation": {
+    "status": "pass",
+    "original_lexical_shards": 256,
+    "original_lexical_shards_and_semantic_index_byte_identical_to_v011": true,
+    "independent_supplement_provenance_audit": "All 12 upstream originals/README/license/citation files byte-verified at pinned commits; filtered OMW subset exact; each of three browser wrappers byte-reproducible, source licenses kept separate. No private source inputs or official BERON corpus."
+  },
+  "retrieval": {
+    "historical_v011": "INDEPENDENT-EVAL.json",
+    "initial_independent_02": {
+      "in_scope": 14,
+      "section_top1": 9,
+      "section_top3": 10,
+      "target_card_top1": 6,
+      "target_card_top3": 8,
+      "out_of_scope": 2,
+      "unrelated_no_match": 1,
+      "browser_cli_rank_parity": 16,
+      "browser_offline_mode": true
+    },
+    "repeated_prompt_regression_not_independent": {
+      "section_top1": 14,
+      "section_top3": 14,
+      "card_top1": 13,
+      "card_top3": 13,
+      "unrelated_rejected": 1
+    },
+    "new_independent_final": {
+      "in_scope": 12,
+      "section_top1": 9,
+      "section_top3": 10,
+      "target_card_top1": 6,
+      "target_card_top3": 9,
+      "out_of_scope": 2,
+      "unrelated_no_match": 1,
+      "browser_cli_rank_parity": 14,
+      "browser_offline_mode": true
+    },
+    "caution": "These small convenience samples are not a representative benchmark and do not establish correctness or completeness. Exact section lookup is deterministic; vague concept retrieval remains imperfect."
+  },
+  "reports": [
+    "VALIDATION-v011.json",
+    "FORMATTING-ACCEPTANCE.json",
+    "FORMATTING-REGRESSION.json",
+    "FORMATTING-FINAL-EVAL.json"
+  ]
 }

@@ -1,0 +1,2103 @@
+{
+  "scope": "16 fixed unseen natural-language formatting prompts, 14 in scope and 2 unrelated, manually targeted after reading card headings and official category names but not retrieval aliases. Nonrandom and not a representative benchmark; section matches are broader than exact intended card matches. Negative prompts deliberately outside writing domain.",
+  "tested_sha256": {
+    "START.html": "cf41a76dc082a110c48a715c25c794cc6ecea9c2e070d269838b8ba056958907",
+    "Lexicon.html": "1aaf34d71c3583100c79967ed3a7afabc17b51c141240434ffc0fd258b1608ad",
+    "data/cards.js": "296447a353dbfac3b7522f30baf7409e819f143c14de986b30f88bc7d6bb2dc0",
+    "data/intent.js": "d1567864b0068ce3ce0af610c4816ce5d99e215f85a6c0d4743b195ea7163141",
+    "data/formatting-scope.js": "3d016d77a64764d1f2c19b04514a497dac24ba6c9dc7673d351ab518dd05320a",
+    "scripts/intent.py": "81d33dd3540afe0e97ca0ed8928e9c45eb733b0a4252ef38998aae6a2a5eff52",
+    "scripts/intent-web.js": "f78aef9dede4c175f02ff62293fc058b7efeca8eb215b6ff389bcfd289cd73ae",
+    "scripts/supplement-web.js": "7e77888325a05bf7f7d5a271f4fbf1f4b067e1db7327098cbc0f1c250ce71d65"
+  },
+  "intent_cases": [
+    {
+      "query": "When a news headline is written as an ordinary statement, should I finish it with a dot?",
+      "expected_section": "3083",
+      "expected_card": "layout-heading-period",
+      "ranked": [
+        {
+          "id": "abbrev",
+          "section": "2814",
+          "score": 11.06,
+          "confidence": "possible match"
+        },
+        {
+          "id": "indirect",
+          "section": "2166",
+          "score": 10.55,
+          "confidence": "possible match"
+        },
+        {
+          "id": "lang",
+          "section": "1021",
+          "score": 10.52,
+          "confidence": "possible match"
+        },
+        {
+          "id": "layout-heading-period",
+          "section": "3083",
+          "score": 8.38,
+          "confidence": "possible match"
+        },
+        {
+          "id": "layout-heading-multiple",
+          "section": "3083",
+          "score": 7.22,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 4,
+      "card_rank": 4,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "abbrev",
+        "indirect",
+        "lang",
+        "layout-heading-period",
+        "layout-heading-multiple"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "мога ли да оставя името на писателя под втория ред с пояснението към заглавието",
+      "expected_section": "3109",
+      "expected_card": "layout-subtitle",
+      "ranked": [
+        {
+          "id": "layout-caption-text",
+          "section": "3253",
+          "score": 11.24,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-heading-period",
+          "section": "3083",
+          "score": 10.47,
+          "confidence": "strong match"
+        },
+        {
+          "id": "footnote-scope",
+          "section": "3709",
+          "score": 7.31,
+          "confidence": "possible match"
+        },
+        {
+          "id": "layout-heading-multiple",
+          "section": "3083",
+          "score": 7.31,
+          "confidence": "possible match"
+        },
+        {
+          "id": "footnote-parenthesis-scope",
+          "section": "3735",
+          "score": 7.18,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": null,
+      "card_rank": null,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "layout-caption-text",
+        "layout-heading-period",
+        "footnote-scope",
+        "layout-heading-multiple",
+        "footnote-parenthesis-scope"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "искам малко чуждо изречение да стои вдясно пред първата глава, трябва ли кавички",
+      "expected_section": "3125",
+      "expected_card": "layout-epigraph",
+      "ranked": [
+        {
+          "id": "layout-epigraph",
+          "section": "3125",
+          "score": 13.06,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-numbered-section",
+          "section": "3144",
+          "score": 12.88,
+          "confidence": "strong match"
+        },
+        {
+          "id": "format-cite-numbers",
+          "section": "3502",
+          "score": 8.39,
+          "confidence": "possible match"
+        },
+        {
+          "id": "coord",
+          "section": "2217",
+          "score": 8.11,
+          "confidence": "possible match"
+        },
+        {
+          "id": "da",
+          "section": "2130",
+          "score": 8.08,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "layout-epigraph",
+        "layout-numbered-section",
+        "format-cite-numbers",
+        "coord",
+        "da"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "I want the section name to run straight into the paragraph after it",
+      "expected_section": "3144",
+      "expected_card": "layout-inline-heading",
+      "ranked": [
+        {
+          "id": "layout-inline-heading",
+          "section": "3144",
+          "score": 21.59,
+          "confidence": "strong match"
+        },
+        {
+          "id": "stage",
+          "section": "3581",
+          "score": 12.93,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-numbered-section",
+          "section": "3144",
+          "score": 11.41,
+          "confidence": "possible match"
+        },
+        {
+          "id": "layout-paragraph-flow",
+          "section": "3144",
+          "score": 10.75,
+          "confidence": "possible match"
+        },
+        {
+          "id": "interrupt",
+          "section": "3520",
+          "score": 9.68,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "layout-inline-heading",
+        "stage",
+        "layout-numbered-section",
+        "layout-paragraph-flow",
+        "interrupt"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "за подточките съм написал 2. 4. 1. с интервали навсякъде, така ли е",
+      "expected_section": "3175",
+      "expected_card": "layout-list-marker",
+      "ranked": [
+        {
+          "id": "layout-list-consistency",
+          "section": "3175",
+          "score": 26.39,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-list-marker",
+          "section": "3175",
+          "score": 9.4,
+          "confidence": "possible match"
+        },
+        {
+          "id": "layout-caption-number",
+          "section": "3253",
+          "score": 7.78,
+          "confidence": "possible match"
+        },
+        {
+          "id": "format-cite-numbers",
+          "section": "3502",
+          "score": 6.13,
+          "confidence": "possible match"
+        },
+        {
+          "id": "paired",
+          "section": "1947",
+          "score": 5.36,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 2,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "layout-list-consistency",
+        "layout-list-marker",
+        "layout-caption-number",
+        "format-cite-numbers",
+        "paired"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "ако всяка точка е само част от предходната фраза, започва ли с малка буква",
+      "expected_section": "3175",
+      "expected_card": "layout-list-grammar",
+      "ranked": [
+        {
+          "id": "tag",
+          "section": "3520",
+          "score": 15.64,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-list-grammar",
+          "section": "3175",
+          "score": 15.25,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-diagram-label",
+          "section": "3277",
+          "score": 10.99,
+          "confidence": "strong match"
+        },
+        {
+          "id": "test-answer-shape",
+          "section": "3608",
+          "score": 10.18,
+          "confidence": "strong match"
+        },
+        {
+          "id": "dialog-new-thought",
+          "section": "3520",
+          "score": 10.13,
+          "confidence": "strong match"
+        }
+      ],
+      "section_rank": 2,
+      "card_rank": 2,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "tag",
+        "layout-list-grammar",
+        "layout-diagram-label",
+        "test-answer-shape",
+        "dialog-new-thought"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "The words near a picture explain what is happening there, is the closing full stop compulsory?",
+      "expected_section": "3253",
+      "expected_card": "layout-caption-text",
+      "ranked": [
+        {
+          "id": "parenthesis",
+          "section": "3676",
+          "score": 24.08,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-heading-period",
+          "section": "3083",
+          "score": 11.85,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-list-intro",
+          "section": "3175",
+          "score": 10.96,
+          "confidence": "strong match"
+        },
+        {
+          "id": "map-09",
+          "section": "1213",
+          "score": 8.53,
+          "confidence": "possible match"
+        },
+        {
+          "id": "quote",
+          "section": "2705",
+          "score": 8.5,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": null,
+      "card_rank": null,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "parenthesis",
+        "layout-heading-period",
+        "layout-list-intro",
+        "map-09",
+        "quote"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "на всяка клетка в таблица с кратки названия поставя ли се точка накрая",
+      "expected_section": "3277",
+      "expected_card": "layout-table-cell",
+      "ranked": [
+        {
+          "id": "layout-table-cell",
+          "section": "3277",
+          "score": 16.77,
+          "confidence": "strong match"
+        },
+        {
+          "id": "article",
+          "section": "281",
+          "score": 13.14,
+          "confidence": "strong match"
+        },
+        {
+          "id": "layout-caption-number",
+          "section": "3253",
+          "score": 10.46,
+          "confidence": "strong match"
+        },
+        {
+          "id": "casing",
+          "section": "901",
+          "score": 9.94,
+          "confidence": "possible match"
+        },
+        {
+          "id": "layout-list-long-items",
+          "section": "3175",
+          "score": 7.66,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "layout-table-cell",
+        "article",
+        "layout-caption-number",
+        "casing",
+        "layout-list-long-items"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "how can I show that I removed part of another writer’s sentence",
+      "expected_section": "3401",
+      "expected_card": "format-quote-omission",
+      "ranked": [
+        {
+          "id": "indirect",
+          "section": "2166",
+          "score": 16.67,
+          "confidence": "strong match"
+        },
+        {
+          "id": "translit",
+          "section": "688",
+          "score": 10.04,
+          "confidence": "possible match"
+        },
+        {
+          "id": "owner",
+          "section": "540",
+          "score": 8.51,
+          "confidence": "possible match"
+        },
+        {
+          "id": "sound-name",
+          "section": "588",
+          "score": 8.4,
+          "confidence": "possible match"
+        },
+        {
+          "id": "thought",
+          "section": "3566",
+          "score": 7.94,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": null,
+      "card_rank": null,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "indirect",
+        "translit",
+        "owner",
+        "sound-name",
+        "thought"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "позовавам се на книга, която прочетох цитирана в друга книга, коя посочвам",
+      "expected_section": "3443",
+      "expected_card": "format-cite-secondary",
+      "ranked": [
+        {
+          "id": "format-cite-secondary",
+          "section": "3443",
+          "score": 11.29,
+          "confidence": "strong match"
+        },
+        {
+          "id": "formatting-map",
+          "section": "3080",
+          "score": 7.27,
+          "confidence": "possible match"
+        },
+        {
+          "id": "predicate",
+          "section": "331",
+          "score": 7.18,
+          "confidence": "possible match"
+        },
+        {
+          "id": "free-indirect-colon",
+          "section": "3566",
+          "score": 5.64,
+          "confidence": "possible match"
+        },
+        {
+          "id": "format-cite-footnotes",
+          "section": "3443",
+          "score": 5.58,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "format-cite-secondary",
+        "formatting-map",
+        "predicate",
+        "free-indirect-colon",
+        "format-cite-footnotes"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "I have several sources with the same author published during different years, how should they be distinguished?",
+      "expected_section": "3506",
+      "expected_card": "format-cite-author-year",
+      "ranked": [
+        {
+          "id": "format-cite-author-year",
+          "section": "3506",
+          "score": 23.13,
+          "confidence": "strong match"
+        },
+        {
+          "id": "bibliography",
+          "section": "3476",
+          "score": 10.92,
+          "confidence": "possible match"
+        },
+        {
+          "id": "format-cite-secondary",
+          "section": "3443",
+          "score": 9.58,
+          "confidence": "possible match"
+        },
+        {
+          "id": "alphabet",
+          "section": "15",
+          "score": 8.65,
+          "confidence": "possible match"
+        },
+        {
+          "id": "format-cite-alpha",
+          "section": "3486",
+          "score": 8.5,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "format-cite-author-year",
+        "bibliography",
+        "format-cite-secondary",
+        "alphabet",
+        "format-cite-alpha"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "героинята говори и между двете половини на същото изречение вмъквам пояснение за това как го е казала",
+      "expected_section": "3520",
+      "expected_card": "interrupt",
+      "ranked": [
+        {
+          "id": "action",
+          "section": "3520",
+          "score": 18.65,
+          "confidence": "strong match"
+        },
+        {
+          "id": "dialog-new-thought",
+          "section": "3520",
+          "score": 13.97,
+          "confidence": "strong match"
+        },
+        {
+          "id": "turn",
+          "section": "3520",
+          "score": 10.72,
+          "confidence": "strong match"
+        },
+        {
+          "id": "stage-middle-end",
+          "section": "3581",
+          "score": 9.71,
+          "confidence": "possible match"
+        },
+        {
+          "id": "interrupt",
+          "section": "3520",
+          "score": 8.34,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 5,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "action",
+        "dialog-new-thought",
+        "turn",
+        "stage-middle-end",
+        "interrupt"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "The play gives directions for how the actor moves before the dialogue starts",
+      "expected_section": "3581",
+      "expected_card": "stage-manner",
+      "ranked": [
+        {
+          "id": "stage-manner",
+          "section": "3581",
+          "score": 22.67,
+          "confidence": "strong match"
+        },
+        {
+          "id": "stage",
+          "section": "3581",
+          "score": 16.78,
+          "confidence": "strong match"
+        },
+        {
+          "id": "turn",
+          "section": "3520",
+          "score": 11.87,
+          "confidence": "strong match"
+        },
+        {
+          "id": "article",
+          "section": "281",
+          "score": 11.11,
+          "confidence": "possible match"
+        },
+        {
+          "id": "action",
+          "section": "3520",
+          "score": 10.43,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 1,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "stage-manner",
+        "stage",
+        "turn",
+        "article",
+        "action"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "при подчертаване на дума НЕ в условието с избор на отговор как се процедира",
+      "expected_section": "3608",
+      "expected_card": "test-negative",
+      "ranked": [
+        {
+          "id": "test-answer-shape",
+          "section": "3608",
+          "score": 23.0,
+          "confidence": "strong match"
+        },
+        {
+          "id": "test-options",
+          "section": "3608",
+          "score": 16.21,
+          "confidence": "strong match"
+        },
+        {
+          "id": "test-stem",
+          "section": "3608",
+          "score": 11.68,
+          "confidence": "strong match"
+        },
+        {
+          "id": "map-18",
+          "section": "3608",
+          "score": 9.12,
+          "confidence": "possible match"
+        },
+        {
+          "id": "test-negative",
+          "section": "3608",
+          "score": 8.77,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": 1,
+      "card_rank": 5,
+      "negative_rejected": null,
+      "browser_ranked_ids": [
+        "test-answer-shape",
+        "test-options",
+        "test-stem",
+        "map-18",
+        "test-negative"
+      ],
+      "browser_cli_parity": true
+    },
+    {
+      "query": "what is the melting temperature of aluminum alloy",
+      "expected_section": null,
+      "expected_card": null,
+      "ranked": [],
+      "section_rank": null,
+      "card_rank": null,
+      "negative_rejected": true,
+      "browser_ranked_ids": [],
+      "browser_cli_parity": true,
+      "browser_no_match_caveat": true
+    },
+    {
+      "query": "колко налягане има в гумите на камион при товар",
+      "expected_section": null,
+      "expected_card": null,
+      "ranked": [
+        {
+          "id": "count",
+          "section": "491",
+          "score": 12.64,
+          "confidence": "possible match"
+        }
+      ],
+      "section_rank": null,
+      "card_rank": null,
+      "negative_rejected": false,
+      "browser_ranked_ids": [
+        "count"
+      ],
+      "browser_cli_parity": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "CLI section 3080 contains 73 mapped unique cards with overview first",
+      "passed": true,
+      "details": {
+        "count": 73,
+        "first": "formatting-map"
+      }
+    },
+    {
+      "name": "CLI full URL section request is equivalent",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Direct file opening uses Ask by idea by default",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All 16 offline Ask cases return the same ranked IDs in CLI and browser",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START.html exact 3080 scope matches full CLI order and overview first",
+      "passed": true,
+      "details": {
+        "count": 73,
+        "first": "Как да оформя текст на български?"
+      }
+    },
+    {
+      "name": "START.html full official URL works offline",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "START.html narrow screen does not overflow horizontally",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Six Lexicon.html modes render expected result content offline",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Lexicon.html narrow screen does not overflow horizontally",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "No HTTP(S) requests attempted in browser session",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "No uncaught JavaScript page errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "No JavaScript console errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "No failed resource requests in browser session",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "lexicon_modes": [
+    {
+      "mode": "synonyms",
+      "query": "красив",
+      "expected_substring": "красив",
+      "count": 4,
+      "status": "4 резултата / results. Select the sense and register before replacing a word.",
+      "first_results": [
+        "красив",
+        "красив",
+        "красив"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "define",
+      "query": "остров",
+      "expected_substring": "остров",
+      "count": 1,
+      "status": "1 резултата / results. Exact lexical and simple keyword search here; use the Python/MCP adapter for fuzzy Bulgarian concept lookup.",
+      "first_results": [
+        "остров"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "spelling",
+      "query": "книгите",
+      "expected_substring": "книга",
+      "count": 1,
+      "status": "1 резултата / results. Attestation or suffix evidence, not official spelling.",
+      "first_results": [
+        "книга"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "affix",
+      "query": "книга",
+      "expected_substring": "книги",
+      "count": 1,
+      "status": "1 резултата / results. Generated suffix forms, not complete labeled paradigms.",
+      "first_results": [
+        "книга"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "hyphen",
+      "query": "литература",
+      "expected_substring": "–",
+      "count": 4,
+      "status": "4 резултата / results. Candidate line breaks, not phonetic syllabification.",
+      "first_results": [
+        "ли–тература",
+        "лите–ратура",
+        "литера–тура"
+      ],
+      "passed": true
+    },
+    {
+      "mode": "frequency",
+      "query": "книга",
+      "expected_substring": "rank",
+      "count": 1,
+      "status": "1 резултата / results. Historical subtitle usage, not literary norm or grammatical validity.",
+      "first_results": [
+        "книга"
+      ],
+      "passed": true
+    }
+  ],
+  "browser_version": "158.0.8127.0",
+  "metrics": {
+    "in_scope": 14,
+    "section_top1": 9,
+    "section_top3": 10,
+    "target_card_top1": 6,
+    "target_card_top3": 8,
+    "out_of_scope": 2,
+    "unrelated_no_match": 1,
+    "browser_cli_rank_parity": 16,
+    "browser_offline_mode": true
+  },
+  "caveat": "Semantic ranking provides candidates, not an assurance of correct linguistic advice. Manual targets can be ambiguous; source section rank is a permissive criterion (a related card under the same official URL can still fail the exact user need). Negative rejections are not guaranteed. Supplemental lexical sources are descriptive, not official. Browser screenshots checked separately.",
+  "status": "pass",
+  "pdf_review": {
+    "pdf_sha256": "697b88780e1854d9c9805a011f09b3c6bc590da8db50b53446e4a559584540af",
+    "pages": 55,
+    "card_count": 108,
+    "card_ids_found": 108,
+    "missing_card_ids": [],
+    "word_boundary_violations": [],
+    "no_text_pages": [],
+    "replacement_characters": 0,
+    "outline_entries": 114,
+    "outline": [
+      [
+        1,
+        "Ръководство",
+        1
+      ],
+      [
+        1,
+        "Видове източници",
+        2
+      ],
+      [
+        1,
+        "Картотека — всички бележки",
+        3
+      ],
+      [
+        2,
+        "Избор на справка",
+        3
+      ],
+      [
+        2,
+        "Какво означава „официален“",
+        3
+      ],
+      [
+        2,
+        "Кога започва нов ред?",
+        3
+      ],
+      [
+        2,
+        "Реплика и глагол за говорене",
+        4
+      ],
+      [
+        2,
+        "Когато разказвачът прекъсне репликата",
+        4
+      ],
+      [
+        2,
+        "Действие вместо пояснение",
+        4
+      ],
+      [
+        2,
+        "Защо началните кавички са ниско?",
+        5
+      ],
+      [
+        2,
+        "Говориш за него или му говориш?",
+        5
+      ],
+      [
+        2,
+        "Списък без излишна запетая",
+        5
+      ],
+      [
+        2,
+        "Провери какво затваря запетаята",
+        6
+      ],
+      [
+        2,
+        "Откъде започва второто изречение?",
+        6
+      ],
+      [
+        2,
+        "„Да“ не е команда за запетая",
+        6
+      ],
+      [
+        2,
+        "Въпрос, скрит в съобщение",
+        7
+      ],
+      [
+        2,
+        "Кой извършва действието?",
+        7
+      ],
+      [
+        2,
+        "След „съм“ пробата е друга",
+        7
+      ],
+      [
+        2,
+        "Броиш предмети или хора?",
+        8
+      ],
+      [
+        2,
+        "Чие е палтото?",
+        8
+      ],
+      [
+        2,
+        "Не губи ударението в „ѝ“",
+        8
+      ],
+      [
+        2,
+        "Един човек, учтива форма",
+        9
+      ],
+      [
+        2,
+        "Учтиво „Ви“ или обикновено „ви“?",
+        9
+      ],
+      [
+        2,
+        "Провери следващия звук",
+        9
+      ],
+      [
+        2,
+        "Сравнение или предлог?",
+        10
+      ],
+      [
+        2,
+        "Отрицание или част от думата?",
+        10
+      ],
+      [
+        2,
+        "Име на език в свързан текст",
+        10
+      ],
+      [
+        2,
+        "Названия на жители и народи",
+        10
+      ],
+      [
+        2,
+        "Един оттенък или два равноправни цвята?",
+        11
+      ],
+      [
+        2,
+        "Букви, а не клавиши",
+        11
+      ],
+      [
+        2,
+        "„Йо“ или „ьо“?",
+        11
+      ],
+      [
+        2,
+        "Съкращение с точка",
+        12
+      ],
+      [
+        2,
+        "Кой или кого?",
+        12
+      ],
+      [
+        2,
+        "Чий глас чуваме в разказа?",
+        12
+      ],
+      [
+        2,
+        "Реплика в пиеса",
+        13
+      ],
+      [
+        2,
+        "Къде свършва изречението в скоби?",
+        13
+      ],
+      [
+        2,
+        "„?!“ като един жест",
+        13
+      ],
+      [
+        2,
+        "Два етажа в едно изброяване",
+        14
+      ],
+      [
+        2,
+        "Запис на изпуснат звук",
+        14
+      ],
+      [
+        2,
+        "Чуждо име: започни с произхода",
+        14
+      ],
+      [
+        2,
+        "Букви и звукове не са една задача",
+        15
+      ],
+      [
+        2,
+        "Не пренасяй я механично в цялата парадигма",
+        15
+      ],
+      [
+        2,
+        "Може ли читателят да намери източника?",
+        15
+      ],
+      [
+        2,
+        "Двойни съюзи",
+        16
+      ],
+      [
+        2,
+        "Повторения в изброяването",
+        16
+      ],
+      [
+        2,
+        "Как да провериш сложно име?",
+        16
+      ],
+      [
+        2,
+        "Цитат или преразказ?",
+        17
+      ],
+      [
+        2,
+        "Как да оформя текст на български?",
+        17
+      ],
+      [
+        2,
+        "Точка след заглавието?",
+        18
+      ],
+      [
+        2,
+        "Заглавие от две изречения",
+        18
+      ],
+      [
+        2,
+        "Подзаглавие, пояснение и автор",
+        19
+      ],
+      [
+        2,
+        "Мото преди първия абзац",
+        19
+      ],
+      [
+        2,
+        "Номер на глава пред заглавие",
+        20
+      ],
+      [
+        2,
+        "Заглавие, което стои в абзаца",
+        20
+      ],
+      [
+        2,
+        "Абзац или пречупване на реда",
+        21
+      ],
+      [
+        2,
+        "1., 1), I. или А. в списък",
+        21
+      ],
+      [
+        2,
+        "Точка или двоеточие пред списък",
+        22
+      ],
+      [
+        2,
+        "Главна или малка буква в точките",
+        22
+      ],
+      [
+        2,
+        "Списък на един ред или на много",
+        23
+      ],
+      [
+        2,
+        "Една точка прераства в абзац",
+        23
+      ],
+      [
+        2,
+        "Надпис под снимка или рисунка",
+        24
+      ],
+      [
+        2,
+        "Фигура 2. или Фигура 2?",
+        24
+      ],
+      [
+        2,
+        "Заглавия на редове и колони",
+        25
+      ],
+      [
+        2,
+        "Етикет в диаграма: дума или изречение",
+        25
+      ],
+      [
+        2,
+        "Номерирана легенда извън изображението",
+        26
+      ],
+      [
+        2,
+        "Кога да останат думите на източника?",
+        26
+      ],
+      [
+        2,
+        "Достатъчно ли е отличаването с оформление?",
+        27
+      ],
+      [
+        2,
+        "Провери разликата между грешка в ръкописа и грешка в цитата",
+        27
+      ],
+      [
+        2,
+        "Тестът с глагола „пише“",
+        28
+      ],
+      [
+        2,
+        "Кой говори в края на изречението?",
+        28
+      ],
+      [
+        2,
+        "Въпросът в цитата не е непременно въпрос на автора",
+        29
+      ],
+      [
+        2,
+        "Точката на съкращението е част от думата",
+        29
+      ],
+      [
+        2,
+        "Вмъкнат коментар не означава втори цитат",
+        30
+      ],
+      [
+        2,
+        "Как да цитирам няколко стиха в проза?",
+        30
+      ],
+      [
+        2,
+        "Не сливай думи от различни части на източника",
+        31
+      ],
+      [
+        2,
+        "Обозначи кой е подчертал или пояснил думата",
+        31
+      ],
+      [
+        2,
+        "Избери една работеща система за целия документ",
+        32
+      ],
+      [
+        2,
+        "Бележката трябва да води до точния източник",
+        32
+      ],
+      [
+        2,
+        "Не представяй чуждо позоваване като прочетен оригинал",
+        33
+      ],
+      [
+        2,
+        "Списъкът е навигация, не украшение",
+        33
+      ],
+      [
+        2,
+        "Какво е ключът за азбучно търсене?",
+        34
+      ],
+      [
+        2,
+        "Подреди историята на изследванията",
+        34
+      ],
+      [
+        2,
+        "Номерата следват първата поява",
+        34
+      ],
+      [
+        2,
+        "Две книги от един автор не са един източник",
+        35
+      ],
+      [
+        2,
+        "Запетаята, която прекъсването скрива",
+        35
+      ],
+      [
+        2,
+        "Продължава ли същото изречение?",
+        36
+      ],
+      [
+        2,
+        "„Каза“ или действие без говорене?",
+        36
+      ],
+      [
+        2,
+        "Колебание, изненада и авторов глас",
+        37
+      ],
+      [
+        2,
+        "Дословната реплика вътре в абзаца",
+        37
+      ],
+      [
+        2,
+        "Мисъл, която се появява след двоеточие",
+        38
+      ],
+      [
+        2,
+        "Преразказ или глас на героя?",
+        38
+      ],
+      [
+        2,
+        "Ремарка преди първата дума на героя",
+        39
+      ],
+      [
+        2,
+        "Ремарка по средата или след думите",
+        39
+      ],
+      [
+        2,
+        "Цялата сцена се променя",
+        40
+      ],
+      [
+        2,
+        "Списък на действащите лица",
+        40
+      ],
+      [
+        2,
+        "Етикетите на тестовите възможности",
+        41
+      ],
+      [
+        2,
+        "Не скривай отрицанието в условието",
+        41
+      ],
+      [
+        2,
+        "Кога условието приключва с двоеточие?",
+        42
+      ],
+      [
+        2,
+        "Кратък отговор или пълно изречение?",
+        43
+      ],
+      [
+        2,
+        "Точката на цитата или точката на разказа?",
+        43
+      ],
+      [
+        2,
+        "Въпросът е чужд, а изречението е твое",
+        44
+      ],
+      [
+        2,
+        "Съкращението не отменя крайния знак",
+        44
+      ],
+      [
+        2,
+        "Когато цитатът свършва с друго название в кавички",
+        45
+      ],
+      [
+        2,
+        "Удивлението в скобите и точката отвън",
+        45
+      ],
+      [
+        2,
+        "Бележка за източник в края на изречението",
+        46
+      ],
+      [
+        2,
+        "Две нива на скоби без ненужно струпване",
+        46
+      ],
+      [
+        2,
+        "Бележка към дума или към цялото твърдение?",
+        47
+      ],
+      [
+        2,
+        "Към дума в цитата ли сочи бележката?",
+        47
+      ],
+      [
+        2,
+        "Бележка вътре или извън скобите",
+        48
+      ],
+      [
+        2,
+        "Скептицизъм в чуждо твърдение",
+        48
+      ],
+      [
+        2,
+        "Недовършен въпрос или прекъснат възглас",
+        49
+      ],
+      [
+        1,
+        "Карта на темите",
+        50
+      ],
+      [
+        1,
+        "Допълнителни речници",
+        54
+      ],
+      [
+        1,
+        "Произход и лицензи",
+        55
+      ]
+    ],
+    "link_count": 140,
+    "external_links": 140,
+    "internal_links": 0,
+    "page_geometry": [
+      {
+        "page": 1,
+        "words": 153,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 0
+      },
+      {
+        "page": 2,
+        "words": 163,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 4
+      },
+      {
+        "page": 3,
+        "words": 177,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 4,
+        "words": 203,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 5,
+        "words": 150,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 6,
+        "words": 167,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 7,
+        "words": 160,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 8,
+        "words": 161,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 9,
+        "words": 157,
+        "bounds": [
+          26.0,
+          20.92,
+          393.53,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 10,
+        "words": 176,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 4
+      },
+      {
+        "page": 11,
+        "words": 148,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 12,
+        "words": 148,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 13,
+        "words": 150,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 14,
+        "words": 170,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 15,
+        "words": 187,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 16,
+        "words": 140,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 17,
+        "words": 153,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 18,
+        "words": 159,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 19,
+        "words": 157,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 20,
+        "words": 181,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 21,
+        "words": 167,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 22,
+        "words": 183,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 23,
+        "words": 181,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 24,
+        "words": 158,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 25,
+        "words": 178,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 26,
+        "words": 168,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 27,
+        "words": 199,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 28,
+        "words": 168,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 29,
+        "words": 158,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 30,
+        "words": 200,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 31,
+        "words": 178,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 32,
+        "words": 177,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 33,
+        "words": 173,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 34,
+        "words": 226,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 35,
+        "words": 180,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 36,
+        "words": 181,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 37,
+        "words": 172,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 38,
+        "words": 189,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 39,
+        "words": 181,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 40,
+        "words": 163,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 41,
+        "words": 155,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 42,
+        "words": 109,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 1
+      },
+      {
+        "page": 43,
+        "words": 176,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 44,
+        "words": 158,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 45,
+        "words": 166,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 46,
+        "words": 174,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 47,
+        "words": 175,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 48,
+        "words": 161,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 2
+      },
+      {
+        "page": 49,
+        "words": 95,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 1
+      },
+      {
+        "page": 50,
+        "words": 205,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 7
+      },
+      {
+        "page": 51,
+        "words": 200,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 7
+      },
+      {
+        "page": 52,
+        "words": 219,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 7
+      },
+      {
+        "page": 53,
+        "words": 114,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 3
+      },
+      {
+        "page": 54,
+        "words": 165,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 0
+      },
+      {
+        "page": 55,
+        "words": 172,
+        "bounds": [
+          26.0,
+          20.92,
+          393.52,
+          583.2
+        ],
+        "links": 4
+      }
+    ],
+    "selected_visual_pages": [
+      1,
+      3,
+      7,
+      17,
+      19,
+      21,
+      22,
+      23,
+      25,
+      30,
+      32,
+      34,
+      39,
+      47,
+      51,
+      54,
+      55
+    ],
+    "visual_observations": "All sampled pages clean and legible. Epigraph is visibly indented; nested list indentation and multiple lines retained; table markers align; poetry line breaks, citation examples and footnote superscripts visible; no visible clipping or overlapping text. The guide opened with the 108-card scope and ended with source/license references. Entire document received structural text-boundary, card ID, outline and link checks.",
+    "matched_unique_card_outline_entries": 108,
+    "card_outline_destination_contains_id": 108,
+    "card_outline_destination_contains_official_url": 108,
+    "invalid_outline_destinations": 0,
+    "offpage_link_rectangles": 0
+  },
+  "visual_review": {
+    "desktop_and_mobile_pages": [
+      "START.html: 3080 results, top expanded navigation",
+      "Lexicon.html: synonyms / frequency modes, uniquely labeled quick buttons"
+    ],
+    "observed": "Both interfaces appear readable and unclipped in the captured 1000x920 and 384x800 viewports. No horizontal overflow. Search controls, source labels and scope disclaimer visible. Decorative source arrow may be missing in stripped test-browser font environment, but readable link text remains."
+  }
+}

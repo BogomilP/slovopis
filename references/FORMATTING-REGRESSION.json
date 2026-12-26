@@ -1,0 +1,225 @@
+{
+  "scope": "Same 16 prompts as the independent pre-tuning sample. Added general formatting concept cues after looking at misses, so this is a regression/tutorial test, not independent evidence.",
+  "intent_sha256": "294cfbb778a719e0be87460721436ef4b6328a7c9cb2aaaecd5c6ea5852f0cdc",
+  "section_top1": 14,
+  "section_top3": 14,
+  "card_top1": 13,
+  "card_top3": 13,
+  "unrelated_rejected": 1,
+  "cases": [
+    {
+      "query": "When a news headline is written as an ordinary statement, should I finish it with a dot?",
+      "expected_section": "3083",
+      "expected_card": "layout-heading-period",
+      "ranked_ids": [
+        "layout-heading-period",
+        "layout-heading-multiple",
+        "abbrev",
+        "indirect",
+        "lang"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "мога ли да оставя името на писателя под втория ред с пояснението към заглавието",
+      "expected_section": "3109",
+      "expected_card": "layout-subtitle",
+      "ranked_ids": [
+        "layout-subtitle",
+        "layout-caption-text",
+        "layout-heading-period",
+        "layout-heading-multiple",
+        "footnote-scope"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "искам малко чуждо изречение да стои вдясно пред първата глава, трябва ли кавички",
+      "expected_section": "3125",
+      "expected_card": "layout-epigraph",
+      "ranked_ids": [
+        "layout-epigraph",
+        "layout-numbered-section",
+        "format-cite-numbers",
+        "coord",
+        "da"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "I want the section name to run straight into the paragraph after it",
+      "expected_section": "3144",
+      "expected_card": "layout-inline-heading",
+      "ranked_ids": [
+        "layout-inline-heading",
+        "stage",
+        "layout-numbered-section",
+        "layout-paragraph-flow",
+        "interrupt"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "за подточките съм написал 2. 4. 1. с интервали навсякъде, така ли е",
+      "expected_section": "3175",
+      "expected_card": "layout-list-marker",
+      "ranked_ids": [
+        "layout-list-marker",
+        "layout-list-consistency",
+        "layout-caption-number",
+        "format-cite-numbers",
+        "paired"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "ако всяка точка е само част от предходната фраза, започва ли с малка буква",
+      "expected_section": "3175",
+      "expected_card": "layout-list-grammar",
+      "ranked_ids": [
+        "layout-list-grammar",
+        "tag",
+        "layout-diagram-label",
+        "test-answer-shape",
+        "dialog-new-thought"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "The words near a picture explain what is happening there, is the closing full stop compulsory?",
+      "expected_section": "3253",
+      "expected_card": "layout-caption-text",
+      "ranked_ids": [
+        "layout-caption-text",
+        "parenthesis",
+        "layout-diagram-label",
+        "layout-caption-number",
+        "layout-heading-period"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "на всяка клетка в таблица с кратки названия поставя ли се точка накрая",
+      "expected_section": "3277",
+      "expected_card": "layout-table-cell",
+      "ranked_ids": [
+        "layout-table-cell",
+        "article",
+        "layout-caption-number",
+        "casing",
+        "layout-list-long-items"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "how can I show that I removed part of another writer’s sentence",
+      "expected_section": "3401",
+      "expected_card": "format-quote-omission",
+      "ranked_ids": [
+        "format-quote-omission",
+        "indirect",
+        "translit",
+        "owner",
+        "sound-name"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "позовавам се на книга, която прочетох цитирана в друга книга, коя посочвам",
+      "expected_section": "3443",
+      "expected_card": "format-cite-secondary",
+      "ranked_ids": [
+        "format-cite-secondary",
+        "formatting-map",
+        "predicate",
+        "dialog-comma-choice",
+        "free-indirect-colon"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "I have several sources with the same author published during different years, how should they be distinguished?",
+      "expected_section": "3506",
+      "expected_card": "format-cite-author-year",
+      "ranked_ids": [
+        "format-cite-author-year",
+        "bibliography",
+        "format-cite-secondary",
+        "alphabet",
+        "format-cite-alpha"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "героинята говори и между двете половини на същото изречение вмъквам пояснение за това как го е казала",
+      "expected_section": "3520",
+      "expected_card": "interrupt",
+      "ranked_ids": [
+        "action",
+        "dialog-new-thought",
+        "turn",
+        "stage-middle-end",
+        "interrupt"
+      ],
+      "section_rank": 1,
+      "card_rank": 5
+    },
+    {
+      "query": "The play gives directions for how the actor moves before the dialogue starts",
+      "expected_section": "3581",
+      "expected_card": "stage-manner",
+      "ranked_ids": [
+        "stage-manner",
+        "stage",
+        "turn",
+        "article",
+        "action"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "при подчертаване на дума НЕ в условието с избор на отговор как се процедира",
+      "expected_section": "3608",
+      "expected_card": "test-negative",
+      "ranked_ids": [
+        "test-negative",
+        "test-answer-shape",
+        "test-options",
+        "map-18",
+        "test-stem"
+      ],
+      "section_rank": 1,
+      "card_rank": 1
+    },
+    {
+      "query": "what is the melting temperature of aluminum alloy",
+      "expected_section": null,
+      "expected_card": null,
+      "ranked_ids": [],
+      "section_rank": null,
+      "card_rank": null
+    },
+    {
+      "query": "колко налягане има в гумите на камион при товар",
+      "expected_section": null,
+      "expected_card": null,
+      "ranked_ids": [
+        "count"
+      ],
+      "section_rank": null,
+      "card_rank": null
+    }
+  ]
+}

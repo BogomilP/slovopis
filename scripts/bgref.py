@@ -5,6 +5,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import quote
 from intent import ask
+from supplement import OPERATIONS
 BASE=Path(__file__).resolve().parents[1]
 DATA=BASE/'data'
 def norm(s):return unicodedata.normalize('NFC',''.join(c for c in unicodedata.normalize('NFD',s.lower().strip()) if c!='\u0301'))
@@ -89,7 +90,7 @@ def import_file(a):
 def main():
  if hasattr(sys.stdout,'reconfigure'):sys.stdout.reconfigure(encoding='utf-8')
  p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='cmd',required=True)
- for m in ['word','forms','rules','docs','section','topics','ask','meaning']:
+ for m in ['word','forms','rules','docs','section','topics','ask','meaning',*OPERATIONS]:
   sp=sub.add_parser(m);sp.add_argument('query',nargs='?' if m in ('rules','docs','topics') else None,default='')
  sp=sub.add_parser('dump');sp.add_argument('kind',choices=['words','rules','docs','topics'])
  sub.add_parser('stats')
@@ -97,6 +98,7 @@ def main():
  a=p.parse_args()
  if a.cmd in ('word','forms'):ret=lookup(a.query,a.cmd=='forms')
  elif a.cmd=='ask':ret=ask(a.query)
+ elif a.cmd in OPERATIONS:ret=OPERATIONS[a.cmd](a.query)
  elif a.cmd=='meaning':
   from lexmean import meaning as meaning_search
   ret=meaning_search(a.query)
@@ -114,7 +116,10 @@ def main():
   return
  elif a.cmd=='section':
   c=load_file(DATA/'cards.js','cards');q=a.query.strip().rstrip('/')
-  ret=[x for x in c if x['id']==q or x['url'].rstrip('/')==q or (q.isdigit() and x['url'].rstrip('/').endswith('/'+q))]
+  scope=json.loads((BASE/'references'/'FORMATTING-COVERAGE.json').read_text(encoding='utf-8'))['sections']; key=q.rsplit('/',1)[-1] if q.startswith('https://beron.mon.bg/rechnik/') else q
+  if key in scope:
+   by_id={x['id']:x for x in c};ret=[by_id[id] for id in scope[key]['card_ids']]
+  else:ret=[x for x in c if x['id']==q or x['url'].rstrip('/')==q or (q.isdigit() and x['url'].rstrip('/').endswith('/'+q))]
  else:
   n={'rules':'cards','docs':'private','topics':'topics'}[a.cmd];ret=search(load_file(DATA/(n+'.js'),n),a.query)
  print(json.dumps(ret,ensure_ascii=False,indent=2))

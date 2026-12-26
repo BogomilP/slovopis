@@ -23,4 +23,5 @@ for i in range(n):
  if V[i,j]<0:V[i]*=-1;U[:,i]*=-1
 docv=U*S;docv/=np.maximum(np.linalg.norm(docv,axis=1)[:,None],1e-12);termv=V.T*np.sqrt(S);termv/=np.maximum(np.linalg.norm(termv,axis=1)[:,None],1e-12);quant=lambda x:np.round(100*x).astype(int).tolist()
 for i,x in enumerate(docs):x.update(weights=counts[i],vector=quant(docv[i]))
-js('intent',dict(stop=sorted(stop),dimensions=n,documents=docs,vocab=idf,latent={t:quant(termv[i]) for i,t in enumerate(terms)},target_topics=['map-04','map-09','map-10','map-18','map-19','map-20']))
+routes=json.loads((P/'references/formatting-intent-routes.json').read_text(encoding='utf-8'));
+js('intent',dict(routes=routes,stop=sorted(stop),dimensions=n,documents=docs,vocab=idf,latent={t:quant(termv[i]) for i,t in enumerate(terms)},target_topics=['map-04','map-09','map-10','map-18','map-19','map-20']))

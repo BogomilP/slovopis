@@ -1,0 +1,122 @@
+{
+  "edition": "2026-12-26",
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "libreoffice-bg",
+      "upstream": "https://github.com/LibreOffice/dictionaries/tree/612bdcc5364508e3fb7795c9b95559ca6e328570/bg_BG",
+      "commit": "612bdcc5364508e3fb7795c9b95559ca6e328570",
+      "license": "GPL-2.0-only",
+      "copyright": "Radostin Radnev; Anton Zinoviev; Borislav Mitev; upstream authors and contributors",
+      "license_reference": "https://api.libreoffice.org/share/readme/LICENSE.html",
+      "counts": {
+        "spelling_dictionary_rows": 78238,
+        "suffix_groups": 26,
+        "suffix_rules": 1626,
+        "hyphenation_patterns": 6622,
+        "thesaurus_headwords": 22889,
+        "synonym_groups": 51763,
+        "synonym_slots": 208935
+      },
+      "changes": "Original source data retained unmodified; browser.js is a UTF-8 JSON string wrapper from those same files. No authoritative BERON record claims.",
+      "files": {
+        "COPYING": {
+          "bytes": 17979,
+          "sha256": "100035c1d3964e5528165e539619e2c5c01a421771daa43329809e06d779d692"
+        },
+        "README_hyph_bg_BG.txt": {
+          "bytes": 3924,
+          "sha256": "26ca94269f58ad71be0985dbab8ed58e735bd9fffee4a17c6ae24575e1d16abf"
+        },
+        "README_th_bg_BG_v2.txt": {
+          "bytes": 3738,
+          "sha256": "cd45f057c1e44886651b63055cba6d43babdcb4917fa9adfb218a2dd99741ff7"
+        },
+        "bg_BG.aff": {
+          "bytes": 58189,
+          "sha256": "cb6bfc56d6b1e70c812061086d7ec5ad6aaf6d35acd927a035f1cee0188ea477"
+        },
+        "bg_BG.dic": {
+          "bytes": 1566331,
+          "sha256": "416f956a6e8f607565113eafc8bd35a4a5720df28c100b20e023845868b963cb"
+        },
+        "browser.js": {
+          "bytes": 6674183,
+          "sha256": "8c7e79ee72749d7dec285f1a0e2c39ff085fe47c4cc83a6d26765158cb184883"
+        },
+        "hyph_bg_BG.dic": {
+          "bytes": 59388,
+          "sha256": "7dad4f2ccfce1909b27f53082cf57c7914809a8ba31ccbcee3dc817dcd7c7994"
+        },
+        "th_bg_BG_v2.dat": {
+          "bytes": 4828961,
+          "sha256": "408a8a29e005eaf03d92f2654604cdcf9da798aaee1913840760ac2dcad3bc1a"
+        }
+      }
+    },
+    {
+      "id": "omw-bg",
+      "upstream": "https://github.com/omwn/omw-data/tree/406bf83b3c507a3d1f26e88252d5d66893fd36bf/wns/bul",
+      "commit": "406bf83b3c507a3d1f26e88252d5d66893fd36bf",
+      "license": "CC BY 3.0",
+      "copyright": "BulTreeBank Group (2014, 2015), Kiril Simov and Petya Osenova; Open Multilingual WordNet",
+      "source_raw_sha256": "ccc1d3de2fd33eaf3dde6e7ba9b042052ce2a3ba7660fe6de56eb7874ce561a2",
+      "source_raw_file": "wn-data-bul.tab",
+      "counts": {
+        "synset_ids": 4959,
+        "lemma_rows": 8936,
+        "bulgarian_definition_rows": 4969,
+        "excluded_example_rows": 14473
+      },
+      "changes": "Extracted unchanged header, bul:lemma and bul:def rows; excluded bul:exe examples. Browser wrapper generated from retained subset; no combining with GPL data.",
+      "files": {
+        "LICENSE": {
+          "bytes": 504,
+          "sha256": "53bcc2d22048a88a176f3c1588851358175907987191c22dc29970354d73211f"
+        },
+        "README": {
+          "bytes": 290,
+          "sha256": "b384c4739927e94ac8f14e7051155435c1b6d03ff345483c80e9dacff6b3ea9f"
+        },
+        "browser.js": {
+          "bytes": 1246864,
+          "sha256": "016a89bd21f95747beca0afb554b35315c61792f7044cad8bce646ee5f7a6d6e"
+        },
+        "citation.bib": {
+          "bytes": 735,
+          "sha256": "a7cb015d3b6f93818440ab6d06d0e67d1b2e382b11d251915e32c55b7b6840fc"
+        },
+        "lemmas-defs.tab": {
+          "bytes": 1200126,
+          "sha256": "60cfe9e0af8190acf60746226c9db55ef0944789b77d1b1890055b870727b5f3"
+        }
+      }
+    },
+    {
+      "id": "frequency-bg",
+      "upstream": "https://github.com/hermitdave/FrequencyWords/blob/cdd980291e6cd9ab0e5b3b78b0fe1d1f64385c23/content/2018/bg/bg_50k.txt",
+      "commit": "cdd980291e6cd9ab0e5b3b78b0fe1d1f64385c23",
+      "license": "CC BY-SA 3.0",
+      "copyright": "Hermit Dave / FrequencyWords; 2018 subtitle-token aggregate, OPUS/OpenSubtitles upstream",
+      "license_reference": "https://github.com/hermitdave/FrequencyWords/blob/cdd980291e6cd9ab0e5b3b78b0fe1d1f64385c23/README.md",
+      "counts": {
+        "token_rows": 50000
+      },
+      "changes": "Original top-50,000 token list unchanged; browser wrapper generated. Not a balanced prose corpus. Pinned README licenses content CC BY-SA 3.0; do not infer master-branch terms for the pinned dataset.",
+      "files": {
+        "README-upstream.md": {
+          "bytes": 1183,
+          "sha256": "0e5ce5676d5bee8af01a8c39633a3b5957b9d946bcaa7d86bf57164f8d1989bf"
+        },
+        "bg_50k.txt": {
+          "bytes": 1004107,
+          "sha256": "b0faf13173216e0006ba548d57a621ae1df0fb3e888738df1b9ec09d210903c9"
+        },
+        "browser.js": {
+          "bytes": 1054142,
+          "sha256": "d0004290de17371929cc950cb3d32bbdc8441329f1a5ec9f6e945c1207d72d4b"
+        }
+      }
+    }
+  ]
+}

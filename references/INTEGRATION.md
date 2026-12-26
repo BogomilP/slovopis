@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.1.1
+# Versioned agent integration • v0.2.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -25,7 +25,15 @@ On Windows use the actual Python executable path; e.g., JSON `"C:\\Users\\me\\Ap
 | `bg_forms` | Headword and morphology, paginated rows | `query` |
 | `bg_topics` | Coverage/topic map | `query` optional |
 | `bg_stats` | Version and dataset coverage | none |
+| `bg_synonyms` | Sense-grouped Bulgarian thesaurus and BTB-WN evidence; inspect each sense | `query` |
+| `bg_define_bg` | Native Bulgarian WordNet lookup by headword or description | `query` |
+| `bg_spelling` | Pinned spelling roots and supported suffix analyses; no normative judgment | `query` |
+| `bg_affix_forms` | Possible forms from source suffix rules, opaque flags not POS | `query` |
+| `bg_hyphenate` | Candidate line-break positions from TeX-style patterns | `query` |
+| `bg_frequency` | Word frequency within pinned historical top-50k subtitles | `query` |
 | `bg_docs` | Locally imported documents, **only with explicit opt-in via server argument `--include-private`** | `query` |
+
+`section 3080` maps the entire text-formatting topic to 73 local cards across its mapped pages; follow `next_offset` for all. The new tools are additive and source-labeled. They do not change the existing protocol or expose owner imports. Preserve version pinning until a consuming application elects a safe upgrade.
 
 Every tool also accepts optional `offset` (0..1,000,000) and `limit` (1..25, default 10). Repeat the same query with `offset=next_offset` until `next_offset` is null. Offsets refer to response items in the backend’s returned candidate set, not source pages; conceptual search may return only the top ranked candidates. morphology separates headword metadata and individual form rows to make even long paradigms accessible. In rare cases very large records are split into numbered `serialized_record_fragment` pieces (reassemble consecutively to recover the original record JSON); the result page aims for a ~56 KiB payload. An MCP response also contains the JSON text representation, so the wire message may be roughly twice that size. Private document text, when enabled, is split into local character ranges with source metadata. A missing result is not proof of incorrect writing; semantic ranking is heuristic. Source URL and evidence tier are more important than relevance score.
 
@@ -53,7 +61,9 @@ Use the portable JSON CLI via the executable trusted by your agent. For example,
 python3 scripts/bgref.py ask "punctuation when someone speaks"
 python3 scripts/bgref.py meaning "a place where books are kept"
 python3 scripts/bgref.py word книгите
-python3 scripts/bgref.py section 3520
+python3 scripts/bgref.py section 3080
+python3 scripts/bgref.py synonyms красив
+python3 scripts/bgref.py define-bg "сграда за книги"
 python3 scripts/bgref.py stats
 ```
 
