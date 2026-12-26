@@ -1,29 +1,30 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "checked_date": "2026-12-26",
   "unit_and_protocol_tests": {
-    "total": 121,
-    "passed_with_verified_optional_inputs": 121,
+    "total": 129,
+    "passed_with_verified_optional_inputs": 129,
     "failed": 0,
     "skipped_optional_inputs": 0,
-    "base_expected_optional_skips": 7,
-    "duration_seconds_all": 71.036,
+    "base_expected_optional_skips": 8,
+    "duration_seconds_all": 80.025,
     "command": "python -B -m unittest discover -s tests -p test_*.py -v",
-    "scope": "Cloud Linux x86-64, no paid inference or network during tests; optional verified local E5 pack, pinned BVFL source ZIP and IATE/BulSemCor source rebuild archives explicitly supplied.",
-    "new_scope_contract_checks": 8,
-    "new_incremental_validation_checks": 2,
-    "new_source_scope_checks": 3,
-    "test_first": "Eight new scope contract tests initially exposed missing implementation and then passed, including explicit local model and fallback. Browser scope test initially failed absent selector, then passed actual local DOM."
+    "scope": "Cloud Linux x86-64, no provider calls, local source archives and verified pinned E5.",
+    "new_fielded_opt_in_contracts": 8,
+    "test_first": "Initial new field API assertions failed before implementation; all eight pass after port and explicit mode, known old quotation-omission test verified unchanged in default classic. Existing assertions retained."
   },
   "browser": {
-    "new_citation_audit": 27,
-    "core_and_assessment": 25,
-    "dedicated_scope": 10,
-    "existing_valency": 32,
-    "total_passed": 94,
-    "total_checks": 94,
-    "unscoped_rank_and_assessment_parity_each": 297,
-    "scoped_rank_assessment_and_scope_parity_each": 50,
+    "ranking_acceptance": 20,
+    "source_audit_acceptance": 27,
+    "legacy_valency": 32,
+    "total_passed": 79,
+    "total_checks": 79,
+    "full_browser_python_rank_score_confidence_why_advisory_scope_and_mode_parity": 790,
+    "unscoped_classic": 345,
+    "unscoped_fielded": 345,
+    "scoped_fielded": 84,
+    "technical_contract_probes": 16,
+    "live_dom_probes": 19,
     "prior_lexicon_modes": 11,
     "valency_full_row_and_tree_parity_cases": 13,
     "network_requests": 0,
@@ -31,12 +32,11 @@
     "javascript_errors": 0,
     "narrow_px": 384,
     "report_sha256": {
-      "V110-AUDIT-BROWSER-ACCEPTANCE.json": "b49e303d8d0d52d66b70911f6cc441eea569622517539adeb6e52721b37dc99c",
-      "V110-BROWSER-CORE-ACCEPTANCE.json": "6596cc275a482e9c568eab48f18d438d3e096aa52886b7fdc91bd7c7dde708ef",
-      "V110-SCOPE-BROWSER-ACCEPTANCE.json": "c1f1a500bb72bc483568c37de6245678fd1f6106bbef73aedebbbe44ca38ff30",
-      "V110-BROWSER-VALENCY-REGRESSION.json": "d2996047662281736c3bcad50fab98c1e774d45db809dba5463ce889e8119f28"
+      "V120-BROWSER-RANKING-ACCEPTANCE.json": "6b81737f7988090742829017a88e25652139e5d42aab11c7fabad7c9bf5a3aaf",
+      "V120-AUDIT-BROWSER-ACCEPTANCE.json": "75c317f0e0994e37532ee207b94dfac54e0aeb2a50a9a6f323d7f2c262c01b6d",
+      "V120-BROWSER-VALENCY-REGRESSION.json": "06b3748ab992199bd4d9db449040d3a9d401e8f53fd74f75f96f71dfacf8cb0f"
     },
-    "initial_assertion_correction": "Initial citation browser check read asynchronously rendered 3080 formatting rows before completion. Waited for requested row count in harness; 73/73 actual rows matched. Core also verified exact 73 IDs. No runtime, data, retrieval/tuning changes after independent fixture. Initial assertion run kept in local QA staging."
+    "initial_assertion_correction": "Initial audit 26/27 compared rolling previous-cited IDs/deltas across editions as if immutable. Corrected harness to verify current metrics equal, previous IDs equal archived current IDs, zero deltas. Initial report retained in ignored QA staging; no runtime changes."
   },
   "pdf": {
     "pages": 255,
@@ -53,28 +53,22 @@
     "visual_inspection": [
       "cover",
       "citation-audit",
-      "new-grammar",
-      "new-punct",
-      "new-compound"
+      "unchanged-rule"
     ],
-    "bytes": 1012817,
-    "sha256": "d9d77f90ba0b1d1617c3e185f6a746e361b1f7fe863eb5bd1060cd2c8f277af6"
+    "bytes": 1012750,
+    "sha256": "06c0d2c66e26ef6f11e9a40dc261b5b626a93f6ad53ecf29f30de9ca764499a1"
   },
   "source_validation": {
-    "status": "All nine licensed supplements, all lexical shards and exact prior topic/formatting registries unchanged from v0.10.0; 41 manifest-listed files verified.",
+    "status": "Retrieval-only release: canonical notes, topics, source registry, aliases, legacy intent index, 73 formatting/9 dialogue notes and nine licensed supplemental datasets/lexical shards unchanged from v0.11. All 41 source manifest files verified.",
     "sources": 9,
     "manifest_files_verified": 41,
-    "prior_cards_494_exact": true,
-    "prior_cards_sha256": "82c4d4d6e6bdab3cdb1ccda085c9103c9b0b6b8850898b105b096466acdcbb93",
+    "prior_cards_530_exact": true,
+    "canonical_cards_sha256": "a9ddcbe027c2ffa7c1a8a91e1867c8dbc32043fb49aa864e83bc410337750caa",
     "total_independent_cards": 530,
-    "new_cards": 36,
-    "new_id_groups": {
-      "orth-v110": 3,
-      "gram-v110": 9,
-      "punct-v110": 11,
-      "cap-v110": 6,
-      "comp-v110": 7
-    },
+    "new_cards": 0,
+    "topic_pointers": 31,
+    "formatting_cards_unchanged": 73,
+    "dialogue_cards_unchanged": 9,
     "scope_counts": {
       "orthography": 76,
       "grammar": 127,
@@ -85,50 +79,43 @@
       "formatting": 73,
       "usage": 19
     },
-    "topic_pointers": 31,
-    "formatting_cards_unchanged": 73,
-    "dialogue_cards_unchanged": 9,
-    "lexical_source_license_unchanged": true,
+    "unchanged_input_sha256": {
+      "references/editorial-cards.json": "a9ddcbe027c2ffa7c1a8a91e1867c8dbc32043fb49aa864e83bc410337750caa",
+      "references/TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+      "references/intent-aliases.json": "b21b9e445bafc02ba831ec4b828e2f47d29589fb29cbd433e4ddba930acde231",
+      "references/COVERAGE-AREAS.json": "ad9623fcee94cc30f3b6660982ffcdaf038d4a7a8359376b46e35ebc51da9923",
+      "references/LANGUAGE-COVERAGE.json": "d5b64aa9e19ffb4c45a76268c5650843ef3d4287a577d92497eeb22e5b62d4b6",
+      "references/FORMATTING-COVERAGE.json": "ffb85d507e4f9d2477e0fb1ff261dd00ac6142e802d352a3070133f626f54506",
+      "data/intent.js": "0f307b339b95cba8108f77adc392a03e90b3d4bbad54e29161b1deb548bb4c11",
+      "data/cards.js": "96591c3ba6031a0ae77e33a95b68897589b6232a55c3b1f4149007bcbe0077d9",
+      "data/topics.js": "eed69452ef01fb7b71dbce66987a09a109af87d9eefe6565f2151592d4410a68",
+      "data/language-scope.js": "76a41844ec0e0cbef16be3982108b304d834a0e5585bb2a661651f0caedfe911",
+      "data/formatting-scope.js": "3d016d77a64764d1f2c19b04514a497dac24ba6c9dc7673d351ab518dd05320a"
+    },
     "official_full_rule_pages_offline": 0,
     "full_official_dictionary_export_offline": false,
-    "prior_historical_snapshots_exact": true,
-    "canonical_cards_sha256": "a9ddcbe027c2ffa7c1a8a91e1867c8dbc32043fb49aa864e83bc410337750caa",
-    "editorial_review": "Two duplicate candidate cards rejected before freeze; source-backed original notes only, consultation-specific distinctions and independent sentence examples."
+    "prior_historical_snapshots_exact": true
   },
   "official_navigation_citation_audit": {
-    "status": "Cumulative incremental citation breadth, not extraction, completeness or accuracy.",
+    "status": "Unchanged zero-delta carry-forward of source audit checked in v0.11; no fresh official-site source check, terminal verification, full outline enumeration or extraction.",
     "file": "references/BERON-COVERAGE.json",
-    "sha256": "b393f79833a8ff858f818412b55c89b36f4202da34c2bf3db50844dc9bba00fd",
+    "sha256": "7e7384ddd51ad48b34e4459eae83f1a342b393e824086862741097b790abaa66",
     "checked_utc": "2026-12-26T19:06:13.169132+00:00",
     "source": "https://beron.mon.bg/rechnik/0",
     "inherited_complete_navigation_snapshot_edition": "0.9.0",
     "inherited_complete_navigation_snapshot_utc": "2026-12-26T18:19:43.882179+00:00",
     "fresh_full_outline_enumeration": false,
-    "newly_checked_exact_terminal_reference_ids": [
-      1025,
-      1100,
-      1239,
-      1292,
-      1296,
-      1318,
-      1330,
-      1596,
-      2936,
-      2972,
-      3063
-    ],
-    "promoted_existing_pointer_to_card_ids": [
-      96
-    ],
-    "previous_edition": "0.10.0",
+    "newly_checked_exact_terminal_reference_ids": [],
+    "promoted_existing_pointer_to_card_ids": [],
+    "previous_edition": "0.11.0",
     "previous_metrics": {
       "navigation_nodes": 339,
-      "cited_cards_ids": 242,
-      "cited_cards_or_topics_ids": 246,
+      "cited_cards_ids": 254,
+      "cited_cards_or_topics_ids": 257,
       "content_nodes": 321,
-      "cited_content_ids": 242,
+      "cited_content_ids": 253,
       "leaf_nodes": 266,
-      "cited_leaf_ids": 226
+      "cited_leaf_ids": 237
     },
     "baseline_0_6_0_metrics": {
       "navigation_nodes": 339,
@@ -139,7 +126,7 @@
       "leaf_nodes": 266,
       "cited_leaf_ids": 162
     },
-    "new_distinct_cited_ids": 11,
+    "new_distinct_cited_ids": 0,
     "cards_with_direct_beron_main_url": 377,
     "publisher_reported_scale": {
       "source": "https://beron.mon.bg/beron",
@@ -169,465 +156,759 @@
       "complete_official_current_q_and_a": false
     }
   },
-  "retrieval": {
-    "current_fresh_independent": {
-      "deterministic": {
-        "positive": 36,
-        "acceptable_top1": 17,
-        "acceptable_top3": 20,
-        "acceptable_top5": 25,
-        "unrelated": 8,
-        "unrelated_no_match": 8,
-        "ambiguous": 6,
-        "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.462,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 50,
-        "unrelated_candidates_with_context_gate": 0,
-        "ambiguous_candidates_with_context_gate": 6,
-        "unrelated_clarify_or_abstain": 8,
-        "ambiguous_clarify_or_abstain": 2
+  "retrieval_research": {
+    "status": "Two development-only sets chose general fielded lexical and experimental reciprocal E5; separate frozen independent confirmation and repeated historical regression. Field passes preregistered gates, reciprocal E5 fails +3 top-three gate and not deployed. A known classic behavior would regress in fielded; opt-in preserves all defaults.",
+    "freeze_commit": "9d35e0dc6a01ffffd2683b38ad9be1fb415e78dd",
+    "protocol_sha256": "427109534c5233309a19ec88323a0478b4ddd2cb8fa9a7137d0d95cbcb81d0bb",
+    "ranker_sha256": "6b066d0c240929ef503d7c7676f8b1122a89fd7169b9d53bfb5ffec54f43b5a6",
+    "evaluator_sha256": "efeddce8b3795fc29dbe86e24c5402318df652f96d77dd4357b135ec1acdd5fd",
+    "fresh_fixture_sha256": "270bb1b86654f8e807aa4e97b9fd931a921972934a2b0317daa90bb2d87548ac",
+    "development_fixture_sha256": "3d959b0a7bcecb4013e4922ca4b6347b14cbf73a257b24b2d400af0aab1e90a7",
+    "dev_result_sha256": "2fee4b4764be05d6ef95baeed7d4d85459471bc343c1b7127ee5a840df5d90dd",
+    "confirm_result_sha256": "40fa4044cd077ae1c6d2dd73a5574de9f91a0773ef639cb3d06812a35c5f0651",
+    "development_metrics": {
+      "new": {
+        "lexical": {
+          "base": {
+            "positive": 48,
+            "top1": 11,
+            "top3": 17,
+            "top5": 27,
+            "mrr5": 0.32326,
+            "unrelated": 10,
+            "unrelated_rejected": 7,
+            "ambiguous": 10,
+            "ambiguous_rejected": 1
+          },
+          "field": {
+            "positive": 48,
+            "top1": 20,
+            "top3": 28,
+            "top5": 31,
+            "mrr5": 0.50417,
+            "unrelated": 10,
+            "unrelated_rejected": 7,
+            "ambiguous": 10,
+            "ambiguous_rejected": 1
+          },
+          "field_phrase": {
+            "positive": 48,
+            "top1": 19,
+            "top3": 26,
+            "top5": 28,
+            "mrr5": 0.47118,
+            "unrelated": 10,
+            "unrelated_rejected": 7,
+            "ambiguous": 10,
+            "ambiguous_rejected": 1
+          },
+          "rank_fuse": {
+            "positive": 48,
+            "top1": 17,
+            "top3": 26,
+            "top5": 33,
+            "mrr5": 0.47778,
+            "unrelated": 10,
+            "unrelated_rejected": 7,
+            "ambiguous": 10,
+            "ambiguous_rejected": 1
+          }
+        },
+        "semantic": {
+          "base": {
+            "positive": 48,
+            "top1": 15,
+            "top3": 19,
+            "top5": 27,
+            "mrr5": 0.39062,
+            "unrelated": 10,
+            "unrelated_rejected": 7,
+            "ambiguous": 10,
+            "ambiguous_rejected": 1
+          },
+          "guarded": {
+            "positive": 48,
+            "top1": 21,
+            "top3": 29,
+            "top5": 33,
+            "mrr5": 0.53264,
+            "unrelated": 10,
+            "unrelated_rejected": 7,
+            "ambiguous": 10,
+            "ambiguous_rejected": 1
+          },
+          "reciprocal": {
+            "positive": 48,
+            "top1": 20,
+            "top3": 32,
+            "top5": 36,
+            "mrr5": 0.54201,
+            "unrelated": 10,
+            "unrelated_rejected": 7,
+            "ambiguous": 10,
+            "ambiguous_rejected": 1
+          },
+          "reciprocal_views": {
+            "positive": 48,
+            "top1": 22,
+            "top3": 31,
+            "top5": 35,
+            "mrr5": 0.55104,
+            "unrelated": 10,
+            "unrelated_rejected": 7,
+            "ambiguous": 10,
+            "ambiguous_rejected": 1
+          }
+        }
       },
-      "fused": {
-        "positive": 36,
-        "acceptable_top1": 18,
-        "acceptable_top3": 25,
-        "acceptable_top5": 26,
-        "unrelated": 8,
-        "unrelated_no_match": 8,
-        "ambiguous": 6,
-        "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.701,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 50,
-        "unrelated_candidates_with_context_gate": 0,
-        "ambiguous_candidates_with_context_gate": 6,
-        "unrelated_clarify_or_abstain": 8,
-        "ambiguous_clarify_or_abstain": 5,
-        "semantic_active": 40,
-        "semantic_abstained": 10,
-        "semantic_fallback": 0
+      "old": {
+        "lexical": {
+          "base": {
+            "positive": 24,
+            "top1": 9,
+            "top3": 13,
+            "top5": 16,
+            "mrr5": 0.46667,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 4,
+            "ambiguous_rejected": 2
+          },
+          "field": {
+            "positive": 24,
+            "top1": 13,
+            "top3": 15,
+            "top5": 17,
+            "mrr5": 0.59028,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 4,
+            "ambiguous_rejected": 2
+          },
+          "field_phrase": {
+            "positive": 24,
+            "top1": 9,
+            "top3": 13,
+            "top5": 15,
+            "mrr5": 0.46319,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 4,
+            "ambiguous_rejected": 2
+          },
+          "rank_fuse": {
+            "positive": 24,
+            "top1": 10,
+            "top3": 15,
+            "top5": 16,
+            "mrr5": 0.51736,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 4,
+            "ambiguous_rejected": 2
+          }
+        },
+        "semantic": {
+          "base": {
+            "positive": 24,
+            "top1": 11,
+            "top3": 16,
+            "top5": 18,
+            "mrr5": 0.57222,
+            "unrelated": 8,
+            "unrelated_rejected": 7,
+            "ambiguous": 4,
+            "ambiguous_rejected": 1
+          },
+          "guarded": {
+            "positive": 24,
+            "top1": 14,
+            "top3": 18,
+            "top5": 19,
+            "mrr5": 0.66806,
+            "unrelated": 8,
+            "unrelated_rejected": 7,
+            "ambiguous": 4,
+            "ambiguous_rejected": 1
+          },
+          "reciprocal": {
+            "positive": 24,
+            "top1": 13,
+            "top3": 18,
+            "top5": 20,
+            "mrr5": 0.65069,
+            "unrelated": 8,
+            "unrelated_rejected": 7,
+            "ambiguous": 4,
+            "ambiguous_rejected": 1
+          },
+          "reciprocal_views": {
+            "positive": 24,
+            "top1": 11,
+            "top3": 18,
+            "top5": 20,
+            "mrr5": 0.60694,
+            "unrelated": 8,
+            "unrelated_rejected": 7,
+            "ambiguous": 4,
+            "ambiguous_rejected": 1
+          }
+        }
       }
     },
-    "same_fresh_explicit_caller_scope": {
-      "deterministic": {
-        "positive": 36,
-        "acceptable_top1": 21,
-        "acceptable_top3": 25,
-        "acceptable_top5": 28,
-        "unrelated": 8,
-        "unrelated_no_match": 8,
-        "ambiguous": 6,
-        "ambiguous_no_match": 1,
-        "elapsed_seconds_warm": 0.241,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": true,
-        "advisory_context_checks": 50,
-        "unrelated_candidates_with_context_gate": 0,
-        "ambiguous_candidates_with_context_gate": 5,
-        "unrelated_clarify_or_abstain": 8,
-        "ambiguous_clarify_or_abstain": 2,
-        "vs_default_top1_gains": 4,
-        "vs_default_top1_losses": 0,
-        "vs_default_top3_gains": 5,
-        "vs_default_top3_losses": 0,
-        "vs_default_top5_gains": 3,
-        "vs_default_top5_losses": 0
+    "independent_fresh_metrics": {
+      "lexical": {
+        "base": {
+          "positive": 60,
+          "top1": 29,
+          "top3": 39,
+          "top5": 41,
+          "mrr5": 0.56861,
+          "unrelated": 12,
+          "unrelated_rejected": 10,
+          "ambiguous": 12,
+          "ambiguous_rejected": 1
+        },
+        "field": {
+          "positive": 60,
+          "top1": 37,
+          "top3": 46,
+          "top5": 50,
+          "mrr5": 0.69111,
+          "unrelated": 12,
+          "unrelated_rejected": 10,
+          "ambiguous": 12,
+          "ambiguous_rejected": 1
+        }
       },
-      "fused": {
-        "positive": 36,
-        "acceptable_top1": 23,
-        "acceptable_top3": 27,
-        "acceptable_top5": 30,
-        "unrelated": 8,
-        "unrelated_no_match": 8,
-        "ambiguous": 6,
-        "ambiguous_no_match": 1,
-        "elapsed_seconds_warm": 0.612,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": true,
-        "advisory_context_checks": 50,
-        "unrelated_candidates_with_context_gate": 0,
-        "ambiguous_candidates_with_context_gate": 5,
-        "unrelated_clarify_or_abstain": 8,
-        "ambiguous_clarify_or_abstain": 5,
-        "semantic_active": 40,
-        "semantic_abstained": 10,
-        "semantic_fallback": 0,
-        "vs_default_top1_gains": 5,
-        "vs_default_top1_losses": 0,
-        "vs_default_top3_gains": 2,
-        "vs_default_top3_losses": 0,
-        "vs_default_top5_gains": 4,
-        "vs_default_top5_losses": 0
+      "semantic": {
+        "base": {
+          "positive": 60,
+          "top1": 33,
+          "top3": 48,
+          "top5": 48,
+          "mrr5": 0.66389,
+          "unrelated": 12,
+          "unrelated_rejected": 10,
+          "ambiguous": 12,
+          "ambiguous_rejected": 1
+        },
+        "reciprocal": {
+          "positive": 60,
+          "top1": 40,
+          "top3": 50,
+          "top5": 51,
+          "mrr5": 0.74583,
+          "unrelated": 12,
+          "unrelated_rejected": 10,
+          "ambiguous": 12,
+          "ambiguous_rejected": 1
+        }
       }
     },
-    "repeated_v100": {
-      "deterministic": {
-        "positive": 38,
-        "acceptable_top1": 18,
-        "acceptable_top3": 25,
-        "acceptable_top5": 29,
-        "unrelated": 8,
-        "unrelated_no_match": 8,
-        "ambiguous": 6,
-        "ambiguous_no_match": 1,
-        "elapsed_seconds_warm": 0.583,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 52,
-        "unrelated_candidates_with_context_gate": 0,
-        "ambiguous_candidates_with_context_gate": 5,
-        "unrelated_clarify_or_abstain": 8,
-        "ambiguous_clarify_or_abstain": 3
+    "historical_repeat_metrics": {
+      "v110": {
+        "lexical": {
+          "base": {
+            "positive": 36,
+            "top1": 17,
+            "top3": 20,
+            "top5": 25,
+            "mrr5": 0.54398,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 0
+          },
+          "field": {
+            "positive": 36,
+            "top1": 21,
+            "top3": 24,
+            "top5": 26,
+            "mrr5": 0.63426,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 0
+          }
+        },
+        "semantic": {
+          "base": {
+            "positive": 36,
+            "top1": 18,
+            "top3": 25,
+            "top5": 26,
+            "mrr5": 0.60278,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 0
+          },
+          "reciprocal": {
+            "positive": 36,
+            "top1": 17,
+            "top3": 26,
+            "top5": 27,
+            "mrr5": 0.59491,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 0
+          }
+        }
       },
-      "fused": {
-        "positive": 38,
-        "acceptable_top1": 24,
-        "acceptable_top3": 30,
-        "acceptable_top5": 33,
-        "unrelated": 8,
-        "unrelated_no_match": 7,
-        "ambiguous": 6,
-        "ambiguous_no_match": 1,
-        "elapsed_seconds_warm": 1.014,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 52,
-        "unrelated_candidates_with_context_gate": 1,
-        "ambiguous_candidates_with_context_gate": 5,
-        "unrelated_clarify_or_abstain": 8,
-        "ambiguous_clarify_or_abstain": 6,
-        "semantic_active": 44,
-        "semantic_abstained": 8,
-        "semantic_fallback": 0
+      "v100": {
+        "lexical": {
+          "base": {
+            "positive": 38,
+            "top1": 18,
+            "top3": 25,
+            "top5": 29,
+            "mrr5": 0.58377,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 1
+          },
+          "field": {
+            "positive": 38,
+            "top1": 24,
+            "top3": 29,
+            "top5": 30,
+            "mrr5": 0.69518,
+            "unrelated": 8,
+            "unrelated_rejected": 8,
+            "ambiguous": 6,
+            "ambiguous_rejected": 1
+          }
+        },
+        "semantic": {
+          "base": {
+            "positive": 38,
+            "top1": 24,
+            "top3": 30,
+            "top5": 33,
+            "mrr5": 0.73026,
+            "unrelated": 8,
+            "unrelated_rejected": 7,
+            "ambiguous": 6,
+            "ambiguous_rejected": 1
+          },
+          "reciprocal": {
+            "positive": 38,
+            "top1": 27,
+            "top3": 30,
+            "top5": 33,
+            "mrr5": 0.76842,
+            "unrelated": 8,
+            "unrelated_rejected": 7,
+            "ambiguous": 6,
+            "ambiguous_rejected": 1
+          }
+        }
+      },
+      "v090": {
+        "lexical": {
+          "base": {
+            "positive": 34,
+            "top1": 24,
+            "top3": 29,
+            "top5": 30,
+            "mrr5": 0.78676,
+            "unrelated": 6,
+            "unrelated_rejected": 5,
+            "ambiguous": 3,
+            "ambiguous_rejected": 1
+          },
+          "field": {
+            "positive": 34,
+            "top1": 31,
+            "top3": 31,
+            "top5": 31,
+            "mrr5": 0.91176,
+            "unrelated": 6,
+            "unrelated_rejected": 5,
+            "ambiguous": 3,
+            "ambiguous_rejected": 1
+          }
+        },
+        "semantic": {
+          "base": {
+            "positive": 34,
+            "top1": 29,
+            "top3": 32,
+            "top5": 32,
+            "mrr5": 0.89706,
+            "unrelated": 6,
+            "unrelated_rejected": 5,
+            "ambiguous": 3,
+            "ambiguous_rejected": 0
+          },
+          "reciprocal": {
+            "positive": 34,
+            "top1": 33,
+            "top3": 33,
+            "top5": 33,
+            "mrr5": 0.97059,
+            "unrelated": 6,
+            "unrelated_rejected": 5,
+            "ambiguous": 3,
+            "ambiguous_rejected": 0
+          }
+        }
+      },
+      "v080": {
+        "lexical": {
+          "base": {
+            "positive": 28,
+            "top1": 12,
+            "top3": 18,
+            "top5": 20,
+            "mrr5": 0.54583,
+            "unrelated": 6,
+            "unrelated_rejected": 6,
+            "ambiguous": 2,
+            "ambiguous_rejected": 1
+          },
+          "field": {
+            "positive": 28,
+            "top1": 16,
+            "top3": 17,
+            "top5": 20,
+            "mrr5": 0.61607,
+            "unrelated": 6,
+            "unrelated_rejected": 6,
+            "ambiguous": 2,
+            "ambiguous_rejected": 1
+          }
+        },
+        "semantic": {
+          "base": {
+            "positive": 28,
+            "top1": 13,
+            "top3": 20,
+            "top5": 23,
+            "mrr5": 0.59643,
+            "unrelated": 6,
+            "unrelated_rejected": 5,
+            "ambiguous": 2,
+            "ambiguous_rejected": 1
+          },
+          "reciprocal": {
+            "positive": 28,
+            "top1": 15,
+            "top3": 22,
+            "top5": 24,
+            "mrr5": 0.66667,
+            "unrelated": 6,
+            "unrelated_rejected": 5,
+            "ambiguous": 2,
+            "ambiguous_rejected": 1
+          }
+        }
+      },
+      "v070": {
+        "lexical": {
+          "base": {
+            "positive": 23,
+            "top1": 13,
+            "top3": 19,
+            "top5": 20,
+            "mrr5": 0.70435,
+            "unrelated": 4,
+            "unrelated_rejected": 3,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          },
+          "field": {
+            "positive": 23,
+            "top1": 17,
+            "top3": 20,
+            "top5": 21,
+            "mrr5": 0.81522,
+            "unrelated": 4,
+            "unrelated_rejected": 3,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          }
+        },
+        "semantic": {
+          "base": {
+            "positive": 23,
+            "top1": 18,
+            "top3": 20,
+            "top5": 21,
+            "mrr5": 0.82246,
+            "unrelated": 4,
+            "unrelated_rejected": 3,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          },
+          "reciprocal": {
+            "positive": 23,
+            "top1": 17,
+            "top3": 23,
+            "top5": 23,
+            "mrr5": 0.85507,
+            "unrelated": 4,
+            "unrelated_rejected": 3,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          }
+        }
+      },
+      "v060": {
+        "lexical": {
+          "base": {
+            "positive": 21,
+            "top1": 8,
+            "top3": 11,
+            "top5": 13,
+            "mrr5": 0.47619,
+            "unrelated": 4,
+            "unrelated_rejected": 4,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          },
+          "field": {
+            "positive": 21,
+            "top1": 11,
+            "top3": 15,
+            "top5": 15,
+            "mrr5": 0.61111,
+            "unrelated": 4,
+            "unrelated_rejected": 4,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          }
+        },
+        "semantic": {
+          "base": {
+            "positive": 21,
+            "top1": 12,
+            "top3": 15,
+            "top5": 16,
+            "mrr5": 0.65238,
+            "unrelated": 4,
+            "unrelated_rejected": 4,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          },
+          "reciprocal": {
+            "positive": 21,
+            "top1": 16,
+            "top3": 18,
+            "top5": 18,
+            "mrr5": 0.80159,
+            "unrelated": 4,
+            "unrelated_rejected": 4,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          }
+        }
+      },
+      "v050": {
+        "lexical": {
+          "base": {
+            "positive": 24,
+            "top1": 8,
+            "top3": 11,
+            "top5": 13,
+            "mrr5": 0.40278,
+            "unrelated": 4,
+            "unrelated_rejected": 3,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          },
+          "field": {
+            "positive": 24,
+            "top1": 11,
+            "top3": 14,
+            "top5": 18,
+            "mrr5": 0.54653,
+            "unrelated": 4,
+            "unrelated_rejected": 3,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          }
+        },
+        "semantic": {
+          "base": {
+            "positive": 24,
+            "top1": 11,
+            "top3": 15,
+            "top5": 16,
+            "mrr5": 0.55208,
+            "unrelated": 4,
+            "unrelated_rejected": 3,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          },
+          "reciprocal": {
+            "positive": 24,
+            "top1": 11,
+            "top3": 17,
+            "top5": 19,
+            "mrr5": 0.58819,
+            "unrelated": 4,
+            "unrelated_rejected": 3,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0
+          }
+        }
       }
     },
-    "repeated_v090": {
-      "deterministic": {
-        "positive": 34,
-        "acceptable_top1": 24,
-        "acceptable_top3": 29,
-        "acceptable_top5": 30,
-        "unrelated": 6,
-        "unrelated_no_match": 5,
-        "ambiguous": 3,
-        "ambiguous_no_match": 1,
-        "elapsed_seconds_warm": 0.599,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 43,
-        "unrelated_candidates_with_context_gate": 1,
-        "ambiguous_candidates_with_context_gate": 2,
-        "unrelated_clarify_or_abstain": 5,
-        "ambiguous_clarify_or_abstain": 3
+    "predeclared_release_gates": {
+      "lexical": {
+        "eligible": true,
+        "deltas": {
+          "top1": 8,
+          "top3": 7,
+          "top5": 9,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "historical_top5_deltas": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          2,
+          5
+        ],
+        "historical_top5_each_at_most_two_loss": true,
+        "historical_top5_aggregate_at_most_three_loss": true,
+        "release_candidate": true
       },
-      "fused": {
-        "positive": 34,
-        "acceptable_top1": 29,
-        "acceptable_top3": 32,
-        "acceptable_top5": 32,
-        "unrelated": 6,
-        "unrelated_no_match": 5,
-        "ambiguous": 3,
-        "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.973,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 43,
-        "unrelated_candidates_with_context_gate": 1,
-        "ambiguous_candidates_with_context_gate": 3,
-        "unrelated_clarify_or_abstain": 5,
-        "ambiguous_clarify_or_abstain": 3,
-        "semantic_active": 38,
-        "semantic_abstained": 5,
-        "semantic_fallback": 0
+      "semantic": {
+        "eligible": false,
+        "deltas": {
+          "top1": 7,
+          "top3": 2,
+          "top5": 3,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "historical_top5_deltas": [
+          1,
+          0,
+          1,
+          1,
+          2,
+          2,
+          3
+        ],
+        "historical_top5_each_at_most_two_loss": true,
+        "historical_top5_aggregate_at_most_three_loss": true,
+        "release_candidate": false
       }
     },
-    "repeated_v080": {
-      "deterministic": {
-        "positive": 28,
-        "acceptable_top1": 12,
-        "acceptable_top3": 18,
-        "acceptable_top5": 20,
-        "unrelated": 6,
-        "unrelated_no_match": 6,
-        "ambiguous": 2,
-        "ambiguous_no_match": 1,
-        "elapsed_seconds_warm": 0.401,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 36,
-        "unrelated_candidates_with_context_gate": 0,
-        "ambiguous_candidates_with_context_gate": 1,
-        "unrelated_clarify_or_abstain": 6,
-        "ambiguous_clarify_or_abstain": 2
+    "targeted_case_rank_diagnostics": {
+      "gram-v110-gerund-aspect": {
+        "fresh": {
+          "classic_rank_first25": 5,
+          "fielded_rank_first25": 1
+        },
+        "v110": {
+          "classic_rank_first25": null,
+          "fielded_rank_first25": null
+        }
       },
-      "fused": {
-        "positive": 28,
-        "acceptable_top1": 13,
-        "acceptable_top3": 20,
-        "acceptable_top5": 23,
-        "unrelated": 6,
-        "unrelated_no_match": 5,
-        "ambiguous": 2,
-        "ambiguous_no_match": 1,
-        "elapsed_seconds_warm": 0.697,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 36,
-        "unrelated_candidates_with_context_gate": 1,
-        "ambiguous_candidates_with_context_gate": 1,
-        "unrelated_clarify_or_abstain": 6,
-        "ambiguous_clarify_or_abstain": 2,
-        "semantic_active": 30,
-        "semantic_abstained": 6,
-        "semantic_fallback": 0
+      "gram-v110-article-direct-address": {
+        "fresh": {
+          "classic_rank_first25": 2,
+          "fielded_rank_first25": 1
+        },
+        "v110": {
+          "classic_rank_first25": 7,
+          "fielded_rank_first25": 23
+        }
+      },
+      "gram-v110-institution-number": {
+        "fresh": {
+          "classic_rank_first25": 17,
+          "fielded_rank_first25": 5
+        },
+        "v110": {
+          "classic_rank_first25": null,
+          "fielded_rank_first25": null
+        }
+      },
+      "punct-v110-repeat-i-different-level": {
+        "fresh": {
+          "classic_rank_first25": null,
+          "fielded_rank_first25": null
+        },
+        "v110": {
+          "classic_rank_first25": null,
+          "fielded_rank_first25": null
+        }
+      },
+      "punct-v110-number-thousands-spacing": {
+        "fresh": {
+          "classic_rank_first25": 20,
+          "fielded_rank_first25": 5
+        },
+        "v110": {
+          "classic_rank_first25": null,
+          "fielded_rank_first25": null
+        }
       }
     },
-    "repeated_v070": {
-      "deterministic": {
-        "positive": 23,
-        "acceptable_top1": 13,
-        "acceptable_top3": 19,
-        "acceptable_top5": 20,
-        "unrelated": 4,
-        "unrelated_no_match": 3,
-        "ambiguous": 0,
-        "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.337,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 27,
-        "unrelated_candidates_with_context_gate": 1,
-        "ambiguous_candidates_with_context_gate": 0,
-        "unrelated_clarify_or_abstain": 3,
-        "ambiguous_clarify_or_abstain": 0
-      },
-      "fused": {
-        "positive": 23,
-        "acceptable_top1": 18,
-        "acceptable_top3": 20,
-        "acceptable_top5": 21,
-        "unrelated": 4,
-        "unrelated_no_match": 3,
-        "ambiguous": 0,
-        "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.557,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 27,
-        "unrelated_candidates_with_context_gate": 1,
-        "ambiguous_candidates_with_context_gate": 0,
-        "unrelated_clarify_or_abstain": 4,
-        "ambiguous_clarify_or_abstain": 0,
-        "semantic_active": 24,
-        "semantic_abstained": 3,
-        "semantic_fallback": 0
-      }
-    },
-    "repeated_v060": {
-      "deterministic": {
-        "positive": 21,
-        "acceptable_top1": 8,
-        "acceptable_top3": 11,
-        "acceptable_top5": 13,
-        "unrelated": 4,
-        "unrelated_no_match": 4,
-        "ambiguous": 0,
-        "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.332,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 25,
-        "unrelated_candidates_with_context_gate": 0,
-        "ambiguous_candidates_with_context_gate": 0,
-        "unrelated_clarify_or_abstain": 4,
-        "ambiguous_clarify_or_abstain": 0
-      },
-      "fused": {
-        "positive": 21,
-        "acceptable_top1": 12,
-        "acceptable_top3": 15,
-        "acceptable_top5": 16,
-        "unrelated": 4,
-        "unrelated_no_match": 4,
-        "ambiguous": 0,
-        "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.559,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 25,
-        "unrelated_candidates_with_context_gate": 0,
-        "ambiguous_candidates_with_context_gate": 0,
-        "unrelated_clarify_or_abstain": 4,
-        "ambiguous_clarify_or_abstain": 0,
-        "semantic_active": 21,
-        "semantic_abstained": 4,
-        "semantic_fallback": 0
-      }
-    },
-    "repeated_v050": {
-      "deterministic": {
-        "positive": 24,
-        "acceptable_top1": 8,
-        "acceptable_top3": 11,
-        "acceptable_top5": 13,
-        "unrelated": 4,
-        "unrelated_no_match": 3,
-        "ambiguous": 0,
-        "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.36,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 28,
-        "unrelated_candidates_with_context_gate": 1,
-        "ambiguous_candidates_with_context_gate": 0,
-        "unrelated_clarify_or_abstain": 4,
-        "ambiguous_clarify_or_abstain": 0
-      },
-      "fused": {
-        "positive": 24,
-        "acceptable_top1": 11,
-        "acceptable_top3": 15,
-        "acceptable_top5": 16,
-        "unrelated": 4,
-        "unrelated_no_match": 3,
-        "ambiguous": 0,
-        "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.45,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 28,
-        "unrelated_candidates_with_context_gate": 1,
-        "ambiguous_candidates_with_context_gate": 0,
-        "unrelated_clarify_or_abstain": 4,
-        "ambiguous_clarify_or_abstain": 0,
-        "semantic_active": 22,
-        "semantic_abstained": 6,
-        "semantic_fallback": 0
-      }
-    },
-    "development_only_current": {
-      "deterministic": {
-        "positive": 24,
-        "acceptable_top1": 9,
-        "acceptable_top3": 13,
-        "acceptable_top5": 16,
-        "unrelated": 8,
-        "unrelated_no_match": 8,
-        "ambiguous": 4,
-        "ambiguous_no_match": 2,
-        "elapsed_seconds_warm": 0.418,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 36,
-        "unrelated_candidates_with_context_gate": 0,
-        "ambiguous_candidates_with_context_gate": 2,
-        "unrelated_clarify_or_abstain": 8,
-        "ambiguous_clarify_or_abstain": 4
-      },
-      "fused": {
-        "positive": 24,
-        "acceptable_top1": 11,
-        "acceptable_top3": 16,
-        "acceptable_top5": 18,
-        "unrelated": 8,
-        "unrelated_no_match": 7,
-        "ambiguous": 4,
-        "ambiguous_no_match": 1,
-        "elapsed_seconds_warm": 0.62,
-        "sample_exact_cli_parity": true,
-        "caller_scope_explicit": false,
-        "advisory_context_checks": 36,
-        "unrelated_candidates_with_context_gate": 1,
-        "ambiguous_candidates_with_context_gate": 3,
-        "unrelated_clarify_or_abstain": 8,
-        "ambiguous_clarify_or_abstain": 4,
-        "semantic_active": 28,
-        "semantic_abstained": 8,
-        "semantic_fallback": 0
-      }
-    },
-    "report_sha256": {
-      "V110-HELDOUT-RESULT.json": "7ac1a579ffb319878742f7ed17481200e3f3994d4f23939b00c65ecac71223ce",
-      "V110-SCOPED-HELDOUT-RESULT.json": "d121b0a6aa015f63f558311dccd680cb71a8041a010c63ae81555bc68a922874",
-      "V110-V100-REGRESSION.json": "0c0534190d3096bc95ac9f0e5a2a07fa64b9a6707feefde5843cb7dc9c04190e",
-      "V110-V090-REGRESSION.json": "3f1a901e2f11bdd6ad35ec82ccedae15b563484a6af838259a389947a705119b",
-      "V110-V080-REGRESSION.json": "278f1af2a6c14871e5ee1f1764699c288de97c7fb7d182baf36103434c57b893",
-      "V110-V070-REGRESSION.json": "ba5c7d8b5d0b0304b38468e3cbd8fe1534f93e2cdb0c37bb9f81f3bd32e7f14b",
-      "V110-V060-REGRESSION.json": "31102bd9f999c4f83aefce8017bcf7e5e595839612348564151495bb39dc3d5c",
-      "V110-V050-REGRESSION.json": "de88baad4d3bf20e2215c606053bb62edc65792cc3387c2c9f63080ffeeb42af",
-      "V110-DEV-CURRENT-RESULT.json": "91419b76960feae9426d06fa22391d1735263c2d55bb42499f24ed8c3678df6f"
-    },
-    "fresh_fixture_sha256": "239daee47d2bf3ead76579f7c8314d1cf1083b1c2c10a6490bc365482967fb5a",
-    "evaluator_sha256": "97e899569b26e2a5e2b9e8a7d5738e4e6778726e43426635394fbdbed7e856ec",
-    "fused_queries": 347,
-    "fused_fallback": 0,
-    "sampled_cold_cli_parity": 18,
-    "production_scoring_and_fusion_formula_unchanged": true,
-    "no_post_test_tuning": true,
-    "default_feature_compatibility_before_corpus_growth": {
-      "status": "Same v0.10 dataset and old vectors, no new independent measurement. Compared exact result rank, URL, score, confidence and assessment, with semantic state and absent scope metadata.",
-      "report_sha256": "5c55381bb56856845d8155d595ec92496e798aeb03f251f40fbd4e1d7d411a0f",
-      "exact_matches_per_engine": 247
-    },
-    "limitations": "Supplied correct broad topic is known by fixture author, not inferred. A wrong scope can exclude the correct answer and explicitly abstains on an exact outside reference. All queries remain candidate lookup, not normative proofreading. Older corpus expansion changes ranking and can regress. Misses include aspect constraints on gerunds, institution agreement, article in direct address, conjunctions on different levels, grouping numbers."
+    "known_behavioral_tradeoff": "when I omit part of a quotation: classic includes official /3401 top3, fielded does not. Existing test unchanged and passes classic; choose explicit alternative, not universal replacement.",
+    "protocol_disclosure": "Confirmation code computed candidate rank orders together internally then retained/evaluated only the preregistered selected and baseline ranks in reports. This differs literally from plan to calculate only selected+baseline, but nonselected fresh ranks were not read or used and no post-test tuning took place.",
+    "fresh_positive_count": 60,
+    "fresh_unrelated_count": 12,
+    "fresh_ambiguous_count": 12,
+    "subject_labels_passed_to_unscoped_ranker": false,
+    "no_post_test_tuning": true
   },
-  "advisory_assessment": {
-    "schema_version": 1,
-    "additive_cli_mcp_browser": true,
-    "all_candidate_context_gate": true,
-    "automatic_edit_authorized": false,
-    "normative_correctness_assessed": false,
-    "separate_from_ranking": true,
-    "all_natural_queries_checked_per_engine": 347,
-    "fresh_raw_unrelated_rejected_unscoped_and_scoped": {
-      "deterministic": [
-        8,
-        8
-      ],
-      "fused": [
-        8,
-        8
-      ]
+  "production_parity": {
+    "unscoped_field_full25_exact_rank_parity": 345,
+    "legacy_fused_full25_exact_rank_parity": 345,
+    "legacy_fused_exact_previous_historical_top5_score_confidence_assessment": 261,
+    "classic_default_full25_rank_and_legacy_response_exact": 345,
+    "classic_exact_previous_historical_top5_score_confidence_assessment": 261,
+    "legacy_fused_exact_previous_scoped": 50,
+    "new_scope_field_parity": 84,
+    "scoped_supplement_equal_default_group_samples": 8,
+    "fielded_model_bypass_group_samples": 8,
+    "cold_cli_exact_json_matches": 48,
+    "technical_contract_probes": 16,
+    "browser_probe_count": 790,
+    "report_sha256": "9bad0e57d8cc2c078feb51ac648aace6bcd5321cc30c2673db33cd07911e4e6d",
+    "field_index_sha256": "00fedbae65ed0f26f42151527460d9558aa06eedbe7e368fb5f7039fb989f68e",
+    "field_index_bytes": 930874,
+    "field_index_documents": 561,
+    "field_index_terms": 8734,
+    "classic_default_response_preserved": true,
+    "default_model_fusion_preserved": true,
+    "fielded_opt_in_only": true,
+    "reciprocal_model_change_deployed": false,
+    "advisory_clarify_or_abstain_fresh_controls": {
+      "classic": {
+        "unrelated": 11,
+        "ambiguous": 5
+      },
+      "fielded": {
+        "unrelated": 12,
+        "ambiguous": 12
+      }
     },
-    "fresh_raw_ambiguous_abstained_unscoped_and_scoped": {
-      "deterministic": [
-        0,
-        1
-      ],
-      "fused": [
-        0,
-        1
-      ]
-    },
-    "fresh_ambiguous_clarify_or_abstain_unscoped_and_scoped": {
-      "deterministic": [
-        2,
-        2
-      ],
-      "fused": [
-        5,
-        5
-      ]
-    },
-    "limitations": "Relevance ranks and advisory flags are not calibrated accuracy or ability to automatically determine ambiguity. All returned references require contextual and source verification."
+    "limitations": "Conservative fielded possible-match labeling asks clarification rather than claiming ambiguity detection. Relevance not normative certainty. Source/meaning context always required. Explicit fielded bypasses optional model and inherits abstention, may fall back to classic. No automatic editing."
   },
-  "bulmmlu": "Not re-scored in v0.11; historical independent v0.9 and prior v0.5 maps remain separate from retrieval corpus. No questions, choices or labels bundled.",
-  "semantic_vector_update": {
+  "bulmmlu": "Not re-scored in v0.12; archived v0.9 and earlier mappings preserved; no question or answer keys in retrieval corpus.",
+  "optional_cpu_semantic_pack": {
+    "unchanged_from": "0.11.0",
+    "compatible_without_update": true,
     "documents": 561,
     "views": 1122,
     "vectors_bytes": 1723520,
     "vectors_sha256": "95a5bf9340678a4004a5d9edc574020a1cb2fa74b32b3f86d04ef2f8be4ca697",
-    "zip_bytes": 1591183,
-    "zip_sha256": "bd9f51f79ad2ae7346b8f4dfaeab6a60b0d70841a949a9b6bebe61b1a7ca323a",
-    "old_pack_files_verified_unchanged": 9,
-    "startup_seconds": 2.152,
-    "vector_build_seconds": 13.883,
-    "verified_offline_side_by_side": true,
+    "all_nine_files_verified_against_built_pack": true,
+    "pack_manifest_sha256": "1a50eca03dbef87d5c3a3482138d8b1f1a1c37c28539a12fd8f88be220ee5a63",
+    "new_model_or_vector_download_required": false,
     "windows_model_hardware_execution_verified": false
   },
   "historical_reports": [
@@ -640,14 +921,16 @@
     "references/VALIDATION-v070.json",
     "references/VALIDATION-v080.json",
     "references/VALIDATION-v090.json",
-    "references/VALIDATION-v100.json"
+    "references/VALIDATION-v100.json",
+    "references/VALIDATION-v110.json"
   ],
-  "new_release_boundary": "No change to an installed or live client. Existing 22 read-only MCP tools retained; optional new scope only on bg_ask. No paid calls, service or dependency in core. Optional E5 pack side-by-side only.",
+  "new_release_boundary": "No change to an installed or live client. Existing 22 read-only MCP tools retained, optional ranking on existing bg_ask only. Classic default unchanged. No paid calls, service or dependency in core. Scope still explicit.",
   "limits": [
     "No complete official rule text, lexicon export, audio archive, full paradigms/type membership, exceptions or current Q&A.",
     "Citation breadth not extraction, correctness or rule coverage depth.",
     "Independent linguist validation and broader clean/corrupt proofreading evidence remain open.",
     "No automatic correction, automatic scope inference or approval to change text.",
+    "Alternate fielded ranking has known regressions; compare both modes. Model experiment rejected by frozen gate.",
     "Optional model executed on Linux CPU; Windows hardware execution still unverified."
   ]
 }

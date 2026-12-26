@@ -137,14 +137,23 @@ def _fallback(q,limit,reason,scope=None):
  ret["semantic"]={"status":"fallback","reason":reason}
  return ret
 
-def ask(q,pack=None,limit=5,strategy="fused",scope=None):
+def ask(q,pack=None,limit=5,strategy="fused",scope=None,ranking=None):
  """Augment lexical/LSA retrieval using a caller-supplied local pack, or fail closed."""
- from intent import ask as lexical_ask, normal, words, _load as lexical_data, assess_query, resolve_scope, with_scope
+ from intent import ask as default_ask, legacy_ask, normal, words, _load as lexical_data, assess_query, resolve_scope, with_scope, RANKING_MODES, ranking_metadata
  if not isinstance(q,str):raise ValueError("Query must be text")
  if strategy not in ("fused","supplement"):raise ValueError("Unknown semantic strategy")
  limit=min(25,max(1,int(limit)))
+ if ranking is not None:
+  if not isinstance(ranking,str) or ranking not in RANKING_MODES:raise ValueError("ranking must be classic or fielded")
+  if ranking=="fielded":
+   return dict(default_ask(q,limit,scope=scope,ranking="fielded"),semantic={"status":"not_needed","reason":"Explicit fielded lexical ranking; optional local model was not invoked."})
+  return dict(ask(q,pack,limit,strategy,scope=scope),ranking=ranking_metadata("classic","classic","explicit_classic"))
  if not pack:return _fallback(q,limit,"No explicit local pack configured.",scope=scope)
  if len(q)>MAX_QUERY_CHARS:return _fallback(q,limit,"Query exceeds bounded semantic input; deterministic search applied.",scope=scope)
+ # Preserve exact v0.11 fused and supplement paths. The optional fielded
+ # ranker deliberately bypasses model fusion; its experimental model variant
+ # did not clear the preregistered independent release gate.
+ lexical_ask=legacy_ask if strategy=="fused" else default_ask
  base=lexical_ask(q,limit=max(25,limit),scope=scope)
  scope_meta=base.get('scope')
  if scope_meta and scope_meta['exact_reference_outside_scope']:
@@ -198,8 +207,8 @@ def ask(q,pack=None,limit=5,strategy="fused",scope=None):
 
 if __name__=="__main__":
  import argparse,sys
- from intent import SCOPE_GROUPS
+ from intent import SCOPE_GROUPS,RANKING_MODES
  if hasattr(sys.stdout,'reconfigure'):sys.stdout.reconfigure(encoding='utf-8')
- p=argparse.ArgumentParser(description=__doc__);p.add_argument("query");p.add_argument("--pack",help="absolute local optional semantic pack directory");p.add_argument("--limit",type=int,default=5);p.add_argument("--scope",choices=SCOPE_GROUPS);p.add_argument("--strategy",choices=["fused","supplement"],default="fused")
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument("query");p.add_argument("--pack",help="absolute local optional semantic pack directory");p.add_argument("--limit",type=int,default=5);p.add_argument("--scope",choices=SCOPE_GROUPS);p.add_argument("--ranking",choices=RANKING_MODES);p.add_argument("--strategy",choices=["fused","supplement"],default="fused")
  a=p.parse_args()
- print(json.dumps(ask(a.query,a.pack,a.limit,a.strategy,scope=a.scope),ensure_ascii=False,indent=2))
+ print(json.dumps(ask(a.query,a.pack,a.limit,a.strategy,scope=a.scope,ranking=a.ranking),ensure_ascii=False,indent=2))

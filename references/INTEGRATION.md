@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.11.0
+# Versioned agent integration • v0.12.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -17,7 +17,7 @@ On Windows use the actual Python executable path; e.g., JSON `"C:\\Users\\me\\Ap
 
 | Tool | Purpose | Arguments |
 |---|---|---|
-| `bg_ask` | Ranked conceptual grammar/writing lookup; optional explicit local thematic scope | `query`, `scope` optional |
+| `bg_ask` | Ranked conceptual grammar/writing lookup; optional explicit scope and alternate fielded ranking | `query`, `scope` optional, `ranking` optional |
 | `bg_meaning` | Descriptive meaning / lexicon lookup | `query` |
 | `bg_rules` | Literal rule keyword search | `query` optional |
 | `bg_section` | Known card ID, section number or exact source URL | `query` |
@@ -112,7 +112,7 @@ Once the separate verified E5 pack and local Python runtime are installed, the e
 
 - `bg_coverage {"query":"usage"}` returns the exact lexical usage group’s independently written areas and known limitations; `bg_section {"query":"usage"}` returns its 19 linked cards. Exact supporting-source URLs resolve alongside primary card URLs.
 - `bg_iate_terms {"query":"renewable energy"}`: historical 2019 bilingual literal terminology and raw reliability/status/type; each concept remains separate. Do not replace current official terminology automatically.
-- Existing `bg_ask` optional explicit model pack must match the current 0.11.0 canonical vectors; use the separately verified vector update to copy immutable old weights into a new versioned directory. Do not hot-swap another agent’s runtime.
+- Existing `bg_ask` optional explicit model pack must match the current canonical vectors, unchanged from 0.11.0; the existing verified v0.11 pack is compatible as-is. Earlier packs may use the separately verified v0.11 vector update in a new directory. Do not hot-swap another agent’s runtime.
 
 ### Additional 0.6.0 valency example
 
@@ -153,3 +153,17 @@ python3 scripts/bgref.py ask --scope grammar "Which article do I use when addres
 python3 scripts/semantic_intent.py --pack "/absolute/local/verified/v110-pack" --scope grammar "Which article do I use when addressing someone directly?"
 ```
 Only `bg_ask` accepts this optional field; the eight exact allowed values are `orthography`, `grammar`, `punctuation`, `capitalization`, `compounds`, `names`, `formatting`, `usage`. Do not guess or silently infer it. Omit it for the original unrestricted contract, including topic pointers. Scoped results contain `metadata.scope` (CLI top-level `scope`) with the chosen group, local count, explicit-choice marker and outside-scope flag; the assessment records the restriction. Ranking considers eligible cards only. Topic-map pointers are excluded, unknown scope values are invalid, and an exact reference that is outside the chosen group returns no candidates. Remove scope and try again if a scoped lookup misses; this is a search constraint, not a normative or coverage judgment. Unscoped default behavior keeps the original schema. The original source and context checks still apply to every candidate. 22 read-only tools remain; no new model or service required. The scope selector is also available on local browser Ask mode; the HTML never runs E5.
+
+### 0.12.0 alternate fielded ranking (explicit, optional)
+
+Keep the default exactly as before. Existing client requests need **no changes**. For more difficult conceptual matches, call:
+
+```json
+{"query":"How should I refer to someone in direct address?","scope":"grammar","ranking":"fielded"}
+```
+
+Equivalent:
+```sh
+python3 scripts/bgref.py ask --ranking fielded --scope grammar "How should I refer to someone in direct address?"
+```
+Only `bg_ask` accepts this optional argument. Exact choices: `classic` (same existing deterministic search or the model configuration chosen by the administrator), `fielded` (independent, fully local fielded lexical ranking; no optional model call). Omit ranking to get the previous unchanged response contract. Fielded can be used without a scope; it uses both local cards and topic pointers if unrestricted. Its result-level ranking metadata says which mode was requested, used and why. Reasons include fielded_lexical, exact_reference, no_legacy_candidates, query_bound, index_unavailable and no_content_terms. Classic explicit has explicit_classic; exact locators, scope and inherited no-match gates remain unchanged, and an unavailable index falls back to classic. New fielded scores are relevance only, candidates are possible matches, and context/source verification is always required. The extra path is bounded to 512 characters / first 120 normalized tokens; longer programmatic queries retain legacy behavior. No new dependencies, no new tools, no model download. Classic model fusion and supplement are exact prior behavior. Compare both modes if an indirect question is hard; fielded loses some cases that classic finds (e.g. quotation omission /3401), so do not make a blanket ranking-policy migration. See [evaluation](RETRIEVAL-v120-NOTES.md) and [validation](VALIDATION.json).

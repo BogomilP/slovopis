@@ -8,7 +8,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 CLI = ROOT / 'scripts' / 'bgref.py'
-from intent import SCOPE_GROUPS
+from intent import SCOPE_GROUPS,RANKING_MODES
 PROTOCOLS = ('2025-06-18', '2025-03-26')
 DEFAULT_PROTOCOL = PROTOCOLS[0]
 MAX_LINE = 128 * 1024
@@ -17,7 +17,7 @@ MAX_ITEM_BYTES = 10 * 1024
 MAX_LIMIT = 25
 
 CAPABILITIES = {
-    'bg_ask': ('ask', 'Find source-qualified normative or descriptive reference pointers and original notes ranked for natural-language Bulgarian/English writing questions. Start here for vague queries. Ranking is heuristic; inspect assessment metadata and confirm context before applying a rule. No automatic edit judgment. Optional explicit scope restricts to original cards in one local thematic group; omit to search all. Optional local semantic candidates only if the server administrator configured a local pack at startup.', 'ask'),
+    'bg_ask': ('ask', 'Find source-qualified normative or descriptive reference pointers and original notes ranked for natural-language Bulgarian/English writing questions. Start here for vague queries. Ranking is heuristic; inspect assessment metadata and confirm context before applying a rule. No automatic edit judgment. Optional explicit scope restricts to original cards in one local thematic group; omit to search all. Optional ranking=fielded selects a separately evaluated alternate deterministic fielded search and bypasses optional model inference; omit for exact existing behavior. Optional local semantic candidates only if the server administrator configured a local pack at startup.', 'ask'),
     'bg_meaning': ('meaning', 'Search Bulgarian lexicon entries by descriptive meaning using English or Bulgarian concepts and approximate sense evidence. Returns open, non-official descriptive evidence.', 'required'),
     'bg_rules': ('rules', 'Search original Bulgarian grammar, punctuation and spelling cards by keyword. A blank query lists cards. These are not official texts.', 'optional'),
     'bg_section': ('section', 'Browse thematic groups (orthography, grammar, punctuation, capitalization, compounds, names, formatting), known official БЕРОН section IDs, card IDs or exact reference URLs. Never requests a website.', 'required'),
@@ -118,12 +118,13 @@ def classify(value, mode):
     return safe_pieces(value), {}
 
 
-def read_backend(command, query, semantic_pack=None, semantic_strategy='fused', *, valency_filters=None, ask_scope=None):
+def read_backend(command, query, semantic_pack=None, semantic_strategy='fused', *, valency_filters=None, ask_scope=None, ask_ranking=None):
     args = [sys.executable, '-B', str(CLI)]
     if command=='ask' and semantic_pack:
         args += ['--semantic-pack',semantic_pack,'--semantic-strategy',semantic_strategy]
     args += [command]
     if command=='ask' and ask_scope is not None:args.append('--scope='+ask_scope)
+    if command=='ask' and ask_ranking is not None:args.append('--ranking='+ask_ranking)
     if command == 'valency':
         args += ['--limit', '100']
         for field in ('preposition', 'definition_contains'):
@@ -154,7 +155,9 @@ def schema(qkind):
         if qkind in ('required','valency','ask'):
             props['query']['minLength'] = 1
             out['required'] = ['query']
-    if qkind=='ask':props['scope']={'type':'string','enum':list(SCOPE_GROUPS),'description':'Optional explicitly selected local group; omit to search all notes and pointers.'}
+    if qkind=='ask':
+        props['scope']={'type':'string','enum':list(SCOPE_GROUPS),'description':'Optional explicitly selected local group; omit to search all notes and pointers.'}
+        props['ranking']={'type':'string','enum':list(RANKING_MODES),'description':'Optional fielded alternate deterministic search (no model); classic/default preserves existing ranking and configured model.'}
     return out
 
 
@@ -163,9 +166,11 @@ def parse_args(arguments, qkind):
         raise RPCError(-32602, 'arguments must be a JSON object')
     allowed = {'offset','limit'} if qkind == 'none' else {'offset','limit','query'}
     if qkind == 'valency': allowed.update(('preposition','definition_contains'))
-    if qkind == 'ask':allowed.add('scope')
+    if qkind == 'ask':allowed.update(('scope','ranking'))
     if qkind=='ask' and 'scope' in arguments and (not isinstance(arguments['scope'],str) or arguments['scope'] not in SCOPE_GROUPS):
         raise RPCError(-32602,'scope must be one of the supported explicit thematic groups')
+    if qkind=='ask' and 'ranking' in arguments and (not isinstance(arguments['ranking'],str) or arguments['ranking'] not in RANKING_MODES):
+        raise RPCError(-32602,'ranking must be classic or fielded')
     if set(arguments) - allowed:
         raise RPCError(-32602, 'Unexpected tool arguments')
     offset = arguments.get('offset',0)
@@ -214,7 +219,7 @@ class Server:
                 filters = {k:args[k] for k in ('preposition','definition_contains') if k in args}
                 value = read_backend(mode,query,self.semantic_pack,self.semantic_strategy,valency_filters=filters)
             elif mode == 'ask':
-                value = read_backend(mode,query,self.semantic_pack,self.semantic_strategy,ask_scope=params.get('arguments',{}).get('scope'))
+                value = read_backend(mode,query,self.semantic_pack,self.semantic_strategy,ask_scope=params.get('arguments',{}).get('scope'),ask_ranking=params.get('arguments',{}).get('ranking'))
             else:
                 value = read_backend(mode,query,self.semantic_pack,self.semantic_strategy)
             data, metadata = classify(value,mode)

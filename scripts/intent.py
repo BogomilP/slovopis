@@ -92,7 +92,7 @@ def with_scope(result,meta):
    'scope_note':'Scope was explicitly selected by the caller. If no relevant evidence appears, remove the restriction or inspect an exact source outside this group; do not infer a spelling error or missing official rule.'}
  return result
 
-def ask(q,limit=5,scope=None):
+def legacy_ask(q,limit=5,scope=None):
  d=_load();allowed,scope_meta=resolve_scope(q,scope,d['documents']);method='Offline bilingual concept cues + fuzzy token search + 24-dimensional latent semantic ranking + explicit domain context cues. Scores are relevance, not probabilities.'
  if scope_meta and scope_meta['exact_reference_outside_scope']:
   return with_scope({'query':q,'status':'no_supported_match','method':method,'results':[],'assessment':assess_query(q,[])},scope_meta)
@@ -131,3 +131,47 @@ def ask(q,limit=5,scope=None):
  if len(raw)>=5 and not domain and out and not out[0]['_routed'] and out[0]['_exact_count']<2:out=[]
  for o in out:o.pop('_exact_count');o.pop('_routed')
  return with_scope({'query':q,'status':'candidates' if out else 'no_supported_match','method':method,'results':out[:limit],'assessment':assess_query(q,out[:limit])},scope_meta)
+
+RANKING_MODES=('classic','fielded')
+
+def ranking_metadata(requested,used,reason):
+ return {'requested':requested,'used':used,'reason':reason}
+
+def fielded_ask(q,limit=5,scope=None):
+ """Opt-in fielded retrieval; unchanged exact and inherited abstention gates."""
+ def marked(r,used,reason):
+  return {**r,'ranking':ranking_metadata('fielded',used,reason)}
+ # The extra ranking path has a bounded input; old interface remains unchanged.
+ if len(q)>512 or limit>25 or limit<=0:
+  return marked(legacy_ask(q,limit,scope=scope),'classic','query_bound')
+ base=legacy_ask(q,25,scope=scope);meta=base.get('scope')
+ def original():
+  items=base['results'][:limit]
+  return with_scope({**base,'results':items,'assessment':assess_query(q,items)},meta)
+ if not base['results']:
+  return marked(original(),'classic','no_legacy_candidates')
+ if base['assessment']['selection']=='exact_reference':
+  return marked(original(),'classic','exact_reference')
+ try:
+  from field_intent import rank
+  ranked=rank(q,scope)
+ except (OSError,ValueError,TypeError,KeyError,AttributeError):
+  result=original();result['method']+=' Fielded index unavailable; original deterministic ranking used.'
+  return marked(result,'classic','index_unavailable')
+ if ranked is None:return marked(original(),'classic','no_content_terms')
+ docs={x['id']:x for x in _load()['documents']}
+ out=[]
+ for lid,score,terms in ranked[:limit]:
+  x=docs[lid];r={k:v for k,v in x.items() if k not in ('weights','vector')}
+  caution=('Original descriptive linguistic guidance; not a normative rule or grammaticality verdict.' if 'descriptive' in x.get('authority','').lower() else 'Original guidance, not the complete official text.') if x['kind']=='card' else 'Coverage map only; check whether local notes exist.'
+  r.update(score=round(score,2),confidence='possible match',why=terms+['fielded lexical evidence'],caveat=caution);out.append(r)
+ result=with_scope({'query':q,'status':'candidates' if out else 'no_supported_match','method':'Fielded normalized lexical retrieval across original title, English meaning, cue, body and example fields; inherited exact-reference and abstention gates. Relevance is not probability.','results':out,'assessment':assess_query(q,out)},meta)
+ return marked(result,'fielded','fielded_lexical')
+
+def ask(q,limit=5,scope=None,ranking=None):
+ """Classic default is stable; fielded ranking is an explicit caller choice."""
+ if ranking is None:return legacy_ask(q,limit,scope=scope)
+ if not isinstance(ranking,str) or ranking not in RANKING_MODES:
+  raise ValueError('ranking must be classic or fielded; omit to preserve existing behavior.')
+ if ranking=='fielded':return fielded_ask(q,limit,scope=scope)
+ return {**legacy_ask(q,limit,scope=scope),'ranking':ranking_metadata('classic','classic','explicit_classic')}

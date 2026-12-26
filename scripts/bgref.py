@@ -4,7 +4,7 @@ import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile, unico
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import quote
-from intent import ask,SCOPE_GROUPS
+from intent import ask,SCOPE_GROUPS,RANKING_MODES
 from supplement import OPERATIONS
 BASE=Path(__file__).resolve().parents[1]
 DATA=BASE/'data'
@@ -108,7 +108,9 @@ def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--semantic-pack',help='Optional explicit absolute local pack; only used for ask');p.add_argument('--semantic-strategy',choices=['supplement','fused'],default='fused');sub=p.add_subparsers(dest='cmd',required=True)
  for m in ['word','forms','rules','docs','section','topics','coverage','ask','meaning',*OPERATIONS]:
   sp=sub.add_parser(m);sp.add_argument('query',nargs='?' if m in ('rules','docs','topics','coverage') else None,default='')
-  if m=='ask':sp.add_argument('--scope',choices=SCOPE_GROUPS,help='Optional explicit local card group; omit to search all cards and online topic pointers.')
+  if m=='ask':
+   sp.add_argument('--scope',choices=SCOPE_GROUPS,help='Optional explicit local card group; omit to search all cards and online topic pointers.')
+   sp.add_argument('--ranking',choices=RANKING_MODES,help='Explicit alternate fielded deterministic lookup; classic/default keeps existing ranking and configured model.')
  sp=sub.add_parser('valency');sp.add_argument('query');sp.add_argument('--preposition');sp.add_argument('--definition-contains');sp.add_argument('--offset',type=int,default=0);sp.add_argument('--limit',type=int,default=12)
  sp=sub.add_parser('dump');sp.add_argument('kind',choices=['words','rules','docs','topics'])
  sub.add_parser('stats')
@@ -119,8 +121,8 @@ def main():
  elif a.cmd=='ask':
   if a.semantic_pack:
    from semantic_intent import ask as semantic_ask
-   ret=semantic_ask(a.query,a.semantic_pack,strategy=a.semantic_strategy,scope=a.scope)
-  else:ret=ask(a.query,scope=a.scope)
+   ret=semantic_ask(a.query,a.semantic_pack,strategy=a.semantic_strategy,scope=a.scope,ranking=a.ranking)
+  else:ret=ask(a.query,scope=a.scope,ranking=a.ranking)
  elif a.cmd in OPERATIONS:ret=OPERATIONS[a.cmd](a.query)
  elif a.cmd=='meaning':
   from lexmean import meaning as meaning_search

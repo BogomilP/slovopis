@@ -12,7 +12,11 @@ def cli(*args):
 
 class TestV110(unittest.TestCase):
     def test_exact_v100_prefix_and_v110_card_groups(self):
-        cards=json.loads((ROOT/'references/editorial-cards.json').read_text(encoding='utf-8'))
+        raw=(ROOT/'references/editorial-cards.json').read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(),'a9ddcbe027c2ffa7c1a8a91e1867c8dbc32043fb49aa864e83bc410337750caa')
+        archive=(ROOT/'references/VALIDATION-v110.json').read_bytes()
+        self.assertEqual(hashlib.sha256(archive).hexdigest(),'b009cfe37ba5e84493763ff4e94a484087cf121d20a104e9ad88341d12df58ef')
+        cards=json.loads(raw)
         self.assertEqual(len(cards),530)
         self.assertEqual(len({card['id'] for card in cards}),530)
         prior=(json.dumps(cards[:494],ensure_ascii=False,indent=2)+'\n').encode()

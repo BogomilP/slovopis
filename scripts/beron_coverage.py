@@ -75,6 +75,8 @@ def load_audit(root=ROOT):
         raise ValueError('Audit does not match structured references in the local corpus.')
     # Verify each archived link back to its original complete snapshot,
     # including byte-identical canonical previous corpus prefixes.
+    if report.get('full_navigation_baseline_edition') is not None and report.get('incremental_delta') is None:
+        raise ValueError('incremental audit lineage missing')
     if report.get('incremental_delta') is not None:
         _validate_incremental(report, cards, topics, directory)
     return report
@@ -107,8 +109,12 @@ def _validate_incremental(report, cards, topics, directory):
             return report['edition'], report['checked_utc']
         n = delta['previous_card_count']
         prevpath = report['previous_audit_file']
-        if type(n) is not int or not 0 < n < len(cards) or not re.fullmatch(r'references/BERON-COVERAGE-v[0-9]+\.json',prevpath):
-            raise ValueError('invalid incremental baseline')
+        carry_forward = delta.get('carry_forward_unchanged') is True
+        if ('carry_forward_unchanged' in delta and not carry_forward
+            or type(n) is not int or not 0 < n <= len(cards)
+            or (n == len(cards)) != carry_forward
+            or not re.fullmatch(r'references/BERON-COVERAGE-v[0-9]+\.json',prevpath)):
+            raise ValueError('invalid incremental baseline or zero-delta carry-forward marker')
         oldraw = (directory/Path(prevpath).name).read_bytes()
         if hashlib.sha256(oldraw).hexdigest() != delta['previous_audit_sha256']:
             raise ValueError('incremental baseline checksum differs')
@@ -119,6 +125,16 @@ def _validate_incremental(report, cards, topics, directory):
             or old['source_response_sha256'] != report['source_response_sha256']
             or tuple(map(int,old['edition'].split('.'))) >= tuple(map(int,report['edition'].split('.')))):
             raise ValueError('incremental baseline metadata differs')
+        if carry_forward and (
+                delta['new_reference_ids'] != [] or delta.get('promoted_pointer_ids') != []
+                or report['checked_utc'] != old['checked_utc']
+                or metrics != old['metrics'] or report['input_sha256'] != old['input_sha256']
+                or report['source_navigation_snapshot_checked_utc'] != old['source_navigation_snapshot_checked_utc']
+                or report['official_data_offline'] != old['official_data_offline']
+                or report['official_publisher_reported_scale'] != old['official_publisher_reported_scale']
+                or report['source'] != old['source']
+                or report['navigation_snapshot_validation'].get('no_fresh_source_check') is not True):
+            raise ValueError('incremental zero-delta carry-forward metadata differs')
         old_prefix = (json.dumps(cards[:n],ensure_ascii=False,indent=2)+'\n').encode('utf-8')
         if (hashlib.sha256(old_prefix).hexdigest() != old['input_sha256']['editorial-cards.json']
             or old['input_sha256']['TOPICS.json'] != report['input_sha256']['TOPICS.json']):
@@ -166,7 +182,8 @@ def _validate_incremental(report, cards, topics, directory):
                 or any(row[k] != previous[k]+gains.get(k,0) for k in METRICS)):
                 raise ValueError('incremental group counts differ')
         verification = report['navigation_snapshot_validation']
-        if (verification.get('newly_verified_exact_source_ids') != len(ids)
+        if (verification.get('no_fresh_source_check',False) is not carry_forward
+            or verification.get('newly_verified_exact_source_ids') != len(ids)
             or verification.get('promoted_pointer_ids',0) != len(promoted_ids)
             or verification.get('inherited_full_navigation_snapshot') is not True
             or verification.get('source_response_sha256_is_baseline') is not True):

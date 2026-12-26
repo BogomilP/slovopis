@@ -10,16 +10,16 @@ from test_mcp import Client
 
 class TestBeronCoverage(unittest.TestCase):
     def test_exact_local_audit_and_prior_corpus(self):
-        r=load_audit();self.assertEqual(r['edition'],'0.11.0')
+        r=load_audit();self.assertEqual(r['edition'],'0.12.0')
         self.assertEqual(r['metrics'],{'navigation_nodes':339,'cited_cards_ids':254,'cited_cards_or_topics_ids':257,'content_nodes':321,'cited_content_ids':253,'leaf_nodes':266,'cited_leaf_ids':237})
         self.assertEqual(r['baseline_0_6_0_metrics']['cited_cards_or_topics_ids'],181)
         self.assertEqual(r['navigation_snapshot_validation']['structural_duplicate_conflicts'],0)
         self.assertTrue(r['navigation_snapshot_validation']['structured_reference_ids_all_matched'])
         self.assertEqual(len(r['items']),12)
         self.assertEqual(sum(x['cited_id_change'] for x in r['items']),76)
-        self.assertEqual(r['previous_edition'],'0.10.0')
-        self.assertEqual(r['previous_metrics']['cited_cards_or_topics_ids'],246)
-        self.assertEqual(sum(x['previous_delta'] for x in r['items']),11)
+        self.assertEqual(r['previous_edition'],'0.11.0')
+        self.assertEqual(r['previous_metrics']['cited_cards_or_topics_ids'],257)
+        self.assertEqual(sum(x['previous_delta'] for x in r['items']),0)
         self.assertEqual(r['official_data_offline']['full_rule_pages'],0)
         self.assertFalse(any(r['official_data_offline'].values()))
         self.assertEqual(r['official_publisher_reported_scale']['approximate_official_word_forms'],2400000)
@@ -42,8 +42,11 @@ class TestBeronCoverage(unittest.TestCase):
         self.assertEqual(sum(x['id'].startswith('usage-v090-') for x in cards[422:]),16)
         old_v090=(json.dumps(cards[:456],ensure_ascii=False,indent=2)+'\n').encode()
         self.assertEqual(hashlib.sha256(old_v090).hexdigest(),'b345662719552a154c83ed2f1532a294c44ffdc5d4886173b151de092de07f79')
-        self.assertEqual({x['id'] for x in r['incremental_delta']['new_reference_ids']},{1025,1100,1239,1292,1296,1318,1330,1596,2936,2972,3063})
-        self.assertEqual(r['navigation_snapshot_validation']['method'],'cumulative_verified_deltas_from_v090_v100')
+        self.assertEqual(r['incremental_delta']['new_reference_ids'],[])
+        self.assertEqual(r['incremental_delta']['promoted_pointer_ids'],[])
+        self.assertTrue(r['incremental_delta']['carry_forward_unchanged'])
+        self.assertTrue(r['navigation_snapshot_validation']['no_fresh_source_check'])
+        self.assertEqual(r['navigation_snapshot_validation']['method'],'zero_delta_carry_forward_from_v110')
         old_v100=(json.dumps(cards[:494],ensure_ascii=False,indent=2)+'\n').encode()
         self.assertEqual(hashlib.sha256(old_v100).hexdigest(),'82c4d4d6e6bdab3cdb1ccda085c9103c9b0b6b8850898b105b096466acdcbb93')
         self.assertEqual(r['full_navigation_baseline_edition'],'0.9.0')
@@ -51,41 +54,66 @@ class TestBeronCoverage(unittest.TestCase):
         archive090=ROOT/'references/BERON-COVERAGE-v090.json'
         self.assertEqual(hashlib.sha256(archive100.read_bytes()).hexdigest(),'e3ae1762b5a7a5dce25d20829871f004cdab8a18fb8e706f5a28832cf6abd024')
         self.assertEqual(hashlib.sha256(archive090.read_bytes()).hexdigest(),'c66379d1b97a889dfa58e783b6fa6d65d036c6b79610a73c6c4be85b5e9abf16')
-        a100=json.loads(archive100.read_bytes());a090=json.loads(archive090.read_bytes())
+        archive110=ROOT/'references/BERON-COVERAGE-v110.json'
+        self.assertEqual(hashlib.sha256(archive110.read_bytes()).hexdigest(),'b393f79833a8ff858f818412b55c89b36f4202da34c2bf3db50844dc9bba00fd')
+        a110=json.loads(archive110.read_bytes());a100=json.loads(archive100.read_bytes());a090=json.loads(archive090.read_bytes())
         self.assertEqual(r['source_navigation_snapshot_checked_utc'],a090['checked_utc'])
-        self.assertEqual(r['incremental_delta']['previous_audit_checked_utc'],a100['checked_utc'])
-        self.assertEqual({x['id'] for x in r['incremental_delta']['promoted_pointer_ids']},{96})
+        self.assertEqual(r['checked_utc'],a110['checked_utc'])
+        self.assertEqual(r['incremental_delta']['previous_audit_checked_utc'],a110['checked_utc'])
+        self.assertEqual(r['incremental_delta']['previous_card_count'],530)
+        self.assertEqual(r['input_sha256'],a110['input_sha256'])
+        self.assertEqual(r['input_sha256']['editorial-cards.json'],'a9ddcbe027c2ffa7c1a8a91e1867c8dbc32043fb49aa864e83bc410337750caa')
+        self.assertEqual(r['metrics'],a110['metrics'])
+        self.assertEqual({x['id'] for x in a110['incremental_delta']['new_reference_ids']},{1025,1100,1239,1292,1296,1318,1330,1596,2936,2972,3063})
+        self.assertEqual({x['id'] for x in a110['incremental_delta']['promoted_pointer_ids']},{96})
         oldids=reference_ids(cards[:494]); oldall=oldids|reference_ids(json.loads((ROOT/'references/TOPICS.json').read_bytes()))
         self.assertEqual((reference_ids(cards)-oldids)&oldall,{96})
-        root14=next(x for x in r['items'] if x['root_id']==14); prior14=next(x for x in a100['items'] if x['root_id']==14)
+        root14=next(x for x in a110['items'] if x['root_id']==14); prior14=next(x for x in a100['items'] if x['root_id']==14)
         self.assertEqual(root14['cited_cards_ids'],prior14['cited_cards_ids']+1)
         for k in ('cited_cards_or_topics_ids','cited_content_ids','cited_leaf_ids'):
             self.assertEqual(root14[k],prior14[k])
+        for row,prior in zip(r['items'],a110['items']):
+            for key in ('navigation_nodes','cited_cards_ids','cited_cards_or_topics_ids','content_nodes','cited_content_ids','leaf_nodes','cited_leaf_ids'):
+                self.assertEqual(row[key],prior[key])
 
 
-    def test_inconsistent_incremental_delta_rejected(self):
-        with tempfile.TemporaryDirectory() as d:
-            b=self.clone_inputs(d);p=b/'references/BERON-COVERAGE.json';j=json.loads(p.read_text(encoding='utf-8'));j['incremental_delta']['new_reference_ids'][0]['id']=9999;p.write_text(json.dumps(j),encoding='utf-8')
-            with self.assertRaisesRegex(ValueError,'incremental'):load_audit(b)
-
-    def test_pointer_promotion_missing_or_wrong_root_rejected(self):
-        for corruption in ('missing','wrong-root','wrong-id'):
+    def test_false_carry_forward_delta_rejected(self):
+        for corruption in ('missing-marker','false-marker','false-reference','false-promotion','new-source-date','new-check-claim','missing-lineage'):
             with self.subTest(corruption=corruption),tempfile.TemporaryDirectory() as d:
-                b=self.clone_inputs(d);p=b/'references/BERON-COVERAGE.json';j=json.loads(p.read_bytes())
-                promoted=j['incremental_delta']['promoted_pointer_ids']
-                if corruption=='missing':promoted.clear()
-                elif corruption=='wrong-root':promoted[0]['root_id']=818
-                else:promoted[0]['id']=95;promoted[0]['source_url']='https://beron.mon.bg/rechnik/95'
+                b=self.clone_inputs(d);p=b/'references/BERON-COVERAGE.json';j=json.loads(p.read_bytes());delta=j['incremental_delta']
+                if corruption=='missing-marker':delta.pop('carry_forward_unchanged')
+                elif corruption=='false-marker':delta['carry_forward_unchanged']=False
+                elif corruption=='false-reference':delta['new_reference_ids'].append({'id':9999,'root_id':3080,'source_url':'https://beron.mon.bg/rechnik/9999','content_node':True,'leaf_node':True})
+                elif corruption=='false-promotion':delta['promoted_pointer_ids'].append({'id':96,'root_id':14,'source_url':'https://beron.mon.bg/rechnik/96'})
+                elif corruption=='new-source-date':j['checked_utc']='2077-01-01T00:00:00+00:00'
+                elif corruption=='new-check-claim':j['navigation_snapshot_validation']['no_fresh_source_check']=False
+                else:j.pop('incremental_delta')
                 p.write_text(json.dumps(j),encoding='utf-8')
                 with self.assertRaisesRegex(ValueError,'incremental'):load_audit(b)
 
-    def test_cumulative_archive_tamper_rejected_even_if_immediate_hash_updated(self):
+    def test_archived_v110_promotion_tamper_rejected_even_if_immediate_hash_updated(self):
+        for corruption in ('missing','wrong-root','wrong-id'):
+            with self.subTest(corruption=corruption),tempfile.TemporaryDirectory() as d:
+                b=self.clone_inputs(d);p=b/'references/BERON-COVERAGE.json';j=json.loads(p.read_bytes())
+                archive=b/'references/BERON-COVERAGE-v110.json';k=json.loads(archive.read_bytes());promoted=k['incremental_delta']['promoted_pointer_ids']
+                if corruption=='missing':promoted.clear()
+                elif corruption=='wrong-root':promoted[0]['root_id']=818
+                else:promoted[0]['id']=95;promoted[0]['source_url']='https://beron.mon.bg/rechnik/95'
+                archive.write_text(json.dumps(k),encoding='utf-8')
+                j['incremental_delta']['previous_audit_sha256']=hashlib.sha256(archive.read_bytes()).hexdigest()
+                p.write_text(json.dumps(j),encoding='utf-8')
+                with self.assertRaisesRegex(ValueError,'incremental'):load_audit(b)
+
+    def test_cumulative_archive_tamper_rejected_even_if_immediate_hashes_updated(self):
         with tempfile.TemporaryDirectory() as d:
             b=self.clone_inputs(d);p=b/'references/BERON-COVERAGE.json';j=json.loads(p.read_bytes())
             older=b/'references/BERON-COVERAGE-v100.json';k=json.loads(older.read_bytes())
             k['incremental_delta']['previous_audit_sha256']='0'*64
             older.write_text(json.dumps(k),encoding='utf-8')
-            j['incremental_delta']['previous_audit_sha256']=hashlib.sha256(older.read_bytes()).hexdigest()
+            archive=b/'references/BERON-COVERAGE-v110.json';a=json.loads(archive.read_bytes())
+            a['incremental_delta']['previous_audit_sha256']=hashlib.sha256(older.read_bytes()).hexdigest()
+            archive.write_text(json.dumps(a),encoding='utf-8')
+            j['incremental_delta']['previous_audit_sha256']=hashlib.sha256(archive.read_bytes()).hexdigest()
             p.write_text(json.dumps(j),encoding='utf-8')
             with self.assertRaisesRegex(ValueError,'incremental baseline checksum differs'):load_audit(b)
 
@@ -95,13 +123,13 @@ class TestBeronCoverage(unittest.TestCase):
 
     def clone_inputs(self,d):
         b=Path(d);(b/'references').mkdir();shutil.copyfile(ROOT/'VERSION',b/'VERSION')
-        for name in ('BERON-COVERAGE.json','BERON-COVERAGE-v090.json','BERON-COVERAGE-v100.json','editorial-cards.json','TOPICS.json'):
+        for name in ('BERON-COVERAGE.json','BERON-COVERAGE-v090.json','BERON-COVERAGE-v100.json','BERON-COVERAGE-v110.json','editorial-cards.json','TOPICS.json'):
             shutil.copyfile(ROOT/'references'/name,b/'references'/name)
         return b
 
     def test_stale_corpus_and_corrupt_counts_rejected(self):
         with tempfile.TemporaryDirectory() as d:
-            b=self.clone_inputs(d); self.assertEqual(load_audit(b)['edition'],'0.11.0')
+            b=self.clone_inputs(d); self.assertEqual(load_audit(b)['edition'],'0.12.0')
             p=b/'references/editorial-cards.json';p.write_bytes(p.read_bytes()+b'\n')
             with self.assertRaisesRegex(ValueError,'stale'):load_audit(b)
             shutil.copyfile(ROOT/'references/editorial-cards.json',p)
@@ -133,6 +161,8 @@ class TestBeronCoverage(unittest.TestCase):
             self.assertEqual(actual,(ROOT/'BERON-COVERAGE.html').read_bytes())
             self.assertIn(b'257/339',actual);self.assertIn(b'Citation breadth is not extraction',actual)
             self.assertIn(b'2,400,000',actual);self.assertIn(b'746',actual)
+            self.assertIn(b'carried forward unchanged in retrieval-only v0.12.0',actual)
+            self.assertIn(b'No new source check',actual)
             self.assertNotIn(b'<script',actual);self.assertNotIn(b'<img',actual)
 
 if __name__=='__main__':unittest.main()

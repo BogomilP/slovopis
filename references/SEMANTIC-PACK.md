@@ -1,4 +1,4 @@
-# Optional local multilingual semantic pack — 0.11.0
+# Optional local multilingual semantic pack — 0.12.0
 
 The default retrieval engine remains fully offline and dependency-free. The optional encoder is not a universal proof of Bulgarian correctness; it is a candidate-ranking aid for a local Python 3.10+ process. No model or wheel is committed to this source repository, no online inference or API is used, and the optional setup never runs automatically as part of a query.
 
@@ -184,7 +184,7 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v090-semanti
 
 Actual offline side-by-side upgrade verified, all nine previous pack files unchanged; CPU model startup 2.607s and vector build 16.93s on tested Linux cloud machine. Windows model hardware execution remains unverified. Fresh independent sample (38 positive/8 unrelated/6 ambiguous): deterministic top1/3/5 18/25/29, E5 24/31/34. Raw unrelated rejections 8/8 and 7/8; ambiguity abstentions 1/6 both. New result-level advisory assessment always requires context verification and does not authorize or certify editing. It recommends clarification/abstention for all 6 ambiguous fused controls, and all 8 unrelated fused controls including one false candidate. No scoring/fusion change, no tuning, no calibrated ambiguity or correctness claim. All 247 fused queries across fresh/repeated/development sets used the local model or explicit abstention, with zero fallback; fourteen cold CLI parity samples matched. Retain prior pack and independently verify the new local registration before use.
 
-## v0.11.0 vector-only update (current)
+## v0.11.0 vector-only update (also compatible with v0.12)
 
 Reuse the same pinned MIT E5 AVX2 model and tokenizer, without redownloading weights. Version 0.11.0 encodes 561 documents (530 original notes +31 topic pointers) into 1122 views. Vector file: 1,723,520 bytes, SHA-256 `95a5bf9340678a4004a5d9edc574020a1cb2fa74b32b3f86d04ef2f8be4ca697`. Separate `Slovopis-v0.11.0-E5-vector-update.zip`: 1,591,183 bytes, SHA-256 `bd9f51f79ad2ae7346b8f4dfaeab6a60b0d70841a949a9b6bebe61b1a7ca323a`. Apply to a **NEW** local pack directory only:
 
@@ -193,3 +193,9 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v100-semanti
 ```
 
 Actual offline side-by-side upgrade passed, all nine v0.10 pack files byte-identical afterwards; local Linux CPU startup 2.152s and selected vector build 13.883s. Windows hardware execution still not verified. New frozen 36-positive/8-unrelated/6-ambiguous sample, unscoped deterministic 17/20/25 top1/3/5 and E5 18/25/26; with the fixture author’s already-supplied correct topic scope, deterministic 21/25/28 and E5 23/27/30. Both rejected eight unrelated controls in both runs; raw ambiguity abstention 0/6 unscoped and 1/6 scoped. Every result still requires context verification. All 347 fused queries across eight unrestricted sets and the separate explicitly scoped fresh set were active or explicitly abstained, no fallback; 18 cold CLI parity samples across both engines matched. The scope argument is optional and implemented in both strategies. No automatic theme prediction or proofreading. Comparative scores do not guarantee a benefit on every query. Keep old pack and test the new version before changing any agent registration.
+
+## v0.12.0 — same model pack, no update required
+
+The exact 530-card/31-pointer/alias corpus is unchanged. The v0.11 pack, manifest, tokenizer, weights and `passages.npy` digest `95a5bf9340678a4004a5d9edc574020a1cb2fa74b32b3f86d04ef2f8be4ca697` are already compatible. No new vector ZIP, weights or dependencies. Keep a versioned verified local tool registration; existing pack can be read independently by both versions.
+
+Default fused and supplement behavior are the same as v0.11. On the newly frozen 60-positive sample classic E5 scored 33/48/48 top1/3/5. Experimental field+reciprocal fusion improved to 40/50/51 but missed the preregistered +3 top-three gate; it remains research code only. Explicit `ranking=fielded` is the accepted standalone deterministic alternative, bypassing model execution even on a model-configured server (metadata semantic.status not_needed). It achieved 37/46/50, compared with classic deterministic 29/39/41, with different strengths. No model correctness or automatic edit claim. See [retrieval validation](RETRIEVAL-v120-NOTES.md).
