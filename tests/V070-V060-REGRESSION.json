@@ -1,0 +1,1768 @@
+{
+  "status": "repeated historical regression; not independent",
+  "design": "Independent purposeful bilingual syntax-intent sample for the final 367-card edition. Authored from the 21 new syntax card IDs, titles, underlying note bodies and primary source pointers only; no intent aliases, author smoke queries, ranking outputs, prior benchmark prompts or model inspected. Expected IDs are predeclared defensible answers; any non-empty result on an unrelated negative is a false positive. This measures retrieval coverage, not normative correctness, real-user population accuracy or automatic editing quality. No tuning to these prompts.",
+  "heldout_case_sha256": "bb9cbba69146f2af715b679a06f164c62080cfae86c69e0e934889773894d5d5",
+  "scoring_script_sha256": "18f37798458be99e5387d28037a693f8e8e28126eb27e140368d18c1327ef502",
+  "tested_files": {
+    "references/editorial-cards.json": "c2cc90a260a3e7f5a25b774d42d1b24f2a3161d14309003e0d8587887d46116e",
+    "references/TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+    "references/intent-aliases.json": "d49951cfdd92a931ea94a391966af1d0c3f0d068c43b4a7afe7d5aefd48b0453",
+    "data/cards.js": "d00a25d1979feaa81e4915afe767c3f1341dbc33554b73830f2ce7eb342d5a6f",
+    "data/intent.js": "990903ce8c3ebce7105358bee5447cfb4a55c34e09ee8e01954baa772893a17d",
+    "scripts/bgref.py": "a2acd7d7ac943066ac94b9d480ef387b323cb91aec20c6a2d16bb8b66f964ca3",
+    "scripts/intent.py": "d2406b413c233408f95539b6520b6c4cfdeb5e69306ec11d97b6d4a70ec026da",
+    "scripts/semantic_intent.py": "4d18cfe9449b0813f986238f0b4886bc805a72699605f860a0a4b1677dad6f8b"
+  },
+  "verified_model_files": {
+    "pack.json": "1762c7b029d76bfb431d38feab1d3f87c7d47b849359a95a4d20b600cca1fdc1",
+    "passages.npy": "98da533da442e92b676a42b1d8a524a06051ba3868804e1fc9e5485fefe1ece3",
+    "tokenizer.json": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932",
+    "model_quint8_avx2.onnx": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610"
+  },
+  "results": {
+    "deterministic": {
+      "command": [
+        "python",
+        "-B",
+        "scripts/bgref.py",
+        "ask",
+        "{query}"
+      ],
+      "metrics": {
+        "positive": 21,
+        "acceptable_top1": 10,
+        "acceptable_top3": 11,
+        "acceptable_top5": 14,
+        "negative": 4,
+        "unrelated_no_match": 4,
+        "elapsed_seconds": 2.307
+      },
+      "cases": [
+        {
+          "category": "governance",
+          "query": "I told my sister a secret in the sense of sharing it with her. In Bulgarian, should споделих тайната use the same recipient construction as when I report a fact?",
+          "targets": [
+            "syntax-v060-share-recipient"
+          ],
+          "rank": null,
+          "ranked": [],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "В официално писмо описвам, че сме уведомили комисия за нередност. Редакторът предлага „сигнализирахме комисията“, но ако използвам сезирахме, възможно ли е различно свързване?",
+          "targets": [
+            "syntax-v060-signal-address"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-signal-address",
+              "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/",
+              "score": 14.59,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-implicit-object",
+              "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8",
+              "score": 11.68,
+              "confidence": "possible match"
+            },
+            {
+              "id": "home",
+              "url": "https://beron.mon.bg/",
+              "score": 11.1,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-count-person-object",
+              "url": "https://beron.mon.bg/rechnik/519",
+              "score": 10.75,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-short-institution",
+              "url": "https://beron.mon.bg/rechnik/921",
+              "score": 10.44,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "A charity asks all its readers to donate; it is not contesting a court judgment. The draft uses апелирам immediately followed by the people it addresses. Is that the right construction?",
+          "targets": [
+            "syntax-v060-appeal-sense"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-appeal-sense",
+              "url": "https://ibl.bas.bg/pishi_pravilno/koy-mozhe-da-bade-apeliran/",
+              "score": 32.6,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 18.14,
+              "confidence": "strong match"
+            },
+            {
+              "id": "paired",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 15.72,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-only-when",
+              "url": "https://beron.mon.bg/rechnik/2210",
+              "score": 10.58,
+              "confidence": "possible match"
+            },
+            {
+              "id": "count",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 9.89,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "В превод на роман пиша, че преживяното повлиява героинята. Коя кратка форма да избера, когато не повтарям името ѝ: я или ѝ?",
+          "targets": [
+            "syntax-v060-influence-case",
+            "syntax-v060-dative-accusative"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-influence-case",
+              "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/",
+              "score": 25.01,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 15.63,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-double-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 14.71,
+              "confidence": "possible match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 14.01,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-abbrev-lexical-type",
+              "url": "https://beron.mon.bg/rechnik/1896/",
+              "score": 13.08,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "I want to refer back to a journalist's query without saying the noun again. For the Bulgarian verb meaning to provide a reply, is the little pronoun equivalent to 'it' or 'to it'?",
+          "targets": [
+            "syntax-v060-reply-object",
+            "syntax-v060-dative-accusative"
+          ],
+          "rank": 4,
+          "ranked": [
+            {
+              "id": "owner",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 14.95,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-v050-twoqual-one-two",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1221",
+              "score": 13.76,
+              "confidence": "strong match"
+            },
+            {
+              "id": "accent",
+              "url": "https://beron.mon.bg/rechnik/3007",
+              "score": 13.41,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-reply-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 13.22,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-adj-adverb",
+              "url": "https://beron.mon.bg/rechnik/1354",
+              "score": 12.54,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "Героят изпитва признателност към лекаря за грижата. В репликата му има „благодаря се“. Стандартна ли е частицата в такава употреба?",
+          "targets": [
+            "syntax-v060-thank-person"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-thank-person",
+              "url": "https://ibl.bas.bg/pishi_pravilno/da-se-blagodarim-tche-ne-e-neshto-po-slozhno/",
+              "score": 19.16,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-reply-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 8.07,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 7.93,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-influence-case",
+              "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/",
+              "score": 7.75,
+              "confidence": "possible match"
+            },
+            {
+              "id": "tag",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 7.58,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "An advert says a new comedy smiled its audience, using усмихна as if the audience were the direct object. How could I convey that it caused the audience's reaction in neutral Bulgarian?",
+          "targets": [
+            "syntax-v060-smile-causative"
+          ],
+          "rank": null,
+          "ranked": [],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "Когато пояснявам какво точно съм искал да кажа, допустимо ли е „имах впредвид друго“?",
+          "targets": [
+            "syntax-v060-have-fixed"
+          ],
+          "rank": null,
+          "ranked": [],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "A report has a dense repetition of на after nouns formed from verbs. When the action noun has no definite article, can I sometimes leave out the connector before what the action concerns?",
+          "targets": [
+            "syntax-v060-nominalization-na"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 32.58,
+              "confidence": "strong match"
+            },
+            {
+              "id": "predicate",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 26.73,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-article-adjective",
+              "url": "https://beron.mon.bg/rechnik/300",
+              "score": 22.88,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-double-t-article",
+              "url": "https://beron.mon.bg/rechnik/263",
+              "score": 17.46,
+              "confidence": "strong match"
+            },
+            {
+              "id": "dialog-action-diagnostic",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 13.97,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "Приятел ме пита дали вече съм в сградата, където дават филмите, а не дали ще ходя на прожекция. Избира ли се различен предлог за конкретното място?",
+          "targets": [
+            "syntax-v060-location-activity"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-location-activity",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050",
+              "score": 15.94,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-arguments-adjuncts",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=10",
+              "score": 15.73,
+              "confidence": "strong match"
+            },
+            {
+              "id": "da",
+              "url": "https://beron.mon.bg/rechnik/2130",
+              "score": 12.86,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-adverb-fused",
+              "url": "https://beron.mon.bg/rechnik/1370",
+              "score": 12.06,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-smile-causative",
+              "url": "https://ibl.bas.bg/pishi_pravilno/tova-shte-vi-usmihne/",
+              "score": 8.48,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "Can I express an arrival thirty minutes later than planned either as закъснях половин час or using с before the duration? Is one mandatory?",
+          "targets": [
+            "syntax-v060-delay-measure"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-delay-measure",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649",
+              "score": 32.8,
+              "confidence": "strong match"
+            },
+            {
+              "id": "map-09",
+              "url": "https://beron.mon.bg/rechnik/1213",
+              "score": 13.64,
+              "confidence": "possible match"
+            },
+            {
+              "id": "coord",
+              "url": "https://beron.mon.bg/rechnik/2217",
+              "score": 12.87,
+              "confidence": "strong match"
+            },
+            {
+              "id": "repeat",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 11.1,
+              "confidence": "possible match"
+            },
+            {
+              "id": "parenthesis",
+              "url": "https://beron.mon.bg/rechnik/3676",
+              "score": 11.06,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "Как да различа дали предложната група посочва участник, който се предполага от значението на сказуемото, или само описва обстановката? Достатъчно ли е да я махна и изречението да остане смислено?",
+          "targets": [
+            "syntax-v060-arguments-adjuncts",
+            "syntax-v060-implicit-object"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-arguments-adjuncts",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=10",
+              "score": 12.16,
+              "confidence": "strong match"
+            },
+            {
+              "id": "format-quote-visual",
+              "url": "https://beron.mon.bg/rechnik/3302",
+              "score": 10.76,
+              "confidence": "strong match"
+            },
+            {
+              "id": "compound-sub-noun",
+              "url": "https://beron.mon.bg/rechnik/1227",
+              "score": 9.2,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-coordinated-subjects",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493",
+              "score": 8.56,
+              "confidence": "possible match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 8.55,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "If someone answers simply 'Аз вече ядох', lacking a word for what was eaten, does that mean the verb cannot normally take a direct object?",
+          "targets": [
+            "syntax-v060-implicit-object"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 16.26,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-implicit-object",
+              "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8",
+              "score": 14.56,
+              "confidence": "strong match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 13.8,
+              "confidence": "strong match"
+            },
+            {
+              "id": "predicate",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 13.8,
+              "confidence": "strong match"
+            },
+            {
+              "id": "indirect",
+              "url": "https://beron.mon.bg/rechnik/2166",
+              "score": 11.92,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "Редактирам реплика „Ключовете ги оставих на рафта“. Трябва ли непременно да премахна краткото местоимение, защото предметът вече е назован?",
+          "targets": [
+            "syntax-v060-double-object"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-double-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 15.07,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-relative-reference",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
+              "score": 13.31,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-owner-nested",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 12.49,
+              "confidence": "strong match"
+            },
+            {
+              "id": "format-quote-mixed-signs",
+              "url": "https://beron.mon.bg/rechnik/3647",
+              "score": 11.26,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-v050-control-possessor",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/mestoimeniya-1/2676",
+              "score": 11.05,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "I handed a male colleague a form and want to replace both the colleague and the form with little pronouns in Bulgarian. Which one corresponds to the recipient rather than to the thing?",
+          "targets": [
+            "syntax-v060-dative-accusative"
+          ],
+          "rank": 5,
+          "ranked": [
+            {
+              "id": "repeat",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 12.38,
+              "confidence": "possible match"
+            },
+            {
+              "id": "predicate",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 11.14,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-share-recipient",
+              "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+              "score": 10.42,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-adversative",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 10.32,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 10.32,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "В изречението „На пазачът му е студено“ човекът усеща състоянието, но това прави ли го подлог, и как се членува името?",
+          "targets": [
+            "syntax-v060-experiencer-not-subject"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "gram-article-passive",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 26.15,
+              "confidence": "strong match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 25.53,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-article-hard",
+              "url": "https://beron.mon.bg/rechnik/288",
+              "score": 18.38,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-reply-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 16.33,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-agree-with",
+              "url": "https://ibl.bas.bg/pishi_pravilno/saglasuvayte-pravilno/",
+              "score": 14.28,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "The nurse and the doctor independently arrive at the meeting. In a Bulgarian sentence joining their names with и, should the verb agree only with the noun right beside it?",
+          "targets": [
+            "syntax-v060-coordinated-subjects"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-coordinated-subjects",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493",
+              "score": 15.65,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-twoqual-one-two",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1221",
+              "score": 14.36,
+              "confidence": "strong match"
+            },
+            {
+              "id": "predicate",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 12.98,
+              "confidence": "strong match"
+            },
+            {
+              "id": "interrupt",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 12.78,
+              "confidence": "strong match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 12.53,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "Сравнявам „Пътникът изглежда уморен“ и „Пътникът се върна уморен“. Прилагателното носи ли една и съща синтактична функция и в двете конструкции?",
+          "targets": [
+            "syntax-v060-predicative-adjective"
+          ],
+          "rank": 5,
+          "ranked": [
+            {
+              "id": "punct-comma-parenthetical-function",
+              "url": "https://beron.mon.bg/rechnik/2029",
+              "score": 13.7,
+              "confidence": "strong match"
+            },
+            {
+              "id": "map-06",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 10.72,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-v050-classifier-compound",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/930",
+              "score": 9.3,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-count-adjective",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 8.27,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-predicative-adjective",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=12",
+              "score": 7.56,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "How do I distinguish a subordinate clause that states what somebody remembers from one that just explains why they went somewhere? I don't want to classify them from a conjunction alone.",
+          "targets": [
+            "syntax-v060-clausal-content",
+            "syntax-v060-arguments-adjuncts"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "clauses",
+              "url": "https://beron.mon.bg/rechnik/2100",
+              "score": 22.77,
+              "confidence": "strong match"
+            },
+            {
+              "id": "coord",
+              "url": "https://beron.mon.bg/rechnik/2217",
+              "score": 16.2,
+              "confidence": "strong match"
+            },
+            {
+              "id": "da",
+              "url": "https://beron.mon.bg/rechnik/2130",
+              "score": 14.91,
+              "confidence": "strong match"
+            },
+            {
+              "id": "dialog-action-diagnostic",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 14.62,
+              "confidence": "strong match"
+            },
+            {
+              "id": "names-foreign-shch",
+              "url": "https://beron.mon.bg/rechnik/649",
+              "score": 14.27,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "Написах „Срещнах сестрата на Мария, която участва в проекта“. Читателят не знае коя от двете жени имам предвид. Как да отстраня двусмислието в относителната връзка?",
+          "targets": [
+            "syntax-v060-relative-reference"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-relative-reference",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
+              "score": 19.2,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-have-fixed",
+              "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/",
+              "score": 13.38,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-gerund-impersonal",
+              "url": "https://ibl.bas.bg/pishi_pravilno/imayki-se-predvid/",
+              "score": 8.75,
+              "confidence": "possible match"
+            },
+            {
+              "id": "bibliography",
+              "url": "https://beron.mon.bg/rechnik/3476",
+              "score": 7.74,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-clausal-content",
+              "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=18",
+              "score": 7.72,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "The whole Bulgarian sentence is an account of somebody's asking whether the shop would be open, not my own question to the reader. Must I finish it with a question mark just because it contains дали?",
+          "targets": [
+            "syntax-v060-indirect-question"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "indirect",
+              "url": "https://beron.mon.bg/rechnik/2166",
+              "score": 44.37,
+              "confidence": "strong match"
+            },
+            {
+              "id": "tag",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 24.3,
+              "confidence": "strong match"
+            },
+            {
+              "id": "owner",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 22.08,
+              "confidence": "strong match"
+            },
+            {
+              "id": "question-exclaim",
+              "url": "https://beron.mon.bg/rechnik/3748",
+              "score": 15.99,
+              "confidence": "strong match"
+            },
+            {
+              "id": "thought",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 15.1,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "unrelated",
+          "query": "How should I clean the dust from a laptop fan?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Какво количество брашно ми трябва за две пици?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Is the aquarium water too warm if the thermometer reads 29 degrees?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Кои плодове са подходящи за засаждане в градината през пролетта?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        }
+      ]
+    },
+    "fused": {
+      "command": [
+        "$LOCAL_MODEL_PYTHON",
+        "-B",
+        "scripts/semantic_intent.py",
+        "--pack",
+        "$ABSOLUTE_VERIFIED_PACK_PATH",
+        "--strategy",
+        "fused",
+        "{query}"
+      ],
+      "metrics": {
+        "positive": 21,
+        "acceptable_top1": 13,
+        "acceptable_top3": 15,
+        "acceptable_top5": 16,
+        "negative": 4,
+        "unrelated_no_match": 4,
+        "elapsed_seconds": 33.131
+      },
+      "cases": [
+        {
+          "category": "governance",
+          "query": "I told my sister a secret in the sense of sharing it with her. In Bulgarian, should споделих тайната use the same recipient construction as when I report a fact?",
+          "targets": [
+            "syntax-v060-share-recipient"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-share-recipient",
+              "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-signal-address",
+              "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-30",
+              "url": "https://data.europa.eu/data/datasets/iate",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-polite-one-many",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-owner-speaker",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "В официално писмо описвам, че сме уведомили комисия за нередност. Редакторът предлага „сигнализирахме комисията“, но ако използвам сезирахме, възможно ли е различно свързване?",
+          "targets": [
+            "syntax-v060-signal-address"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-signal-address",
+              "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "syntax-v060-implicit-object",
+              "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "home",
+              "url": "https://beron.mon.bg/",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-share-recipient",
+              "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-count-person-object",
+              "url": "https://beron.mon.bg/rechnik/519",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "A charity asks all its readers to donate; it is not contesting a court judgment. The draft uses апелирам immediately followed by the people it addresses. Is that the right construction?",
+          "targets": [
+            "syntax-v060-appeal-sense"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-appeal-sense",
+              "url": "https://ibl.bas.bg/pishi_pravilno/koy-mozhe-da-bade-apeliran/",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "paired",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "format-quote-mixed-signs",
+              "url": "https://beron.mon.bg/rechnik/3647",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-only-when",
+              "url": "https://beron.mon.bg/rechnik/2210",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "В превод на роман пиша, че преживяното повлиява героинята. Коя кратка форма да избера, когато не повтарям името ѝ: я или ѝ?",
+          "targets": [
+            "syntax-v060-influence-case",
+            "syntax-v060-dative-accusative"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-influence-case",
+              "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "syntax-v060-double-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-vocative-fem-a",
+              "url": "https://beron.mon.bg/rechnik/419",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "I want to refer back to a journalist's query without saying the noun again. For the Bulgarian verb meaning to provide a reply, is the little pronoun equivalent to 'it' or 'to it'?",
+          "targets": [
+            "syntax-v060-reply-object",
+            "syntax-v060-dative-accusative"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "owner",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-addendum",
+              "url": "https://beron.mon.bg/rechnik/2084",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-twoqual-one-two",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1221",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "accent",
+              "url": "https://beron.mon.bg/rechnik/3007",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-conjunction-sense",
+              "url": "https://beron.mon.bg/rechnik/1402",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "Героят изпитва признателност към лекаря за грижата. В репликата му има „благодаря се“. Стандартна ли е частицата в такава употреба?",
+          "targets": [
+            "syntax-v060-thank-person"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-thank-person",
+              "url": "https://ibl.bas.bg/pishi_pravilno/da-se-blagodarim-tche-ne-e-neshto-po-slozhno/",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "syntax-v060-reply-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-self-pronoun",
+              "url": "https://ibl.bas.bg/pishi_pravilno/sebe-si-ili-mene-si/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-influence-case",
+              "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "An advert says a new comedy smiled its audience, using усмихна as if the audience were the direct object. How could I convey that it caused the audience's reaction in neutral Bulgarian?",
+          "targets": [
+            "syntax-v060-smile-causative"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-smile-causative",
+              "url": "https://ibl.bas.bg/pishi_pravilno/tova-shte-vi-usmihne/",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "dialog-pause-shade",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-interjection",
+              "url": "https://beron.mon.bg/rechnik/2070",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-polite-one-many",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "speech-switch",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "Когато пояснявам какво точно съм искал да кажа, допустимо ли е „имах впредвид друго“?",
+          "targets": [
+            "syntax-v060-have-fixed"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-have-fixed",
+              "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-interrogative-preposed",
+              "url": "https://beron.mon.bg/rechnik/2166",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-pronoun-predicate",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2492",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-relative-object",
+              "url": "https://beron.mon.bg/rechnik/2217",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "A report has a dense repetition of на after nouns formed from verbs. When the action noun has no definite article, can I sometimes leave out the connector before what the action concerns?",
+          "targets": [
+            "syntax-v060-nominalization-na"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "action",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "predicate",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-article-adjective",
+              "url": "https://beron.mon.bg/rechnik/300",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-06",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "Приятел ме пита дали вече съм в сградата, където дават филмите, а не дали ще ходя на прожекция. Избира ли се различен предлог за конкретното място?",
+          "targets": [
+            "syntax-v060-location-activity"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-location-activity",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "syntax-v060-arguments-adjuncts",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=10",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "da",
+              "url": "https://beron.mon.bg/rechnik/2130",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-adverb-fused",
+              "url": "https://beron.mon.bg/rechnik/1370",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "governance",
+          "query": "Can I express an arrival thirty minutes later than planned either as закъснях половин час or using с before the duration? Is one mandatory?",
+          "targets": [
+            "syntax-v060-delay-measure"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-delay-measure",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "map-09",
+              "url": "https://beron.mon.bg/rechnik/1213",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "coord",
+              "url": "https://beron.mon.bg/rechnik/2217",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-dash-range",
+              "url": "https://beron.mon.bg/rechnik/2662",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "repeat",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "Как да различа дали предложната група посочва участник, който се предполага от значението на сказуемото, или само описва обстановката? Достатъчно ли е да я махна и изречението да остане смислено?",
+          "targets": [
+            "syntax-v060-arguments-adjuncts",
+            "syntax-v060-implicit-object"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-arguments-adjuncts",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/05_Vasileva_2022_IIBE-XXXV_141-161.pdf#page=10",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "format-quote-visual",
+              "url": "https://beron.mon.bg/rechnik/3302",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-sub-noun",
+              "url": "https://beron.mon.bg/rechnik/1227",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-pronoun-predicate",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2492",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-coordinated-subjects",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "If someone answers simply 'Аз вече ядох', lacking a word for what was eaten, does that mean the verb cannot normally take a direct object?",
+          "targets": [
+            "syntax-v060-implicit-object"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "syntax-v060-implicit-object",
+              "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/02_LesevaStoyanova_ConfIBL2025.pdf#page=8",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-yes-no",
+              "url": "https://beron.mon.bg/rechnik/2070",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "predicate",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "Редактирам реплика „Ключовете ги оставих на рафта“. Трябва ли непременно да премахна краткото местоимение, защото предметът вече е назован?",
+          "targets": [
+            "syntax-v060-double-object"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-double-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "syntax-v060-relative-reference",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-owner-nested",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-v050-control-possessor",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/mestoimeniya-1/2676",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "format-quote-mixed-signs",
+              "url": "https://beron.mon.bg/rechnik/3647",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "I handed a male colleague a form and want to replace both the colleague and the form with little pronouns in Bulgarian. Which one corresponds to the recipient rather than to the thing?",
+          "targets": [
+            "syntax-v060-dative-accusative"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "repeat",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "predicate",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-share-recipient",
+              "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "polite",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "В изречението „На пазачът му е студено“ човекът усеща състоянието, но това прави ли го подлог, и как се членува името?",
+          "targets": [
+            "syntax-v060-experiencer-not-subject"
+          ],
+          "rank": 5,
+          "ranked": [
+            {
+              "id": "gram-article-passive",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-article-apposition",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-article-hard",
+              "url": "https://beron.mon.bg/rechnik/288",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-experiencer-not-subject",
+              "url": "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "The nurse and the doctor independently arrive at the meeting. In a Bulgarian sentence joining their names with и, should the verb agree only with the noun right beside it?",
+          "targets": [
+            "syntax-v060-coordinated-subjects"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "accent",
+              "url": "https://beron.mon.bg/rechnik/3007",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-coordinated-subjects",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-twoqual-one-two",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1221",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "predicate",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "Сравнявам „Пътникът изглежда уморен“ и „Пътникът се върна уморен“. Прилагателното носи ли една и съща синтактична функция и в двете конструкции?",
+          "targets": [
+            "syntax-v060-predicative-adjective"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "punct-comma-parenthetical-function",
+              "url": "https://beron.mon.bg/rechnik/2029",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-06",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-classifier-compound",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/930",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-20",
+              "url": "https://beron.mon.bg/",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "How do I distinguish a subordinate clause that states what somebody remembers from one that just explains why they went somewhere? I don't want to classify them from a conjunction alone.",
+          "targets": [
+            "syntax-v060-clausal-content",
+            "syntax-v060-arguments-adjuncts"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "clauses",
+              "url": "https://beron.mon.bg/rechnik/2100",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "coord",
+              "url": "https://beron.mon.bg/rechnik/2217",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "da",
+              "url": "https://beron.mon.bg/rechnik/2130",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-one-of-relative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=33",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "Написах „Срещнах сестрата на Мария, която участва в проекта“. Читателят не знае коя от двете жени имам предвид. Как да отстраня двусмислието в относителната връзка?",
+          "targets": [
+            "syntax-v060-relative-reference"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-relative-reference",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-v050-one-of-relative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=33",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-have-fixed",
+              "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-gerund-impersonal",
+              "url": "https://ibl.bas.bg/pishi_pravilno/imayki-se-predvid/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "bibliography",
+              "url": "https://beron.mon.bg/rechnik/3476",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "syntax",
+          "query": "The whole Bulgarian sentence is an account of somebody's asking whether the shop would be open, not my own question to the reader. Must I finish it with a question mark just because it contains дали?",
+          "targets": [
+            "syntax-v060-indirect-question"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "indirect",
+              "url": "https://beron.mon.bg/rechnik/2166",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "tag",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "owner",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-20",
+              "url": "https://beron.mon.bg/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "question-exclaim",
+              "url": "https://beron.mon.bg/rechnik/3748",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "unrelated",
+          "query": "How should I clean the dust from a laptop fan?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Какво количество брашно ми трябва за две пици?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Is the aquarium water too warm if the thermometer reads 29 degrees?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Кои плодове са подходящи за засаждане в градината през пролетта?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        }
+      ]
+    }
+  }
+}

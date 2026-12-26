@@ -22,6 +22,7 @@ CAPABILITIES = {
     'bg_section': ('section', 'Browse thematic groups (orthography, grammar, punctuation, capitalization, compounds, names, formatting), known official БЕРОН section IDs, card IDs or exact reference URLs. Never requests a website.', 'required'),
     'bg_word': ('word', 'Look up an exact Bulgarian headword or surface form in the offline descriptive lexicon; includes alternatives and provenance. Absence does not prove a misspelling.', 'required'),
     'bg_forms': ('forms', 'Retrieve morphological analyses and forms of a Bulgarian word. Results are paginated individual rows with source labels; some entries are historical or dialectal.', 'required'),
+    'bg_beron_coverage': ('beron-coverage', 'Read the offline dated aggregate БЕРОН citation audit: official public navigation, cited source IDs, explicit absent official resources and limitations. Does not fetch, reproduce, measure completeness or certify correctness.', 'none'),
     'bg_coverage': ('coverage', 'Browse exact local thematic coverage, original card IDs, primary and supporting source links, and explicit remaining gaps. Blank lists all; query a group, card ID, source URL or topic term. Never implies official completeness.', 'optional'),
     'bg_topics': ('topics', 'Browse or search the topic coverage map. Includes online-only reference pointers when there is no corresponding local card.', 'optional'),
     'bg_stats': ('stats', 'Report local edition and dataset coverage, not an assurance of official-source completeness.', 'none'),

@@ -27,7 +27,7 @@
             "https://beron.mon.bg/rechnik/75"
           ],
           "gaps": [
-            "Original notes for selected grapheme questions; direct separate subsections for ю, щ and дз and complete sound classification not included; graphical letter-form tables not reproduced."
+            "Original selected notes on letter–sound relationships, including new ю, щ and дз distinctions; complete sound classification and graphical tables are not reproduced."
           ]
         },
         {
@@ -137,7 +137,7 @@
             "https://beron.mon.bg/rechnik/1785"
           ],
           "gaps": [
-            "Directly verified rules cover й before consonants, дж/дз and ьо plus initialism; full general rules for other syllable positions, adjacent vowels and й between vowels remain gaps. Automated line-break candidates are not official rulings."
+            "Now includes selected consonant-boundary, adjacent-vowel, intervocalic й and isolated-consonant examples. Full lexical exceptions and line-breaking decisions in every constructed document remain open. Automated candidates are not official rulings."
           ]
         },
         {
@@ -159,7 +159,7 @@
             "https://beron.mon.bg/rechnik/3007"
           ],
           "gaps": [
-            "Selected graphic abbreviations, unit punctuation, spacing, initialisms and disambiguating stress. Full abbreviation lists, foreign scripts, title/style conventions, and comprehensive word-by-word stress/IPA recording remain incomplete."
+            "Selected graphic, contextual, Latin-script and lexical abbreviation distinctions plus stress notes. No complete abbreviation list, all foreign-script contexts or word-by-word official stress/IPA recording."
           ]
         },
         {
@@ -178,7 +178,73 @@
             "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2143"
           ],
           "gaps": [
-            "Remaining graph-specific cases (e.g. all vowel and й combinations) and lexical exceptions still require checking."
+            "Selected graph and morpheme-specific examples are now supplemented; unusual lexical exceptions and typography-sensitive break constraints may still require checking."
+          ]
+        },
+        {
+          "label": "Графеми и звукове · 0.7",
+          "new_card_ids": [
+            "orth-v070-letter-yu",
+            "orth-v070-letter-shch",
+            "orth-v070-letter-dz"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/51",
+            "https://beron.mon.bg/rechnik/62",
+            "https://beron.mon.bg/rechnik/84",
+            "https://beron.mon.bg/rechnik/1780"
+          ],
+          "gaps": [
+            "Selected contrasts for ю, щ, дз; a comprehensive pronunciation dictionary and full phonology are still absent.",
+            "Independent selected facts with new examples; not the source text or full normative coverage."
+          ]
+        },
+        {
+          "label": "Пренасяне: гласни, съгласни и морфеми · 0.7",
+          "new_card_ids": [
+            "orth-v070-break-prefix-vowel",
+            "orth-v070-break-identical-consonants",
+            "orth-v070-break-neighbor-vowels",
+            "orth-v070-break-y-between-vowels",
+            "orth-v070-break-no-syllable"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/1743",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2143",
+            "https://beron.mon.bg/rechnik/1747",
+            "https://beron.mon.bg/rechnik/1754",
+            "https://beron.mon.bg/rechnik/1765",
+            "https://beron.mon.bg/rechnik/1758"
+          ],
+          "gaps": [
+            "Practical decisions for selected adjacent vowels, intervocalic й, geminates and word breaks; all lexical/glide exceptions and typography constraints are not enumerated.",
+            "Independent selected facts with new examples; not the source text or full normative coverage."
+          ]
+        },
+        {
+          "label": "Съкращения според предназначение · 0.7",
+          "new_card_ids": [
+            "orth-v070-abbrev-latin-graphic",
+            "orth-v070-abbrev-name-context",
+            "orth-v070-abbrev-geographic-context",
+            "orth-v070-abbrev-number-context",
+            "orth-v070-abbrev-lexical-type"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/1870",
+            "https://beron.mon.bg/rechnik/1874",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+            "https://beron.mon.bg/rechnik/1831",
+            "https://beron.mon.bg/rechnik/1896/",
+            "https://beron.mon.bg/rechnik/1898",
+            "https://beron.mon.bg/rechnik/1910"
+          ],
+          "gaps": [
+            "Selected Latin, contextual and lexical abbreviations; no exhaustive table of titles or profession-specific abbreviations.",
+            "Independent selected facts with new examples; not the source text or full normative coverage."
           ]
         }
       ]
@@ -912,6 +978,73 @@
           ],
           "gaps": [
             "Specific trademarks and specialist typography are not exhaustively enumerated."
+          ]
+        },
+        {
+          "label": "Имена, чужди частици и буквен състав · 0.7",
+          "new_card_ids": [
+            "cap-v070-name-plural-versus-type",
+            "cap-v070-double-personal-name",
+            "cap-v070-foreign-original-casing",
+            "cap-v070-foreign-particles-position",
+            "cap-v070-spoken-initial-name"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/858",
+            "https://beron.mon.bg/rechnik/1053",
+            "https://beron.mon.bg/rechnik/865",
+            "https://beron.mon.bg/rechnik/929",
+            "https://beron.mon.bg/rechnik/934",
+            "https://beron.mon.bg/rechnik/1031",
+            "https://beron.mon.bg/rechnik/939"
+          ],
+          "gaps": [
+            "Selected literal versus figurative plural, double names, case preservation and particles; no comprehensive international naming registry or passport certification.",
+            "Independent selected facts with new examples; not the source text or full normative coverage."
+          ]
+        },
+        {
+          "label": "Притежание, топоними и нарицателна употреба · 0.7",
+          "new_card_ids": [
+            "cap-v070-compound-possessive",
+            "cap-v070-settlement-name-person",
+            "cap-v070-geological-time",
+            "cap-v070-product-instance",
+            "cap-v070-appended-common-name",
+            "cap-v070-idiomatic-adjective",
+            "cap-v070-lexicalized-acronym"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/951",
+            "https://beron.mon.bg/rechnik/955",
+            "https://beron.mon.bg/rechnik/1008",
+            "https://beron.mon.bg/rechnik/1070",
+            "https://beron.mon.bg/rechnik/1090",
+            "https://beron.mon.bg/rechnik/1105",
+            "https://beron.mon.bg/rechnik/1109",
+            "https://ibl.bas.bg/pishi_pravilno/dzhi-es-em-ili-dzhiesem/"
+          ],
+          "gaps": [
+            "Selected source-backed cases of names, products, terms, idioms and lexicalized forms; consult official spellings of particular names/words.",
+            "Independent selected facts with new examples; not the source text or full normative coverage."
+          ]
+        },
+        {
+          "label": "Обръщения и цифрови наименования · 0.7",
+          "new_card_ids": [
+            "cap-v070-letter-start",
+            "cap-v070-ordinal-form-of-name"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/1116",
+            "https://ibl.bas.bg/pishi_pravilno/upotreba-na-glavni-i-malki-bukvi-pri-sastavni-sobstveni-imena-vklyutchvashti-tchislitelno-redno-ime/"
+          ],
+          "gaps": [
+            "Selected salutation and numerical name casing; no exhaustive administrative style handbook.",
+            "Independent selected facts with new examples; not the source text or full normative coverage."
           ]
         }
       ]

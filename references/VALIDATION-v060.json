@@ -1,0 +1,290 @@
+{
+  "version": "0.6.0",
+  "checked_date": "2026-12-26",
+  "unit_and_protocol_tests": {
+    "total": 87,
+    "passed_dependency_free": 81,
+    "skipped_optional_model_or_source_archive": 6,
+    "all_tests_passed_with_verified_local_model_and_source_archives": 87,
+    "failed": 0,
+    "actual_optional_semantic_suite_passed": 9,
+    "source_rebuilds_executed": [
+      "BulSemCor",
+      "IATE",
+      "CLaDA BVFL"
+    ],
+    "command": "python -B -m unittest discover -s tests -p test_*.py -v",
+    "scope": "full tested default and opt-in contracts, no network or paid inference; source/model data separately pinned"
+  },
+  "functional_offline_browser_checks": {
+    "valency_passed": 32,
+    "valency_total": 32,
+    "core_passed": 23,
+    "core_total": 23,
+    "deterministic_cli_browser_parity": 53,
+    "valency_query_filters_full_row_and_tree_parity": 13,
+    "previous_lexicon_modes": 11,
+    "all_scope_counts": {
+      "3080": 73,
+      "https://beron.mon.bg/rechnik/3080": 73,
+      "3520": 9,
+      "https://beron.mon.bg/rechnik/3520": 9,
+      "1936": 82,
+      "https://beron.mon.bg/rechnik/1936": 82,
+      "orthography": 52,
+      "grammar": 108,
+      "punctuation": 82,
+      "capitalization": 24,
+      "compounds": 31,
+      "names": 13,
+      "formatting": 73,
+      "usage": 7
+    },
+    "http_requests": 0,
+    "resource_errors": 0,
+    "javascript_errors": 0,
+    "narrow_viewport_px": 384,
+    "reports": [
+      "tests/V060-BROWSER-ACCEPTANCE.json",
+      "tests/V060-BROWSER-CORE-ACCEPTANCE.json"
+    ]
+  },
+  "pdf": {
+    "pages": 175,
+    "clickable_link_annotations": 493,
+    "distinct_link_uris": 308,
+    "all_367_card_ids_and_main_sources_verified": true,
+    "supporting_source_links_verified": true,
+    "all_page_versions_0_6_0": true,
+    "out_of_bounds_spans": 0,
+    "out_of_bounds_links": 0,
+    "render_visually_inspected": [
+      1,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      172,
+      173
+    ],
+    "notice_attachments_byte_match": [
+      "DejaVu-notice.txt",
+      "Project-notices.txt",
+      "BVFL-source-notice.md"
+    ],
+    "sha256": "85d7a414c2333f83de59f28015a8427ed9fc85dea6ac957531e6f55bac17b6f0"
+  },
+  "source_validation": {
+    "status": "verified exact permitted source and independently reproduced build; no raw administrative contacts or source archive included",
+    "supplement_sources": 9,
+    "stored_supplement_files_verified": 41,
+    "original_lexical_shards_and_all_eight_previous_supplement_directories_preserved": true,
+    "new_sources": [
+      {
+        "id": "bvfl",
+        "upstream": "https://clada-bg.eu/dictionaries-and-lexical-bases/",
+        "artifact": "https://clada.iict.bas.bg/LanguageResourcesBG/BVFL/ValencyLexicon-BG-ver1.0.zip",
+        "edition": "CLaDA public 2020 archive; BVFL ver1.0",
+        "license": "CC BY 3.0",
+        "copyright": "© 2020 BulTreeBank Group, IICT–BAS; no endorsement",
+        "license_reference": "https://creativecommons.org/licenses/by/3.0/legalcode",
+        "source_archive_bytes": 286110,
+        "source_archive_sha256": "607ebe2b8e630d4a87be34da92e94bd82552ca53a60479fa38458809a0771ec7",
+        "source_member": "ValencyLexicon-BG-ver1.0.xml",
+        "source_member_uncompressed_bytes": 3957833,
+        "source_member_sha256": "06c73c7c05ee2b2612c7a2cbfe28fb34fd6db59bcedf8348e9b114c332baae19",
+        "source_license_readme_member": "ReadMe-BVFL.docx",
+        "source_license_readme_sha256": "906f241c5b392ebf5a8d6728d9470f14ff4300554e01b6ec1a2a46cb911b98e4",
+        "counts": {
+          "frame_description_rows": 9574,
+          "distinct_source_lemma_strings": 1895,
+          "distinct_normalized_lemmas": 1895,
+          "distinct_lemma_definition_groups_including_blank": 3371,
+          "distinct_nonempty_lemma_definition_groups": 3369,
+          "rows_with_blank_definition": 3,
+          "distinct_complete_row_content_excluding_formatting_whitespace": 9569,
+          "duplicate_complete_row_content_count": 5,
+          "distinct_top_level_frame_trees_including_semantics": 9447,
+          "distinct_tag_sequence_skeletons": 578,
+          "additional_F_elements_nested_inside_main_frames": 21,
+          "additional_F_elements_inside_definition_markup": 9,
+          "total_F_elements": 9604,
+          "rows_with_mixed_definition_markup": 9,
+          "rows_with_embedded_definition_preposition_labels": 9,
+          "rows_with_nonempty_text_after_top_level_frame": 0,
+          "rows_with_wordnet_mapping": 960,
+          "distinct_raw_mapping_values": 193,
+          "rows_with_multiple_wordnet_keys": 18,
+          "wordnet_links_including_repetition": 978,
+          "distinct_wordnet_sense_keys": 196,
+          "rows_with_explicit_preposition_labels": 3812,
+          "distinct_raw_preposition_labels": 67,
+          "optional_reflexive_source_lemma_count": 327,
+          "lookup_keys_including_explicit_reflexive_aliases": 2548,
+          "lookup_key_to_source_lemma_links": 2549,
+          "lookup_keys_with_exact_and_explicit_alias_collision": 1
+        },
+        "changes": "every FD row retained; generated IDs are original 1-based position in this pinned archive; complete main/embedded-definition trees and original substantive text/attributes, whitespace-only nodes omitted; no source archive or administrative README contact details published; no inference",
+        "files": {
+          "README.md": {
+            "bytes": 5185,
+            "sha256": "85b1e259ea6852206411d2ba94785b093e377c96576e3f0234d35ee5a3324490"
+          },
+          "browser.js": {
+            "bytes": 8380331,
+            "sha256": "a71cc9caa7a2c687d32cd3110578dfd42365a584fbbd8479c3d8f5364e8245c4"
+          },
+          "build-report.json": {
+            "bytes": 4789,
+            "sha256": "ef724e5761ebc58a51182de0f0ab383ad1395758c21c92e1fce3c0acb6e2cbe4"
+          },
+          "frames.json.gz": {
+            "bytes": 337575,
+            "sha256": "fc5ccc8f89e2500c8903e4c6d185317caf59ddc17ea5e15d8a4372f01c888749"
+          }
+        }
+      }
+    ],
+    "old_346_original_cards_preserved": true,
+    "total_cards": 367,
+    "new_syntax_cards": 21,
+    "practical_consultation_based": 13,
+    "descriptive_research_based": 8,
+    "grammar_scope_cards_before": 87,
+    "grammar_scope_cards_now": 108,
+    "source_audit": "references/SYNTAX-v060-NOTES.md",
+    "official_beron_full_pages_offline": 0
+  },
+  "retrieval": {
+    "design": "Independent purposeful bilingual syntax-intent sample for the final 367-card edition. Authored from the 21 new syntax card IDs, titles, underlying note bodies and primary source pointers only; no intent aliases, author smoke queries, ranking outputs, prior benchmark prompts or model inspected. Expected IDs are predeclared defensible answers; any non-empty result on an unrelated negative is a false positive. This measures retrieval coverage, not normative correctness, real-user population accuracy or automatic editing quality. No tuning to these prompts.",
+    "case_sha256": "bb9cbba69146f2af715b679a06f164c62080cfae86c69e0e934889773894d5d5",
+    "independent": {
+      "deterministic": {
+        "positive": 21,
+        "acceptable_top1": 10,
+        "acceptable_top3": 12,
+        "acceptable_top5": 14,
+        "negative": 4,
+        "unrelated_no_match": 4,
+        "qualitative_controls": 0
+      },
+      "fused": {
+        "positive": 21,
+        "acceptable_top1": 13,
+        "acceptable_top3": 15,
+        "acceptable_top5": 16,
+        "negative": 4,
+        "unrelated_no_match": 4,
+        "qualitative_controls": 0
+      }
+    },
+    "independent_report": "tests/V060-HELDOUT-RESULT.json",
+    "author_smoke_not_independent": {
+      "deterministic": {
+        "positive": 42,
+        "acceptable_top1": 22,
+        "acceptable_top3": 28,
+        "acceptable_top5": 29,
+        "negative": 0,
+        "unrelated_no_match": 0,
+        "qualitative_controls": 4
+      },
+      "fused": {
+        "positive": 42,
+        "acceptable_top1": 30,
+        "acceptable_top3": 37,
+        "acceptable_top5": 39,
+        "negative": 0,
+        "unrelated_no_match": 0,
+        "qualitative_controls": 4
+      }
+    },
+    "author_smoke_report": "tests/V060-AUTHOR-SMOKE-RESULT.json",
+    "prior_v050_sample_repeated_not_independent": {
+      "deterministic": {
+        "positive": 24,
+        "acceptable_top1": 8,
+        "acceptable_top3": 11,
+        "acceptable_top5": 14,
+        "negative": 4,
+        "unrelated_no_match": 3,
+        "qualitative_controls": 0
+      },
+      "fused": {
+        "positive": 24,
+        "acceptable_top1": 11,
+        "acceptable_top3": 17,
+        "acceptable_top5": 18,
+        "negative": 4,
+        "unrelated_no_match": 3,
+        "qualitative_controls": 0
+      }
+    },
+    "prior_v050_report": "tests/V060-V050-REGRESSION.json",
+    "prior_v050_original_metrics": {
+      "design": "Fourth independent purposeful bilingual retrieval sample. Created using final newly authored card titles and note descriptions only; no new ranking output, semantic routes, encoder or benchmark answers examined. Separate natural-language questions, not drawn from the 118-row benchmark or previous heldout samples. Targets and acceptable equivalents frozen in advance; any non-empty answer to an unrelated prompt counts as false positive. This is coverage-oriented, not representative of real user traffic.",
+      "case_sha256": "802dbfd466f5ccd6bffa9185d7fa10ee24ce5aa55575ca9d4001328a4ea75ca5",
+      "default_independent": {
+        "positive": 24,
+        "acceptable_top1": 8,
+        "acceptable_top3": 11,
+        "acceptable_top5": 15,
+        "negative": 4,
+        "unrelated_no_match": 3,
+        "report": "../tests/V050-HELDOUT-BASELINE.json"
+      },
+      "optional_fused_independent": {
+        "positive": 24,
+        "acceptable_top1": 11,
+        "acceptable_top3": 17,
+        "acceptable_top5": 18,
+        "negative": 4,
+        "unrelated_no_match": 3,
+        "report": "../tests/V050-HELDOUT-FUSED.json"
+      },
+      "caution": "Separate 24-positive+4-unrelated frozen sample, not a population-wide accuracy claim. Both engines have false positives and retrieval misses; optional E5 is an additional retrieval strategy, never a proofreader or official authority."
+    },
+    "caution": "Selected evidence retrieval only; do not infer correct language decisions or claim full coverage. No post-held-out tuning; old deterministic top-five one fewer; optional fused old scores unchanged."
+  },
+  "bulmmlu_diagnostic": {
+    "status": "historical v0.5.0 result preserved, no new mapping or accuracy claim",
+    "report": "references/VALIDATION-v050.json",
+    "source_questions_choices_key_not_included": true
+  },
+  "optional_cpu_semantic_pack": {
+    "included_in_base_release": false,
+    "model": "deepfile/multilingual-e5-small-onnx-qint8",
+    "model_revision": "953f3cbda2dea51e7e2845d697366e0f65925958",
+    "model_sha256": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610",
+    "tokenizer_sha256": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932",
+    "vector_dimensions": 384,
+    "test_platform": "Cloud Linux x86_64 CPU; v0.4 optional environment reused. Windows CPU execution not tested.",
+    "documents": 398,
+    "passage_views": 796,
+    "vectors_sha256": "234114008179893d98d7cd43dbdbe82b583ac73f146b01eb2965aed2a7f924a9",
+    "vector_file_bytes": 1222784,
+    "pack_update_test": "actual offline update from previous local immutable pack to NEW directory; all nine previous pack files unchanged; model active, old/absent pack falls back; no Windows hardware inference",
+    "vector_builder_startup_seconds": 1.871,
+    "vector_builder_encode_seconds": 10.902,
+    "separate_archive_artifacts": [
+      {
+        "filename": "Slovopis-v0.6.0-E5-vector-update.zip",
+        "sha256": "4beb45d9a88dd5477982e82b8069422f2573560bc0e5f8e1b78cea8ab0dbf408",
+        "bytes": 1129388
+      }
+    ]
+  },
+  "historical_reports": [
+    "references/VALIDATION-v020.json",
+    "references/VALIDATION-v030.json",
+    "references/VALIDATION-v040.json",
+    "references/VALIDATION-v050.json",
+    "references/FORMATTING-REGRESSION.json"
+  ],
+  "new_release_boundary": "No experimental automatic correction/stress lab, model weights, unlicensed official database, private imports or external inference bundled."
+}

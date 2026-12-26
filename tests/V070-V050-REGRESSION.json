@@ -1,0 +1,1950 @@
+{
+  "status": "repeated historical regression; not independent",
+  "design": "Fourth independent purposeful bilingual retrieval sample. Created using final newly authored card titles and note descriptions only; no new ranking output, semantic routes, encoder or benchmark answers examined. Separate natural-language questions, not drawn from the 118-row benchmark or previous heldout samples. Targets and acceptable equivalents frozen in advance; any non-empty answer to an unrelated prompt counts as false positive. This is coverage-oriented, not representative of real user traffic.",
+  "heldout_case_sha256": "802dbfd466f5ccd6bffa9185d7fa10ee24ce5aa55575ca9d4001328a4ea75ca5",
+  "scoring_script_sha256": "18f37798458be99e5387d28037a693f8e8e28126eb27e140368d18c1327ef502",
+  "tested_files": {
+    "references/editorial-cards.json": "c2cc90a260a3e7f5a25b774d42d1b24f2a3161d14309003e0d8587887d46116e",
+    "references/TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+    "references/intent-aliases.json": "d49951cfdd92a931ea94a391966af1d0c3f0d068c43b4a7afe7d5aefd48b0453",
+    "data/cards.js": "d00a25d1979feaa81e4915afe767c3f1341dbc33554b73830f2ce7eb342d5a6f",
+    "data/intent.js": "990903ce8c3ebce7105358bee5447cfb4a55c34e09ee8e01954baa772893a17d",
+    "scripts/bgref.py": "a2acd7d7ac943066ac94b9d480ef387b323cb91aec20c6a2d16bb8b66f964ca3",
+    "scripts/intent.py": "d2406b413c233408f95539b6520b6c4cfdeb5e69306ec11d97b6d4a70ec026da",
+    "scripts/semantic_intent.py": "4d18cfe9449b0813f986238f0b4886bc805a72699605f860a0a4b1677dad6f8b"
+  },
+  "verified_model_files": {
+    "pack.json": "1762c7b029d76bfb431d38feab1d3f87c7d47b849359a95a4d20b600cca1fdc1",
+    "passages.npy": "98da533da442e92b676a42b1d8a524a06051ba3868804e1fc9e5485fefe1ece3",
+    "tokenizer.json": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932",
+    "model_quint8_avx2.onnx": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610"
+  },
+  "results": {
+    "deterministic": {
+      "command": [
+        "python",
+        "-B",
+        "scripts/bgref.py",
+        "ask",
+        "{query}"
+      ],
+      "metrics": {
+        "positive": 24,
+        "acceptable_top1": 8,
+        "acceptable_top3": 12,
+        "acceptable_top5": 13,
+        "negative": 4,
+        "unrelated_no_match": 3,
+        "elapsed_seconds": 2.823
+      },
+      "cases": [
+        {
+          "category": "grammar",
+          "query": "If there are twenty-one thousand kilograms in Bulgarian text, does the number before хиляди follow the masculine form because kilogram is masculine?",
+          "targets": [
+            "gram-v050-thousand-gender"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "gram-v050-thousand-gender",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2209",
+              "score": 32.54,
+              "confidence": "strong match"
+            },
+            {
+              "id": "count",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 26.13,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-count-ending",
+              "url": "https://beron.mon.bg/rechnik/482",
+              "score": 18.84,
+              "confidence": "strong match"
+            },
+            {
+              "id": "bibliography",
+              "url": "https://beron.mon.bg/rechnik/3476",
+              "score": 15.6,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-abbrev-units",
+              "url": "https://beron.mon.bg/rechnik/1831",
+              "score": 13.92,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "Пиша възрастта на брат ми като дума, не с цифра. Той навършва 31, но се колебая между един и една в сложното прилагателно.",
+          "targets": [
+            "gram-v050-age-gender"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "compound-adj-numeral",
+              "url": "https://beron.mon.bg/rechnik/1506",
+              "score": 46.95,
+              "confidence": "strong match"
+            },
+            {
+              "id": "compound-not-adjective",
+              "url": "https://beron.mon.bg/rechnik/1689",
+              "score": 23.57,
+              "confidence": "strong match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 19.29,
+              "confidence": "strong match"
+            },
+            {
+              "id": "compound-overview",
+              "url": "https://beron.mon.bg/rechnik/1213",
+              "score": 17.75,
+              "confidence": "strong match"
+            },
+            {
+              "id": "map-09",
+              "url": "https://beron.mon.bg/rechnik/1213",
+              "score": 17.34,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "My Bulgarian sentence refers to a definite group of exactly twenty-one participants. Where does the article belong inside the multiword number?",
+          "targets": [
+            "gram-v050-cardinal-definite"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 23.77,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-v050-cardinal-definite",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
+              "score": 16.1,
+              "confidence": "strong match"
+            },
+            {
+              "id": "indirect",
+              "url": "https://beron.mon.bg/rechnik/2166",
+              "score": 15.38,
+              "confidence": "strong match"
+            },
+            {
+              "id": "bibliography",
+              "url": "https://beron.mon.bg/rechnik/3476",
+              "score": 15.35,
+              "confidence": "strong match"
+            },
+            {
+              "id": "parenthesis",
+              "url": "https://beron.mon.bg/rechnik/3676",
+              "score": 14.17,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "В официално съобщение за брой загинали използвам думата души. Когато числото е пет, има ли специална форма за хора?",
+          "targets": [
+            "gram-v050-personal-dushi",
+            "gram-count-person"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "gram-count-person",
+              "url": "https://beron.mon.bg/rechnik/513",
+              "score": 61.94,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-v050-personal-dushi",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/1708",
+              "score": 34.47,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-count-person-object",
+              "url": "https://beron.mon.bg/rechnik/519",
+              "score": 27.95,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-name-plural-versus-type",
+              "url": "https://beron.mon.bg/rechnik/858",
+              "score": 19.5,
+              "confidence": "strong match"
+            },
+            {
+              "id": "count",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 11.89,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "Does the universal pronoun in the expression I informed everybody have an obligatory object ending in Bulgarian, like кого?",
+          "targets": [
+            "gram-v050-optional-universal-oblique"
+          ],
+          "rank": 4,
+          "ranked": [
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 44.26,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 39.34,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-pronoun-thing",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 21.73,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-v050-optional-universal-oblique",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2159",
+              "score": 17.45,
+              "confidence": "strong match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 17.15,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "Въпросът „има ли някой тук“: коя форма трябва, ако това е безлично съобщение за наличие, а не действие на човека?",
+          "targets": [
+            "gram-v050-existential-object"
+          ],
+          "rank": null,
+          "ranked": [],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "I have to refer to the supplier in a contract, which is a limited company, not its manager. Should the relative pronoun after the preposition be the personal object form?",
+          "targets": [
+            "gram-v050-corporate-relative"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 36.57,
+              "confidence": "strong match"
+            },
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 32.62,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-signal-address",
+              "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/",
+              "score": 18.21,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-double-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 15.63,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 14.35,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "Помолих Петя да вземе чантата ... . Чантата е на Петя, не на мен. За кого се отнася възвратното притежателно в зависимата част?",
+          "targets": [
+            "gram-v050-control-possessor",
+            "gram-owner-nested"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "gram-v050-control-possessor",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/mestoimeniya-1/2676",
+              "score": 19.87,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-relative-reference",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
+              "score": 13.43,
+              "confidence": "strong match"
+            },
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 10.67,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-idiomatic-adjective",
+              "url": "https://beron.mon.bg/rechnik/1105",
+              "score": 9.98,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-self-pronoun",
+              "url": "https://ibl.bas.bg/pishi_pravilno/sebe-si-ili-mene-si/",
+              "score": 9.85,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "The house is being painted, the brothers are hugging one another, and a child is washing his own hands. The same small Bulgarian marker occurs in all three but does it express the same function?",
+          "targets": [
+            "gram-v050-se-functions"
+          ],
+          "rank": null,
+          "ranked": [],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "Две семейства имат една обща градина. В относителната връзка за градината родът и числото идват от семействата или от притежаваното?",
+          "targets": [
+            "gram-v050-whose-agreement"
+          ],
+          "rank": null,
+          "ranked": [],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "My two coordinated objects have different noun genders but are modified together by one adjective written before them. If I leave it singular, which noun controls the agreement?",
+          "targets": [
+            "gram-v050-shared-modifier-nearest"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "polite",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 33.76,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-agree-separate",
+              "url": "https://beron.mon.bg/rechnik/582",
+              "score": 31.93,
+              "confidence": "strong match"
+            },
+            {
+              "id": "colors",
+              "url": "https://beron.mon.bg/rechnik/1511",
+              "score": 21.65,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-v050-classifier-compound",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/930",
+              "score": 19.35,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-polite-one-many",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 19.01,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "На въпрос за Варна изписах „град Варна е известна“. Мога ли със същото окончание да пиша и ако махна град?",
+          "targets": [
+            "gram-v050-place-name-gender"
+          ],
+          "rank": 3,
+          "ranked": [
+            {
+              "id": "people",
+              "url": "https://beron.mon.bg/rechnik/988",
+              "score": 9.56,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-derived-place",
+              "url": "https://beron.mon.bg/rechnik/959",
+              "score": 8.9,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-place-name-gender",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/654",
+              "score": 8.78,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 8.55,
+              "confidence": "possible match"
+            },
+            {
+              "id": "dialog-new-thought",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 8.46,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "When I greet a guest in Bulgarian, they answer me ‘добре заварил’ or ‘добре заварила’. Is that ending chosen according to my gender or theirs?",
+          "targets": [
+            "gram-v050-greeting-gender"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "gram-v050-greeting-gender",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1835",
+              "score": 44.98,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-plural-double-i",
+              "url": "https://beron.mon.bg/rechnik/462",
+              "score": 10.69,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-reply-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 10.07,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-18",
+              "url": "https://beron.mon.bg/rechnik/3608",
+              "score": 9.76,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-yat-next-vowel",
+              "url": "https://beron.mon.bg/rechnik/127",
+              "score": 9.36,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "За предупреждение към дете искам просто отрицателна повелителна форма за действие, което резултатът му е еднократен. Какъв вид на глагола е допустим?",
+          "targets": [
+            "gram-v050-negative-imperative",
+            "gram-v050-nedey-construction"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "gram-verb-aspect",
+              "url": "https://ibl.bas.bg/rbe/lang/en/%D0%BD%D0%B5%D1%81%D0%B2%D1%8A%D1%80%D1%88%D0%B5%D0%BD",
+              "score": 33.01,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-v050-negative-imperative",
+              "url": "https://ibl.bas.bg/pishi_pravilno/zashto-greshim-pri-prostite-otritsatelni-formi-za-povelitelno-naklonenie/",
+              "score": 28.32,
+              "confidence": "strong match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 17.03,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-v050-participles-passive-aspect",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1040",
+              "score": 13.01,
+              "confidence": "strong match"
+            },
+            {
+              "id": "usage-v050-effective",
+              "url": "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
+              "score": 10.78,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "A character corrects a sentence containing недей бързай. Is there supposed to be another small word between the two verbs?",
+          "targets": [
+            "gram-v050-nedey-construction"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "interrupt",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 20.51,
+              "confidence": "strong match"
+            },
+            {
+              "id": "indirect",
+              "url": "https://beron.mon.bg/rechnik/2166",
+              "score": 18.31,
+              "confidence": "strong match"
+            },
+            {
+              "id": "action",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 16.18,
+              "confidence": "strong match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 14.85,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 13.74,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "В предсказание за бъдещето мога да кажа ще съм, но редакторът insists on ще бъда. Кое е книжовно?",
+          "targets": [
+            "gram-v050-future-copula"
+          ],
+          "rank": null,
+          "ranked": [],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "I mailed the invitation to a client. Which Bulgarian word sounds like адресат and denotes me rather than the person receiving it?",
+          "targets": [
+            "usage-v050-address"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 18.33,
+              "confidence": "strong match"
+            },
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 18.25,
+              "confidence": "strong match"
+            },
+            {
+              "id": "polite-letter",
+              "url": "https://beron.mon.bg/rechnik/1146",
+              "score": 13.16,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-v070-letter-shch",
+              "url": "https://beron.mon.bg/rechnik/62",
+              "score": 11.03,
+              "confidence": "possible match"
+            },
+            {
+              "id": "elision",
+              "url": "https://beron.mon.bg/rechnik/3027",
+              "score": 10.39,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Рекламата изглежда впечатляващо, но не повишава продажбите. Как да опиша визуалното впечатление, без да твърдя че постига ефект?",
+          "targets": [
+            "usage-v050-effective"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-effective",
+              "url": "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
+              "score": 28.36,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-parenthetical-function",
+              "url": "https://beron.mon.bg/rechnik/2029",
+              "score": 10.74,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-reply-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 6.22,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-share-recipient",
+              "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+              "score": 6.01,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-have-fixed",
+              "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/",
+              "score": 5.71,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Which word describes tact and sensitivity to someone else's feelings, rather than a maneuver on the field? Тактически or the similar adjective?",
+          "targets": [
+            "usage-v050-tact"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-tact",
+              "url": "https://ibl.bas.bg/rbe/%D1%82%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D0%BD",
+              "score": 23.1,
+              "confidence": "possible match"
+            },
+            {
+              "id": "owner",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 15.08,
+              "confidence": "strong match"
+            },
+            {
+              "id": "map-09",
+              "url": "https://beron.mon.bg/rechnik/1213",
+              "score": 12.97,
+              "confidence": "strong match"
+            },
+            {
+              "id": "home",
+              "url": "https://beron.mon.bg/",
+              "score": 11.89,
+              "confidence": "strong match"
+            },
+            {
+              "id": "compound-adj-adverb",
+              "url": "https://beron.mon.bg/rechnik/1354",
+              "score": 10.24,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Говоря за редовни интервюта, които следя чрез абонамент и слушалки. Как да кажа много подкаст в множествено число?",
+          "targets": [
+            "usage-v050-podcast-plural"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "syntax-v060-coordinated-subjects",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493",
+              "score": 12.83,
+              "confidence": "strong match"
+            },
+            {
+              "id": "polite",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 12.27,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-plural-double-i",
+              "url": "https://beron.mon.bg/rechnik/462",
+              "score": 12.22,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-agree-with",
+              "url": "https://ibl.bas.bg/pishi_pravilno/saglasuvayte-pravilno/",
+              "score": 12.16,
+              "confidence": "strong match"
+            },
+            {
+              "id": "usage-v050-studio-plural",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/173",
+              "score": 12.14,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Can the actual spelling of the borrowed noun for a single recording studio reveal the ordinary Bulgarian plural?",
+          "targets": [
+            "usage-v050-studio-plural"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-studio-plural",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/173",
+              "score": 27.51,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-count-approx-noun",
+              "url": "https://beron.mon.bg/rechnik/526",
+              "score": 18.04,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-schwa-loan-noun",
+              "url": "https://beron.mon.bg/rechnik/167",
+              "score": 17.5,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-count-more",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 14.03,
+              "confidence": "strong match"
+            },
+            {
+              "id": "usage-v050-podcast-plural",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/1322-chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove1/1657",
+              "score": 13.13,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Пиша, че роботът отговаря на съобщения в сайта. Допустимо ли е „чат бот“ вместо една дума?",
+          "targets": [
+            "usage-v050-bot-compounds"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-bot-compounds",
+              "url": "https://ibl.bas.bg/pishi_pravilno/botove-debnat-otvsyakade/",
+              "score": 27.03,
+              "confidence": "strong match"
+            },
+            {
+              "id": "action",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 6.07,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-article-soft",
+              "url": "https://beron.mon.bg/rechnik/300",
+              "score": 4.87,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-dash-instead-conjunction",
+              "url": "https://beron.mon.bg/rechnik/2614",
+              "score": 4.85,
+              "confidence": "possible match"
+            },
+            {
+              "id": "usage-v050-address",
+              "url": "https://ibl.bas.bg/rbe/%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0%D1%82",
+              "score": 4.46,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "I am just about to finish the assignment, not physically travelling along a road. Is the corresponding Bulgarian expression written as one word or two?",
+          "targets": [
+            "usage-v050-near-to"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "map-09",
+              "url": "https://beron.mon.bg/rechnik/1213",
+              "score": 21.05,
+              "confidence": "strong match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 15.06,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-lexicalized-acronym",
+              "url": "https://beron.mon.bg/rechnik/1109",
+              "score": 14.3,
+              "confidence": "strong match"
+            },
+            {
+              "id": "coord",
+              "url": "https://beron.mon.bg/rechnik/2217",
+              "score": 12.32,
+              "confidence": "strong match"
+            },
+            {
+              "id": "home",
+              "url": "https://beron.mon.bg/",
+              "score": 11.85,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Съкращението БНР съдържа букви от цяло словосъчетание. Когато описвам самото радио, по какво да определя рода на съгласувания глагол?",
+          "targets": [
+            "usage-v050-initial-gender"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "orth-abbrev-latin-initial",
+              "url": "https://beron.mon.bg/rechnik/1910",
+              "score": 14.65,
+              "confidence": "strong match"
+            },
+            {
+              "id": "usage-v050-initial-gender",
+              "url": "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=31",
+              "score": 12.69,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-agree-unit",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1267",
+              "score": 11.04,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-overview",
+              "url": "https://beron.mon.bg/rechnik/1213",
+              "score": 9.58,
+              "confidence": "possible match"
+            },
+            {
+              "id": "preface",
+              "url": "https://beron.mon.bg/rechnik/0",
+              "score": 9.58,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "unrelated",
+          "query": "How do I charge my camera battery without damaging it?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко минути се пече замразена пица?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Where is the nearest supermarket with free parking?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Защо климатикът спира да духа топъл въздух през зимата?",
+          "targets": [],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "gram-v050-participles-imperfect-aorist",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1268",
+              "score": 5.26,
+              "confidence": "possible match"
+            },
+            {
+              "id": "layout-caption-text",
+              "url": "https://beron.mon.bg/rechnik/3253",
+              "score": 3.38,
+              "confidence": "possible match"
+            },
+            {
+              "id": "format-quote-omission",
+              "url": "https://beron.mon.bg/rechnik/3401",
+              "score": 3.09,
+              "confidence": "possible match"
+            },
+            {
+              "id": "footnote-parenthesis-scope",
+              "url": "https://beron.mon.bg/rechnik/3735",
+              "score": 2.95,
+              "confidence": "possible match"
+            },
+            {
+              "id": "layout-caption-number",
+              "url": "https://beron.mon.bg/rechnik/3253",
+              "score": 2.93,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": false
+        }
+      ]
+    },
+    "fused": {
+      "command": [
+        "$LOCAL_MODEL_PYTHON",
+        "-B",
+        "scripts/semantic_intent.py",
+        "--pack",
+        "$ABSOLUTE_VERIFIED_PACK_PATH",
+        "--strategy",
+        "fused",
+        "{query}"
+      ],
+      "metrics": {
+        "positive": 24,
+        "acceptable_top1": 11,
+        "acceptable_top3": 16,
+        "acceptable_top5": 17,
+        "negative": 4,
+        "unrelated_no_match": 3,
+        "elapsed_seconds": 37.14
+      },
+      "cases": [
+        {
+          "category": "grammar",
+          "query": "If there are twenty-one thousand kilograms in Bulgarian text, does the number before хиляди follow the masculine form because kilogram is masculine?",
+          "targets": [
+            "gram-v050-thousand-gender"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "orth-abbrev-units",
+              "url": "https://beron.mon.bg/rechnik/1831",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-thousand-gender",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2209",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "count",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-count-ending",
+              "url": "https://beron.mon.bg/rechnik/482",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-numeric-unit",
+              "url": "https://beron.mon.bg/rechnik/2853",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "Пиша възрастта на брат ми като дума, не с цифра. Той навършва 31, но се колебая между един и една в сложното прилагателно.",
+          "targets": [
+            "gram-v050-age-gender"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "compound-adj-numeral",
+              "url": "https://beron.mon.bg/rechnik/1506",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-v050-age-gender",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2128",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-not-adjective",
+              "url": "https://beron.mon.bg/rechnik/1689",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-overview",
+              "url": "https://beron.mon.bg/rechnik/1213",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "My Bulgarian sentence refers to a definite group of exactly twenty-one participants. Where does the article belong inside the multiword number?",
+          "targets": [
+            "gram-v050-cardinal-definite"
+          ],
+          "rank": 3,
+          "ranked": [
+            {
+              "id": "gram-article-adjective",
+              "url": "https://beron.mon.bg/rechnik/300",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-cardinal-definite",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "indirect",
+              "url": "https://beron.mon.bg/rechnik/2166",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-27",
+              "url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16943",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "В официално съобщение за брой загинали използвам думата души. Когато числото е пет, има ли специална форма за хора?",
+          "targets": [
+            "gram-v050-personal-dushi",
+            "gram-count-person"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "gram-v050-personal-dushi",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/1708",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-count-person",
+              "url": "https://beron.mon.bg/rechnik/513",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-count-person-object",
+              "url": "https://beron.mon.bg/rechnik/519",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-name-plural-versus-type",
+              "url": "https://beron.mon.bg/rechnik/858",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "count",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "Does the universal pronoun in the expression I informed everybody have an obligatory object ending in Bulgarian, like кого?",
+          "targets": [
+            "gram-v050-optional-universal-oblique"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-29",
+              "url": "https://data.europa.eu/data/datasets/eurovoc",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-pronoun-thing",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-existential-object",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/296",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "Въпросът „има ли някой тук“: коя форма трябва, ако това е безлично съобщение за наличие, а не действие на човека?",
+          "targets": [
+            "gram-v050-existential-object"
+          ],
+          "rank": null,
+          "ranked": [],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "I have to refer to the supplier in a contract, which is a limited company, not its manager. Should the relative pronoun after the preposition be the personal object form?",
+          "targets": [
+            "gram-v050-corporate-relative"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "gram-v050-corporate-relative",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/672",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-signal-address",
+              "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-double-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "Помолих Петя да вземе чантата ... . Чантата е на Петя, не на мен. За кого се отнася възвратното притежателно в зависимата част?",
+          "targets": [
+            "gram-v050-control-possessor",
+            "gram-owner-nested"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "gram-v050-control-possessor",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/mestoimeniya-1/2676",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "syntax-v060-relative-reference",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-interrogative-preposed",
+              "url": "https://beron.mon.bg/rechnik/2166",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-idiomatic-adjective",
+              "url": "https://beron.mon.bg/rechnik/1105",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "The house is being painted, the brothers are hugging one another, and a child is washing his own hands. The same small Bulgarian marker occurs in all three but does it express the same function?",
+          "targets": [
+            "gram-v050-se-functions"
+          ],
+          "rank": null,
+          "ranked": [],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "Две семейства имат една обща градина. В относителната връзка за градината родът и числото идват от семействата или от притежаваното?",
+          "targets": [
+            "gram-v050-whose-agreement"
+          ],
+          "rank": null,
+          "ranked": [],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "My two coordinated objects have different noun genders but are modified together by one adjective written before them. If I leave it singular, which noun controls the agreement?",
+          "targets": [
+            "gram-v050-shared-modifier-nearest"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "polite",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-agree-gender",
+              "url": "https://ibl.bas.bg/pishi_pravilno/saglasuvayte-pravilno/",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-agree-separate",
+              "url": "https://beron.mon.bg/rechnik/582",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "colors",
+              "url": "https://beron.mon.bg/rechnik/1511",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-classifier-compound",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/930",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "На въпрос за Варна изписах „град Варна е известна“. Мога ли със същото окончание да пиша и ако махна град?",
+          "targets": [
+            "gram-v050-place-name-gender"
+          ],
+          "rank": 4,
+          "ranked": [
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "people",
+              "url": "https://beron.mon.bg/rechnik/988",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-derived-place",
+              "url": "https://beron.mon.bg/rechnik/959",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-place-name-gender",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/654",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-classifier-compound",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/930",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "When I greet a guest in Bulgarian, they answer me ‘добре заварил’ or ‘добре заварила’. Is that ending chosen according to my gender or theirs?",
+          "targets": [
+            "gram-v050-greeting-gender"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "gram-v050-greeting-gender",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1835",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-plural-double-i",
+              "url": "https://beron.mon.bg/rechnik/462",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-reply-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-agree-gender",
+              "url": "https://ibl.bas.bg/pishi_pravilno/saglasuvayte-pravilno/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-18",
+              "url": "https://beron.mon.bg/rechnik/3608",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "За предупреждение към дете искам просто отрицателна повелителна форма за действие, което резултатът му е еднократен. Какъв вид на глагола е допустим?",
+          "targets": [
+            "gram-v050-negative-imperative",
+            "gram-v050-nedey-construction"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "gram-verb-aspect",
+              "url": "https://ibl.bas.bg/rbe/lang/en/%D0%BD%D0%B5%D1%81%D0%B2%D1%8A%D1%80%D1%88%D0%B5%D0%BD",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-v050-negative-imperative",
+              "url": "https://ibl.bas.bg/pishi_pravilno/zashto-greshim-pri-prostite-otritsatelni-formi-za-povelitelno-naklonenie/",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "polite",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-participles-passive-aspect",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1040",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "A character corrects a sentence containing недей бързай. Is there supposed to be another small word between the two verbs?",
+          "targets": [
+            "gram-v050-nedey-construction"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "interrupt",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-conj-parenthetical",
+              "url": "https://beron.mon.bg/rechnik/2272",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "indirect",
+              "url": "https://beron.mon.bg/rechnik/2166",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "action",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "speech-switch",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "grammar",
+          "query": "В предсказание за бъдещето мога да кажа ще съм, но редакторът insists on ще бъда. Кое е книжовно?",
+          "targets": [
+            "gram-v050-future-copula"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "gram-v050-future-copula",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1151",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-02",
+              "url": "https://beron.mon.bg/rechnik/0",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-yat-palatal-cluster",
+              "url": "https://beron.mon.bg/rechnik/127",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-verb-aspect",
+              "url": "https://ibl.bas.bg/rbe/lang/en/%D0%BD%D0%B5%D1%81%D0%B2%D1%8A%D1%80%D1%88%D0%B5%D0%BD",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-whose-agreement",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/2232",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "I mailed the invitation to a client. Which Bulgarian word sounds like адресат and denotes me rather than the person receiving it?",
+          "targets": [
+            "usage-v050-address"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-address",
+              "url": "https://ibl.bas.bg/rbe/%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0%D1%82",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "polite-letter",
+              "url": "https://beron.mon.bg/rechnik/1146",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Рекламата изглежда впечатляващо, но не повишава продажбите. Как да опиша визуалното впечатление, без да твърдя че постига ефект?",
+          "targets": [
+            "usage-v050-effective"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-effective",
+              "url": "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "punct-comma-parenthetical-function",
+              "url": "https://beron.mon.bg/rechnik/2029",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-reply-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-share-recipient",
+              "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-have-fixed",
+              "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Which word describes tact and sensitivity to someone else's feelings, rather than a maneuver on the field? Тактически or the similar adjective?",
+          "targets": [
+            "usage-v050-tact"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-tact",
+              "url": "https://ibl.bas.bg/rbe/%D1%82%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D0%BD",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "owner",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-09",
+              "url": "https://beron.mon.bg/rechnik/1213",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-smile-causative",
+              "url": "https://ibl.bas.bg/pishi_pravilno/tova-shte-vi-usmihne/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "home",
+              "url": "https://beron.mon.bg/",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Говоря за редовни интервюта, които следя чрез абонамент и слушалки. Как да кажа много подкаст в множествено число?",
+          "targets": [
+            "usage-v050-podcast-plural"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-podcast-plural",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/1322-chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove1/1657",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-coordinated-subjects",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1493",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "polite",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-plural-double-i",
+              "url": "https://beron.mon.bg/rechnik/462",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-polite-one-many",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Can the actual spelling of the borrowed noun for a single recording studio reveal the ordinary Bulgarian plural?",
+          "targets": [
+            "usage-v050-studio-plural"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-studio-plural",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/173",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "map-29",
+              "url": "https://data.europa.eu/data/datasets/eurovoc",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-count-approx-noun",
+              "url": "https://beron.mon.bg/rechnik/526",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-schwa-loan-noun",
+              "url": "https://beron.mon.bg/rechnik/167",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-count-more",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Пиша, че роботът отговаря на съобщения в сайта. Допустимо ли е „чат бот“ вместо една дума?",
+          "targets": [
+            "usage-v050-bot-compounds"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-bot-compounds",
+              "url": "https://ibl.bas.bg/pishi_pravilno/botove-debnat-otvsyakade/",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "action",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-article-soft",
+              "url": "https://beron.mon.bg/rechnik/300",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-particles-no",
+              "url": "https://beron.mon.bg/rechnik/2029",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-dash-instead-conjunction",
+              "url": "https://beron.mon.bg/rechnik/2614",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "I am just about to finish the assignment, not physically travelling along a road. Is the corresponding Bulgarian expression written as one word or two?",
+          "targets": [
+            "usage-v050-near-to"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "map-09",
+              "url": "https://beron.mon.bg/rechnik/1213",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-lexicalized-acronym",
+              "url": "https://beron.mon.bg/rechnik/1109",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-double-prefix",
+              "url": "https://beron.mon.bg/rechnik/271",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "usage",
+          "query": "Съкращението БНР съдържа букви от цяло словосъчетание. Когато описвам самото радио, по какво да определя рода на съгласувания глагол?",
+          "targets": [
+            "usage-v050-initial-gender"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "orth-abbrev-latin-initial",
+              "url": "https://beron.mon.bg/rechnik/1910",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "usage-v050-initial-gender",
+              "url": "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=31",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-agree-unit",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1267",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-polite-one-many",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-overview",
+              "url": "https://beron.mon.bg/rechnik/1213",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "unrelated",
+          "query": "How do I charge my camera battery without damaging it?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко минути се пече замразена пица?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Where is the nearest supermarket with free parking?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Защо климатикът спира да духа топъл въздух през зимата?",
+          "targets": [],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "gram-v050-participles-imperfect-aorist",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/1268",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-calendar-dates",
+              "url": "https://beron.mon.bg/rechnik/967",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "layout-caption-text",
+              "url": "https://beron.mon.bg/rechnik/3253",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "format-quote-omission",
+              "url": "https://beron.mon.bg/rechnik/3401",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "quote",
+              "url": "https://beron.mon.bg/rechnik/2705",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": false
+        }
+      ]
+    }
+  }
+}

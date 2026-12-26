@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.6.0
+# Versioned agent integration • v0.7.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -35,12 +35,13 @@ On Windows use the actual Python executable path; e.g., JSON `"C:\\Users\\me\\Ap
 | `bg_transliterate` | Bulgarian statutory letter correspondences; not personal-name certification | `query` |
 | `bg_sense_context` | BulSemCor filtered observed forms and raw sense labels; no corpus passages | `query` |
 | `bg_terminology` | EuroVoc BG/EN controlled labels and concept URI | `query` |
+| `bg_beron_coverage` | Dated offline aggregate audit against the public official navigation; no official source content, download, completeness or accuracy claim | none |
 | `bg_coverage` | Explicit thematic coverage areas, card IDs, source links and known gaps | `query` optional |
 | `bg_iate_terms` | Historical 2019 IATE literal specialist terms with source concept and flags | `query` |
 | `bg_valency` | Exact BVFL 2020 lemma or WordNet sense-key frames, optional literal preposition and gloss filters; descriptive source only | `query`, `preposition` optional, `definition_contains` optional |
 | `bg_docs` | Locally imported documents, **only with explicit opt-in via server argument `--include-private`** | `query` |
 
-`section 3080` maps the entire text-formatting topic to 73 local cards across its mapped pages; follow `next_offset` for all. Aggregate section aliases: `orthography`, `grammar`, `punctuation`, `capitalization`, `compounds`, `names`, `usage`, `formatting`. There are 21 default tools and an explicit private-docs opt-in. The new tools are additive and source-labeled. They do not change the existing protocol or expose owner imports. Preserve version pinning until a consuming application elects a safe upgrade.
+`section 3080` maps the entire text-formatting topic to 73 local cards across its mapped pages; follow `next_offset` for all. Aggregate section aliases: `orthography`, `grammar`, `punctuation`, `capitalization`, `compounds`, `names`, `usage`, `formatting`. There are 22 default tools and an explicit private-docs opt-in. The new tools are additive and source-labeled. They do not change the existing protocol or expose owner imports. Preserve version pinning until a consuming application elects a safe upgrade.
 
 Every tool also accepts optional `offset` (0..1,000,000) and `limit` (1..25, default 10). Repeat the same query with `offset=next_offset` until `next_offset` is null. Offsets refer to response items in the backend’s returned candidate set, not source pages; conceptual search may return only the top ranked candidates. morphology separates headword metadata and individual form rows to make even long paradigms accessible. In rare cases very large records are split into numbered `serialized_record_fragment` pieces (reassemble consecutively to recover the original record JSON); the result page aims for a ~56 KiB payload. An MCP response also contains the JSON text representation, so the wire message may be roughly twice that size. Private document text, when enabled, is split into local character ranges with source metadata. A missing result is not proof of incorrect writing; semantic ranking is heuristic. The new valency tool returns source rows as response items (not a grammar verdict). Its optional filters have maximum 256 code points, use normalized exact/slash-delimited preposition labels in the main frame and literal gloss substrings, and retain mixed embedded-definition markup separately. Follow server `next_offset` for all rows. Exact lemma headings precede explicitly marked optional-reflexive aliases; a PWN sense key is case-sensitive. A missing or filtered-out frame does not prove an error or obligatoriness. Source URL and evidence tier are more important than relevance score.
 
@@ -111,8 +112,12 @@ Once the separate verified E5 pack and local Python runtime are installed, the e
 
 - `bg_coverage {"query":"usage"}` returns the exact lexical usage group’s independently written areas and known limitations; `bg_section {"query":"usage"}` returns its seven linked cards. Exact supporting-source URLs resolve alongside primary card URLs.
 - `bg_iate_terms {"query":"renewable energy"}`: historical 2019 bilingual literal terminology and raw reliability/status/type; each concept remains separate. Do not replace current official terminology automatically.
-- Existing `bg_ask` optional explicit model pack must match the current 0.6.0 canonical vectors; use the separately verified vector update to copy immutable old weights into a new versioned directory. Do not hot-swap another agent’s runtime.
+- Existing `bg_ask` optional explicit model pack must match the current 0.7.0 canonical vectors; use the separately verified vector update to copy immutable old weights into a new versioned directory. Do not hot-swap another agent’s runtime.
 
 ### Additional 0.6.0 valency example
 
 - `bg_valency {"query":"разчитам","limit":5}` returns the exact source heading plus any explicitly marked optional-reflexive aliases, labeled with each original row ID. `bg_valency {"query":"завися","preposition":"от","limit":5}` returns main-frame source evidence with literal preposition labels. A query may also be an exact source WordNet sense key; optional `definition_contains` filters the literal gloss, not the embedded frame labels. No automatic rewriting, obligation inference or grammar verdict.
+
+### Additional 0.7.0 citation-audit example
+
+`bg_beron_coverage {"limit": 12}` returns 12 broad group rows and aggregate **dated citation counts** in metadata. No `query` or online fetch is accepted. `python -B scripts/bgref.py beron-coverage` returns the same JSON; `BERON-COVERAGE.html` is a static local reader. A report that does not match the edition or hashes of the local editorial cards and topic pointers fails closed rather than pretending to be current. Citation breadth is not accuracy or extraction; an uncited ID is not a proof of missing facts, and a cited ID is not proof of complete coverage. Preserve earlier registrations and pin verified releases.

@@ -111,6 +111,7 @@ def main():
  sp=sub.add_parser('valency');sp.add_argument('query');sp.add_argument('--preposition');sp.add_argument('--definition-contains');sp.add_argument('--offset',type=int,default=0);sp.add_argument('--limit',type=int,default=12)
  sp=sub.add_parser('dump');sp.add_argument('kind',choices=['words','rules','docs','topics'])
  sub.add_parser('stats')
+ sub.add_parser('beron-coverage', help='Read the dated citation audit, not the official source content')
  sp=sub.add_parser('import-file');sp.add_argument('path');sp.add_argument('--source',required=True);sp.add_argument('--rights',required=True)
  a=p.parse_args()
  if a.cmd in ('word','forms'):ret=lookup(a.query,a.cmd=='forms')
@@ -127,6 +128,9 @@ def main():
   from valency import lookup as valency_lookup
   ret=valency_lookup(a.query,preposition=a.preposition,definition_contains=a.definition_contains,offset=a.offset,limit=a.limit)
  elif a.cmd=='coverage':ret=coverage(a.query)
+ elif a.cmd=='beron-coverage':
+  from beron_coverage import load_audit
+  ret=load_audit()
  elif a.cmd=='stats':
   ret=json.loads((DATA/'manifest.json').read_text(encoding='utf-8'));ret['private_records']=len(load_file(DATA/'private.js','private'))
   manifest=json.loads((DATA/'supplements'/'manifest.json').read_text(encoding='utf-8'));ret['supplement_source_rights']=[{k:s[k] for k in ('id','upstream','license','license_reference') if k in s} for s in manifest['sources']]

@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""Render the local aggregate-only coverage report as a standalone offline HTML page."""
+from pathlib import Path
+from html import escape
+import sys
+
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/'scripts'))
+from beron_coverage import load_audit
+
+
+def run(root=ROOT):
+    report=load_audit(root)
+    m=report['metrics']; baseline=report['baseline_0_6_0_metrics']; n=m['cited_cards_or_topics_ids']; total=m['navigation_nodes']
+    e=lambda v:escape(str(v),quote=True)
+    def fraction(a,b):return '{}/{}'.format(a,b)
+    def meter(a,b):
+        q=(100*a/b) if b else 0
+        return '<span class="meter"><i style="width:{:.4f}%"></i></span>'.format(q)
+    rows=[]
+    for r in report['items']:
+        a,b = r['cited_cards_or_topics_ids'],r['navigation_nodes']
+        rows.append('<tr><th scope="row"><a href="{}">{}</a><small>{}</small></th><td>{}{}<small>{} direct-card IDs</small></td><td>{}</td><td>{}</td></tr>'.format(e(r['source_url']),e(r['label_bg']),e(r['label_en']),fraction(a,b),meter(a,b),e(r['cited_cards_ids']),fraction(r['cited_content_ids'],r['content_nodes']),fraction(r['cited_leaf_ids'],r['leaf_nodes'])))
+    scale=report['official_publisher_reported_scale']; cards =report['original_card_count']; topics=report['online_pointer_count']; gain=n-baseline['cited_cards_or_topics_ids']
+    absent=''.join('<li>{}</li>'.format(e(x)) for x in report['limitations'])
+    html='''<!doctype html><html lang="bg"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Slovopis · БЕРОН citation audit</title><style>
+:root {color-scheme:light dark;--bg:#fcfbf7;--fg:#1f2933;--soft:#e9e6db;--accent:#0f766e;--muted:#505a63;--card:#fff} @media(prefers-color-scheme:dark){:root{--bg:#151c22;--fg:#e9eeee;--soft:#36454d;--accent:#5ccbbd;--muted:#bbcbce;--card:#1b252c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.58 system-ui,sans-serif}main{max-width:980px;padding:2rem 1rem;margin:auto}h1{font-size:clamp(2rem,4vw,3rem);margin:.4rem 0}h2{font-size:1.35rem;margin-top:2rem}a{color:var(--accent);overflow-wrap:anywhere}p{max-width:90ch}.kicker{color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-size:.81rem}.warning{padding:1rem;border:2px solid var(--accent);border-radius:1rem;background:var(--card);font-weight:600}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem;margin:1.25rem 0}.card{padding:1rem;border:1px solid var(--soft);border-radius:.8rem;background:var(--card)}.card strong{display:block;font-size:2rem;line-height:1.2;font-variant-numeric:tabular-nums}.card small,small{display:block;color:var(--muted);font-size:.84rem;font-weight:400}.scroll{overflow-x:auto;border:1px solid var(--soft);border-radius:.8rem}table{width:100%%;border-collapse:collapse;min-width:670px;line-height:1.4}th,td{text-align:left;padding:.8rem;border-bottom:1px solid var(--soft)}th[scope=row]{max-width:18rem}thead th{background:var(--card);font-size:.89rem}td{font-variant-numeric:tabular-nums;white-space:nowrap}.meter{display:block;height:.5rem;background:var(--soft);border-radius:.3rem;overflow:hidden;width:8rem;margin:.35rem 0}.meter i{height:100%%;display:block;background:var(--accent)}footer{border-top:1px solid var(--soft);padding-top:1rem;margin-top:2rem}code{overflow-wrap:anywhere}
+</style></head><body><main><p class="kicker">Slovopis · Издание %s · Reference audit</p><nav><a href="START.html">← Начало / Start</a> · <a href="references/BERON-COVERAGE.json">JSON data</a></nav><h1>Обхват на препратките към БЕРОН</h1><p>Проверено спрямо публичната навигация на официалния източник на %s (UTC). This is a dated, offline citation audit, not a live check or a reproduction of БЕРОН.</p><div class="warning">Препратките не означават, че правилата са извлечени или покрити изцяло. Citation breadth is not extraction, coverage completeness, normative approval or writing accuracy.</div>
+<div class="cards"><section class="card"><strong>%s</strong>Цитирани навигационни ID / cited public navigation IDs%s<small>%+.0f IDs vs v0.6.0; %.1f%% source-link breadth only.</small></section><section class="card"><strong>%s</strong>Цитирани възли със собствено съдържание / content-bearing IDs<small>One node may contain many separate rules.</small></section><section class="card"><strong>%s</strong>Цитирани крайни възли / leaf IDs<small>Does not establish depth of coverage.</small></section><section class="card"><strong>%s + %s</strong>Оригинални карти и онлайн препратки<small>Independent local notes plus source pointers.</small></section></div>
+<h2>Препратки по широки области / Source citations by broad area</h2><p>Card citations and topic pointers are deduplicated by exact numeric source ID. Links open the official site only if you choose to go online. No individual uncited outline or source body is reproduced here.</p><div class="scroll"><table><thead><tr><th>Област / Area</th><th>All navigation IDs cited</th><th>Content-bearing IDs cited</th><th>Leaf IDs cited</th></tr></thead><tbody>%s</tbody></table></div>
+<h2>Отделен официален словник / Separate official lexicon</h2><p>БЕРОН reports about <strong>%s</strong> official word forms and <strong>%s</strong> inflection types in its <a href="%s">own project description</a>. These figures are not equivalent to counts from our open, independently licensed lexical sources. No official complete rule pages, lexicon export, audio archive, full inflection assignments, exception notes, or Q&amp;A are bundled here.</p>
+<h2>Граници / Limitations</h2><ul>%s</ul><footer>Source navigation: <a href="%s">official public index</a> · offline JSON query <code>python -B scripts/bgref.py beron-coverage</code> · MCP <code>bg_beron_coverage</code></footer></main></body></html>''' % (e(report['edition']),e(report['checked_utc']),fraction(n,total),meter(n,total),gain,100*n/total if total else 0,fraction(m['cited_content_ids'],m['content_nodes']),fraction(m['cited_leaf_ids'],m['leaf_nodes']),e(cards),e(topics),''.join(rows),'{:,}'.format(scale['approximate_official_word_forms']),e(scale['reported_inflection_types']),e(scale['source']),absent,e(report['source']))
+    (Path(root)/'BERON-COVERAGE.html').write_text(html,encoding='utf-8')
+
+if __name__=='__main__':run()

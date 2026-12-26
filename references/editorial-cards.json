@@ -4209,5 +4209,337 @@
     "supporting_urls": [
       "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=23"
     ]
+  },
+  {
+    "id": "orth-v070-letter-yu",
+    "title": "Ю или йу: какво означава буквата според позицията си?",
+    "en": "Bulgarian letter ю: glide or palatalized consonant plus vowel",
+    "group": "Правопис / Букви и графика",
+    "body": "При писане не разлагай ю на две букви само по изговор. След съгласна ю отбелязва у с мекост на предходната съгласна; в начало или след гласна предава съчетание с й. След ж, ч и ш книжовният запис не използва ю.",
+    "example": "Люлката е в двора; юнакът е уморен; двете държави подписаха съюз. Сравни: чудо, шум, жури.",
+    "tags": "ю йу у буква гласна мекост йот ж ч ш vowel palatalization letter yu Cyrillic",
+    "url": "https://beron.mon.bg/rechnik/51",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-letter-shch",
+    "title": "Защо чувам два звука, но пиша щ?",
+    "en": "One letter щ represents a consonant sequence",
+    "group": "Правопис / Букви и графика",
+    "body": "Разграничавай звукосъчетанието от буквения запис. Щ представя [шт] чрез една буква. При брой на буквите и при графично оформяне не я разцепвай на ш и т; когато в друга дума действително има две самостоятелни букви, провери нейния установен правопис.",
+    "example": "Щука започва с щ и има четири букви; в думата защита щ също е една буква.",
+    "tags": "щ шт фонетика правопис буква звукове spelling sht letter two sounds count letters",
+    "url": "https://beron.mon.bg/rechnik/62",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-letter-dz",
+    "title": "Дз: един звук или край и начало на различни части?",
+    "en": "Дз as an affricate or two adjacent morphemes",
+    "group": "Правопис / Букви и графика",
+    "body": "Еднаквото изписване д+з може да има различен звуков строеж. В думи с африкатата тази двубуквена група обозначава един звук. Ако представката завършва на д, а коренът започва със з, запази и двете букви и отчети морфемната граница; не ги приравнявай автоматично на един звук.",
+    "example": "Монетата падна с едно „дзън“ (звукоподражателно). Сравни: пред+зимен → предзимен, над+зъртам → надзъртам.",
+    "tags": "дз д з африката съгласни морфеми звук морфемна граница affricate consonant cluster prefix dz",
+    "url": "https://beron.mon.bg/rechnik/84",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1780"
+    ],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-break-prefix-vowel",
+    "title": "Една съгласна, но очевидна граница на представка",
+    "en": "Line-break choice at a clear prefix boundary",
+    "group": "Правопис / Пренасяне и графика",
+    "body": "Когато между две гласни има само една съгласна, обичайното деление я присъединява към следващата част. В дума с действителна граница след представка може да е допустимо и морфемното деление; не измисляй граници за обикновени корени.",
+    "example": "Предизборен: пре-дизборен или пред-изборен. Сравни: мо-рета, не мор-ета.",
+    "tags": "пренасяне представка една съгласна между гласни морфемна граница prefix hyphenation line break",
+    "url": "https://beron.mon.bg/rechnik/1743",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2143"
+    ],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-break-identical-consonants",
+    "title": "Как се пренасят две еднакви съгласни?",
+    "en": "Line break between doubled consonants",
+    "group": "Правопис / Пренасяне и графика",
+    "body": "Когато точно в мястото на пренасяне са две съседни еднакви съгласни, отдели първата към горния ред и втората към долния. Не премествай двойката цяла по навик от други съгласни групи. Ако има друга допустима точка в думата, може да я избереш.",
+    "example": "Имен-ник, от-тегля; не име-нник или отт-егля.",
+    "tags": "двойна съгласна нн тт еднакви съгласни пренос split geminate doubled consonants line break",
+    "url": "https://beron.mon.bg/rechnik/1747",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-break-neighbor-vowels",
+    "title": "Може ли да пренеса две съседни гласни заедно?",
+    "en": "Line breaks between adjacent vowels inside a word",
+    "group": "Правопис / Пренасяне и графика",
+    "body": "При две съседни гласни в средата на думата началната от тях не се прехвърля заедно с другата, ако това е избраното място за пренасяне. Може да разделиш гласните или да запазиш и двете към първата част, когато следващото деление е допустимо.",
+    "example": "При пренасяне: ге-ография или гео-графия. Също: по-езия или пое-зия. Не оставяй единична буква като г-еография.",
+    "tags": "две гласни съседни гласни пренасяне на нов ред hiatus adjacent vowels word wrap syllable",
+    "url": "https://beron.mon.bg/rechnik/1754",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-break-y-between-vowels",
+    "title": "Й между две гласни: на кой ред остава?",
+    "en": "Line break with й between vowels",
+    "group": "Правопис / Пренасяне и графика",
+    "body": "При й, разположено между две гласни, буквата започва следващата част заедно с втората гласна. Това е различно от положението на й пред съгласна. Не отнасяй автоматично й към предходната гласна във всяка дума.",
+    "example": "Ча-йове, не чай-ове. Сравни: чай-ник (тук след й идва съгласна).",
+    "tags": "й между две гласни чайове й пред съгласна word break yot intervocalic Bulgarian й",
+    "url": "https://beron.mon.bg/rechnik/1765",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1758"
+    ],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-break-no-syllable",
+    "title": "Едносрична дума и забрана за самотна съгласна",
+    "en": "Do not divide a monosyllable or isolate one consonant letter",
+    "group": "Правопис / Пренасяне и графика",
+    "body": "Малкото място на реда не оправдава деление на едносрична дума. И при многосричните думи не оставяй единична буква за съгласна като самостоятелен остатък на единия ред; ако не намираш позволена позиция, премести думата цяла.",
+    "example": "Мост и хляб остават цели. При картон: кар-тон, не карто-н.",
+    "tags": "едносрична дума пренасяне единична съгласна самотна буква single consonant monosyllable no split",
+    "url": "https://beron.mon.bg/rechnik/1765",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-abbrev-latin-graphic",
+    "title": "Латински графични съкращения в български текст",
+    "en": "Keep conventional Latin-script abbreviations unchanged",
+    "group": "Правопис / Съкращения и ударение",
+    "body": "Ако в български текст запазваш утвърдено латинско графично съкращение, не заменяй буквите му с кирилски имитации и не пренасяй правилата за български точки или регистър механично. Избери последователен редакторски стандарт или българския му пълен еквивалент.",
+    "example": "В научна бележка: „Срв. Petrov et al., 2024.“ В чисто българско изложение: „Петров и съавтори, 2024 г.“",
+    "tags": "латиница графични съкращения et al cf точка шрифт Latin abbreviations original spelling scholarly citations",
+    "url": "https://beron.mon.bg/rechnik/1870",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-abbrev-name-context",
+    "title": "Кога да съкратя лично име или титла?",
+    "en": "Context limits for abbreviating names and titles",
+    "group": "Правопис / Съкращения и ударение",
+    "body": "При съкращаване на лично или бащино име осигури фамилия, която да идентифицира човека. Съкращенията на титли и професионални названия се използват в съчетание с име, а г-н и г-жа могат да стоят и пред длъжност. При самостоятелно обръщение изписвай самата форма, вместо да я скъсяваш.",
+    "example": "М. Стоянова, инж. П. Василев; „Заповядайте, госпожо!“ вместо „Заповядайте, г-жо!“.",
+    "tags": "лично бащино име фамилия инициали госпожа господин титла съкращение personal initials title context abbreviation",
+    "url": "https://beron.mon.bg/rechnik/1874",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29"
+    ],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-abbrev-geographic-context",
+    "title": "„Гр.“ в адрес, но „град“ като обикновена дума",
+    "en": "Contextual geographic classifiers in addresses",
+    "group": "Правопис / Съкращения и ударение",
+    "body": "Съкращения като гр. и с. са подходящи при посочване на конкретно собствено географско име. При общо описание на вид населено място изписвай думата изцяло. Същата проверка важи и за други съкращавани географски видови названия.",
+    "example": "Адрес: гр. Хисаря. В разказ: Малкият град живееше от туризъм.",
+    "tags": "гр с град село географско име адрес остров връх съкращение geographic classifier abbreviation address",
+    "url": "https://beron.mon.bg/rechnik/1874",
+    "supporting_urls": [],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-abbrev-number-context",
+    "title": "Час, година и мерни единици: защо цифрата има значение?",
+    "en": "Numeric context for shortening time, currency and units",
+    "group": "Правопис / Съкращения и ударение",
+    "body": "Графично съкращение за единица, страница, парична сума или период използвай в количествен запис с цифри, а не произволно в свободно изречение. Месец може да се скъси пред конкретно название на месец. Спазвай отделно правилата за точката и интервала при всяко съкращение.",
+    "example": "Уговорката е за 14 ч.; дължина 6 м; м. август. В проза: Уговорката е за следващия час. През месеца пътувахме.",
+    "tags": "мерни единици час година страница лев месец цифри контекст abbreviation numerical units time currency month",
+    "url": "https://beron.mon.bg/rechnik/1874",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1831"
+    ],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "orth-v070-abbrev-lexical-type",
+    "title": "Графично или лексикално съкращение: как се изговаря?",
+    "en": "Graphic shorthand versus lexical abbreviation",
+    "group": "Правопис / Съкращения и ударение",
+    "body": "Ако краткият запис е само икономия на място, при четене обичайно възстановяваш думите. Лексикалното съкращение, обратно, може само да участва в говоренето — като буквено название или като образувана дума. Разликата помага да не добавяш графични точки към всяко кратко название.",
+    "example": "При четене „напр.“ се разгръща като „например“. В „Работи в БАН“ БАН е самостоятелно съкратено название; „профсъюз“ е сложна съкратена дума.",
+    "tags": "лексикално графично съкращение инициално групово изговор кратка форма acronym lexical abbreviation pronunciation",
+    "url": "https://beron.mon.bg/rechnik/1896/",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1898",
+      "https://beron.mon.bg/rechnik/1910"
+    ],
+    "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v070-name-plural-versus-type",
+    "title": "Две еднакви имена или обобщено качество?",
+    "en": "Plural personal names versus metaphorical common nouns",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Ако името назовава няколко действителни носители, множественото число запазва главната буква. При назоваване на тип хора по известен образ, а не на хора с въпросното име, се получава нарицателна употреба. Провери смисъла, преди да избереш регистъра.",
+    "example": "На снимката са двете Елени от нашия курс. / В романа героите не се боят да изглеждат като донкихотовци.",
+    "tags": "лични имена множествено число фамилия род династия нарицателна употреба метафора plural name metaphorical common noun proper name",
+    "url": "https://beron.mon.bg/rechnik/858",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1053"
+    ]
+  },
+  {
+    "id": "cap-v070-double-personal-name",
+    "title": "Как се изписва двойно лично или фамилно име?",
+    "en": "Capitalization of hyphenated given names and surnames",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "При име, което действително се състои от две именни части, свързани с дефис, започни всяка с главна буква. Не създавай дефис между обикновеното лично и фамилно име; в удостоверен документ пази конкретно регистрираното име.",
+    "example": "Подписът е на Анна-Мария Стоянова. / Авторката се казва Ива Петрова-Ганева. / Ива Петрова е друго, двукомпонентно име без дефис.",
+    "tags": "двойно име двойна фамилия дефис две главни букви лично име compound name double surname hyphenated given name",
+    "url": "https://beron.mon.bg/rechnik/865",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v070-foreign-original-casing",
+    "title": "Колко главни букви има в транскрибирано чуждо име?",
+    "en": "Original capitalization in a transcribed foreign multiword name",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "За име, предадено чрез звученето или буквите му, вземи регистъра на именните съставки от оригинала. Това е различно от превода на названието на български, при който се прилага българският модел за съставното име. За служебни думи като член и предлог следи специалната им позиционна употреба.",
+    "example": "San Francisco → Сан Франциско. / Hyde Park → Хайд Парк.",
+    "tags": "чуждо собствено име транскрипция транслитерация оригинал регистър две главни букви foreign multiword name original casing names transcription",
+    "url": "https://beron.mon.bg/rechnik/929",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v070-foreign-particles-position",
+    "title": "Ван, фон, ал или де: зависи ли регистърът от мястото?",
+    "en": "Capital letters for foreign name particles in short and full names",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "При предаване на чуждо име на български провери къде е служебната съставка. Когато започва използваното име, пиши я с главна буква; в средата на разгънатото име обичайно е с малка. Не променяй оригиналния правопис в чуждоезиков цитат.",
+    "example": "Разгледахме картини на Ван Гог. / Изложбата е посветена на Винсент ван Гог.",
+    "tags": "членна форма служебна дума чуждо име предлог ван фон ал де фамилия foreign name particle surname preposition capitalization van von de al",
+    "url": "https://beron.mon.bg/rechnik/934",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1031"
+    ]
+  },
+  {
+    "id": "cap-v070-spoken-initial-name",
+    "title": "Изписани имена на букви в съставно название",
+    "en": "Spelled-out letter names inside proper names",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Когато буквените имена се превърнат в съставки на собствено название, всяко от тях получава главна буква. Различавай такова изписано име от графичната абревиатура, която не се нуждае от междубуквени интервали, и от слято написаните нарицателни думи с произход от абревиатури.",
+    "example": "Условно име на компания AB → Ей Би. / При запис на самото съкращение: AB.",
+    "tags": "имена на букви изписани инициални съкращения Ей Би собствено име capitalization letter names pronounced initials acronym company",
+    "url": "https://beron.mon.bg/rechnik/939",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v070-compound-possessive",
+    "title": "Когато притежателното прилагателно идва от две части на име",
+    "en": "Hyphen and capitalization in compound possessive adjectives",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "За действително притежателно прилагателно, чиито части представляват именни основи на човек или хора, прилагай дефис и главна буква в началото и на двете. Не смесвай този модел със съставните качествени прилагателни и устойчивите термини, които може да имат друг правопис.",
+    "example": "В програмата прозвуча Иван-Вазова балада. / Библиотеката показа Христо-Ботева тетрадка.",
+    "tags": "сложно притежателно прилагателно имена на лица собствено име дефис полуслято главна буква compound possessive adjective personal names hyphen",
+    "url": "https://beron.mon.bg/rechnik/951",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v070-settlement-name-person",
+    "title": "Име на селище с длъжност, лично или фамилно име",
+    "en": "Settlements named for people or titles",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Дума за длъжност или звание, която обикновено би била с малка буква, може да е част от установено собствено име на селище. При този модел с две съставки пази разделното изписване и началната главна на всяка. Сравнявай с употребата за действителна длъжност и сверявай официалния топоним.",
+    "example": "Преминахме през Капитан Андреево. / Посетихме село Георги Дамяново. / На кораба разговарях с капитан Иванов.",
+    "tags": "селище населено място топоним капитан професор село две главни букви титла лично име settlement toponym place name title person surname",
+    "url": "https://beron.mon.bg/rechnik/955",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v070-geological-time",
+    "title": "Главни ли са имената на геоложките и праисторическите периоди?",
+    "en": "Lowercase geological and archaeological periods",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "При научно описание на геоложко време или праисторически период название като триас не изпълнява служба на собствено име. В средата на изречение използвай малка буква. Други правила важат за утвърдени собственоименни названия на културно-исторически епохи.",
+    "example": "Фосилът е датиран към триаса. / Изложбата представя находки от халколита.",
+    "tags": "геоложка ера период епоха триас халколит праистория научен текст geological archaeological period era geological time lowercase",
+    "url": "https://beron.mon.bg/rechnik/1008",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v070-product-instance",
+    "title": "Фирма и марка или конкретен екземпляр от продукта?",
+    "en": "Capitalization for a brand name versus a product instance",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Името на производителя, официално назованата марка и конкретният артикул не са една и съща употреба. Ако название, произлизащо от марка, служи за общо назоваване на екземпляр, то може да функционира като нарицателно. Същото разграничение важи при назоваване на отделни представители на породата или сорта. Не понижавай официалното фирмено име в точно цитирани данни.",
+    "example": "На състезанието участваха три ферарита. / Компанията „Ферари“ представи нов модел. / Съседите имат лабрадор.",
+    "tags": "марка предмет екземпляр автомобил порода сорт съществително нарицателно brand name product exemplar common noun dog breed capital letters",
+    "url": "https://beron.mon.bg/rechnik/1070",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v070-appended-common-name",
+    "title": "Баща, син, младши или звание след име: къде стои главната буква?",
+    "en": "Lowercase descriptive suffixes after personal names",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Когато след собствено име е добавена обща дума за различаване на носителя или за уточняване на неговия статут, тя не се превръща непременно в собствено име. При означения като младши или син, които се свързват с дефис, запази малката буква; това не важи за всяка втора именна част, която действително е собствено име.",
+    "example": "В романа участва измисленият Васил Петров-младши. / Прочетохме разказ за легендарния Стоян войвода.",
+    "tags": "младши старши син баща войвода приложение след собствено име дефис малка буква common-name suffix junior senior title personal name",
+    "url": "https://beron.mon.bg/rechnik/1090",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v070-idiomatic-adjective",
+    "title": "Кога историческото име е част от устойчив израз?",
+    "en": "Lowercase adjectives derived from names in idioms",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Ако прилагателното е част от траен преносен израз, който вече не назовава буквално принадлежност към известното лице, използвай малка буква. Това е различно от действително притежателното название на негов предмет или произведение. Не присъждай такъв статут на всяка нова метафора автоматично.",
+    "example": "Опитът да подредим файловете без система се превърна в сизифов труд. / Изследването сравнява Шекспирови ръкописи.",
+    "tags": "фразеологизъм устойчив израз фразеологично съчетание сизифов труд преносно притежателно прилагателно idiom eponym adjective lowercase",
+    "url": "https://beron.mon.bg/rechnik/1105",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v070-lexicalized-acronym",
+    "title": "Кога съкращението става обикновена дума?",
+    "en": "Lexicalized abbreviations written lowercase as words",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Записът на инициалното съкращение и самостоятелната дума, възникнала от неговото произношение, могат да съществуват паралелно. Утвърдената нарицателна дума се пише като останалите общи названия, с малка буква в средата на изречението и с обичайни окончания при изменение. При колебание провери словоформата.",
+    "example": "Получих два есемеса. / Уредът има GPS. / Вчера намерих старите си дивидита.",
+    "tags": "абревиатура лексикализирано съкращение есемес дивиди пиар нарицателно главни малки acronym lexicalization lowercase spelled abbreviation",
+    "url": "https://beron.mon.bg/rechnik/1109",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/pishi_pravilno/dzhi-es-em-ili-dzhiesem/"
+    ]
+  },
+  {
+    "id": "cap-v070-letter-start",
+    "title": "След обръщение на отделен ред започвам с главна или малка буква?",
+    "en": "Initial capital after a salutation on its own line",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Когато обръщението е самостоятелен ред в писмо или имейл, започни първия ред на същинския текст с главна буква, дори обръщението да завършва със запетая. Ако обръщението е вътре в едно изречение, следвай нормалните граници на това изречение.",
+    "example": "Уважаема госпожо Ганева,\nИзпращам актуалния график.\n\nНа същия ред: Ева, моля, отвори файла.",
+    "tags": "писмо имейл обръщение отделен ред начало текст главна буква запетая salutation separate line email letter uppercase paragraph start",
+    "url": "https://beron.mon.bg/rechnik/1116",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v070-ordinal-form-of-name",
+    "title": "Число отпред в име на училище, военна част или събитие",
+    "en": "Ordinal numbers at the beginning of a proper name",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "При съставно име с начално редно числително написаната с думи числителна съставка носи началната главна буква. Ако замениш числителното с цифра, следващото нарицателно название остава с малка, освен ако е собствено име по друга причина. Не пренасяй регистъра от английските заглавия.",
+    "example": "Трети пехотен полк → 3. пехотен полк. / Двадесет и втори младежки фестивал → 22. младежки фестивал (условни официални наименования).",
+    "tags": "редно числително име цифра училище полк фестивал глава главна малка буква ordinal numeral proper name numerical title capitalization",
+    "url": "https://ibl.bas.bg/pishi_pravilno/upotreba-na-glavni-i-malki-bukvi-pri-sastavni-sobstveni-imena-vklyutchvashti-tchislitelno-redno-ime/",
+    "authority": "Original practical note informed by the linked IBE language consultation. Not the source text or an exhaustive official rule."
   }
 ]

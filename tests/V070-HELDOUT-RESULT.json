@@ -1,0 +1,2081 @@
+{
+  "status": "independent frozen held-out",
+  "design": "Independent purposeful bilingual retrieval sample for the new capitalization and orthography cards. Authored from the new draft IDs, titles and underlying factual note bodies only; no source editorial examples, intent aliases, smoke queries, previous ranking results or benchmark prompts inspected. Expected IDs are predeclared defensible targets, not proof of answer accuracy. Any nonempty response on an unrelated negative is a false positive. This measures a narrow coverage sample, not performance on general user traffic. No tuning to these prompts.",
+  "heldout_case_sha256": "e07daa3099145b80f9e3b27155b5fca4a08d40ba6ccd207e0dfa32fbce6c4687",
+  "scoring_script_sha256": "18f37798458be99e5387d28037a693f8e8e28126eb27e140368d18c1327ef502",
+  "tested_files": {
+    "references/editorial-cards.json": "c2cc90a260a3e7f5a25b774d42d1b24f2a3161d14309003e0d8587887d46116e",
+    "references/TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+    "references/intent-aliases.json": "d49951cfdd92a931ea94a391966af1d0c3f0d068c43b4a7afe7d5aefd48b0453",
+    "data/cards.js": "d00a25d1979feaa81e4915afe767c3f1341dbc33554b73830f2ce7eb342d5a6f",
+    "data/intent.js": "990903ce8c3ebce7105358bee5447cfb4a55c34e09ee8e01954baa772893a17d",
+    "scripts/bgref.py": "a2acd7d7ac943066ac94b9d480ef387b323cb91aec20c6a2d16bb8b66f964ca3",
+    "scripts/intent.py": "d2406b413c233408f95539b6520b6c4cfdeb5e69306ec11d97b6d4a70ec026da",
+    "scripts/semantic_intent.py": "4d18cfe9449b0813f986238f0b4886bc805a72699605f860a0a4b1677dad6f8b"
+  },
+  "verified_model_files": {
+    "pack.json": "1762c7b029d76bfb431d38feab1d3f87c7d47b849359a95a4d20b600cca1fdc1",
+    "passages.npy": "98da533da442e92b676a42b1d8a524a06051ba3868804e1fc9e5485fefe1ece3",
+    "tokenizer.json": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932",
+    "model_quint8_avx2.onnx": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610"
+  },
+  "results": {
+    "deterministic": {
+      "command": [
+        "python",
+        "-B",
+        "scripts/bgref.py",
+        "ask",
+        "{query}"
+      ],
+      "metrics": {
+        "positive": 23,
+        "acceptable_top1": 14,
+        "acceptable_top3": 19,
+        "acceptable_top5": 20,
+        "negative": 4,
+        "unrelated_no_match": 3,
+        "elapsed_seconds": 2.619
+      },
+      "cases": [
+        {
+          "category": "capitalization",
+          "query": "I have two actual people sharing a first name in a novel, and later I use a famous person's name figuratively for a whole kind of character. Do both plurals retain the capital letter?",
+          "targets": [
+            "cap-v070-name-plural-versus-type"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "thought",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 24.4,
+              "confidence": "strong match"
+            },
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 24.24,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 23.16,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-foreign-particles-position",
+              "url": "https://beron.mon.bg/rechnik/934",
+              "score": 21.27,
+              "confidence": "strong match"
+            },
+            {
+              "id": "count",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 19.06,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "Героинята носи измислено двойно лично име, Лея-Мила, а след него има отделна фамилия. Трябва ли втората половина на двойното име да започва като първата?",
+          "targets": [
+            "cap-v070-double-personal-name"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-double-personal-name",
+              "url": "https://beron.mon.bg/rechnik/865",
+              "score": 30.99,
+              "confidence": "strong match"
+            },
+            {
+              "id": "address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+              "score": 19.19,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-abbrev-name-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 19.1,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-vocative-unmarked",
+              "url": "https://beron.mon.bg/rechnik/444",
+              "score": 15.89,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-appended-common-name",
+              "url": "https://beron.mon.bg/rechnik/1090",
+              "score": 15.34,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "When I keep a foreign organisation's name phonetically rather than translating its meaning, should I use the original pattern of uppercase words or the normal Bulgarian capitalization for a translated title?",
+          "targets": [
+            "cap-v070-foreign-original-casing"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-foreign-original-casing",
+              "url": "https://beron.mon.bg/rechnik/929",
+              "score": 34.47,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 29.91,
+              "confidence": "strong match"
+            },
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 24.43,
+              "confidence": "strong match"
+            },
+            {
+              "id": "names-translation-or-script",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 20.82,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-settlement-name-person",
+              "url": "https://beron.mon.bg/rechnik/955",
+              "score": 20.62,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "В романа изписвам цялото име Марта ван Рон, а в следващото изречение се обръщам към нея само с фамилията и частицата пред нея. Променя ли се началната буква на ван?",
+          "targets": [
+            "cap-v070-foreign-particles-position"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-foreign-particles-position",
+              "url": "https://beron.mon.bg/rechnik/934",
+              "score": 27.37,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-vocative-title",
+              "url": "https://beron.mon.bg/rechnik/428",
+              "score": 19.82,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-vocative-fem-a",
+              "url": "https://beron.mon.bg/rechnik/419",
+              "score": 19.1,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-vocative-masc",
+              "url": "https://beron.mon.bg/rechnik/415",
+              "score": 16.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-double-personal-name",
+              "url": "https://beron.mon.bg/rechnik/865",
+              "score": 14.37,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "The brand's actual name consists of the pronounced names of several alphabet letters, not the initials written directly. If I spell the letter names out in Bulgarian, do I capitalize only the first one?",
+          "targets": [
+            "cap-v070-spoken-initial-name"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-spoken-initial-name",
+              "url": "https://beron.mon.bg/rechnik/939",
+              "score": 42.47,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 32.94,
+              "confidence": "strong match"
+            },
+            {
+              "id": "translit",
+              "url": "https://beron.mon.bg/rechnik/688",
+              "score": 29.42,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-product-instance",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 24.15,
+              "confidence": "strong match"
+            },
+            {
+              "id": "lang",
+              "url": "https://beron.mon.bg/rechnik/1021",
+              "score": 23.98,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "Пиша за село, в чийто официален топоним има военна длъжност, последвана от фамилия. Длъжността е обща дума в други изречения, но какво става в името на селището?",
+          "targets": [
+            "cap-v070-settlement-name-person"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-settlement-name-person",
+              "url": "https://beron.mon.bg/rechnik/955",
+              "score": 31.63,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 18.36,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-appositive",
+              "url": "https://beron.mon.bg/rechnik/1998",
+              "score": 14.72,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-roles-character-names",
+              "url": "https://beron.mon.bg/rechnik/906",
+              "score": 14.29,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-address-particle",
+              "url": "https://beron.mon.bg/rechnik/2056",
+              "score": 12.31,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "A geology textbook mentions rock formations from the Carboniferous, and English capitalizes the period's name. Is that the appropriate rule in ordinary Bulgarian scientific text?",
+          "targets": [
+            "cap-v070-geological-time"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "formatting-map",
+              "url": "https://beron.mon.bg/rechnik/3080",
+              "score": 39.35,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-geological-time",
+              "url": "https://beron.mon.bg/rechnik/1008",
+              "score": 31.55,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 28.44,
+              "confidence": "strong match"
+            },
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 21.62,
+              "confidence": "strong match"
+            },
+            {
+              "id": "lang",
+              "url": "https://beron.mon.bg/rechnik/1021",
+              "score": 17.52,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "Фирмената марка се появява в първото изречение. В другото говоря за един отделен продукт, назован разговорно по марката. Винаги ли трябва да възпроизвеждам главната буква на фирмата?",
+          "targets": [
+            "cap-v070-product-instance"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-product-instance",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 29.36,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-brand-generic",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 24.99,
+              "confidence": "strong match"
+            },
+            {
+              "id": "turn",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 17.25,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 12.21,
+              "confidence": "strong match"
+            },
+            {
+              "id": "free-indirect-colon",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 11.68,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "A fictional father and son have identical names, so I append the equivalent of Junior to distinguish the son. Is the added descriptor capitalized as though it were a second actual given name?",
+          "targets": [
+            "cap-v070-appended-common-name",
+            "cap-v070-double-personal-name"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 35.66,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-appended-common-name",
+              "url": "https://beron.mon.bg/rechnik/1090",
+              "score": 26.18,
+              "confidence": "strong match"
+            },
+            {
+              "id": "thought",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 22.65,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-compound-possessive",
+              "url": "https://beron.mon.bg/rechnik/951",
+              "score": 19.99,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-double-personal-name",
+              "url": "https://beron.mon.bg/rechnik/865",
+              "score": 18.62,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "В устойчив образен израз употребявам прилагателно, образувано от името на митологичен герой. Изразът не означава, че предметът действително е негов. Пази ли се главната буква на името?",
+          "targets": [
+            "cap-v070-idiomatic-adjective"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-idiomatic-adjective",
+              "url": "https://beron.mon.bg/rechnik/1105",
+              "score": 30.65,
+              "confidence": "strong match"
+            },
+            {
+              "id": "compound-not-adjective",
+              "url": "https://beron.mon.bg/rechnik/1689",
+              "score": 25.35,
+              "confidence": "strong match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 19.12,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-have-fixed",
+              "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/",
+              "score": 16.72,
+              "confidence": "strong match"
+            },
+            {
+              "id": "compound-common-phrase",
+              "url": "https://beron.mon.bg/rechnik/1639",
+              "score": 15.49,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "After a Bulgarian email salutation on its own line ending in a comma, I begin the message proper on the next line. Do I need the lowercase spelling that would normally follow a comma inside a sentence?",
+          "targets": [
+            "cap-v070-letter-start"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 74.0,
+              "confidence": "strong match"
+            },
+            {
+              "id": "address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+              "score": 26.7,
+              "confidence": "strong match"
+            },
+            {
+              "id": "tag",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 24.91,
+              "confidence": "strong match"
+            },
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 23.3,
+              "confidence": "strong match"
+            },
+            {
+              "id": "da",
+              "url": "https://beron.mon.bg/rechnik/2130",
+              "score": 22.08,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "В табелата на училище първата част от името е порядков номер. Ако заменя числото изписано с думи с арабска цифра, коя следваща дума трябва да започне с главна буква?",
+          "targets": [
+            "cap-v070-ordinal-form-of-name"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "cap-title-multiword",
+              "url": "https://beron.mon.bg/rechnik/901",
+              "score": 54.99,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-ordinal-form-of-name",
+              "url": "https://ibl.bas.bg/pishi_pravilno/upotreba-na-glavni-i-malki-bukvi-pri-sastavni-sobstveni-imena-vklyutchvashti-tchislitelno-redno-ime/",
+              "score": 44.43,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-short-institution",
+              "url": "https://beron.mon.bg/rechnik/921",
+              "score": 24.65,
+              "confidence": "strong match"
+            },
+            {
+              "id": "layout-numbered-section",
+              "url": "https://beron.mon.bg/rechnik/3144",
+              "score": 14.05,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-numeric-ordinal",
+              "url": "https://beron.mon.bg/rechnik/2853",
+              "score": 13.74,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "When the vowel sound u follows a softened consonant in Bulgarian, can I write two characters й and у instead of the single Cyrillic symbol suggested by my dictionary?",
+          "targets": [
+            "orth-v070-letter-yu"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-letter-yu",
+              "url": "https://beron.mon.bg/rechnik/51",
+              "score": 32.92,
+              "confidence": "strong match"
+            },
+            {
+              "id": "names-foreign-soft-ending",
+              "url": "https://beron.mon.bg/rechnik/649",
+              "score": 19.33,
+              "confidence": "strong match"
+            },
+            {
+              "id": "map-19",
+              "url": "https://beron.mon.bg/beron",
+              "score": 17.47,
+              "confidence": "strong match"
+            },
+            {
+              "id": "turn",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 16.77,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-no-syllable",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 16.37,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "Учениците броят буквите на дума изписана с щ, а те чуват последователно ш и т. При графичен анализ трябва ли да броят два знака?",
+          "targets": [
+            "orth-v070-letter-shch"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "names-foreign-shch",
+              "url": "https://beron.mon.bg/rechnik/649",
+              "score": 23.75,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-letter-shch",
+              "url": "https://beron.mon.bg/rechnik/62",
+              "score": 23.64,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-ski-cluster",
+              "url": "https://beron.mon.bg/rechnik/185",
+              "score": 14.36,
+              "confidence": "strong match"
+            },
+            {
+              "id": "question-exclaim",
+              "url": "https://beron.mon.bg/rechnik/3748",
+              "score": 13.29,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-preposition-enlarged",
+              "url": "https://beron.mon.bg/rechnik/231",
+              "score": 9.67,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "I see d and z adjacent in Cyrillic and sometimes they sound like one combined consonant. If those two letters instead meet at a genuine prefix/root boundary, are the two cases equivalent?",
+          "targets": [
+            "orth-v070-letter-dz"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-letter-dz",
+              "url": "https://beron.mon.bg/rechnik/84",
+              "score": 28.48,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-letter-shch",
+              "url": "https://beron.mon.bg/rechnik/62",
+              "score": 19.42,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-double-prefix",
+              "url": "https://beron.mon.bg/rechnik/271",
+              "score": 18.28,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-letter-dzh-boundary",
+              "url": "https://beron.mon.bg/rechnik/75",
+              "score": 18.23,
+              "confidence": "strong match"
+            },
+            {
+              "id": "prep",
+              "url": "https://beron.mon.bg/rechnik/231",
+              "score": 17.36,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "На края на печатния ред има граница след представка, а там е и единична съгласна между две гласни. Може ли да предпочета строежа на думата пред обичайното сричково делене?",
+          "targets": [
+            "orth-v070-break-prefix-vowel"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-prefix-vowel",
+              "url": "https://beron.mon.bg/rechnik/1743",
+              "score": 46.21,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 35.39,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 27.48,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 23.17,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-no-syllable",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 21.4,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "The typesetter has room to leave either one or both identical neighbouring consonants on the first line. How do Bulgarian line-break rules treat the exact point where the doubled consonant occurs?",
+          "targets": [
+            "orth-v070-break-identical-consonants"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-identical-consonants",
+              "url": "https://beron.mon.bg/rechnik/1747",
+              "score": 31.61,
+              "confidence": "strong match"
+            },
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 28.23,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-dzh-dz",
+              "url": "https://beron.mon.bg/rechnik/1780",
+              "score": 26.78,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 26.62,
+              "confidence": "strong match"
+            },
+            {
+              "id": "repeat",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 21.16,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "Две гласни стоят непосредствено една до друга в средата на дълга дума. Ако точно там трябва да пренеса текста, мога ли да преместя и двете в началото на следващия ред?",
+          "targets": [
+            "orth-v070-break-neighbor-vowels"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 34.38,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 19.76,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 18.09,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 13.22,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-identical-consonants",
+              "url": "https://beron.mon.bg/rechnik/1747",
+              "score": 11.09,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "In a Bulgarian word with the letter й enclosed by vowel letters on either side, which part should keep that letter when it wraps onto the next line?",
+          "targets": [
+            "orth-v070-break-y-between-vowels"
+          ],
+          "rank": 4,
+          "ranked": [
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 31.41,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-single-vowel",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2118",
+              "score": 27.28,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 24.5,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 23.17,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 23.13,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "В тясна колона ми остава място само за част от дума. Ако тя има една сричка, мога ли да отделя само първата съгласна и да продължа на следващия ред?",
+          "targets": [
+            "orth-v070-break-no-syllable"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 25.33,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 19.73,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 19.04,
+              "confidence": "strong match"
+            },
+            {
+              "id": "layout-table-cell",
+              "url": "https://beron.mon.bg/rechnik/3277",
+              "score": 13.28,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 12.78,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "I am keeping a conventional Latin abbreviated expression in a Bulgarian academic footnote. Should I substitute visually similar Cyrillic characters and force Bulgarian abbreviation punctuation onto it?",
+          "targets": [
+            "orth-v070-abbrev-latin-graphic"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-abbrev-latin-graphic",
+              "url": "https://beron.mon.bg/rechnik/1870",
+              "score": 23.54,
+              "confidence": "strong match"
+            },
+            {
+              "id": "abbrev",
+              "url": "https://beron.mon.bg/rechnik/2814",
+              "score": 18.9,
+              "confidence": "strong match"
+            },
+            {
+              "id": "alphabet",
+              "url": "https://beron.mon.bg/rechnik/15",
+              "score": 17.47,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-abbrev-short",
+              "url": "https://beron.mon.bg/rechnik/1807",
+              "score": 17.01,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-letter-sound",
+              "url": "https://beron.mon.bg/rechnik/15",
+              "score": 15.68,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "В описанието на романа едно населено място е просто безименно селище, а след това в адрес е посочено точното му название. Подходящо ли е навсякъде да съкращавам думата град?",
+          "targets": [
+            "orth-v070-abbrev-geographic-context"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "cap-v070-settlement-name-person",
+              "url": "https://beron.mon.bg/rechnik/955",
+              "score": 29.14,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 25.72,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-abbrev-short",
+              "url": "https://beron.mon.bg/rechnik/1807",
+              "score": 12.73,
+              "confidence": "strong match"
+            },
+            {
+              "id": "people",
+              "url": "https://beron.mon.bg/rechnik/988",
+              "score": 12.61,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-derived-place",
+              "url": "https://beron.mon.bg/rechnik/959",
+              "score": 11.51,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "In Bulgarian running prose I have spelled the quantity out in words rather than using digits, but the following unit is shortened to a few letters. Is that abbreviation convention intended for this kind of quantity record?",
+          "targets": [
+            "orth-v070-abbrev-number-context"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "abbrev",
+              "url": "https://beron.mon.bg/rechnik/2814",
+              "score": 23.98,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-lexicalized-acronym",
+              "url": "https://beron.mon.bg/rechnik/1109",
+              "score": 19.22,
+              "confidence": "strong match"
+            },
+            {
+              "id": "compound-adj-numeral",
+              "url": "https://beron.mon.bg/rechnik/1506",
+              "score": 15.66,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-adversative",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 15.49,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-foreign-particles-position",
+              "url": "https://beron.mon.bg/rechnik/934",
+              "score": 15.09,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "unrelated",
+          "query": "How do I defrost frozen soup in a saucepan?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко често трябва да поливам кактус през зимата?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Which cable would charge this camera battery fastest?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко време се пътува с влак до морето?",
+          "targets": [],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "usage-v050-comparison-conjunction",
+              "url": "https://beron.mon.bg/rechnik/1402",
+              "score": 11.96,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-title-multiword",
+              "url": "https://beron.mon.bg/rechnik/901",
+              "score": 10.46,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-article-short-prep",
+              "url": "https://beron.mon.bg/rechnik/363",
+              "score": 9.91,
+              "confidence": "possible match"
+            },
+            {
+              "id": "count",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 9.46,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-count-quantity",
+              "url": "https://beron.mon.bg/rechnik/491",
+              "score": 9.01,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": false
+        }
+      ]
+    },
+    "fused": {
+      "command": [
+        "$LOCAL_MODEL_PYTHON",
+        "-B",
+        "scripts/semantic_intent.py",
+        "--pack",
+        "$ABSOLUTE_VERIFIED_PACK_PATH",
+        "--strategy",
+        "fused",
+        "{query}"
+      ],
+      "metrics": {
+        "positive": 23,
+        "acceptable_top1": 17,
+        "acceptable_top3": 20,
+        "acceptable_top5": 21,
+        "negative": 4,
+        "unrelated_no_match": 3,
+        "elapsed_seconds": 34.032
+      },
+      "cases": [
+        {
+          "category": "capitalization",
+          "query": "I have two actual people sharing a first name in a novel, and later I use a famous person's name figuratively for a whole kind of character. Do both plurals retain the capital letter?",
+          "targets": [
+            "cap-v070-name-plural-versus-type"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-name-plural-versus-type",
+              "url": "https://beron.mon.bg/rechnik/858",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "thought",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-foreign-particles-position",
+              "url": "https://beron.mon.bg/rechnik/934",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "Героинята носи измислено двойно лично име, Лея-Мила, а след него има отделна фамилия. Трябва ли втората половина на двойното име да започва като първата?",
+          "targets": [
+            "cap-v070-double-personal-name"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-double-personal-name",
+              "url": "https://beron.mon.bg/rechnik/865",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-v070-abbrev-name-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-name-plural-versus-type",
+              "url": "https://beron.mon.bg/rechnik/858",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-vocative-unmarked",
+              "url": "https://beron.mon.bg/rechnik/444",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "When I keep a foreign organisation's name phonetically rather than translating its meaning, should I use the original pattern of uppercase words or the normal Bulgarian capitalization for a translated title?",
+          "targets": [
+            "cap-v070-foreign-original-casing"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-foreign-original-casing",
+              "url": "https://beron.mon.bg/rechnik/929",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "casing",
+              "url": "https://beron.mon.bg/rechnik/901",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "names-translation-or-script",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "В романа изписвам цялото име Марта ван Рон, а в следващото изречение се обръщам към нея само с фамилията и частицата пред нея. Променя ли се началната буква на ван?",
+          "targets": [
+            "cap-v070-foreign-particles-position"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-foreign-particles-position",
+              "url": "https://beron.mon.bg/rechnik/934",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-vocative-title",
+              "url": "https://beron.mon.bg/rechnik/428",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-vocative-fem-a",
+              "url": "https://beron.mon.bg/rechnik/419",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-roles-character-names",
+              "url": "https://beron.mon.bg/rechnik/906",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-vocative-masc",
+              "url": "https://beron.mon.bg/rechnik/415",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "The brand's actual name consists of the pronounced names of several alphabet letters, not the initials written directly. If I spell the letter names out in Bulgarian, do I capitalize only the first one?",
+          "targets": [
+            "cap-v070-spoken-initial-name"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-spoken-initial-name",
+              "url": "https://beron.mon.bg/rechnik/939",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "translit",
+              "url": "https://beron.mon.bg/rechnik/688",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-product-instance",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "Пиша за село, в чийто официален топоним има военна длъжност, последвана от фамилия. Длъжността е обща дума в други изречения, но какво става в името на селището?",
+          "targets": [
+            "cap-v070-settlement-name-person"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-settlement-name-person",
+              "url": "https://beron.mon.bg/rechnik/955",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-appositive",
+              "url": "https://beron.mon.bg/rechnik/1998",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-roles-character-names",
+              "url": "https://beron.mon.bg/rechnik/906",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "punct-comma-address-particle",
+              "url": "https://beron.mon.bg/rechnik/2056",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "A geology textbook mentions rock formations from the Carboniferous, and English capitalizes the period's name. Is that the appropriate rule in ordinary Bulgarian scientific text?",
+          "targets": [
+            "cap-v070-geological-time"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-geological-time",
+              "url": "https://beron.mon.bg/rechnik/1008",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "formatting-map",
+              "url": "https://beron.mon.bg/rechnik/3080",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-calendar-dates",
+              "url": "https://beron.mon.bg/rechnik/967",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "Фирмената марка се появява в първото изречение. В другото говоря за един отделен продукт, назован разговорно по марката. Винаги ли трябва да възпроизвеждам главната буква на фирмата?",
+          "targets": [
+            "cap-v070-product-instance"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-product-instance",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-brand-generic",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "turn",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "free-indirect-colon",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "A fictional father and son have identical names, so I append the equivalent of Junior to distinguish the son. Is the added descriptor capitalized as though it were a second actual given name?",
+          "targets": [
+            "cap-v070-appended-common-name",
+            "cap-v070-double-personal-name"
+          ],
+          "rank": 3,
+          "ranked": [
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-compound-possessive",
+              "url": "https://beron.mon.bg/rechnik/951",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-appended-common-name",
+              "url": "https://beron.mon.bg/rechnik/1090",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "thought",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-embedded-name",
+              "url": "https://beron.mon.bg/rechnik/906",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "В устойчив образен израз употребявам прилагателно, образувано от името на митологичен герой. Изразът не означава, че предметът действително е негов. Пази ли се главната буква на името?",
+          "targets": [
+            "cap-v070-idiomatic-adjective"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-idiomatic-adjective",
+              "url": "https://beron.mon.bg/rechnik/1105",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "compound-not-adjective",
+              "url": "https://beron.mon.bg/rechnik/1689",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "negative",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-roles-character-names",
+              "url": "https://beron.mon.bg/rechnik/906",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-have-fixed",
+              "url": "https://ibl.bas.bg/pishi_pravilno/nepravilni-izrazi-s-glagola-imam/",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "After a Bulgarian email salutation on its own line ending in a comma, I begin the message proper on the next line. Do I need the lowercase spelling that would normally follow a comma inside a sentence?",
+          "targets": [
+            "cap-v070-letter-start"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "tag",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "dialog-new-thought",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "capitalization",
+          "query": "В табелата на училище първата част от името е порядков номер. Ако заменя числото изписано с думи с арабска цифра, коя следваща дума трябва да започне с главна буква?",
+          "targets": [
+            "cap-v070-ordinal-form-of-name"
+          ],
+          "rank": 3,
+          "ranked": [
+            {
+              "id": "cap-title-multiword",
+              "url": "https://beron.mon.bg/rechnik/901",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-numeric-ordinal",
+              "url": "https://beron.mon.bg/rechnik/2853",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-ordinal-form-of-name",
+              "url": "https://ibl.bas.bg/pishi_pravilno/upotreba-na-glavni-i-malki-bukvi-pri-sastavni-sobstveni-imena-vklyutchvashti-tchislitelno-redno-ime/",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-short-institution",
+              "url": "https://beron.mon.bg/rechnik/921",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "layout-numbered-section",
+              "url": "https://beron.mon.bg/rechnik/3144",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "When the vowel sound u follows a softened consonant in Bulgarian, can I write two characters й and у instead of the single Cyrillic symbol suggested by my dictionary?",
+          "targets": [
+            "orth-v070-letter-yu"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-letter-yu",
+              "url": "https://beron.mon.bg/rechnik/51",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-letter-ya-glide",
+              "url": "https://beron.mon.bg/rechnik/31",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "names-foreign-soft-ending",
+              "url": "https://beron.mon.bg/rechnik/649",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-19",
+              "url": "https://beron.mon.bg/beron",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "turn",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "Учениците броят буквите на дума изписана с щ, а те чуват последователно ш и т. При графичен анализ трябва ли да броят два знака?",
+          "targets": [
+            "orth-v070-letter-shch"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-letter-shch",
+              "url": "https://beron.mon.bg/rechnik/62",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "names-foreign-shch",
+              "url": "https://beron.mon.bg/rechnik/649",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-ski-cluster",
+              "url": "https://beron.mon.bg/rechnik/185",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-letter-sound",
+              "url": "https://beron.mon.bg/rechnik/15",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "question-exclaim",
+              "url": "https://beron.mon.bg/rechnik/3748",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "I see d and z adjacent in Cyrillic and sometimes they sound like one combined consonant. If those two letters instead meet at a genuine prefix/root boundary, are the two cases equivalent?",
+          "targets": [
+            "orth-v070-letter-dz"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "orth-double-prefix",
+              "url": "https://beron.mon.bg/rechnik/271",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-letter-dz",
+              "url": "https://beron.mon.bg/rechnik/84",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-letter-shch",
+              "url": "https://beron.mon.bg/rechnik/62",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-letter-dzh-boundary",
+              "url": "https://beron.mon.bg/rechnik/75",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "prep",
+              "url": "https://beron.mon.bg/rechnik/231",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "На края на печатния ред има граница след представка, а там е и единична съгласна между две гласни. Може ли да предпочета строежа на думата пред обичайното сричково делене?",
+          "targets": [
+            "orth-v070-break-prefix-vowel"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-prefix-vowel",
+              "url": "https://beron.mon.bg/rechnik/1743",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "The typesetter has room to leave either one or both identical neighbouring consonants on the first line. How do Bulgarian line-break rules treat the exact point where the doubled consonant occurs?",
+          "targets": [
+            "orth-v070-break-identical-consonants"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-identical-consonants",
+              "url": "https://beron.mon.bg/rechnik/1747",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-double-prefix",
+              "url": "https://beron.mon.bg/rechnik/271",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-dzh-dz",
+              "url": "https://beron.mon.bg/rechnik/1780",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "Две гласни стоят непосредствено една до друга в средата на дълга дума. Ако точно там трябва да пренеса текста, мога ли да преместя и двете в началото на следващия ред?",
+          "targets": [
+            "orth-v070-break-neighbor-vowels"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-break-identical-consonants",
+              "url": "https://beron.mon.bg/rechnik/1747",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "In a Bulgarian word with the letter й enclosed by vowel letters on either side, which part should keep that letter when it wraps onto the next line?",
+          "targets": [
+            "orth-v070-break-y-between-vowels"
+          ],
+          "rank": 4,
+          "ranked": [
+            {
+              "id": "map-10",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-break-single-vowel",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2118",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-letter-start",
+              "url": "https://beron.mon.bg/rechnik/1116",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "В тясна колона ми остава място само за част от дума. Ако тя има една сричка, мога ли да отделя само първата съгласна и да продължа на следващия ред?",
+          "targets": [
+            "orth-v070-break-no-syllable"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-break-y-between-vowels",
+              "url": "https://beron.mon.bg/rechnik/1765",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-single-consonant",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2033",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "layout-table-cell",
+              "url": "https://beron.mon.bg/rechnik/3277",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "I am keeping a conventional Latin abbreviated expression in a Bulgarian academic footnote. Should I substitute visually similar Cyrillic characters and force Bulgarian abbreviation punctuation onto it?",
+          "targets": [
+            "orth-v070-abbrev-latin-graphic"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-abbrev-latin-graphic",
+              "url": "https://beron.mon.bg/rechnik/1870",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "abbrev",
+              "url": "https://beron.mon.bg/rechnik/2814",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "alphabet",
+              "url": "https://beron.mon.bg/rechnik/15",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-v070-abbrev-lexical-type",
+              "url": "https://beron.mon.bg/rechnik/1896/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-abbrev-short",
+              "url": "https://beron.mon.bg/rechnik/1807",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "В описанието на романа едно населено място е просто безименно селище, а след това в адрес е посочено точното му название. Подходящо ли е навсякъде да съкращавам думата град?",
+          "targets": [
+            "orth-v070-abbrev-geographic-context"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-settlement-name-person",
+              "url": "https://beron.mon.bg/rechnik/955",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-abbrev-short",
+              "url": "https://beron.mon.bg/rechnik/1807",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-classifier-compound",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-opredelenie-s-opredelyaemo-vv-vashiya-dom-i-gradina-v-angliyskiya-i-blgarskiya-ezik-3/930",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "people",
+              "url": "https://beron.mon.bg/rechnik/988",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "orthography",
+          "query": "In Bulgarian running prose I have spelled the quantity out in words rather than using digits, but the following unit is shortened to a few letters. Is that abbreviation convention intended for this kind of quantity record?",
+          "targets": [
+            "orth-v070-abbrev-number-context"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "abbrev",
+              "url": "https://beron.mon.bg/rechnik/2814",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "map-11",
+              "url": "https://beron.mon.bg/rechnik/1831",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-lexicalized-acronym",
+              "url": "https://beron.mon.bg/rechnik/1109",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-adj-numeral",
+              "url": "https://beron.mon.bg/rechnik/1506",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-adversative",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null
+        },
+        {
+          "category": "unrelated",
+          "query": "How do I defrost frozen soup in a saucepan?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко често трябва да поливам кактус през зимата?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Which cable would charge this camera battery fastest?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко време се пътува с влак до морето?",
+          "targets": [],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "usage-v050-comparison-conjunction",
+              "url": "https://beron.mon.bg/rechnik/1402",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-20",
+              "url": "https://beron.mon.bg/",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-title-multiword",
+              "url": "https://beron.mon.bg/rechnik/901",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-article-short-prep",
+              "url": "https://beron.mon.bg/rechnik/363",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-numeric-unit",
+              "url": "https://beron.mon.bg/rechnik/2853",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": false
+        }
+      ]
+    }
+  }
+}

@@ -1,4 +1,4 @@
-# 0.6.0 — scope and road to a comprehensive reference
+# 0.7.0 — scope and road to a comprehensive reference
 
 ## Why focus on text formatting?
 The retained 0.2.0 formatting work makes the official [БЕРОН text-formatting landing page](https://beron.mon.bg/rechnik/3080) navigable offline through independently authored guidance. `section 3080` and `bg_section {"query":"3080"}` return all 73 local cards in its mapped scope, first the overview. The official landing page links 30 destinations; the project maps each of these plus five further rule pages. [FORMATTING-COVERAGE.json](FORMATTING-COVERAGE.json) gives exact mapping, card IDs and counts. Text-formatting authors' choice of paragraphing, editorial house style and type conventions are not all prescriptions; the notes identify particular circumstances and preserve examples. `Lexicon.html` is a separate offline view of the new open lexical evidence. `START.html` still provides all old and new editorial cards.
@@ -29,3 +29,7 @@ Independently authored additional notes cover grammar and lexical usage gaps; so
 ## 0.6.0 source-verified verb constructions
 
 The CLaDA 2020 BVFL contains 9,574 source rows for 1,895 distinct lemma strings under archive-specific CC BY 3.0. The v0.6.0 valency interface exposes all source rows with exact lemma/explicit optional-reflexive/WordNet matching and literal preposition/gloss filters, not an actual syntax parser or proofreading verdict. It improves independent descriptive evidence without adding any official БЕРОН export, complete norm coverage, or production context-stress predictor.
+
+## 0.7.0 factual writing and accountability
+
+27 new source-linked notes on letter/sound distinctions, selected line breaks, contextual abbreviations and practical capitalization (394 total). Preserved all 367 previous notes and previous independent lexical data. A dated aggregate-only [citation audit](BERON-COVERAGE.json) distinguishes source reference breadth from complete official rules and lexicon. No material from the full protected official dictionary, text or audio is incorporated.

@@ -9,10 +9,10 @@ def cli(*args):return json.loads(subprocess.check_output([sys.executable,'-B',st
 
 class TestV060(unittest.TestCase):
     def test_prior_cards_and_new_scope(self):
-        c=json.loads((ROOT/'references/editorial-cards.json').read_text(encoding='utf8'));self.assertEqual(len(c),367)
+        c=json.loads((ROOT/'references/editorial-cards.json').read_text(encoding='utf8'));self.assertEqual(len(c),394)
         raw=json.dumps(c[:346],sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()
         self.assertEqual(hashlib.sha256(raw).hexdigest(),'ac8a78d17f0e74743a28ee80a03a1486d4cf70de377e18f86952d4f44bf1dca1')
-        added=c[346:];self.assertTrue(all(x['id'].startswith('syntax-v060-') for x in added));self.assertEqual(len({x['id'] for x in c}),367)
+        added=c[346:367];self.assertTrue(all(x['id'].startswith('syntax-v060-') for x in added));self.assertEqual(len({x['id'] for x in c}),394)
         self.assertEqual(sum('descriptive' in x['authority'].lower() for x in added),8)
         grammar=cli('section','grammar');self.assertEqual(len(grammar),108);self.assertEqual(len(cli('section','3080')),73)
         self.assertTrue({x['id'] for x in added}<={x['id'] for x in grammar})
@@ -23,7 +23,7 @@ class TestV060(unittest.TestCase):
         self.assertTrue(b['url'].endswith('#page=21'));self.assertTrue(any(x['id']==desc for x in cli('section',b['url'])))
         c=ask('syntax-v060-share-recipient')['results'][0];self.assertIn('consultation',c['authority']);self.assertNotIn('descriptive',c['authority'].lower())
         m=Client();self.addCleanup(m.close);m.initialize();r=m.call('bg_ask',query=desc,limit=1)['result']['structuredContent'];self.assertIn('descriptive',r['items'][0]['authority'].lower())
-        self.assertEqual(len(m.request('tools/list')['result']['tools']),21)
+        self.assertEqual(len(m.request('tools/list')['result']['tools']),22)
 
     def test_bvfl_exact_wrapper_and_source_scope(self):
         p=ROOT/'data/supplements/bvfl';raw=gzip.open(p/'frames.json.gz','rb').read();j=json.loads(raw);w=(p/'browser.js').read_text(encoding='utf8');self.assertEqual(json.loads(w[len('SUPLOAD("bvfl",'):-3]),j)

@@ -9,10 +9,10 @@ class TestV050(unittest.TestCase):
     def test_exact_supporting_ref_and_scope(self):
         q='https://ibl.bas.bg/ezikovispravki/vaprosi/prenasyane-na-dumi-na-nov-red-7/2143'
         section=cli('section',q);ids={r['id'] for r in section}
-        self.assertEqual(ids,{'orth-break-consonant-cluster','orth-break-morpheme-boundary'})
+        self.assertEqual(ids,{'orth-break-consonant-cluster','orth-break-morpheme-boundary','orth-v070-break-prefix-vowel'})
         ranked=cli('ask',q)['results']
-        self.assertEqual({r['id'] for r in ranked[:2]},ids)
-        self.assertTrue(all(q in [r['url'],*r.get('supporting_urls',[])] for r in ranked[:2]))
+        self.assertEqual({r['id'] for r in ranked[:3]},ids)
+        self.assertTrue(all(q in [r['url'],*r.get('supporting_urls',[])] for r in ranked[:3]))
         self.assertEqual(len(cli('section','usage')),7)
         self.assertEqual(len(cli('section','grammar')),108)
     def test_explicit_coverage_limitation(self):
