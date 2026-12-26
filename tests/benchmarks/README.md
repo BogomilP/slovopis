@@ -19,3 +19,14 @@ The mapping marks directly relevant cards, partial guidance where a specific rul
 ### v0.5.0 repeated-source diagnostic
 
 The original v0.4 map and first 0.5 no-upgrade coverage review are preserved. An independently predeclared second 0.5 map incorporates later independently authored general usage cards; the author did not inspect the benchmark questions or answer key. Broad public categories informed coverage priorities, so this is not a new held-out test. See `bulmmlu-v050-coverage-addendum-v2.json` and `bulmmlu-v050-retrieval.json`. Both old-map and new-map metrics are reported from the same answer-key-blind query run. Clean/corrupt correction performance and multiple-choice correctness are not measured.
+
+### v0.9.0 repeated-source diagnostic
+
+A second independent answer-key-blind review of all 118 pinned rows, after the v0.9 corpus was fixed and before retrieval, conservatively upgrades precisely two items: one direct and one partial. Map `bulmmlu-v090-coverage-addendum.json` freezes 26 direct, 58 partial, 33 unsupported, one ambiguous; old maps are preserved unchanged. No tuning on this benchmark.
+
+```sh
+python -B tests/benchmarks/evaluate_bulmmlu_v090.py --csv PATH --root PATH_TO_SLOVOPIS_0_9_0 --out RESULT.json
+# Optional verified local model-enabled interpreter: also pass --pack ABSOLUTE_PACK_PATH.
+```
+
+On the new map deterministic direct hit@1/@3/@5: 4/19/25 of 26; fused 6/14/20 of 26. Partial hit@5: 2/58 both. On the same frozen v0.5 map, deterministic direct hit@5 remains 25/25; fused declined from 23/25 to 20/25. Every direct and partial row produced candidates, and unsupported rows can also produce candidates. The 118 fused runs had active local model status. These are repeated rule-evidence results, not answer correctness, proofreading accuracy or a newly held-out sample. The report contains only row indices, target IDs and ranked IDs, not question or choice text or answer keys. All original source attribution and exclusions above apply.

@@ -6,7 +6,7 @@ from intent import ask
 class TestFormatting(unittest.TestCase):
  def test_formatting_scope(self):
   scope=json.loads((ROOT/'references/FORMATTING-COVERAGE.json').read_text(encoding='utf-8'));cards=json.loads((ROOT/'references/editorial-cards.json').read_text(encoding='utf-8'))
-  self.assertEqual(len(cards),422);self.assertEqual(len(set(x['id'] for x in cards)),422)
+  self.assertEqual(len(cards),456);self.assertEqual(len(set(x['id'] for x in cards)),456)
   self.assertEqual(len(scope['directly_linked_pages']),30);self.assertEqual(len(scope['additional_child_pages']),5)
   self.assertEqual(scope['sections']['3080']['count'],73);self.assertEqual(scope['sections']['3080']['card_ids'][0],'formatting-map')
   self.assertTrue(all(x['count']>0 for x in scope['sections'].values()))

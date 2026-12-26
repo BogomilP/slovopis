@@ -1,0 +1,37 @@
+{
+  "version": "0.9.0",
+  "design": "Independent answer-key-blind review of 118 existing public benchmark rows, mapping frozen after final new cards and before benchmark retrieval. Repeated-source diagnostic, not accuracy. No raw source text, choices or keys in public release.",
+  "base_map_sha256": "2285cccc5a4a703674084a8cc1c4c66c126e8548e6cae6daf6a4f22ff2825da6",
+  "v050_addendum_sha256": "cb74ece837ca061f611b39d374a29fb4ae3e15a3c5cbe1c2ff7d999dce8776c5",
+  "source_sha256": "b8ea43e70314386917ef302a25cf672f93759de9f2af43c51862ad1cee8ee2f9",
+  "fixed_card_edition": {
+    "count": 456,
+    "sha256": "b345662719552a154c83ed2f1532a294c44ffdc5d4886173b151de092de07f79"
+  },
+  "reviewed_rows": 118,
+  "additions": [
+    {
+      "row": 14,
+      "coverage": "direct_rule",
+      "add_targets": [
+        "usage-v090-campaign-company"
+      ],
+      "reason": "New editorial guidance explicitly differentiates the two lexemes by meaning and intended context rather than treating them as arbitrary spelling variants."
+    },
+    {
+      "row": 65,
+      "coverage": "partial_rule",
+      "add_targets": [
+        "cap-v070-lexicalized-acronym"
+      ],
+      "reason": "The new card explains that lexicalized letter-name abbreviations can behave as ordinary inflected nouns; it does not determine the exact plural forms of the borrowings in the item."
+    }
+  ],
+  "limitations": "No answer label, correctness, retrieval ranking, search run, or held-out claim was consulted or produced. Existing ambiguous classification stays unchanged. Existing composition-rule rows were not expanded solely because additional generic cards cover their broad category: their specific lexical variants remain unsupported by the new examples. This independent mapping is deliberately conservative, not a complete linguistic adjudication.",
+  "fixed_coverage_counts": {
+    "no_relevant_rule_card": 33,
+    "partial_rule": 58,
+    "direct_rule": 26,
+    "ambiguous": 1
+  }
+}

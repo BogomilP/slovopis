@@ -1,4 +1,4 @@
-# 0.8.0 — scope and road to a comprehensive reference
+# 0.9.0 — scope and road to a comprehensive reference
 
 ## Why focus on text formatting?
 The retained 0.2.0 formatting work makes the official [БЕРОН text-formatting landing page](https://beron.mon.bg/rechnik/3080) navigable offline through independently authored guidance. `section 3080` and `bg_section {"query":"3080"}` return all 73 local cards in its mapped scope, first the overview. The official landing page links 30 destinations; the project maps each of these plus five further rule pages. [FORMATTING-COVERAGE.json](FORMATTING-COVERAGE.json) gives exact mapping, card IDs and counts. Text-formatting authors' choice of paragraphing, editorial house style and type conventions are not all prescriptions; the notes identify particular circumstances and preserve examples. `Lexicon.html` is a separate offline view of the new open lexical evidence. `START.html` still provides all old and new editorial cards.
@@ -37,3 +37,7 @@ The CLaDA 2020 BVFL contains 9,574 source rows for 1,895 distinct lemma strings 
 ## 0.8.0 targeted compound and punctuation guidance
 
 28 selected new rule notes (14 compound or separated expressions, 14 punctuation cases), 422 total. Existing 394 original records and 31 topic pointers are unchanged. The updated aggregate citation audit reaches 228/339 public navigation IDs and retains the prior snapshot. Citation count is not extraction or correctness. No additional licensed corpus was added, no automatic correction or contextual stress model was promoted, and production retrieval scoring/fusion are unchanged after unsuccessful development experiments.
+
+## 0.9.0 name and usage guidance
+
+34 selected source-linked notes on foreign/proper names, capitalization, abbreviations, lexical confusions and grammatical forms (456 total). The earlier 422 notes, 31 pointers and source supplements are preserved. Citation breadth is now 238/339 (70.2%), not rule extraction or official factual completeness; previous exact snapshot retained. The independent repeated-source BulMMLU map records 26 direct, 58 partial, 33 unsupported and one ambiguous row. No text from its questions, answers or choices is shipped or used for retrieval indexing. Model-enabled candidate ranking and old tests include both improvement and regression; no algorithm tuning or automatic editing capability is introduced. An authorized official export and independent linguist review remain essential for materially deeper authority.

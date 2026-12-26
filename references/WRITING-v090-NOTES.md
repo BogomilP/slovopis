@@ -1,0 +1,11 @@
+# 0.9.0 — names, capitalization and lexical usage
+
+34 selected independently authored notes reviewed 26 December 2026; 456 in total. The earlier 422 canonical records, 31 pointers, nine licensed source supplements and 22 read-only tool interfaces remain intact. Each new note has a precise source link, original wording and example, and bilingual retrieval cues.
+
+- **Names (11):** selected handling of translated and traditional foreign names, mixed-case and apostrophe situations, and name boundaries. Two additions address the official [Bulgarian-name transliteration page](https://beron.mon.bg/rechnik/780): context of Balgarski/Bulgarski variants in proper-name expressions and internal -iya versus final -ia. This does not confirm individual passport spellings or permit arbitrary substitutions.
+- **Capitalization (7):** contextual geographic, cultural, music, religious, degree and correspondence names; distinguish ordinary descriptions from a proper-name use.
+- **Usage, grammar and abbreviation spelling (16):** selected paronym pairs and context-dependent lexical choices, register, a consonant-ending feminine vocative and two abbreviation-writing matters. The short month recommendation is guidance, not a separately established mandatory standard; descriptive lexical usage is labeled separately from strict norm. Exact source authority is specified on each card.
+- **Citation audit:** 238/339 public navigation IDs cited (+10), 234/321 content-bearing and 218/266 leaves. This is citation breadth alone. No source rule bodies, complete official lexicon, exception tables or audio are bundled.
+- **Validation:** 34 independently frozen positive prompts plus six unrelated and three ambiguous controls. The new corpus adds useful evidence but some ranking regressions and ambiguity failures persist. The repeated-source 118-row BulMMLU map was independently frozen before evaluation; it adds one direct and one partial row. No protected editorial text or benchmark question, choice or key is bundled; no ranking tuning was done.
+
+See [canonical cards](editorial-cards.json), [current validation](VALIDATION.json), [citation audit](BERON-COVERAGE.json) and [benchmark reproduction](../tests/benchmarks/README.md). The source is not fully extracted; factual completeness and official data rights remain independent gates.

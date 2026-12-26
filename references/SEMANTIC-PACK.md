@@ -1,4 +1,4 @@
-# Optional local multilingual semantic pack — 0.8.0
+# Optional local multilingual semantic pack — 0.9.0
 
 The default retrieval engine remains fully offline and dependency-free. The optional encoder is not a universal proof of Bulgarian correctness; it is a candidate-ranking aid for a local Python 3.10+ process. No model or wheel is committed to this source repository, no online inference or API is used, and the optional setup never runs automatically as part of a query.
 
@@ -154,7 +154,7 @@ Actual upgrade was verified in a new directory, all nine previous pack files unc
 
 Repeated v0.6 prompts: deterministic 10/11/14 and fused 13/15/16; both 4/4 unrelated. Repeated v0.5 prompts: deterministic 8/12/13 and fused 11/16/17; both 3/4 unrelated. Some prior ranks declined; no tuning on those test sets. See the current validation report for exact comparisons.
 
-## v0.8.0 vector-only update (current)
+## v0.8.0 vector-only update (historical)
 
 The immutable MIT E5 AVX2 model/tokenizer are unchanged. Version 0.8.0 encodes 453 documents (422 original cards +31 topic pointers) into 906 views. The vectors are 1,391,744 bytes, SHA-256 `a7cf6a036d3dae0c6989cfb8159ebce8b92794714ce3071438f52c6b0eddbcd4`. Separate `Slovopis-v0.8.0-E5-vector-update.zip` 1,284,878 bytes, SHA-256 `f721bd94f6abd0f5e40fd0293662cb4c7d5e26d760b100e95d874390189ad31a`. Reuse explicitly verified old immutable files in a **NEW** local pack directory:
 
@@ -163,3 +163,13 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v070-semanti
 ```
 
 Actual upgrade verified, all nine previous pack files unchanged; CPU model startup 2.175s and vector build 10.681s on the tested Linux cloud computer. No runtime download or hot swap; Windows model hardware execution remains unverified. Fresh independent 28-positive/6-unrelated/2-ambiguous sample: deterministic top1/3/5 12/19/20, E5 13/21/25; unrelated rejection 6/6 and 5/6, one ambiguity abstention each. Repeated v0.7 and v0.5 unchanged; repeated v0.6 deterministic loses one top1/top5 while E5 unchanged. All 152 fused queries used active local model or explicit abstention, zero fallback; ten sampled cold CLI parity checks match the warm evaluation. Production ranking/fusion remains unchanged after unsuccessful development-only variants. Candidate retrieval, not correctness.
+
+## v0.9.0 vector-only update (current)
+
+The immutable MIT E5 AVX2 model/tokenizer are unchanged. Version 0.9.0 encodes 487 documents (456 original cards +31 topic pointers) into 974 views. Vectors: 1,496,192 bytes, SHA-256 `84242dd1fe45e724c339e8737fdee0cd6c81cc3026ef9d884389a0a1945d8758`. Separate `Slovopis-v0.9.0-E5-vector-update.zip`: 1,381,335 bytes, SHA-256 `f2f62f04f15a0f0d5d8bb6181160dcdeba22cf46896f783bcc083bac9a823bdd`. Reuse explicitly verified old immutable files in a **NEW** local pack directory:
+
+```sh
+python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v080-semantic-pack" --vector-update "/absolute/local/Slovopis-v0.9.0-E5-vector-update.zip" --to-pack "/absolute/local/v090-semantic-pack" --sha256 f2f62f04f15a0f0d5d8bb6181160dcdeba22cf46896f783bcc083bac9a823bdd
+```
+
+Actual offline upgrade verified, all nine previous pack files unchanged; CPU startup 2.345s and vector build 14.179s on tested Linux cloud machine. Windows model hardware execution remains unverified. Fresh independent 34-positive/6-unrelated/3-ambiguous sample: deterministic top1/3/5 24/29/30, E5 29/32/32; both rejected 5/6 unrelated; ambiguity abstentions 1/3 and 0/3 respectively. All 195 natural-intent fused queries used active local model or explicit abstention, zero fallback; twelve sampled cold CLI parity checks match the warm evaluation. The separate repeated 118-row BulMMLU source diagnostic yielded weaker fused top-five direct results than deterministic, with no fallback. More content does not make semantic fusion universally superior. No model download or hot swap. Candidate retrieval, not correctness.

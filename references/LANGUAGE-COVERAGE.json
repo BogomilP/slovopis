@@ -69,10 +69,12 @@
         "orth-v070-abbrev-name-context",
         "orth-v070-abbrev-geographic-context",
         "orth-v070-abbrev-number-context",
-        "orth-v070-abbrev-lexical-type"
+        "orth-v070-abbrev-lexical-type",
+        "usage-v090-month-abbreviation",
+        "usage-v090-acronym-derived-word"
       ],
-      "count": 65,
-      "new_card_count": 13,
+      "count": 67,
+      "new_card_count": 15,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/15",
         "https://beron.mon.bg/rechnik/22",
@@ -125,7 +127,9 @@
         "https://beron.mon.bg/rechnik/1874",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/29",
         "https://beron.mon.bg/rechnik/1896/",
-        "https://beron.mon.bg/rechnik/1898"
+        "https://beron.mon.bg/rechnik/1898",
+        "https://ibl.bas.bg/pishi_pravilno/ima-li-ofitsialno-pravilo-za-sakrateni-imena-na-mesetsite-na-balgarski/",
+        "https://ibl.bas.bg/pishi_pravilno/kak-se-pishat-dumite-obrazuvani-ot-abreviaturi/"
       ],
       "areas": [
         {
@@ -471,6 +475,29 @@
             "orth-v070-abbrev-lexical-type"
           ],
           "count": 5
+        },
+        {
+          "label": "Съкращения и производни думи · 0.9",
+          "new_card_ids": [
+            "usage-v090-month-abbreviation",
+            "usage-v090-acronym-derived-word"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/ima-li-ofitsialno-pravilo-za-sakrateni-imena-na-mesetsite-na-balgarski/",
+            "https://beron.mon.bg/rechnik/1807",
+            "https://ibl.bas.bg/pishi_pravilno/kak-se-pishat-dumite-obrazuvani-ot-abreviaturi/",
+            "https://beron.mon.bg/rechnik/1910"
+          ],
+          "gaps": [
+            "Selected month abbreviations (practical editorial recommendation) and lexical words derived from initials; no exhaustive table or universal mandatory format.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ],
+          "card_ids": [
+            "usage-v090-month-abbreviation",
+            "usage-v090-acronym-derived-word"
+          ],
+          "count": 2
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -585,10 +612,12 @@
         "syntax-v060-predicative-adjective",
         "syntax-v060-clausal-content",
         "syntax-v060-relative-reference",
-        "syntax-v060-indirect-question"
+        "syntax-v060-indirect-question",
+        "usage-v090-leave-gender-register",
+        "usage-v090-female-consonant-vocative"
       ],
-      "count": 108,
-      "new_card_count": 58,
+      "count": 110,
+      "new_card_count": 60,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/288",
         "https://beron.mon.bg/rechnik/300",
@@ -694,7 +723,9 @@
         "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=18",
         "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
         "https://ibl.bas.bg/wp-content/uploads/2021/06/29_HKrasteva_Sbornik_tom_2.pdf#page=4",
-        "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=23"
+        "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=23",
+        "https://ibl.bas.bg/pishi_pravilno/molba-za-otpusk-ili-molba-za-otpuska/",
+        "https://beron.mon.bg/rechnik/448"
       ],
       "areas": [
         {
@@ -1267,6 +1298,27 @@
             "syntax-v060-indirect-question"
           ],
           "count": 3
+        },
+        {
+          "label": "Род, регистър и звателна форма · 0.9",
+          "new_card_ids": [
+            "usage-v090-leave-gender-register",
+            "usage-v090-female-consonant-vocative"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/molba-za-otpusk-ili-molba-za-otpuska/",
+            "https://beron.mon.bg/rechnik/448"
+          ],
+          "gaps": [
+            "Selected leave-noun gender/article distinction and feminine consonant-final vocative; not an exhaustive inflection or name list.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ],
+          "card_ids": [
+            "usage-v090-leave-gender-register",
+            "usage-v090-female-consonant-vocative"
+          ],
+          "count": 2
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -1951,10 +2003,17 @@
         "cap-v070-idiomatic-adjective",
         "cap-v070-lexicalized-acronym",
         "cap-v070-letter-start",
-        "cap-v070-ordinal-form-of-name"
+        "cap-v070-ordinal-form-of-name",
+        "cap-v090-period-versus-style",
+        "cap-v090-derived-region-name",
+        "cap-v090-music-terms",
+        "cap-v090-religious-sacred-name",
+        "cap-v090-divine-idiom",
+        "cap-v090-field-degree-context",
+        "cap-v090-formal-title-address"
       ],
-      "count": 38,
-      "new_card_count": 14,
+      "count": 45,
+      "new_card_count": 21,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/821",
         "https://beron.mon.bg/rechnik/901",
@@ -1993,7 +2052,19 @@
         "https://beron.mon.bg/rechnik/1109",
         "https://ibl.bas.bg/pishi_pravilno/dzhi-es-em-ili-dzhiesem/",
         "https://beron.mon.bg/rechnik/1116",
-        "https://ibl.bas.bg/pishi_pravilno/upotreba-na-glavni-i-malki-bukvi-pri-sastavni-sobstveni-imena-vklyutchvashti-tchislitelno-redno-ime/"
+        "https://ibl.bas.bg/pishi_pravilno/upotreba-na-glavni-i-malki-bukvi-pri-sastavni-sobstveni-imena-vklyutchvashti-tchislitelno-redno-ime/",
+        "https://beron.mon.bg/rechnik/888",
+        "https://beron.mon.bg/rechnik/894",
+        "https://beron.mon.bg/rechnik/1004",
+        "https://beron.mon.bg/rechnik/992",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/2074",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/293",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/1679",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/2177",
+        "https://beron.mon.bg/rechnik/1036",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1315",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/2162"
       ],
       "areas": [
         {
@@ -2197,6 +2268,63 @@
             "cap-v070-ordinal-form-of-name"
           ],
           "count": 2
+        },
+        {
+          "label": "Епохи, географски области и термини · 0.9",
+          "new_card_ids": [
+            "cap-v090-period-versus-style",
+            "cap-v090-derived-region-name",
+            "cap-v090-music-terms"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/888",
+            "https://beron.mon.bg/rechnik/1000",
+            "https://beron.mon.bg/rechnik/894",
+            "https://beron.mon.bg/rechnik/1004"
+          ],
+          "gaps": [
+            "Selected period/style, region/adjective and music-name distinctions, not a full domain terminology register.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ],
+          "card_ids": [
+            "cap-v090-period-versus-style",
+            "cap-v090-derived-region-name",
+            "cap-v090-music-terms"
+          ],
+          "count": 3
+        },
+        {
+          "label": "Религиозни названия, специалности и титли · 0.9",
+          "new_card_ids": [
+            "cap-v090-religious-sacred-name",
+            "cap-v090-divine-idiom",
+            "cap-v090-field-degree-context",
+            "cap-v090-formal-title-address"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/992",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/2074",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/293",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/1679",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/2177",
+            "https://beron.mon.bg/rechnik/1036",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1315",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/2162"
+          ],
+          "gaps": [
+            "Selected sacred names, idiomatic use, degree naming and title-address contexts; precise official name and register still matter.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ],
+          "card_ids": [
+            "cap-v090-religious-sacred-name",
+            "cap-v090-divine-idiom",
+            "cap-v090-field-degree-context",
+            "cap-v090-formal-title-address"
+          ],
+          "count": 4
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -2569,17 +2697,32 @@
         "names-foreign-soft-ending",
         "names-foreign-vowel-length",
         "names-foreign-nasal",
-        "names-foreign-iotation"
+        "names-foreign-iotation",
+        "name-v090-established-translation",
+        "name-v090-russian-surname-ending",
+        "name-v090-classical-au-eu",
+        "name-v090-mac-surname",
+        "name-v090-english-possessive-apostrophe",
+        "name-v090-foreign-service-words-spacing",
+        "name-v090-foreign-plural-geography",
+        "name-v090-latin-geo-common-word",
+        "name-v090-latin-institution-translation",
+        "name-v090-bulgarski-variant",
+        "name-v090-ia-position"
       ],
-      "count": 13,
-      "new_card_count": 0,
+      "count": 24,
+      "new_card_count": 11,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/588",
         "https://beron.mon.bg/rechnik/929",
         "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16943",
         "https://beron.mon.bg/rechnik/688",
         "https://beron.mon.bg/rechnik/649",
-        "https://beron.mon.bg/rechnik/598"
+        "https://beron.mon.bg/rechnik/598",
+        "https://beron.mon.bg/rechnik/710",
+        "https://beron.mon.bg/rechnik/722",
+        "https://beron.mon.bg/rechnik/743",
+        "https://beron.mon.bg/rechnik/780"
       ],
       "areas": [
         {
@@ -2599,7 +2742,7 @@
             "https://beron.mon.bg/rechnik/688"
           ],
           "gaps": [
-            "Not a complete language-specific name transcription atlas; official documents or accepted foreign spelling may require a different authority."
+            "Selected foreign-name traditional forms, case/apostrophe/spacing and Bulgarian Latin-scope distinctions are supplemented. Not a complete language-specific name transcription atlas or identity verification; official document spellings may follow another authority."
           ],
           "card_ids": [
             "names-translation-or-script",
@@ -2641,6 +2784,62 @@
             "names-foreign-iotation"
           ],
           "count": 8
+        },
+        {
+          "label": "Установени чужди имена и графични съставки · 0.9",
+          "new_card_ids": [
+            "name-v090-established-translation",
+            "name-v090-russian-surname-ending",
+            "name-v090-classical-au-eu",
+            "name-v090-mac-surname",
+            "name-v090-english-possessive-apostrophe",
+            "name-v090-foreign-service-words-spacing",
+            "name-v090-foreign-plural-geography"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/710",
+            "https://beron.mon.bg/rechnik/722",
+            "https://beron.mon.bg/rechnik/743"
+          ],
+          "gaps": [
+            "Selected translation, traditional, Russian and foreign-name punctuation/case conventions; all language-specific exceptions and passport spellings remain outside.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ],
+          "card_ids": [
+            "name-v090-established-translation",
+            "name-v090-russian-surname-ending",
+            "name-v090-classical-au-eu",
+            "name-v090-mac-surname",
+            "name-v090-english-possessive-apostrophe",
+            "name-v090-foreign-service-words-spacing",
+            "name-v090-foreign-plural-geography"
+          ],
+          "count": 7
+        },
+        {
+          "label": "Латиница за български наименования · 0.9",
+          "new_card_ids": [
+            "name-v090-latin-geo-common-word",
+            "name-v090-latin-institution-translation",
+            "name-v090-bulgarski-variant",
+            "name-v090-ia-position"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/780"
+          ],
+          "gaps": [
+            "Selected proper-name constituent vs institution translation, Bulgarian adjective variants and internal/final -ия. The helper is deterministic letter mapping, not a catalog of approved names or a legal identity verification.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ],
+          "card_ids": [
+            "name-v090-latin-geo-common-word",
+            "name-v090-latin-institution-translation",
+            "name-v090-bulgarski-variant",
+            "name-v090-ia-position"
+          ],
+          "count": 4
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -2963,10 +3162,22 @@
         "usage-v050-address-circulation",
         "usage-v050-epidemic",
         "usage-v050-innovation",
-        "usage-v050-prefix-transfer"
+        "usage-v050-prefix-transfer",
+        "usage-v090-action-receipt",
+        "usage-v090-campaign-company",
+        "usage-v090-bohem",
+        "usage-v090-knowledge-acquaintance",
+        "usage-v090-metrology-weather",
+        "usage-v090-economical-economic",
+        "usage-v090-diplomatic-adjectives",
+        "usage-v090-migration-perspective",
+        "usage-v090-incurable-indelible",
+        "usage-v090-opponent-contest",
+        "usage-v090-expertise-ambiguity",
+        "usage-v090-udava-otdava"
       ],
-      "count": 7,
-      "new_card_count": 7,
+      "count": 19,
+      "new_card_count": 19,
       "verified_reference_urls": [
         "https://ibl.bas.bg/rbe/%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0%D1%82",
         "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
@@ -2980,7 +3191,17 @@
         "https://ibl.bas.bg/rbe/%D1%82%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/a-ili-7/2221",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2202",
-        "https://ibl.bas.bg/pishi_pravilno/inovatsionen-i-inovativen/"
+        "https://ibl.bas.bg/pishi_pravilno/inovatsionen-i-inovativen/",
+        "https://ibl.bas.bg/pishi_pravilno/oshte-vednazh-za-paronimite-i-nepravilnata-im-upotreba/",
+        "https://ibl.bas.bg/pishi_pravilno/za-paronimite-v-otnovo/",
+        "https://ibl.bas.bg/pishi_pravilno/meteorologitchen-ili-metrologitchen/",
+        "https://ibl.bas.bg/pishi_pravilno/za-katchestvenite-i-otnositelnite-prilagatelni/",
+        "https://ibl.bas.bg/rbe/lang/bg/%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D0%BD/",
+        "https://ibl.bas.bg/pishi_pravilno/migrant-emigrant-ili-imigrant/",
+        "https://ibl.bas.bg/pishi_pravilno/za-neizletchimite-sledi/",
+        "https://ibl.bas.bg/pishi_pravilno/ne-vseki-protivnik-e-oponent/",
+        "https://ibl.bas.bg/pishi_pravilno/imate-li-ekspertiza/",
+        "https://ibl.bas.bg/pishi_pravilno/341/"
       ],
       "areas": [
         {
@@ -3024,6 +3245,70 @@
             "usage-v050-prefix-transfer"
           ],
           "count": 7
+        },
+        {
+          "label": "Често смесвани думи и пароними · 0.9",
+          "new_card_ids": [
+            "usage-v090-action-receipt",
+            "usage-v090-campaign-company",
+            "usage-v090-bohem",
+            "usage-v090-knowledge-acquaintance",
+            "usage-v090-metrology-weather",
+            "usage-v090-economical-economic",
+            "usage-v090-diplomatic-adjectives",
+            "usage-v090-migration-perspective",
+            "usage-v090-incurable-indelible"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/oshte-vednazh-za-paronimite-i-nepravilnata-im-upotreba/",
+            "https://ibl.bas.bg/pishi_pravilno/za-paronimite-v-otnovo/",
+            "https://ibl.bas.bg/pishi_pravilno/meteorologitchen-ili-metrologitchen/",
+            "https://ibl.bas.bg/pishi_pravilno/za-katchestvenite-i-otnositelnite-prilagatelni/",
+            "https://ibl.bas.bg/rbe/lang/bg/%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D0%BD/",
+            "https://ibl.bas.bg/pishi_pravilno/migrant-emigrant-ili-imigrant/",
+            "https://ibl.bas.bg/pishi_pravilno/za-neizletchimite-sledi/"
+          ],
+          "gaps": [
+            "Selected everyday and professional lexical contrasts; descriptive semantic guidance, not an exhaustive prescriptive dictionary or synonym list.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ],
+          "card_ids": [
+            "usage-v090-action-receipt",
+            "usage-v090-campaign-company",
+            "usage-v090-bohem",
+            "usage-v090-knowledge-acquaintance",
+            "usage-v090-metrology-weather",
+            "usage-v090-economical-economic",
+            "usage-v090-diplomatic-adjectives",
+            "usage-v090-migration-perspective",
+            "usage-v090-incurable-indelible"
+          ],
+          "count": 9
+        },
+        {
+          "label": "Съчетаемост, значението в контекста и допустими варианти · 0.9",
+          "new_card_ids": [
+            "usage-v090-opponent-contest",
+            "usage-v090-expertise-ambiguity",
+            "usage-v090-udava-otdava"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/ne-vseki-protivnik-e-oponent/",
+            "https://ibl.bas.bg/pishi_pravilno/imate-li-ekspertiza/",
+            "https://ibl.bas.bg/pishi_pravilno/341/"
+          ],
+          "gaps": [
+            "Selected register-sensitive terms and legitimate verbal alternatives; context/explicit usage source determine a decision.",
+            "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ],
+          "card_ids": [
+            "usage-v090-opponent-contest",
+            "usage-v090-expertise-ambiguity",
+            "usage-v090-udava-otdava"
+          ],
+          "count": 3
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -3097,9 +3382,11 @@
         "orth-v070-abbrev-name-context",
         "orth-v070-abbrev-geographic-context",
         "orth-v070-abbrev-number-context",
-        "orth-v070-abbrev-lexical-type"
+        "orth-v070-abbrev-lexical-type",
+        "usage-v090-month-abbreviation",
+        "usage-v090-acronym-derived-word"
       ],
-      "count": 65,
+      "count": 67,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "grammar": {
@@ -3212,9 +3499,11 @@
         "syntax-v060-predicative-adjective",
         "syntax-v060-clausal-content",
         "syntax-v060-relative-reference",
-        "syntax-v060-indirect-question"
+        "syntax-v060-indirect-question",
+        "usage-v090-leave-gender-register",
+        "usage-v090-female-consonant-vocative"
       ],
-      "count": 108,
+      "count": 110,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "punctuation": {
@@ -3463,9 +3752,16 @@
         "cap-v070-idiomatic-adjective",
         "cap-v070-lexicalized-acronym",
         "cap-v070-letter-start",
-        "cap-v070-ordinal-form-of-name"
+        "cap-v070-ordinal-form-of-name",
+        "cap-v090-period-versus-style",
+        "cap-v090-derived-region-name",
+        "cap-v090-music-terms",
+        "cap-v090-religious-sacred-name",
+        "cap-v090-divine-idiom",
+        "cap-v090-field-degree-context",
+        "cap-v090-formal-title-address"
       ],
-      "count": 38,
+      "count": 45,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "818": {
@@ -3508,9 +3804,16 @@
         "cap-v070-idiomatic-adjective",
         "cap-v070-lexicalized-acronym",
         "cap-v070-letter-start",
-        "cap-v070-ordinal-form-of-name"
+        "cap-v070-ordinal-form-of-name",
+        "cap-v090-period-versus-style",
+        "cap-v090-derived-region-name",
+        "cap-v090-music-terms",
+        "cap-v090-religious-sacred-name",
+        "cap-v090-divine-idiom",
+        "cap-v090-field-degree-context",
+        "cap-v090-formal-title-address"
       ],
-      "count": 38,
+      "count": 45,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "compounds": {
@@ -3632,9 +3935,20 @@
         "names-foreign-soft-ending",
         "names-foreign-vowel-length",
         "names-foreign-nasal",
-        "names-foreign-iotation"
+        "names-foreign-iotation",
+        "name-v090-established-translation",
+        "name-v090-russian-surname-ending",
+        "name-v090-classical-au-eu",
+        "name-v090-mac-surname",
+        "name-v090-english-possessive-apostrophe",
+        "name-v090-foreign-service-words-spacing",
+        "name-v090-foreign-plural-geography",
+        "name-v090-latin-geo-common-word",
+        "name-v090-latin-institution-translation",
+        "name-v090-bulgarski-variant",
+        "name-v090-ia-position"
       ],
-      "count": 13,
+      "count": 24,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "formatting": {
@@ -3806,11 +4120,23 @@
         "usage-v050-address-circulation",
         "usage-v050-epidemic",
         "usage-v050-innovation",
-        "usage-v050-prefix-transfer"
+        "usage-v050-prefix-transfer",
+        "usage-v090-action-receipt",
+        "usage-v090-campaign-company",
+        "usage-v090-bohem",
+        "usage-v090-knowledge-acquaintance",
+        "usage-v090-metrology-weather",
+        "usage-v090-economical-economic",
+        "usage-v090-diplomatic-adjectives",
+        "usage-v090-migration-perspective",
+        "usage-v090-incurable-indelible",
+        "usage-v090-opponent-contest",
+        "usage-v090-expertise-ambiguity",
+        "usage-v090-udava-otdava"
       ],
-      "count": 7,
+      "count": 19,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     }
   },
-  "unique_new_card_count": 124
+  "unique_new_card_count": 158
 }

@@ -4884,5 +4884,417 @@
     "url": "https://beron.mon.bg/rechnik/2901",
     "supporting_urls": [],
     "authority": "Original practical note informed by the linked official rule. Not source text or an exhaustive official rule."
+  },
+  {
+    "id": "name-v090-established-translation",
+    "title": "Кога познато чуждо географско име има две допустими български форми?",
+    "en": "Established translations and transcription alternatives for geographic names",
+    "group": "Имена / Транскрипция",
+    "body": "Ориентирай се по утвърденото българско название, а не само по изговора в изходния език. За някои географски обекти съществуват паралелно преведена и предадена по звучене форма. Това не е разрешение всяко чуждо име да се превежда буквално; за карта или документ сверявай конкретното название и значението му.",
+    "example": "В пътеписа авторката използва Огнена земя, а на друга карта същият архипелаг е означен като Тиера дел Фуего. И двете форми са допустими.",
+    "tags": "чуждо географско име традиционен превод транскрипция вариант екзоним Огнена земя Тиера дел Фуего geographic names alternative translation exonym",
+    "url": "https://beron.mon.bg/rechnik/710",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "name-v090-russian-surname-ending",
+    "title": "Защо руската фамилия на -ский не завършва на й в български запис?",
+    "en": "Traditional final й omission in Russian surnames",
+    "group": "Имена / Транскрипция",
+    "body": "При установеното българско предаване на руски фамилни имена крайната й се изпуска. Следи обаче дали работиш по български книжовен текст или възпроизвеждаш паспортното, библиографското или друго оригинално изписване на името. Във втория контекст не променяй цитирания оригинал.",
+    "example": "За книгата на Достоевский пишем на български „роман на Достоевски“. В оригинална руска библиографска бележка фамилията остава в оригинал.",
+    "tags": "руска фамилия -ский -ски крайна й Достоевски руски имена традиция транскрипция russian surnames final y omitted",
+    "url": "https://beron.mon.bg/rechnik/722",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "name-v090-classical-au-eu",
+    "title": "Какво става с au и eu в традиционно навлезли класически имена?",
+    "en": "Traditional ав and ев renderings in established classical names",
+    "group": "Имена / Транскрипция",
+    "body": "При някои трайно навлезли класически имена българският облик следва историческо писане: au и eu могат да съответстват на ав и ев. Не заменяй утвърдения класически облик по механичен модел от съвременен чужд език. Това е традиционен ограничен модел, не универсално правило за произношението на au и eu.",
+    "example": "Лекторът сравни математически труд на Евклид с описание на епохата на Август.",
+    "tags": "класически имена латински гръцки au eu ав ев традиционно име Евклид Август classical names conventional transliteration vowel combination",
+    "url": "https://beron.mon.bg/rechnik/722",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "name-v090-mac-surname",
+    "title": "Запазва ли се вътрешната главна буква след Мак в чужда фамилия?",
+    "en": "Mc/Mac surnames: one initial capital in Bulgarian",
+    "group": "Имена / Транскрипция",
+    "body": "При българско предаване на чужда фамилия, започваща с Мак, използвай една начална главна буква, независимо от английската графика с втора главна. В чуждоезиков документ или дословен цитат запази автентичното изписване.",
+    "example": "McDonald → Макдоналд. В англоезичен подпис запазваме McDonald.",
+    "tags": "Мак Mc Mac фамилия вътрешна главна буква Макдоналд транскрипция surname McDonald Scottish Irish internal capitals",
+    "url": "https://beron.mon.bg/rechnik/743",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "name-v090-english-possessive-apostrophe",
+    "title": "Апостроф от английското притежание или част от фамилното име?",
+    "en": "English possessive apostrophe versus surname apostrophe",
+    "group": "Имена / Транскрипция",
+    "body": "Различавай знак от самото собствено име и апострофа, който бележи английска притежателна форма. При транскрибиране на собствено название не пренасяй притежателния апостроф, но пази апострофа, който принадлежи на самата фамилия. При дословно преписване на английското име двата знака остават както са в оригинала.",
+    "example": "Каталогът посочва аукционната къща Кристис (Christie’s). / Авторката с фамилия O’Connor е цитирана в българския разказ като О’Конър.",
+    "tags": "английски апостроф притежателно s фамилия собствено име транскрипция possessive apostrophe surname name St James O Connor",
+    "url": "https://beron.mon.bg/rechnik/743",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "name-v090-foreign-service-words-spacing",
+    "title": "Какво става с чуждите дефиси около предлог в име на град?",
+    "en": "Spelling foreign names with function words and original hyphens",
+    "group": "Имена / Транскрипция",
+    "body": "Обикновено следвай структурните граници на чуждото собствено име. Когато свързваща съставка е самостоятелна служебна дума, при българско предаване раздели думите, дори оригиналът да ги свързва с дефиси. За испански съставни имена със съюза и се допуска и полуслят запис. Традиционният правопис на отделно име има предимство.",
+    "example": "На пътешественика му предстои престой в Екс ан Прованс (Aix-en-Provence). / За автора José Ortega y Gasset са допустими формите Хосе Ортега и Гасет и Хосе Ортега-и-Гасет.",
+    "tags": "чуждо име служебни думи предлог съюз и дефиси слято разделно френски испански hyphen foreign proper names parts function words Spanish y",
+    "url": "https://beron.mon.bg/rechnik/743",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "name-v090-foreign-plural-geography",
+    "title": "Предаване на чуждо географско име в множествено число",
+    "en": "Bulgarian plural ending in foreign geographic names",
+    "group": "Имена / Транскрипция",
+    "body": "Ако изходното географско име е граматически множествено число, българската установена форма може да има окончание -и, а не визуално възпроизведена чуждоезикова множественост. Сверявай конкретното установено име, защото това не е автоматичен алгоритъм за всяко географско название.",
+    "example": "Картата показва маршрута през Андите (Andes). / Делегацията отпътува за Сейшелите (Seychelles).",
+    "tags": "чуждо име множествено число географски имена окончание и Анди Сейшели foreign plural geographic name Bulgarian plural ending",
+    "url": "https://beron.mon.bg/rechnik/743",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "name-v090-latin-geo-common-word",
+    "title": "Когато географското име съдържа обща дума, превеждам ли я?",
+    "en": "Transliteration of a common noun inside a Bulgarian geographic name",
+    "group": "Имена / Транскрипция",
+    "body": "Разграничавай самото географско име от описателна дума, която само определя какъв е обектът. Ако нарицателната съставка е част от собственото име, при транслитерация тя остава част от буквения запис. Пази установените български главни букви и граници между думите; възможността за отделен превод на известно име е друг въпрос.",
+    "example": "По маршрутната табела Стара планина → Stara planina; условен пример с географското название Зелена долина → Zelena dolina. Втората дума е част от транслитерираното име.",
+    "tags": "българско географско име латиница транслитерация нарицателно съществително съставка име Стара планина capitalization geographic common noun transliteration",
+    "url": "https://beron.mon.bg/rechnik/780",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "name-v090-latin-institution-translation",
+    "title": "Транслитерация на място, но превод на название на учреждение",
+    "en": "Translate Bulgarian institution names versus transliterate place names",
+    "group": "Имена / Транскрипция",
+    "body": "При подготвяне на чуждоезиков текст различавай идентификаторите на български географски обекти от наименованията на учреждения, паметници и други назовани обекти, за които се използва превод. За конкретна институция провери официално установеното ѝ чуждоезиково название, вместо да съчиняваш такова. Този избор не заменя паспортни и регистрационни правила.",
+    "example": "В англоезичен туристически текст: Регионален исторически музей – Пловдив → Regional History Museum – Plovdiv. Името на града се предава с буквеното съответствие, а името на музея с английски думи.",
+    "tags": "български имена институция музей превод английски латиница град транслитерация учреждение school museum name translation place romanization",
+    "url": "https://beron.mon.bg/rechnik/780",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v090-period-versus-style",
+    "title": "Романтизъм като епоха и романтизъм като стил",
+    "en": "Cultural period versus artistic movement capitalization",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Когато Романтизъм е установено собствено название на културно-историческия период, то започва с главна буква. При назоваване на художествен стил, характерна естетика или преносно качество романтизъм е нарицателно. Същото разграничение между конкретна епоха и обикновено значение се среща и при други названия.",
+    "example": "Лекцията проследява европейския Романтизъм. / Композиторът съчетава черти на романтизма с по-нови тенденции. / След ремонта кварталът преживя възраждане.",
+    "tags": "културно исторически период Романтизъм романтизъм Възраждане възраждане стил епоха historical cultural period artistic movement capital letters",
+    "url": "https://beron.mon.bg/rechnik/888",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1000"
+    ]
+  },
+  {
+    "id": "cap-v090-derived-region-name",
+    "title": "Съществително за област на -ско или прилагателно пред предмет?",
+    "en": "Regional names in -ско versus descriptive adjectives",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "При название на област, образувано от географско име, формата може да бъде собствено име, въпреки че прилича на прилагателно от среден род. Когато същата основа описва предмет или явление, а не назовава област, използвай малка буква.",
+    "example": "Изследвахме местни обичаи в Ловешко. / Опитахме ловешко сирене. / Следващия месец ще посетим Пазарджишко.",
+    "tags": "географска област район на -ско Ловешко ловешко Пазарджишко прилагателно regional name derived adjectival noun name capitalization",
+    "url": "https://beron.mon.bg/rechnik/894",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v090-music-terms",
+    "title": "Музикален термин или име на произведение?",
+    "en": "Lowercase music terms versus work titles",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Названието на темпо, музикална форма или част от произведение в обикновено описание функционира като нарицателно. Избери малка буква; в конкретно заглавие или в началото на изречение действат съответните правила за заглавие и изречение.",
+    "example": "На репетицията диригентът поиска по-плавно адажио. / След паузата оркестърът изпълни едно рондо. / В програмата е записано заглавието „Рондо за струнни“.",
+    "tags": "музикални термини темпо форма адажио рондо нарицателно заглавие music terminology adagio rondo musical form tempo capital letters",
+    "url": "https://beron.mon.bg/rechnik/1004",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "cap-v090-religious-sacred-name",
+    "title": "Религиозна общност, но собствено име на свещен текст",
+    "en": "Religious groups and sacred text titles",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Религии, етнически или племенни общности и членовете им се назовават с обикновени думи, без автоматична главна буква или кавички. Името на свещена книга е собствено име; за съставното название не изписвай всяка нарицателна дума с главна буква. Различавай и действителна титла от част на установено собствено име.",
+    "example": "Четохме за традициите на будистите. / Изследването сравнява Корана и Новия завет.",
+    "tags": "население религиозна принадлежност будисти племена свещен текст книга Коран Нов завет етноси religious group sacred scripture names capitalization",
+    "url": "https://beron.mon.bg/rechnik/992",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/2074",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/293"
+    ]
+  },
+  {
+    "id": "cap-v090-divine-idiom",
+    "title": "Бог в религиозен текст и бог в устойчив възглас",
+    "en": "Divine-name capitalization versus fixed idiom",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "В религиозен текст думите за Бог и прилагателните с непосредствена препратка към него се пишат с главна буква в съответния смисъл. При устойчиво възклицание от типа за бога думата вече не изпълнява същата собственоименна функция и започва с малка буква. Не разпростирай стилистичната главна на общи религиозни названия.",
+    "example": "В молитвата се споменава Божията милост. / Моля те, за бога, затвори прозореца!",
+    "tags": "Бог Господ Божие за бога фразеологичен израз религиозна употреба divine names God fixed idioms capitalization",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/1679",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-svrzani-s-religiite-8/2177"
+    ]
+  },
+  {
+    "id": "cap-v090-field-degree-context",
+    "title": "Степен в кавички и специалност с официално име",
+    "en": "Academic subject, named degree programme, and degree label",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Кавичките около названието на степента не го правят собствено име: магистър, бакалавър и доктор се изписват с малка буква и при такъв запис. Само когато специалност е въведена като конкретно официално наименование, може да стои като собствено име в кавички. Името на предмета или направлението без такава функция остава с малка буква.",
+    "example": "Учи софтуерно инженерство и взема изпит по математика. / Кандидатства за специалност „Софтуерно инженерство“. / Придоби образователно-квалификационна степен „магистър“.",
+    "tags": "учебен предмет специалност професионално направление степен магистър бакалавър доктор кавички academic field programme degree title capitalization",
+    "url": "https://beron.mon.bg/rechnik/1036",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1315"
+    ]
+  },
+  {
+    "id": "cap-v090-formal-title-address",
+    "title": "Проф. пред фамилия или Професор без име в пряко обръщение?",
+    "en": "Formal title capitalization when addressing an office holder",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Главната буква при уважително адресиране или пряко обръщение към носител на титла, длъжност или звание се използва, когато няма придружаващо собствено име. При званието пред фамилия и при обичайната повествователна употреба запази малката буква; съкратеният запис следва същото разграничение.",
+    "example": "Уважаема проф. Маринова,\nМоля за мнението Ви.\n\nУважаема г-жо Професор,\nМоля за мнението Ви.\n\nВ разказ: професор Маринова отвори папката.",
+    "tags": "проф. професор длъжност титла обръщение адресиране собствено име фамилия главна буква title salutation formal address abbreviation professor",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+    "authority": "Original practical note informed by the linked primary reference. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/2162"
+    ]
+  },
+  {
+    "id": "name-v090-bulgarski-variant",
+    "title": "Български или Bulgarski: кога и двата латински записа са допустими?",
+    "en": "Balgarski and Bulgarski variants in an established proper-name expression",
+    "group": "Имена / Транскрипция",
+    "body": "Буквеното съответствие за ъ обикновено е a. Има изрично допуснато двойно предаване на прилагателното български, когато то е част от словосъчетание, употребено като собствено име: вариант с a и вариант с u. Това не е общо разрешение всички букви ъ да се предават като u. Локалният помощник може да покаже редовния вариант, без да изброява автоматично тези именни варианти.",
+    "example": "При условно собствено название „Български звън“ двата възможни записа са Balgarski zvan и Bulgarski zvan. Обикновена дума: звън → zvan, не zvun по общия модел.",
+    "tags": "български balgarski bulgarski собствено име вариант латиница транслитерация ъ Bulgarian adjective proper name transliteration alternative allowed",
+    "url": "https://beron.mon.bg/rechnik/780",
+    "authority": "Original practical note informed by the linked official rule; not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "name-v090-ia-position",
+    "title": "Вътрешно и крайно -ия при българско име на латиница",
+    "en": "Position-sensitive -ия: iya inside a name, ia at the end",
+    "group": "Имена / Транскрипция",
+    "body": "При буквено предаване на българско собствено име различавай позицията на ия. Ако съчетанието е вътре в името, записът отразява и y между i и a; ако то е краят на името, установеният запис е ia без y. Не прилагай този модел за проверка на чужд паспорт или за чуждоезиково предаване обратно към кирилица.",
+    "example": "При системната транслитерация: Сияна → Siyana; Сия → Sia. В първия случай ия е вътрешна част, във втория завършва името.",
+    "tags": "ия iya ia вътре край на собствено име лични имена латиница transliteration position -iya -ia Bulgaria name ending",
+    "url": "https://beron.mon.bg/rechnik/780",
+    "authority": "Original practical note informed by the linked official rule; not the source text or an exhaustive official rule."
+  },
+  {
+    "id": "usage-v090-action-receipt",
+    "title": "Постъпка или постъпление?",
+    "en": "Action versus receipt/inflow",
+    "group": "Лексика / Пароними",
+    "body": "Когато говориш за извършено действие, за което оценяваш поведението на някого, думата е постъпка. Когато назоваваш получени средства или друго постъпило количество, подходящо е постъпление. Двете думи не са свободно взаимозаменяеми.",
+    "example": "Тя му прости необмислената постъпка. Счетоводителят проследи паричните постъпления за седмицата.",
+    "tags": "постъпка постъпление действие приходи пари пароними action behavior receipt inflow financial",
+    "url": "https://ibl.bas.bg/pishi_pravilno/oshte-vednazh-za-paronimite-i-nepravilnata-im-upotreba/",
+    "authority": "Original descriptive usage guidance informed by the linked primary linguistic reference. Not an exhaustive dictionary entry or categorical norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-campaign-company",
+    "title": "Кампания или компания?",
+    "en": "Campaign versus company",
+    "group": "Лексика / Пароними",
+    "body": "За организирана дейност с конкретна цел употребявай кампания. Компания може да назовава дружество или група хора, които прекарват време заедно. Една компания може да организира няколко кампании; смесването на началните гласни променя названието.",
+    "example": "Малката компания подготви рекламна кампания за новите си продукти. Приятната компания остана до късно.",
+    "tags": "кампания компания фирма дружество рекламна акция приятели campaign company paronyms vocabulary",
+    "url": "https://ibl.bas.bg/pishi_pravilno/oshte-vednazh-za-paronimite-i-nepravilnata-im-upotreba/",
+    "authority": "Original descriptive usage guidance informed by the linked primary linguistic reference. Not an exhaustive dictionary entry or categorical norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-bohem",
+    "title": "Бохем, бохема и Бохемия: човек, среда или област?",
+    "en": "Bohemian person, bohemian milieu and Bohemia",
+    "group": "Лексика / Пароними",
+    "body": "Бохем назовава човек, свързан с безгрижния, често артистичен начин на живот. Когато група такива хора се назовава като общност, обичайното название е бохема. Бохемия е собствено географско име. В по-стари речници бохема се среща и като название на човек; не обобщавай извън конкретния смисъл.",
+    "example": "В кафенето се събираше местната бохема. Писателят беше известен бохем. След това групата отпътува към историческата област Бохемия.",
+    "tags": "бохем бохема бохемия артисти артистична среда човек област Bohemian bohemia artistic milieu paronyms",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-paronimite-v-otnovo/",
+    "authority": "Original descriptive usage guidance informed by the linked primary linguistic reference. Not an exhaustive dictionary entry or categorical norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-knowledge-acquaintance",
+    "title": "Познания или познанства?",
+    "en": "Knowledge versus acquaintances",
+    "group": "Лексика / Пароними",
+    "body": "Назовавай усвоените знания за определена област с познания. Ако имаш предвид хората, с които си установил личен контакт, или самите отношения с тях, става дума за познанства.",
+    "example": "Новата преподавателка има задълбочени познания по физика. На конференцията тя създаде полезни познанства.",
+    "tags": "познание познания познанство познанства знание контакти knowledge expertise acquaintance paronyms",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-paronimite-v-otnovo/",
+    "authority": "Original descriptive usage guidance informed by the linked primary linguistic reference. Not an exhaustive dictionary entry or categorical norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-metrology-weather",
+    "title": "Метеорологичен или метрологичен?",
+    "en": "Meteorological versus metrological",
+    "group": "Лексика / Пароними",
+    "body": "При описание на атмосферата и времето избирай метеорологичен. Когато предметът е точността, методите или единиците на измерване, става дума за метрология и съответно метрологичен. Един измервателен уред за времето може да е предмет и на двете дейности; разгледай какво се твърди за него.",
+    "example": "Полетът беше отменен поради метеорологични причини. Уредите на завода преминаха метрологично изпитване.",
+    "tags": "метеорологичен метрологичен прогноза време измерване калибриране meteorology metrology weather measurement paronyms",
+    "url": "https://ibl.bas.bg/pishi_pravilno/meteorologitchen-ili-metrologitchen/",
+    "authority": "Original descriptive usage guidance informed by the linked primary linguistic reference. Not an exhaustive dictionary entry or categorical norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-economical-economic",
+    "title": "Икономичен или икономически?",
+    "en": "Economical versus economic",
+    "group": "Лексика / Пароними",
+    "body": "Икономичен е полезно прилагателно, когато предметът използва по-малко ресурси. Икономически назовава връзка с икономиката или стопанската дейност. Проверката дали може да сравняваш степени на пестеливост помага, но не превръщай окончанията -ичен и -ически в универсални правила за всички думи.",
+    "example": "Избрахме икономичен отоплител. Изследването анализира икономическите последици от промяната.",
+    "tags": "икономичен икономически пестелив стопански разход икономика economic economical frugal adjective distinction",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-katchestvenite-i-otnositelnite-prilagatelni/",
+    "authority": "Original descriptive usage guidance informed by the linked primary linguistic reference. Not an exhaustive dictionary entry or categorical norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-diplomatic-adjectives",
+    "title": "Дипломатичен тон или дипломатически документ?",
+    "en": "Tactful versus diplomatic-institutional",
+    "group": "Лексика / Пароними",
+    "body": "За деликатно поведение или умел начин на общуване често е по-подходящо дипломатичен. За институции, процедури и официални отношения в дипломацията употребата дипломатически е естествена. В отделни значения речниковата употреба се припокрива; не отхвърляй механично всяко застъпване.",
+    "example": "С дипломатичен отговор тя избегна спор. Делегацията представи дипломатическите си документи.",
+    "tags": "дипломатичен дипломатически такт деликатен дипломация diplomatic tactful institutional diplomacy",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-katchestvenite-i-otnositelnite-prilagatelni/",
+    "authority": "Original descriptive usage guidance informed by the linked primary linguistic reference. Not an exhaustive dictionary entry or categorical norm.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/rbe/lang/bg/%D0%B4%D0%B8%D0%BF%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D0%BD/"
+    ]
+  },
+  {
+    "id": "usage-v090-migration-perspective",
+    "title": "Мигрант, емигрант или имигрант?",
+    "en": "Migrant, emigrant and immigrant from different perspectives",
+    "group": "Лексика / Пароними",
+    "body": "Мигрант е по-общото название за човек, който се преселва. Когато разглеждаш трайното напускане на родината, става дума за емиграция; от гледна точка на държавата, където човекът се установява, говориш за имиграция. Това са лексикални перспективи, не заключение за правния статут на човека.",
+    "example": "Човек, който се установява трайно в Испания след напускане на България, може да бъде наречен емигрант от България и имигрант в Испания.",
+    "tags": "мигрант емигрант имигрант преселване държава посока migrant emigrant immigrant emigration immigration",
+    "url": "https://ibl.bas.bg/pishi_pravilno/migrant-emigrant-ili-imigrant/",
+    "authority": "Original descriptive usage guidance informed by the linked primary linguistic reference. Not an exhaustive dictionary entry or categorical norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-incurable-indelible",
+    "title": "Неизлечим или неизличим?",
+    "en": "Incurable versus indelible",
+    "group": "Лексика / Пароними",
+    "body": "Ако в контекста думата означава невъзможност за лечение, избирай неизлечим. Ако става дума за нещо, което не може да бъде премахнато, изтрито или забравено, употребявай неизличим. Сродните глаголи лекувам и изличавам показват смисловата разлика.",
+    "example": "Лекарите обсъдиха неизлечимото му заболяване. Пътешествието остави неизличим отпечатък в паметта ѝ.",
+    "tags": "неизлечим неизличим незаличим болест следа спомен incurable indelible ineradicable paronym",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-neizletchimite-sledi/",
+    "authority": "Original descriptive usage guidance informed by the linked primary linguistic reference. Not an exhaustive dictionary entry or categorical norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-opponent-contest",
+    "title": "Опонент, съперник и противник: кога кое е по-точно?",
+    "en": "Debate opponent versus competitor or adversary",
+    "group": "Лексика / Съчетаемост и значение",
+    "body": "Опонент е особено подходящо название при спор с аргументи. За съревнование или физическо противоборство съперник и противник са по-широки и често по-точни. ИБЕ отбелязва и разширена съвременна употреба на опонент; разглеждай разграничението като препоръка за яснота, а не правописна забрана.",
+    "example": "На обществения дебат тя отговори на своя опонент. В тенис турнира двамата съперници се срещнаха на финала.",
+    "tags": "опонент съперник противник спор дебат състезание opponent competitor rival debate lexical choice",
+    "url": "https://ibl.bas.bg/pishi_pravilno/ne-vseki-protivnik-e-oponent/",
+    "authority": "Original descriptive usage guidance informed by the linked primary linguistic reference. Not an exhaustive dictionary entry or categorical norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-expertise-ambiguity",
+    "title": "Експертиза, експертна оценка или професионален опит?",
+    "en": "Expert assessment versus expertise as skill",
+    "group": "Лексика / Съчетаемост и значение",
+    "body": "Традиционното значение на експертиза е специализирано изследване или оценка. Под влияние на английското expertise се среща употреба за знания и професионален опит. Ако пишеш документ, в който тези две значения биха били объркани, назови конкретно оценката или компетентността. Това е препоръка за точност, не забрана на всяка съвременна употреба.",
+    "example": "Лабораторията извърши експертиза на пробите. Екипът има значителен професионален опит с измервателна техника.",
+    "tags": "експертиза ekspertiza експертност оценка специалист опит компетентност expertise expert assessment false friend ambiguity",
+    "url": "https://ibl.bas.bg/pishi_pravilno/imate-li-ekspertiza/",
+    "authority": "Original descriptive usage guidance informed by the linked primary linguistic reference. Not an exhaustive dictionary entry or categorical norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-udava-otdava",
+    "title": "Удава ми се или отдава ми се: допустими ли са и двете?",
+    "en": "Both удава ми се and отдава ми се for aptitude or opportunity",
+    "group": "Лексика / Съчетаемост и значение",
+    "body": "При способност за нещо, успешен резултат или възможност са допустими и удава ми се, и отдава ми се. Тези изрази имат кратко дателно местоимение и форма в трето лице. Различавай ги от отдаване на внимание, приписване на причина или посвещаване на занимание, където думите не са взаимозаменяеми.",
+    "example": "Математиката ми се удава / отдава. Отдаваме успеха на добрата подготовка.",
+    "tags": "удава ми се отдава ми се отдавам се способност успявам синоними aptitude opportunity get a chance devote attribute variant",
+    "url": "https://ibl.bas.bg/pishi_pravilno/341/",
+    "authority": "Original practical note informed by the linked IBE language consultation explicitly recognizing both alternatives in the specified senses. Not an exhaustive dictionary entry.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-leave-gender-register",
+    "title": "Отпуск или отпуска в молба за работа?",
+    "en": "Formal leave request versus colloquial gender variant",
+    "group": "Граматика / Род и съкращения",
+    "body": "В неутрален или официален документ използвай мъжкия род отпуск. Самостоятелната дума отпуска като женски род е разговорна. Формата отпуска обаче може да се срещне и като правилен кратък член на мъжкото съществително, когато конструкцията изисква определеност.",
+    "example": "Подадох молба за отпуск. Уточнихме датите на отпуска. „Една отпуска“ е разговорна употреба.",
+    "tags": "отпуск отпуска отпускът молба за отпуск род разговорно leave vacation formal request short definite article",
+    "url": "https://ibl.bas.bg/pishi_pravilno/molba-za-otpusk-ili-molba-za-otpuska/",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-female-consonant-vocative",
+    "title": "Женско име на съгласна: трябва ли звателно окончание?",
+    "en": "No separate vocative for feminine nouns ending in a consonant",
+    "group": "Граматика / Звателни форми",
+    "body": "При женски съществителни, чиято основна форма завършва на съгласна, не образувай специално звателно окончание по аналогия с други имена. Това важи и при пряко обръщение към човек с такова име. Запетаята отбелязва функцията на обръщението независимо от липсата на отделна словоформа.",
+    "example": "Любов, ще дойдеш ли на срещата? В поетичен текст: Есен, донеси ни злато!",
+    "tags": "женски род съгласна звателна форма обръщение Любов Есен feminine consonant ending no vocative direct address",
+    "url": "https://beron.mon.bg/rechnik/448",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v090-month-abbreviation",
+    "title": "Как да съкратя название на месец, без да добавям излишна точка?",
+    "en": "Month-name abbreviations versus unchanged short month names",
+    "group": "Правопис / Съкращения и ударение",
+    "body": "При обичайно графично съкращаване започни с началните букви, завърши съкратената част със съгласна и отбележи, че думата е съкратена. ИБЕ препоръчва да не скъсяваш кратко название като март или юни, ако само заменяш последната буква с точка и не спестяваш място. Това е практическо следване на общото правило; в отделни графични оформления са възможни и означения без точки.",
+    "example": "В текст: 8 ян., 12 апр., но 8 март и 12 юни. В нормално изречение може да изписваш всички месеци изцяло.",
+    "tags": "месеци съкращаване ян апр март юни точка месец графично month abbreviation Jan Apr March June typography",
+    "url": "https://ibl.bas.bg/pishi_pravilno/ima-li-ofitsialno-pravilo-za-sakrateni-imena-na-mesetsite-na-balgarski/",
+    "authority": "Original practical recommendation informed by the linked IBE language consultation and the general official abbreviation rules. Not a separate mandatory month-format standard.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1807"
+    ]
+  },
+  {
+    "id": "usage-v090-acronym-derived-word",
+    "title": "Наставка след абревиатура: кога получаваме една нова дума?",
+    "en": "Spell lexical words derived from acronyms as words",
+    "group": "Правопис / Съкращения и ударение",
+    "body": "Когато от абревиатура се образува утвърдена обикновена дума с наставка, изписвай новата дума с кирилица, малки букви и без вътрешен дефис. При буквено произношение основата може да отразява изговора на буквите. Това не е правило за всеки технически идентификатор, към който се добавя означение; при разговорни производни прецени и регистъра.",
+    "example": "В коментара журналистът нарече героя натовец, а не НАТО-вец. Във формален текст може да предпочете съответното пълно неутрално название.",
+    "tags": "абревиатура наставка производна дума натовец ДДС букви малки дефис acronym derived word suffix lowercase spelling",
+    "url": "https://ibl.bas.bg/pishi_pravilno/kak-se-pishat-dumite-obrazuvani-ot-abreviaturi/",
+    "authority": "Original practical note informed by the linked normative source. Not the source text or an exhaustive official rule.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1910"
+    ]
   }
 ]

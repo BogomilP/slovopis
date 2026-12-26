@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.8.0
+# Versioned agent integration • v0.9.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -110,9 +110,9 @@ Once the separate verified E5 pack and local Python runtime are installed, the e
 
 ### Additional 0.5.0 examples
 
-- `bg_coverage {"query":"usage"}` returns the exact lexical usage group’s independently written areas and known limitations; `bg_section {"query":"usage"}` returns its seven linked cards. Exact supporting-source URLs resolve alongside primary card URLs.
+- `bg_coverage {"query":"usage"}` returns the exact lexical usage group’s independently written areas and known limitations; `bg_section {"query":"usage"}` returns its 19 linked cards. Exact supporting-source URLs resolve alongside primary card URLs.
 - `bg_iate_terms {"query":"renewable energy"}`: historical 2019 bilingual literal terminology and raw reliability/status/type; each concept remains separate. Do not replace current official terminology automatically.
-- Existing `bg_ask` optional explicit model pack must match the current 0.8.0 canonical vectors; use the separately verified vector update to copy immutable old weights into a new versioned directory. Do not hot-swap another agent’s runtime.
+- Existing `bg_ask` optional explicit model pack must match the current 0.9.0 canonical vectors; use the separately verified vector update to copy immutable old weights into a new versioned directory. Do not hot-swap another agent’s runtime.
 
 ### Additional 0.6.0 valency example
 
@@ -125,3 +125,7 @@ Once the separate verified E5 pack and local Python runtime are installed, the e
 ### 0.8.0 source and writing additions
 
 The previous local interfaces are unchanged (22 read-only tools); 28 practical compound/separate-writing and punctuation cards add precise primary references. `bg_beron_coverage` now exposes `previous_edition`, `previous_metrics` and per-area previous deltas while preserving the original v0.6 baseline fields. The human audit compares the immediately prior release. Existing read-only clients can continue unchanged. Candidate ranking/fusion is the same implementation; the new corpus can alter rankings, so inspect alternatives.
+
+### 0.9.0 names and lexical-usage expansion
+
+The same 22 read-only tools remain. `bg_section {"query":"780"}` includes the source-linked proper-name transliteration notes, including exceptional accepted name forms and internal/final letter sequences. `bg_section {"query":"names"}` returns the 24-card names scope; `bg_section {"query":"usage"}` its 19 linked cards. Use `bg_ask` or `bg_section` for context-specific distinctions, not automatic replacements. A transliteration rule does not verify a person's document name. Some lexical labels and abbreviation recommendations are usage guidance rather than a blanket mandatory spelling rule. Existing model packs need the edition-bound vector update; keep the old client and pack untouched until its maintainer independently tests the new release.

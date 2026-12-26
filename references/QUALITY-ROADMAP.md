@@ -1,4 +1,4 @@
-# Quality and completeness roadmap — v0.8.0
+# Quality and completeness roadmap — v0.9.0
 
 Slovopis is an independent, offline Bulgarian language reference. It is not a copy of the complete official БЕРОН rulebook, a complete dictionary of Bulgarian, or an automatic proofreader. More source rows and overlapping notes are not evidence of normative correctness. v0.6.0 adds real descriptive valency frames with raw source provenance and bounded syntax guidance, not a grammar parser or automatic corrector. Independently validate any future correction/stress aid separately; it is deliberately not included in this stable release.
 
@@ -21,3 +21,7 @@ The dated v0.7 audit compares structured source URLs to the 339 distinct public 
 ## 0.8.0 quality-controlled writing expansion
 
 Selected compound/separate and punctuation distinctions add 28 original cards; 228/339 citation IDs, 224/321 content-bearing and 208/266 leaf links. Compound citation breadth is 33/65 and punctuation 52/78. The new [development-only experiment report](RETRIEVAL-DEV-v080.json) documents unsuccessful ranking variants that were deliberately excluded. Fresh and repeated independent fixtures are separately reported; do not infer factual correctness or universal search improvement. Further high-value work includes foreign names and transliteration contexts, remaining specific compound/punctuation choices and independently validated editing cases; official exhaustive data require authorized acquisition.
+
+## 0.9.0 writing and validation milestone
+
+34 further source-reviewed notes bring the corpus to 456 original cards; 238/339 cited IDs, 234/321 content-bearing and 218/266 leaves. Existing note IDs, source data and search implementation are unchanged. The independently preregistered review of the **same 118** BulMMLU rows adds one directly and one partially supported item. Current direct top-five counts are 25/26 deterministic and 20/26 fused; the partial target is retrieved for only 2/58 items by both. Repeated historical results include regressions. These are retrieval and evidence metrics, not proofreading or answer accuracy. Remaining priority gaps include precise compound/separate choices (33/65 cited), capitalization (42/62), nuanced punctuation (52/78), the full official lexicon, source-specific exception notes, and expert validation of actual edits. Do not equate any source-link count with comprehensive rule coverage; prefer linguistically verified distinct examples and uncertainty labels over more releases.

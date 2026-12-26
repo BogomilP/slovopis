@@ -38,3 +38,5 @@ The actual dated [aggregate audit](references/BERON-COVERAGE.json) and local [hu
 ## v0.8.0 targeted citation update
 
 The [current aggregate snapshot](references/BERON-COVERAGE.json) gives 228/339 cited navigation IDs (+24), 224/321 content-bearing and 208/266 leaf citations. Compound/separate writing now has 33/65 IDs cited and punctuation 52/78. Foreign-name handling, selected capitalization distinctions and further compound/punctuation depth remain worthwhile areas, but reference breadth is not extracted text, normative completeness, or accuracy. The full official dataset is a separate permission/export question.
+
+**v0.9.0:** 34 new independently authored, source-checked cards on names, capitals, abbreviation and usage; 456 total and 238/339 citation IDs, not extraction. Independent licensed benchmark source coverage remains incomplete. No new corpus or official reuse grant was discovered through this milestone. Next acquisitions should address demonstrated authority and linguistic gaps, rather than duplicate data to grow counts.

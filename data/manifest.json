@@ -9,13 +9,13 @@
     "wiktionary_ipa_records": 52130,
     "wiktionary_headword_strings": 56049,
     "reverse_surface_keys": 220214,
-    "original_cards": 422,
+    "original_cards": 456,
     "topic_map_entries": 31,
     "formatting_scope_cards": 73,
     "formatting_new_cards": 64,
     "formatting_direct_link_pages": 30,
     "formatting_additional_child_pages": 5,
-    "general_new_cards": 124,
+    "general_new_cards": 158,
     "language_scope_groups": 8
   },
   "official_beron_full_pages_offline": 0,
@@ -23,7 +23,7 @@
   "unimorph_raw_sha256": "bccdd8b4e279e1aa75c8c4667711270289fe15cf6b3c7ecde244a04eca126727",
   "unimorph_commit": "b60b78dbf1d65867419a260e91ca213dc355c2f3",
   "authority": "Open third-party lexical evidence + original usage notes. Not an official БЕРОН mirror.",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "supplements_manifest": "data/supplements/manifest.json",
   "supplements": {
     "libreoffice-bg": {
@@ -134,14 +134,14 @@
   "language_coverage_manifest": "references/LANGUAGE-COVERAGE.json",
   "language_scopes": {
     "orthography": {
-      "cards": 65,
-      "new_cards": 13,
-      "reference_urls": 52
+      "cards": 67,
+      "new_cards": 15,
+      "reference_urls": 54
     },
     "grammar": {
-      "cards": 108,
-      "new_cards": 58,
-      "reference_urls": 105
+      "cards": 110,
+      "new_cards": 60,
+      "reference_urls": 107
     },
     "punctuation": {
       "cards": 96,
@@ -149,9 +149,9 @@
       "reference_urls": 76
     },
     "capitalization": {
-      "cards": 38,
-      "new_cards": 14,
-      "reference_urls": 38
+      "cards": 45,
+      "new_cards": 21,
+      "reference_urls": 50
     },
     "compounds": {
       "cards": 45,
@@ -159,9 +159,9 @@
       "reference_urls": 43
     },
     "names": {
-      "cards": 13,
-      "new_cards": 0,
-      "reference_urls": 6
+      "cards": 24,
+      "new_cards": 11,
+      "reference_urls": 10
     },
     "formatting": {
       "cards": 73,
@@ -169,9 +169,9 @@
       "reference_urls": 32
     },
     "usage": {
-      "cards": 7,
-      "new_cards": 7,
-      "reference_urls": 13
+      "cards": 19,
+      "new_cards": 19,
+      "reference_urls": 23
     }
   }
 }

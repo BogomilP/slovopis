@@ -1,13 +1,13 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "checked_date": "2026-12-26",
   "unit_and_protocol_tests": {
-    "total": 93,
-    "passed_with_verified_optional_inputs": 93,
+    "total": 96,
+    "passed_with_verified_optional_inputs": 96,
     "failed": 0,
     "skipped_optional_inputs": 0,
     "base_expected_optional_skips": 6,
-    "duration_seconds_all": 73.322,
+    "duration_seconds_all": 76.518,
     "command": "python -B -m unittest discover -s tests -p test_*.py -v",
     "scope": "Cloud Linux x86-64; no network or paid inference; separately supplied optional verified local model, BVFL source ZIP and IATE/BulSemCor source rebuilds."
   },
@@ -17,7 +17,7 @@
     "existing_valency": 32,
     "total_passed": 80,
     "total_checks": 80,
-    "deterministic_browser_rankings_agree_with_actual_local_backend": 152,
+    "deterministic_browser_rankings_agree_with_actual_local_backend": 195,
     "prior_lexicon_modes": 11,
     "valency_full_row_and_tree_parity_cases": 13,
     "network_requests": 0,
@@ -25,17 +25,17 @@
     "javascript_errors": 0,
     "narrow_px": 384,
     "report_sha256": {
-      "V080-AUDIT-BROWSER-ACCEPTANCE.json": "00b8203cba22d40b49bd2459828318a929447df445bb2cdcb97b6fef9aeec449",
-      "V080-BROWSER-CORE-ACCEPTANCE.json": "f47cae933ed99a0733107dcce8f2160d426453fde27de62d7146ad3775cbe917",
-      "V080-BROWSER-VALENCY-REGRESSION.json": "cd115fced7612c17a47c9e84f0c8281b04dbc45871f94222109b696e2e1ad094"
+      "V090-AUDIT-BROWSER-ACCEPTANCE.json": "fa5dd160133da366f3dd5a6d2f3c55fd3b17947e9a5d8a148358ba3bc053eeac",
+      "V090-BROWSER-CORE-ACCEPTANCE.json": "1adb5e7d1c2fa615cb071ec1c06b2b59d1c7bae2288f3a24819a8c6c6fbaae74",
+      "V090-BROWSER-VALENCY-REGRESSION.json": "cd115fced7612c17a47c9e84f0c8281b04dbc45871f94222109b696e2e1ad094"
     }
   },
   "pdf": {
-    "pages": 203,
-    "link_annotations": 570,
-    "distinct_uris": 362,
-    "all_card_ids_and_same_page_main_and_supporting_urls_verified": 422,
-    "audit_page": 195,
+    "pages": 220,
+    "link_annotations": 613,
+    "distinct_uris": 392,
+    "all_card_ids_and_same_page_main_and_supporting_urls_verified": 456,
+    "audit_page": 212,
     "out_of_bounds_spans_or_links": 0,
     "embedded_notices": [
       "DejaVu-notice.txt",
@@ -45,41 +45,45 @@
     "visual_inspection": [
       "cover",
       "audit page",
-      "new compound and punctuation cards"
+      "new names and usage cards"
     ],
-    "bytes": 815372,
-    "sha256": "fa12e849ef5bb44d9814b8268af8f8e51a468a0458edb6c0710121fb709a97b9"
+    "bytes": 876327,
+    "sha256": "ab1ad4845716a883e25f31e0dbd21488ad73024f7967bed8806b407a43abbe1a"
   },
   "source_validation": {
-    "status": "nine source supplements and all lexical shards unchanged from v0.7.0; 41 manifest-listed files verified",
+    "status": "all nine source supplements and all lexical shards unchanged from v0.8.0; 41 manifest-listed files verified",
     "sources": 9,
     "manifest_files_verified": 41,
-    "prior_cards_394_exact": true,
-    "prior_cards_sha256": "c2cc90a260a3e7f5a25b774d42d1b24f2a3161d14309003e0d8587887d46116e",
-    "total_independent_cards": 422,
-    "new_cards": 28,
-    "compound_cards_added": 14,
-    "punctuation_cards_added": 14,
+    "prior_cards_422_exact": true,
+    "prior_cards_sha256": "76dd57f1b652bdeacf5c7ea961e5833b8fb7526125d6bf62845118c4fa0d6ef0",
+    "total_independent_cards": 456,
+    "new_cards": 34,
+    "new_id_groups": {
+      "name-v090": 11,
+      "cap-v090": 7,
+      "usage-v090": 16
+    },
     "scope_counts": {
-      "orthography": 65,
-      "capitalization": 38,
-      "grammar": 108,
+      "orthography": 67,
+      "capitalization": 45,
+      "grammar": 110,
       "punctuation": 96,
       "compounds": 45,
-      "names": 13,
+      "names": 24,
       "formatting": 73,
-      "usage": 7
+      "usage": 19
     },
     "topic_pointers": 31,
     "lexical_source_license_unchanged": true,
     "official_full_rule_pages_offline": 0,
-    "full_official_dictionary_export_offline": false
+    "full_official_dictionary_export_offline": false,
+    "prior_historical_snapshots_exact": true
   },
   "official_navigation_citation_audit": {
-    "status": "not extraction, rule completeness or accuracy",
+    "status": "citation breadth only, not extraction, rule completeness or accuracy",
     "file": "references/BERON-COVERAGE.json",
-    "sha256": "188e1a6ca11732ef84da00698da3f25e84b1c0cb1171bd3031362fe8a2cba62e",
-    "checked_utc": "2026-12-26T18:00:06.445840+00:00",
+    "sha256": "c66379d1b97a889dfa58e783b6fa6d65d036c6b79610a73c6c4be85b5e9abf16",
+    "checked_utc": "2026-12-26T18:19:43.882179+00:00",
     "source": "https://beron.mon.bg/rechnik/0",
     "publisher_reported_scale": {
       "source": "https://beron.mon.bg/beron",
@@ -90,22 +94,22 @@
     },
     "metrics": {
       "navigation_nodes": 339,
+      "cited_cards_ids": 234,
+      "cited_cards_or_topics_ids": 238,
+      "content_nodes": 321,
+      "cited_content_ids": 234,
+      "leaf_nodes": 266,
+      "cited_leaf_ids": 218
+    },
+    "previous_edition": "0.8.0",
+    "previous_metrics": {
+      "navigation_nodes": 339,
       "cited_cards_ids": 224,
       "cited_cards_or_topics_ids": 228,
       "content_nodes": 321,
       "cited_content_ids": 224,
       "leaf_nodes": 266,
       "cited_leaf_ids": 208
-    },
-    "previous_edition": "0.7.0",
-    "previous_metrics": {
-      "navigation_nodes": 339,
-      "cited_cards_ids": 200,
-      "cited_cards_or_topics_ids": 204,
-      "content_nodes": 321,
-      "cited_content_ids": 200,
-      "leaf_nodes": 266,
-      "cited_leaf_ids": 184
     },
     "baseline_0_6_0_metrics": {
       "navigation_nodes": 339,
@@ -116,7 +120,8 @@
       "leaf_nodes": 266,
       "cited_leaf_ids": 162
     },
-    "new_distinct_cited_ids": 24,
+    "new_distinct_cited_ids": 10,
+    "cards_with_direct_beron_main_url": 354,
     "current_structured_source_ids_all_in_public_outline": true,
     "official_data_offline": {
       "full_rule_pages": 0,
@@ -129,6 +134,35 @@
   },
   "retrieval": {
     "current_fresh_independent": {
+      "deterministic": {
+        "positive": 34,
+        "acceptable_top1": 24,
+        "acceptable_top3": 29,
+        "acceptable_top5": 30,
+        "unrelated": 6,
+        "unrelated_no_match": 5,
+        "ambiguous": 3,
+        "ambiguous_no_match": 1,
+        "elapsed_seconds_warm": 0.474,
+        "sample_exact_cli_parity": true
+      },
+      "fused": {
+        "positive": 34,
+        "acceptable_top1": 29,
+        "acceptable_top3": 32,
+        "acceptable_top5": 32,
+        "unrelated": 6,
+        "unrelated_no_match": 5,
+        "ambiguous": 3,
+        "ambiguous_no_match": 0,
+        "elapsed_seconds_warm": 0.847,
+        "sample_exact_cli_parity": true,
+        "semantic_active": 38,
+        "semantic_abstained": 5,
+        "semantic_fallback": 0
+      }
+    },
+    "repeated_v080": {
       "deterministic": {
         "positive": 28,
         "acceptable_top1": 12,
@@ -144,13 +178,13 @@
       "fused": {
         "positive": 28,
         "acceptable_top1": 13,
-        "acceptable_top3": 21,
+        "acceptable_top3": 20,
         "acceptable_top5": 25,
         "unrelated": 6,
         "unrelated_no_match": 5,
         "ambiguous": 2,
         "ambiguous_no_match": 1,
-        "elapsed_seconds_warm": 0.576,
+        "elapsed_seconds_warm": 0.703,
         "sample_exact_cli_parity": true,
         "semantic_active": 30,
         "semantic_abstained": 6,
@@ -167,7 +201,7 @@
         "unrelated_no_match": 3,
         "ambiguous": 0,
         "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.247,
+        "elapsed_seconds_warm": 0.282,
         "sample_exact_cli_parity": true
       },
       "fused": {
@@ -179,7 +213,7 @@
         "unrelated_no_match": 3,
         "ambiguous": 0,
         "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.384,
+        "elapsed_seconds_warm": 0.586,
         "sample_exact_cli_parity": true,
         "semantic_active": 24,
         "semantic_abstained": 3,
@@ -190,25 +224,25 @@
       "deterministic": {
         "positive": 21,
         "acceptable_top1": 9,
-        "acceptable_top3": 11,
+        "acceptable_top3": 12,
         "acceptable_top5": 13,
         "unrelated": 4,
         "unrelated_no_match": 4,
         "ambiguous": 0,
         "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.276,
+        "elapsed_seconds_warm": 0.312,
         "sample_exact_cli_parity": true
       },
       "fused": {
         "positive": 21,
         "acceptable_top1": 13,
         "acceptable_top3": 15,
-        "acceptable_top5": 16,
+        "acceptable_top5": 17,
         "unrelated": 4,
         "unrelated_no_match": 4,
         "ambiguous": 0,
         "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.424,
+        "elapsed_seconds_warm": 0.506,
         "sample_exact_cli_parity": true,
         "semantic_active": 21,
         "semantic_abstained": 4,
@@ -219,36 +253,36 @@
       "deterministic": {
         "positive": 24,
         "acceptable_top1": 8,
-        "acceptable_top3": 12,
+        "acceptable_top3": 11,
         "acceptable_top5": 13,
         "unrelated": 4,
         "unrelated_no_match": 3,
         "ambiguous": 0,
         "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.246,
+        "elapsed_seconds_warm": 0.288,
         "sample_exact_cli_parity": true
       },
       "fused": {
         "positive": 24,
         "acceptable_top1": 11,
         "acceptable_top3": 16,
-        "acceptable_top5": 17,
+        "acceptable_top5": 16,
         "unrelated": 4,
         "unrelated_no_match": 3,
         "ambiguous": 0,
         "ambiguous_no_match": 0,
-        "elapsed_seconds_warm": 0.387,
+        "elapsed_seconds_warm": 0.636,
         "sample_exact_cli_parity": true,
         "semantic_active": 22,
         "semantic_abstained": 6,
         "semantic_fallback": 0
       }
     },
-    "current_development_only": {
+    "development_only_current": {
       "deterministic": {
         "positive": 24,
         "acceptable_top1": 9,
-        "acceptable_top3": 13,
+        "acceptable_top3": 12,
         "acceptable_top5": 16,
         "unrelated": 8,
         "unrelated_no_match": 8,
@@ -261,87 +295,447 @@
         "positive": 24,
         "acceptable_top1": 11,
         "acceptable_top3": 16,
-        "acceptable_top5": 19,
+        "acceptable_top5": 18,
         "unrelated": 8,
         "unrelated_no_match": 7,
         "ambiguous": 4,
         "ambiguous_no_match": 2,
-        "elapsed_seconds_warm": 0.533,
+        "elapsed_seconds_warm": 0.656,
         "sample_exact_cli_parity": true,
         "semantic_active": 27,
         "semantic_abstained": 9,
         "semantic_fallback": 0
       }
     },
-    "prior_v070_independent": {
-      "deterministic_top1_3_5": [
-        14,
-        19,
-        20
-      ],
-      "fused_top1_3_5": [
-        17,
-        20,
-        21
-      ]
-    },
-    "prior_v070_repeated_v060": {
-      "deterministic_top1_3_5": [
-        10,
-        11,
-        14
-      ],
-      "fused_top1_3_5": [
-        13,
-        15,
-        16
-      ]
-    },
-    "prior_v070_repeated_v050": {
-      "deterministic_top1_3_5": [
-        8,
-        12,
-        13
-      ],
-      "fused_top1_3_5": [
-        11,
-        16,
-        17
-      ]
-    },
-    "predeclared_development_trials": "references/RETRIEVAL-DEV-v080.json",
-    "production_scoring_and_fusion_unchanged": true,
-    "timing": "Warm in-process batch; not comparable with earlier cold CLI per-query timing; ten sampled exact cold CLI parity checks passed.",
-    "semantic_queries": 152,
-    "semantic_active": 124,
-    "semantic_abstained": 28,
-    "semantic_fallback": 0,
-    "known_misses": "Both top-five misses include borrowed compounds with optional spacing, reverse adjective base order, and legal provision numbering. Generic ambiguous prompt about how to do this returns unsupported candidates in both; E5 falsely matched a fitness daily-schedule unrelated control. Repeated v0.7 and v0.5 exact ranks unchanged; v0.6 deterministic loses one top1/top5, fused unchanged. Current dev deterministic top3 loses one while E5 top5 gains one relative to old-corpus development baseline. No held-out or repeated-result tuning; candidate retrieval not normative accuracy.",
-    "fixture_sha256": "3320f15d2b323f4322db66541f095b3c4a51b315d252364e246c4af2153e485b",
-    "development_fixture_sha256": "9840d8ef9abc75a787f741fa46121e9b0b7502b82bc82ec4242a2d0c98c97ee0",
     "report_sha256": {
-      "V080-HELDOUT-RESULT.json": "8b3c689da1e6e2e5abc5e7a5f3217c886ee35a616d8d14e9d0589e68eccf626a",
-      "V080-V070-REGRESSION.json": "fdfd8ddf4d705e451590f79c0d3601fba9d117efdaf047bd3b168fc1bf8f2680",
-      "V080-V060-REGRESSION.json": "797beebff3657d572fd1b9d13036a7525b5346f6371865aa36700478cdfeefce",
-      "V080-V050-REGRESSION.json": "104e978e264ec0e73cfc8cd6cfa2e92d0bfe7a0bc9f6bce6866dec2be96c9483",
-      "V080-DEV-CURRENT-RESULT.json": "5b7505dd1f58dbf46b13b4d64fc2c138cb164293c120309d9615d4966eb4d519"
+      "V090-HELDOUT-RESULT.json": "999efef7074fd5de1ca1528864476d5a9265b8e6e7d3f955177c6b54e35ed1a6",
+      "V090-V080-REGRESSION.json": "46eab0a15278f1fb60e379c5664301addac44d2096bcb5134208e05748ba702e",
+      "V090-V070-REGRESSION.json": "20b138942c9cf219e02dad1796d3796520708413c84f01caf15a8bb329bb4f3f",
+      "V090-V060-REGRESSION.json": "fdb6e4d24925b4a63d8401b893472b8d2fb961168021d850c2dd0fae6df35a5a",
+      "V090-V050-REGRESSION.json": "4d36feece7831c64d42673270ff6bdfa37255db319b9c01198777d4bc90a00be",
+      "V090-DEV-CURRENT-RESULT.json": "63d13db02d3fe68eb4b7b45b7daa864cea61addca1004e7ff201e7829e661f35"
     },
-    "evaluator_sha256": "395ffac4143a0c1f74bf6bd0055814d30f8ed8b20143fd429e6836ed78e015f5"
+    "fresh_fixture_sha256": "51ce2203680d016dc942f526981121cb0e2a5b5cfcf97b81c958b6f53fea9c68",
+    "evaluator_sha256": "f91afc7d00fc7b78f2fd9743b8b457fe14a37e87bbc360e11034c78c5ca01a56",
+    "fused_queries": 195,
+    "fused_fallback": 0,
+    "sampled_cold_cli_parity": 12,
+    "production_ranking_and_fusion_unchanged": true,
+    "limitations": "Candidate evidence retrieval, not normative correctness. Fresh sample misses conduct versus receipt and incurable versus indelible in both modes. Both incorrectly return candidates for one unrelated gift-list query; fused abstains on none of three ambiguity controls. Repeated v080 fused top3 lost one; v070 unchanged; v060 deterministic top3 and fused top5 gained one; v050 deterministic top3 and fused top5 lost one. Development-only sample is not held-out; no tuning on any frozen set."
   },
-  "bulmmlu": "No fresh BulMMLU claims; historical answer-key-blind evidence remains in previous release reports.",
+  "bulmmlu_repeated_source_diagnostic": {
+    "design": "Repeated answer-key-blind rule-evidence retrieval on the same 118 publicly licensed BulMMLU rows. The new scope mapping was independently preregistered on final cards before retrieval; not a new held-out sample, multiple-choice accuracy, or proofreading correctness. No questions, choices, answers or provider calls in this report.",
+    "source_sha256": "b8ea43e70314386917ef302a25cf672f93759de9f2af43c51862ad1cee8ee2f9",
+    "mapping_sha256": "1aa08e195c3cf870948e02cc72eeb3f7c7d34df89108d4dd6f075759a3d2f368",
+    "report_sha256": "047b674954933c6b3941c7624d6f56a742a4c43febe81679f6fdeae8a57b31be",
+    "coverage_v050": {
+      "no_relevant_rule_card": 35,
+      "partial_rule": 57,
+      "direct_rule": 25,
+      "ambiguous": 1
+    },
+    "coverage_v090": {
+      "no_relevant_rule_card": 33,
+      "partial_rule": 58,
+      "direct_rule": 26,
+      "ambiguous": 1
+    },
+    "coverage_changes": 2,
+    "metrics_old_map": {
+      "deterministic": {
+        "direct_rule": {
+          "n": 21,
+          "candidate_produced": 21,
+          "hits_at_1": 2,
+          "hits_at_3": 17,
+          "hits_at_5": 21
+        },
+        "partial_rule": {
+          "n": 56,
+          "candidate_produced": 56,
+          "hits_at_1": 1,
+          "hits_at_3": 1,
+          "hits_at_5": 1
+        },
+        "no_relevant_rule_card": {
+          "n": 40,
+          "candidate_produced": 40
+        },
+        "ambiguous": {
+          "n": 1,
+          "candidate_produced": 1
+        },
+        "per_category": {
+          "adverb_adjective_compounding": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 21
+          },
+          "borrowed_noun_plural": {
+            "n": 20,
+            "targeted_rows": 0,
+            "hits_at_5": 0
+          },
+          "complex_conjunction_vs_adverb": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 0
+          },
+          "initialism_gender_agreement": {
+            "n": 16,
+            "targeted_rows": 15,
+            "hits_at_5": 0
+          },
+          "noun_compounding": {
+            "n": 20,
+            "targeted_rows": 20,
+            "hits_at_5": 1
+          },
+          "paronym_context": {
+            "n": 20,
+            "targeted_rows": 0,
+            "hits_at_5": 0
+          }
+        },
+        "semantic_status_counts": {
+          "None": 118
+        }
+      },
+      "semantic_fused": {
+        "direct_rule": {
+          "n": 21,
+          "candidate_produced": 21,
+          "hits_at_1": 3,
+          "hits_at_3": 11,
+          "hits_at_5": 17
+        },
+        "partial_rule": {
+          "n": 56,
+          "candidate_produced": 56,
+          "hits_at_1": 1,
+          "hits_at_3": 1,
+          "hits_at_5": 1
+        },
+        "no_relevant_rule_card": {
+          "n": 40,
+          "candidate_produced": 40
+        },
+        "ambiguous": {
+          "n": 1,
+          "candidate_produced": 1
+        },
+        "per_category": {
+          "adverb_adjective_compounding": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 17
+          },
+          "borrowed_noun_plural": {
+            "n": 20,
+            "targeted_rows": 0,
+            "hits_at_5": 0
+          },
+          "complex_conjunction_vs_adverb": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 0
+          },
+          "initialism_gender_agreement": {
+            "n": 16,
+            "targeted_rows": 15,
+            "hits_at_5": 0
+          },
+          "noun_compounding": {
+            "n": 20,
+            "targeted_rows": 20,
+            "hits_at_5": 1
+          },
+          "paronym_context": {
+            "n": 20,
+            "targeted_rows": 0,
+            "hits_at_5": 0
+          }
+        },
+        "semantic_status_counts": {
+          "active": 118
+        }
+      }
+    },
+    "metrics_v050_map": {
+      "deterministic": {
+        "direct_rule": {
+          "n": 25,
+          "candidate_produced": 25,
+          "hits_at_1": 4,
+          "hits_at_3": 19,
+          "hits_at_5": 25
+        },
+        "partial_rule": {
+          "n": 57,
+          "candidate_produced": 57,
+          "hits_at_1": 2,
+          "hits_at_3": 2,
+          "hits_at_5": 2
+        },
+        "no_relevant_rule_card": {
+          "n": 35,
+          "candidate_produced": 35
+        },
+        "ambiguous": {
+          "n": 1,
+          "candidate_produced": 1
+        },
+        "per_category": {
+          "adverb_adjective_compounding": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 21
+          },
+          "borrowed_noun_plural": {
+            "n": 20,
+            "targeted_rows": 2,
+            "hits_at_5": 2
+          },
+          "complex_conjunction_vs_adverb": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 0
+          },
+          "initialism_gender_agreement": {
+            "n": 16,
+            "targeted_rows": 15,
+            "hits_at_5": 0
+          },
+          "noun_compounding": {
+            "n": 20,
+            "targeted_rows": 20,
+            "hits_at_5": 1
+          },
+          "paronym_context": {
+            "n": 20,
+            "targeted_rows": 3,
+            "hits_at_5": 3
+          }
+        },
+        "semantic_status_counts": {
+          "None": 118
+        }
+      },
+      "semantic_fused": {
+        "direct_rule": {
+          "n": 25,
+          "candidate_produced": 25,
+          "hits_at_1": 6,
+          "hits_at_3": 14,
+          "hits_at_5": 20
+        },
+        "partial_rule": {
+          "n": 57,
+          "candidate_produced": 57,
+          "hits_at_1": 2,
+          "hits_at_3": 2,
+          "hits_at_5": 2
+        },
+        "no_relevant_rule_card": {
+          "n": 35,
+          "candidate_produced": 35
+        },
+        "ambiguous": {
+          "n": 1,
+          "candidate_produced": 1
+        },
+        "per_category": {
+          "adverb_adjective_compounding": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 17
+          },
+          "borrowed_noun_plural": {
+            "n": 20,
+            "targeted_rows": 2,
+            "hits_at_5": 1
+          },
+          "complex_conjunction_vs_adverb": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 0
+          },
+          "initialism_gender_agreement": {
+            "n": 16,
+            "targeted_rows": 15,
+            "hits_at_5": 0
+          },
+          "noun_compounding": {
+            "n": 20,
+            "targeted_rows": 20,
+            "hits_at_5": 1
+          },
+          "paronym_context": {
+            "n": 20,
+            "targeted_rows": 3,
+            "hits_at_5": 3
+          }
+        },
+        "semantic_status_counts": {
+          "active": 118
+        }
+      }
+    },
+    "metrics_v090_map": {
+      "deterministic": {
+        "direct_rule": {
+          "n": 26,
+          "candidate_produced": 26,
+          "hits_at_1": 4,
+          "hits_at_3": 19,
+          "hits_at_5": 25
+        },
+        "partial_rule": {
+          "n": 58,
+          "candidate_produced": 58,
+          "hits_at_1": 2,
+          "hits_at_3": 2,
+          "hits_at_5": 2
+        },
+        "no_relevant_rule_card": {
+          "n": 33,
+          "candidate_produced": 33
+        },
+        "ambiguous": {
+          "n": 1,
+          "candidate_produced": 1
+        },
+        "per_category": {
+          "adverb_adjective_compounding": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 21
+          },
+          "borrowed_noun_plural": {
+            "n": 20,
+            "targeted_rows": 3,
+            "hits_at_5": 2
+          },
+          "complex_conjunction_vs_adverb": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 0
+          },
+          "initialism_gender_agreement": {
+            "n": 16,
+            "targeted_rows": 15,
+            "hits_at_5": 0
+          },
+          "noun_compounding": {
+            "n": 20,
+            "targeted_rows": 20,
+            "hits_at_5": 1
+          },
+          "paronym_context": {
+            "n": 20,
+            "targeted_rows": 4,
+            "hits_at_5": 3
+          }
+        },
+        "semantic_status_counts": {
+          "None": 118
+        }
+      },
+      "semantic_fused": {
+        "direct_rule": {
+          "n": 26,
+          "candidate_produced": 26,
+          "hits_at_1": 6,
+          "hits_at_3": 14,
+          "hits_at_5": 20
+        },
+        "partial_rule": {
+          "n": 58,
+          "candidate_produced": 58,
+          "hits_at_1": 2,
+          "hits_at_3": 2,
+          "hits_at_5": 2
+        },
+        "no_relevant_rule_card": {
+          "n": 33,
+          "candidate_produced": 33
+        },
+        "ambiguous": {
+          "n": 1,
+          "candidate_produced": 1
+        },
+        "per_category": {
+          "adverb_adjective_compounding": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 17
+          },
+          "borrowed_noun_plural": {
+            "n": 20,
+            "targeted_rows": 3,
+            "hits_at_5": 1
+          },
+          "complex_conjunction_vs_adverb": {
+            "n": 21,
+            "targeted_rows": 21,
+            "hits_at_5": 0
+          },
+          "initialism_gender_agreement": {
+            "n": 16,
+            "targeted_rows": 15,
+            "hits_at_5": 0
+          },
+          "noun_compounding": {
+            "n": 20,
+            "targeted_rows": 20,
+            "hits_at_5": 1
+          },
+          "paronym_context": {
+            "n": 20,
+            "targeted_rows": 4,
+            "hits_at_5": 3
+          }
+        },
+        "semantic_status_counts": {
+          "active": 118
+        }
+      }
+    },
+    "limitations": "No correctness test or new held-out sample. Raw source questions, choices and answer keys excluded; no paid or external inference. Exact old v050 map direct top-five deterministic 25/25 unchanged; fused declined 23/25 to 20/25. No tuning on this benchmark."
+  },
+  "semantic_vector_update": {
+    "documents": 487,
+    "views": 974,
+    "vectors_bytes": 1496192,
+    "vectors_sha256": "84242dd1fe45e724c339e8737fdee0cd6c81cc3026ef9d884389a0a1945d8758",
+    "zip_bytes": 1381335,
+    "zip_sha256": "f2f62f04f15a0f0d5d8bb6181160dcdeba22cf46896f783bcc083bac9a823bdd",
+    "old_pack_files_verified_unchanged": 9,
+    "startup_seconds": 2.345,
+    "vector_build_seconds": 14.179,
+    "verified_offline_side_by_side": true,
+    "windows_model_hardware_execution_verified": false
+  },
+  "limits": [
+    "Not the complete official БЕРОН reference or a validated proofreading engine.",
+    "No wholesale extraction, new data license, source audio or complete official lexical exceptions.",
+    "Distinct writing cards do not establish exhaustive rule coverage.",
+    "Further official exports need verified reuse permission; independent language-specialist review and clean/corrupt correction evaluation are separate gates."
+  ],
+  "bulmmlu": "Repeated-source diagnostic, not accuracy; see detailed bulmmlu_repeated_source_diagnostic.",
   "optional_cpu_semantic_pack": {
-    "documents": 453,
-    "views": 906,
+    "documents": 487,
+    "views": 974,
     "verified_model_files_unchanged": true,
     "existing_pack_files_unchanged": 9,
     "actual_verified_side_by_side_upgrade": true,
-    "vectors_bytes": 1391744,
-    "vectors_sha256": "a7cf6a036d3dae0c6989cfb8159ebce8b92794714ce3071438f52c6b0eddbcd4",
-    "update_zip_bytes": 1284878,
-    "update_zip_sha256": "f721bd94f6abd0f5e40fd0293662cb4c7d5e26d760b100e95d874390189ad31a",
+    "vectors_bytes": 1496192,
+    "vectors_sha256": "84242dd1fe45e724c339e8737fdee0cd6c81cc3026ef9d884389a0a1945d8758",
+    "update_zip_bytes": 1381335,
+    "update_zip_sha256": "f2f62f04f15a0f0d5d8bb6181160dcdeba22cf46896f783bcc083bac9a823bdd",
     "build_seconds": {
-      "startup": 2.175,
-      "encode": 10.681
+      "startup": 2.345,
+      "encode": 14.179
     },
     "test_platform": "Cloud Linux x86-64 CPU; Windows hardware execution not independently tested; explicit optional pack only."
   },
@@ -352,7 +746,8 @@
     "references/VALIDATION-v040.json",
     "references/VALIDATION-v050.json",
     "references/VALIDATION-v060.json",
-    "references/VALIDATION-v070.json"
+    "references/VALIDATION-v070.json",
+    "references/VALIDATION-v080.json"
   ],
   "new_release_boundary": "No unlicensed official source text/database, experimental correction/stress lab, private imports, on-device writer workflow changes, model weights, raw sources or paid inference included."
 }

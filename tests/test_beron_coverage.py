@@ -10,16 +10,16 @@ from test_mcp import Client
 
 class TestBeronCoverage(unittest.TestCase):
     def test_exact_local_audit_and_prior_corpus(self):
-        r=load_audit();self.assertEqual(r['edition'],'0.8.0')
-        self.assertEqual(r['metrics'],{'navigation_nodes':339,'cited_cards_ids':224,'cited_cards_or_topics_ids':228,'content_nodes':321,'cited_content_ids':224,'leaf_nodes':266,'cited_leaf_ids':208})
+        r=load_audit();self.assertEqual(r['edition'],'0.9.0')
+        self.assertEqual(r['metrics'],{'navigation_nodes':339,'cited_cards_ids':234,'cited_cards_or_topics_ids':238,'content_nodes':321,'cited_content_ids':234,'leaf_nodes':266,'cited_leaf_ids':218})
         self.assertEqual(r['baseline_0_6_0_metrics']['cited_cards_or_topics_ids'],181)
         self.assertEqual(r['navigation_snapshot_validation']['structural_duplicate_conflicts'],0)
         self.assertTrue(r['navigation_snapshot_validation']['structured_reference_ids_all_matched'])
         self.assertEqual(len(r['items']),12)
-        self.assertEqual(sum(x['cited_id_change'] for x in r['items']),47)
-        self.assertEqual(r['previous_edition'],'0.7.0')
-        self.assertEqual(r['previous_metrics']['cited_cards_or_topics_ids'],204)
-        self.assertEqual(sum(x['previous_delta'] for x in r['items']),24)
+        self.assertEqual(sum(x['cited_id_change'] for x in r['items']),57)
+        self.assertEqual(r['previous_edition'],'0.8.0')
+        self.assertEqual(r['previous_metrics']['cited_cards_or_topics_ids'],228)
+        self.assertEqual(sum(x['previous_delta'] for x in r['items']),10)
         self.assertEqual(r['official_data_offline']['full_rule_pages'],0)
         self.assertFalse(any(r['official_data_offline'].values()))
         self.assertEqual(r['official_publisher_reported_scale']['approximate_official_word_forms'],2400000)
@@ -28,13 +28,18 @@ class TestBeronCoverage(unittest.TestCase):
         prior=(json.dumps(cards[:367],ensure_ascii=False,indent=2)+'\n').encode()
         self.assertEqual(hashlib.sha256(prior).hexdigest(),'5906f52a4916e4de568dc09d2487cef66673fcb5a27a7e992b2a0a8c8706112c')
         self.assertEqual(hashlib.sha256((ROOT/'references/TOPICS.json').read_bytes()).hexdigest(),'377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e')
-        self.assertEqual(len(cards),422);self.assertEqual(len({x['id'] for x in cards}),422)
+        self.assertEqual(len(cards),456);self.assertEqual(len({x['id'] for x in cards}),456)
         self.assertEqual(sum(x['id'].startswith('orth-v070-') for x in cards[367:]),13)
         self.assertEqual(sum(x['id'].startswith('cap-v070-') for x in cards[367:]),14)
         old_v070=(json.dumps(cards[:394],ensure_ascii=False,indent=2)+'\n').encode()
         self.assertEqual(hashlib.sha256(old_v070).hexdigest(),'c2cc90a260a3e7f5a25b774d42d1b24f2a3161d14309003e0d8587887d46116e')
         self.assertEqual(sum(x['id'].startswith('comp-v080-') for x in cards[394:]),14)
         self.assertEqual(sum(x['id'].startswith('punct-v080-') for x in cards[394:]),14)
+        old_v080=(json.dumps(cards[:422],ensure_ascii=False,indent=2)+'\n').encode()
+        self.assertEqual(hashlib.sha256(old_v080).hexdigest(),'76dd57f1b652bdeacf5c7ea961e5833b8fb7526125d6bf62845118c4fa0d6ef0')
+        self.assertEqual(sum(x['id'].startswith('name-v090-') for x in cards[422:]),11)
+        self.assertEqual(sum(x['id'].startswith('cap-v090-') for x in cards[422:]),7)
+        self.assertEqual(sum(x['id'].startswith('usage-v090-') for x in cards[422:]),16)
 
     def test_exact_structured_reference_parser(self):
         rows=[{'url':'https://beron.mon.bg/rechnik/51/','supporting_urls':['https://beron.mon.bg/rechnik/62','#junk','https://beron.mon.bg.example/rechnik/999']},{'url':'https://beron.mon.bg/leksema/abc','body':'https://beron.mon.bg/rechnik/777'}]
@@ -48,7 +53,7 @@ class TestBeronCoverage(unittest.TestCase):
 
     def test_stale_corpus_and_corrupt_counts_rejected(self):
         with tempfile.TemporaryDirectory() as d:
-            b=self.clone_inputs(d); self.assertEqual(load_audit(b)['edition'],'0.8.0')
+            b=self.clone_inputs(d); self.assertEqual(load_audit(b)['edition'],'0.9.0')
             p=b/'references/editorial-cards.json';p.write_bytes(p.read_bytes()+b'\n')
             with self.assertRaisesRegex(ValueError,'stale'):load_audit(b)
             shutil.copyfile(ROOT/'references/editorial-cards.json',p)
@@ -78,7 +83,7 @@ class TestBeronCoverage(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             b=self.clone_inputs(d);run(b);actual=(b/'BERON-COVERAGE.html').read_bytes()
             self.assertEqual(actual,(ROOT/'BERON-COVERAGE.html').read_bytes())
-            self.assertIn(b'228/339',actual);self.assertIn(b'Citation breadth is not extraction',actual)
+            self.assertIn(b'238/339',actual);self.assertIn(b'Citation breadth is not extraction',actual)
             self.assertIn(b'2,400,000',actual);self.assertIn(b'746',actual)
             self.assertNotIn(b'<script',actual);self.assertNotIn(b'<img',actual)
 

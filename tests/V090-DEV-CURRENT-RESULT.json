@@ -1,0 +1,2412 @@
+{
+  "status": "development-only current diagnostic; not independent",
+  "design": "Explicit development-only diagnostic; original synthetic English/Bulgarian prompts, scoped against existing v0.7 practical cards, not independent test evidence. 24 specific language intent queries, 8 off-topic everyday/task controls, 4 underspecified ambiguous controls. Targets are acceptable precise editorial-card IDs; empty target lists signal no justified rule recommendation. Can be inspected and used for development; do not report as held-out. Prior test queries/rankings/route tables not consulted.",
+  "heldout_case_sha256": "9840d8ef9abc75a787f741fa46121e9b0b7502b82bc82ec4242a2d0c98c97ee0",
+  "scoring_script_sha256": "f91afc7d00fc7b78f2fd9743b8b457fe14a37e87bbc360e11034c78c5ca01a56",
+  "tested_files": {
+    "references/editorial-cards.json": "b345662719552a154c83ed2f1532a294c44ffdc5d4886173b151de092de07f79",
+    "references/TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+    "references/intent-aliases.json": "0907a4e5eca5f4c8da51350789e0a4f32f8b50b0544b2a278075d1927e27330c",
+    "data/cards.js": "6095e935f7e10b374217d86c16665efa8a9f7184d9abb280793aff55d6ef6148",
+    "data/intent.js": "565ed1e015b2c1817791787624bfe003d5e41e8005d498599247bcba5b5f287b",
+    "scripts/bgref.py": "a2acd7d7ac943066ac94b9d480ef387b323cb91aec20c6a2d16bb8b66f964ca3",
+    "scripts/intent.py": "d2406b413c233408f95539b6520b6c4cfdeb5e69306ec11d97b6d4a70ec026da",
+    "scripts/semantic_intent.py": "4d18cfe9449b0813f986238f0b4886bc805a72699605f860a0a4b1677dad6f8b"
+  },
+  "verified_model_files": {
+    "pack.json": "43e0a50f53ddada572dfd3d2c171ca2af8982516fa9ad8d2d06accf3614266f7",
+    "passages.npy": "84242dd1fe45e724c339e8737fdee0cd6c81cc3026ef9d884389a0a1945d8758",
+    "tokenizer.json": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932",
+    "model_quint8_avx2.onnx": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610"
+  },
+  "timing_method": "Warm in-process batch after local E5 preload; sampled cold CLI parity excluded. Not comparable to earlier cold per-process timing.",
+  "setup_seconds": 1.942,
+  "results": {
+    "deterministic": {
+      "metrics": {
+        "positive": 24,
+        "acceptable_top1": 9,
+        "acceptable_top3": 12,
+        "acceptable_top5": 16,
+        "unrelated": 8,
+        "unrelated_no_match": 8,
+        "ambiguous": 4,
+        "ambiguous_no_match": 2,
+        "elapsed_seconds_warm": 0.317,
+        "sample_exact_cli_parity": true
+      },
+      "cases": [
+        {
+          "category": "orthography",
+          "query": "От произношението на „говоря“ и „четат“ ми се струва, че краят на глагола е с ъ. На писане така ли е?",
+          "targets": [
+            "orth-letter-a-ending"
+          ],
+          "rank": 4,
+          "ranked": [
+            {
+              "id": "compound-not-verb",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 8.33,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-letter-final-hard-sign",
+              "url": "https://beron.mon.bg/rechnik/72",
+              "score": 8.21,
+              "confidence": "possible match"
+            },
+            {
+              "id": "format-quote-intro",
+              "url": "https://beron.mon.bg/rechnik/3355",
+              "score": 8.06,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-letter-a-ending",
+              "url": "https://beron.mon.bg/rechnik/22",
+              "score": 8.02,
+              "confidence": "possible match"
+            },
+            {
+              "id": "paired",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 8.0,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "orthography",
+          "query": "In connected Bulgarian speech an s in front of a voiced segment can sound like z. How do I decide whether that changes the written prefix?",
+          "targets": [
+            "orth-principle-prefix-assimilation"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "prep",
+              "url": "https://beron.mon.bg/rechnik/231",
+              "score": 21.9,
+              "confidence": "strong match"
+            },
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 18.47,
+              "confidence": "strong match"
+            },
+            {
+              "id": "map-19",
+              "url": "https://beron.mon.bg/beron",
+              "score": 16.23,
+              "confidence": "strong match"
+            },
+            {
+              "id": "turn",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 15.95,
+              "confidence": "strong match"
+            },
+            {
+              "id": "thought",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 15.01,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "orthography",
+          "query": "Защо в някои сродни думи пиша я, но при местене на ударението същото коренче вече е с е?",
+          "targets": [
+            "orth-yat-unstressed",
+            "orth-yat-diagnosis"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-yat-unstressed",
+              "url": "https://beron.mon.bg/rechnik/127",
+              "score": 18.48,
+              "confidence": "strong match"
+            },
+            {
+              "id": "yat",
+              "url": "https://beron.mon.bg/rechnik/120",
+              "score": 11.73,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-article-soft",
+              "url": "https://beron.mon.bg/rechnik/300",
+              "score": 10.01,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-stress-disambiguation",
+              "url": "https://beron.mon.bg/rechnik/3007",
+              "score": 9.95,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-yat-derived-exception",
+              "url": "https://beron.mon.bg/rechnik/145",
+              "score": 9.95,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "grammar",
+          "query": "Собствениците са няколко, но става дума за една тяхна кола. Да съгласувам ли относителното местоимение за притежание със собствениците?",
+          "targets": [
+            "gram-v050-whose-agreement"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "orth-schwa-adjective",
+              "url": "https://beron.mon.bg/rechnik/167",
+              "score": 13.92,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-v050-one-of-relative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=33",
+              "score": 12.27,
+              "confidence": "strong match"
+            },
+            {
+              "id": "owner",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 11.97,
+              "confidence": "possible match"
+            },
+            {
+              "id": "name-v090-english-possessive-apostrophe",
+              "url": "https://beron.mon.bg/rechnik/743",
+              "score": 10.81,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-relative-reference",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
+              "score": 10.72,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "grammar",
+          "query": "Казах на брат ми да остави обувките си отвън. Как разбирам дали „си“ тук се отнася до мен или до него?",
+          "targets": [
+            "gram-v050-control-possessor"
+          ],
+          "rank": null,
+          "ranked": [],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "grammar",
+          "query": "I want to say she handed it to him in one Bulgarian sentence. Which little pronoun represents the recipient and which the object?",
+          "targets": [
+            "syntax-v060-dative-accusative"
+          ],
+          "rank": 3,
+          "ranked": [
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 33.04,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 30.11,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 25.16,
+              "confidence": "strong match"
+            },
+            {
+              "id": "tag",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 19.24,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-double-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 16.24,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "grammar",
+          "query": "My friend and I are going to see a film, not referring to any particular building. Which preposition do Bulgarians use for that activity?",
+          "targets": [
+            "syntax-v060-location-activity"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-location-activity",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050",
+              "score": 21.35,
+              "confidence": "strong match"
+            },
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 18.76,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 18.61,
+              "confidence": "strong match"
+            },
+            {
+              "id": "syntax-v060-signal-address",
+              "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/",
+              "score": 15.27,
+              "confidence": "possible match"
+            },
+            {
+              "id": "comp-v080-other-day",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1090",
+              "score": 13.93,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "punctuation",
+          "query": "Той попита „Къде беше вчера?“ и аз искам това да стои като край на мое съобщително изречение. Точката ми остава ли след кавичките?",
+          "targets": [
+            "quote-dual-sign",
+            "format-quote-mixed-signs",
+            "quote-scope"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "tag",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 20.02,
+              "confidence": "strong match"
+            },
+            {
+              "id": "quote-scope",
+              "url": "https://beron.mon.bg/rechnik/3647",
+              "score": 16.04,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-semicolon-clause",
+              "url": "https://beron.mon.bg/rechnik/2309",
+              "score": 12.59,
+              "confidence": "strong match"
+            },
+            {
+              "id": "parenthesis-internal-tone",
+              "url": "https://beron.mon.bg/rechnik/3676",
+              "score": 12.32,
+              "confidence": "strong match"
+            },
+            {
+              "id": "layout-heading-period",
+              "url": "https://beron.mon.bg/rechnik/3083",
+              "score": 11.46,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "punctuation",
+          "query": "Is the comma immediately before Bulgarian и sometimes necessary because a relative clause ends there?",
+          "targets": [
+            "coord"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "coord",
+              "url": "https://beron.mon.bg/rechnik/2217",
+              "score": 36.86,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-relative-clause",
+              "url": "https://beron.mon.bg/rechnik/2122",
+              "score": 34.02,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-relative-object",
+              "url": "https://beron.mon.bg/rechnik/2217",
+              "score": 32.95,
+              "confidence": "strong match"
+            },
+            {
+              "id": "clauses",
+              "url": "https://beron.mon.bg/rechnik/2100",
+              "score": 22.52,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-only-when",
+              "url": "https://beron.mon.bg/rechnik/2210",
+              "score": 22.28,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "punctuation",
+          "query": "В скобите в края на изречението има възклицание от редактора. Основният текст е обикновено съобщение. Какви крайни знаци остават?",
+          "targets": [
+            "parenthesis-internal-tone"
+          ],
+          "rank": 4,
+          "ranked": [
+            {
+              "id": "format-quote-period",
+              "url": "https://beron.mon.bg/rechnik/3330",
+              "score": 17.5,
+              "confidence": "strong match"
+            },
+            {
+              "id": "parenthesis-citation",
+              "url": "https://beron.mon.bg/rechnik/3676",
+              "score": 16.6,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-count-person-object",
+              "url": "https://beron.mon.bg/rechnik/519",
+              "score": 12.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "parenthesis-internal-tone",
+              "url": "https://beron.mon.bg/rechnik/3676",
+              "score": 11.54,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-v080-parentheses-legal-number",
+              "url": "https://beron.mon.bg/rechnik/2491",
+              "score": 10.88,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "punctuation",
+          "query": "Как да отбележа, че героинята започва да пита, но гласът ѝ затихва преди да довърши?",
+          "targets": [
+            "terminal-ellipsis-combined"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "punct-v080-question-indirect-vs-main",
+              "url": "https://beron.mon.bg/rechnik/2881",
+              "score": 17.1,
+              "confidence": "strong match"
+            },
+            {
+              "id": "names-foreign-soft-ending",
+              "url": "https://beron.mon.bg/rechnik/649",
+              "score": 11.66,
+              "confidence": "possible match"
+            },
+            {
+              "id": "accent",
+              "url": "https://beron.mon.bg/rechnik/3007",
+              "score": 8.78,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-influence-case",
+              "url": "https://ibl.bas.bg/pishi_pravilno/dobriyat-influensar-povliyava-publikata/",
+              "score": 8.21,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 8.14,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "formatting",
+          "query": "I only saw a passage from a nineteenth-century scholar reproduced in a recent article. How should my reference show which text I actually read?",
+          "targets": [
+            "format-cite-secondary"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "bibliography",
+              "url": "https://beron.mon.bg/rechnik/3476",
+              "score": 23.19,
+              "confidence": "strong match"
+            },
+            {
+              "id": "format-cite-author-year",
+              "url": "https://beron.mon.bg/rechnik/3506",
+              "score": 13.57,
+              "confidence": "strong match"
+            },
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 12.75,
+              "confidence": "possible match"
+            },
+            {
+              "id": "thought",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 12.27,
+              "confidence": "possible match"
+            },
+            {
+              "id": "paired",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 10.3,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "formatting",
+          "query": "Цитирам две съседни стихчета в средата на абзац от рецензията, без нови редове. Как читателят да разбере къде е била границата между тях?",
+          "targets": [
+            "format-quote-poetry"
+          ],
+          "rank": 3,
+          "ranked": [
+            {
+              "id": "layout-paragraph-flow",
+              "url": "https://beron.mon.bg/rechnik/3144",
+              "score": 28.55,
+              "confidence": "strong match"
+            },
+            {
+              "id": "layout-inline-heading",
+              "url": "https://beron.mon.bg/rechnik/3144",
+              "score": 25.41,
+              "confidence": "strong match"
+            },
+            {
+              "id": "format-quote-poetry",
+              "url": "https://beron.mon.bg/rechnik/3390",
+              "score": 19.73,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 18.23,
+              "confidence": "strong match"
+            },
+            {
+              "id": "layout-table-cell",
+              "url": "https://beron.mon.bg/rechnik/3277",
+              "score": 10.94,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "formatting",
+          "query": "Where does the superscript marker go if the note explains a single expression within quoted speech rather than identifying its whole source?",
+          "targets": [
+            "footnote-quote-scope"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "footnote-scope",
+              "url": "https://beron.mon.bg/rechnik/3709",
+              "score": 25.55,
+              "confidence": "strong match"
+            },
+            {
+              "id": "dialog-quoted-in-prose",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 21.5,
+              "confidence": "strong match"
+            },
+            {
+              "id": "quote-abbreviation",
+              "url": "https://beron.mon.bg/rechnik/3647",
+              "score": 15.73,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-parenthetical-function",
+              "url": "https://beron.mon.bg/rechnik/2029",
+              "score": 15.51,
+              "confidence": "strong match"
+            },
+            {
+              "id": "action",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 13.99,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "formatting",
+          "query": "В таблицата първата колона е озаглавена „Приход“, втората „Разход“. Трябва ли да слагам точки в края на тези кратки обозначения?",
+          "targets": [
+            "layout-table-cell"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "layout-table-cell",
+              "url": "https://beron.mon.bg/rechnik/3277",
+              "score": 20.8,
+              "confidence": "strong match"
+            },
+            {
+              "id": "compound-sub-noun",
+              "url": "https://beron.mon.bg/rechnik/1227",
+              "score": 12.4,
+              "confidence": "strong match"
+            },
+            {
+              "id": "usage-v090-economical-economic",
+              "url": "https://ibl.bas.bg/pishi_pravilno/za-katchestvenite-i-otnositelnite-prilagatelni/",
+              "score": 11.28,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-slash-pairs",
+              "url": "https://beron.mon.bg/rechnik/3043",
+              "score": 10.09,
+              "confidence": "possible match"
+            },
+            {
+              "id": "semicolon",
+              "url": "https://beron.mon.bg/rechnik/2304",
+              "score": 10.07,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "compounds",
+          "query": "How do I write a Bulgarian adjective meaning a twelve-minute session if the twelve is shown as digits rather than words?",
+          "targets": [
+            "compound-adj-numeral"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "compound-adj-numeral",
+              "url": "https://beron.mon.bg/rechnik/1506",
+              "score": 15.86,
+              "confidence": "strong match"
+            },
+            {
+              "id": "comp-v080-multiword-numeral-adjective",
+              "url": "https://beron.mon.bg/rechnik/1344",
+              "score": 14.16,
+              "confidence": "strong match"
+            },
+            {
+              "id": "compound-adj-adverb",
+              "url": "https://beron.mon.bg/rechnik/1354",
+              "score": 13.61,
+              "confidence": "strong match"
+            },
+            {
+              "id": "comp-v080-fused-adverb-noun-sense",
+              "url": "https://beron.mon.bg/rechnik/1383",
+              "score": 11.26,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-adversative",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 9.66,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "compounds",
+          "query": "В названието на една длъжност вече има дефис, а сега слагам още една дума отпред, че човекът е временно заместник. Три части с два дефиса ли стават?",
+          "targets": [
+            "compound-third-word"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "compound-third-word",
+              "url": "https://beron.mon.bg/rechnik/1427",
+              "score": 30.2,
+              "confidence": "strong match"
+            },
+            {
+              "id": "compound-noun-head-first",
+              "url": "https://beron.mon.bg/rechnik/1427",
+              "score": 21.02,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-double-personal-name",
+              "url": "https://beron.mon.bg/rechnik/865",
+              "score": 16.69,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-appositive",
+              "url": "https://beron.mon.bg/rechnik/1998",
+              "score": 12.63,
+              "confidence": "strong match"
+            },
+            {
+              "id": "comp-v080-derived-adjective-hyphen",
+              "url": "https://beron.mon.bg/rechnik/1326",
+              "score": 12.54,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "compounds",
+          "query": "Изпуснах автобуса и вследствие на това закъснях. Сравнявам го с „мисля за това отдавна“. Защо двете форми не са изписани еднакво?",
+          "targets": [
+            "compound-conjunction-sense"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "usage-v090-udava-otdava",
+              "url": "https://ibl.bas.bg/pishi_pravilno/341/",
+              "score": 14.36,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-delay-measure",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649",
+              "score": 12.27,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-spoken-initial-name",
+              "url": "https://beron.mon.bg/rechnik/939",
+              "score": 9.75,
+              "confidence": "possible match"
+            },
+            {
+              "id": "thought",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 8.91,
+              "confidence": "possible match"
+            },
+            {
+              "id": "elision",
+              "url": "https://beron.mon.bg/rechnik/3027",
+              "score": 8.71,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "naming",
+          "query": "Do I lowercase the short connecting particle inside a foreign surname when I refer to the owner by their full name rather than starting with the particle?",
+          "targets": [
+            "cap-v070-foreign-particles-position"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-foreign-particles-position",
+              "url": "https://beron.mon.bg/rechnik/934",
+              "score": 43.05,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 27.8,
+              "confidence": "strong match"
+            },
+            {
+              "id": "owner",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 21.84,
+              "confidence": "strong match"
+            },
+            {
+              "id": "gram-owner-nested",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 21.31,
+              "confidence": "strong match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 17.18,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "naming",
+          "query": "Името на село съдържа старо военно звание, последвано от име на човек. Трябва ли званието да запази малката буква, както обикновено в изречение?",
+          "targets": [
+            "cap-v070-settlement-name-person"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-settlement-name-person",
+              "url": "https://beron.mon.bg/rechnik/955",
+              "score": 33.91,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-appended-common-name",
+              "url": "https://beron.mon.bg/rechnik/1090",
+              "score": 23.09,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v090-formal-title-address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+              "score": 19.52,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-dash-expansion-da",
+              "url": "https://beron.mon.bg/rechnik/2604",
+              "score": 17.43,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 15.2,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "naming",
+          "query": "A brand name has become a general expression for an individual machine in a character’s speech. How do I distinguish that from an official company name for capitalization?",
+          "targets": [
+            "cap-v070-product-instance"
+          ],
+          "rank": 5,
+          "ranked": [
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 31.32,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 28.65,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-spoken-initial-name",
+              "url": "https://beron.mon.bg/rechnik/939",
+              "score": 28.29,
+              "confidence": "strong match"
+            },
+            {
+              "id": "thought",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 23.77,
+              "confidence": "strong match"
+            },
+            {
+              "id": "cap-v070-product-instance",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 21.05,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "usage",
+          "query": "Искам да похваля дизайн, който изглежда впечатляващо, но не твърдя, че методът работи добре. Ефектен или ефективен?",
+          "targets": [
+            "usage-v050-effective"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-effective",
+              "url": "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
+              "score": 35.62,
+              "confidence": "strong match"
+            },
+            {
+              "id": "punct-comma-parenthetical-function",
+              "url": "https://beron.mon.bg/rechnik/2029",
+              "score": 11.32,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-greeting-gender",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1835",
+              "score": 9.23,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-share-recipient",
+              "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+              "score": 6.43,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-reply-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 6.29,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "usage",
+          "query": "Как да кажа, че изпращам пари от едната банкова сметка в друга, а в следващото изречение искам да посоча доводи в подкрепа на решението си?",
+          "targets": [
+            "usage-v050-prefix-transfer"
+          ],
+          "rank": 4,
+          "ranked": [
+            {
+              "id": "orth-verb-root-k-g",
+              "url": "https://beron.mon.bg/rechnik/227",
+              "score": 11.76,
+              "confidence": "strong match"
+            },
+            {
+              "id": "usage-v090-action-receipt",
+              "url": "https://ibl.bas.bg/pishi_pravilno/oshte-vednazh-za-paronimite-i-nepravilnata-im-upotreba/",
+              "score": 11.04,
+              "confidence": "possible match"
+            },
+            {
+              "id": "usage-v050-address-circulation",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/628",
+              "score": 8.3,
+              "confidence": "possible match"
+            },
+            {
+              "id": "usage-v050-prefix-transfer",
+              "url": "https://ibl.bas.bg/pishi_pravilno/glavoboliya-s-predstavkite/",
+              "score": 7.24,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-complex-conjunction",
+              "url": "https://beron.mon.bg/rechnik/2100",
+              "score": 7.03,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "usage",
+          "query": "In Bulgarian I have an acronym for a committee but do not know whether the following past participle should be neuter or masculine. What noun should I look for?",
+          "targets": [
+            "usage-v050-initial-gender"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "polite",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 30.19,
+              "confidence": "strong match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 20.3,
+              "confidence": "strong match"
+            },
+            {
+              "id": "indirect",
+              "url": "https://beron.mon.bg/rechnik/2166",
+              "score": 19.18,
+              "confidence": "strong match"
+            },
+            {
+              "id": "paired",
+              "url": "https://beron.mon.bg/rechnik/1947",
+              "score": 16.16,
+              "confidence": "strong match"
+            },
+            {
+              "id": "orth-schwa-participle",
+              "url": "https://beron.mon.bg/rechnik/167",
+              "score": 15.93,
+              "confidence": "strong match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": null
+        },
+        {
+          "category": "unrelated",
+          "query": "How long should I leave lentils soaking before cooking them?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко килограма картофи ми трябват за вечеря за шестима?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null
+        },
+        {
+          "category": "unrelated",
+          "query": "Give me a simple Python function that adds two lists element by element.",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null
+        },
+        {
+          "category": "unrelated",
+          "query": "Направи кратък график за поливане на алое през зимата.",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null
+        },
+        {
+          "category": "unrelated",
+          "query": "Create a polite appointment reminder for tomorrow at noon.",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null
+        },
+        {
+          "category": "unrelated",
+          "query": "Измисли име на измислен космически кораб за настолна игра.",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null
+        },
+        {
+          "category": "unrelated",
+          "query": "What is the difference between HDMI and DisplayPort?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null
+        },
+        {
+          "category": "unrelated",
+          "query": "Шаблон за седмичен бюджет за храна и транспорт.",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null
+        },
+        {
+          "category": "ambiguous",
+          "query": "Can you fix this?",
+          "targets": [],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "polite",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 14.49,
+              "confidence": "possible match"
+            },
+            {
+              "id": "polite-letter",
+              "url": "https://beron.mon.bg/rechnik/1146",
+              "score": 14.13,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": false,
+          "semantic_status": null
+        },
+        {
+          "category": "ambiguous",
+          "query": "Това правилно ли е?",
+          "targets": [],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "bibliography",
+              "url": "https://beron.mon.bg/rechnik/3476",
+              "score": 5.24,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 5.21,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": false,
+          "semantic_status": null
+        },
+        {
+          "category": "ambiguous",
+          "query": "How am I supposed to do it?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null
+        },
+        {
+          "category": "ambiguous",
+          "query": "Може би по друг начин.",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": null
+        }
+      ],
+      "sample_cli": {
+        "query": "От произношението на „говоря“ и „четат“ ми се струва, че краят на глагола е с ъ. На писане така ли е?",
+        "command": [
+          "python",
+          "-B",
+          "scripts/bgref.py",
+          "ask",
+          "{query}"
+        ],
+        "exact_json_parity": true
+      }
+    },
+    "fused": {
+      "metrics": {
+        "positive": 24,
+        "acceptable_top1": 11,
+        "acceptable_top3": 16,
+        "acceptable_top5": 18,
+        "unrelated": 8,
+        "unrelated_no_match": 7,
+        "ambiguous": 4,
+        "ambiguous_no_match": 2,
+        "elapsed_seconds_warm": 0.656,
+        "sample_exact_cli_parity": true,
+        "semantic_active": 27,
+        "semantic_abstained": 9,
+        "semantic_fallback": 0
+      },
+      "cases": [
+        {
+          "category": "orthography",
+          "query": "От произношението на „говоря“ и „четат“ ми се струва, че краят на глагола е с ъ. На писане така ли е?",
+          "targets": [
+            "orth-letter-a-ending"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "compound-not-verb",
+              "url": "https://beron.mon.bg/rechnik/1706",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-letter-a-ending",
+              "url": "https://beron.mon.bg/rechnik/22",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-letter-final-hard-sign",
+              "url": "https://beron.mon.bg/rechnik/72",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "format-quote-intro",
+              "url": "https://beron.mon.bg/rechnik/3355",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "format-quote-period",
+              "url": "https://beron.mon.bg/rechnik/3330",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "orthography",
+          "query": "In connected Bulgarian speech an s in front of a voiced segment can sound like z. How do I decide whether that changes the written prefix?",
+          "targets": [
+            "orth-principle-prefix-assimilation"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-principle-prefix-assimilation",
+              "url": "https://beron.mon.bg/rechnik/102",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "prep",
+              "url": "https://beron.mon.bg/rechnik/231",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-19",
+              "url": "https://beron.mon.bg/beron",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-preposition-enlarged",
+              "url": "https://beron.mon.bg/rechnik/231",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "orthography",
+          "query": "Защо в някои сродни думи пиша я, но при местене на ударението същото коренче вече е с е?",
+          "targets": [
+            "orth-yat-unstressed",
+            "orth-yat-diagnosis"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "orth-yat-unstressed",
+              "url": "https://beron.mon.bg/rechnik/127",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "orth-yat-derived-exception",
+              "url": "https://beron.mon.bg/rechnik/145",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "yat",
+              "url": "https://beron.mon.bg/rechnik/120",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-article-soft",
+              "url": "https://beron.mon.bg/rechnik/300",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-stress-disambiguation",
+              "url": "https://beron.mon.bg/rechnik/3007",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "grammar",
+          "query": "Собствениците са няколко, но става дума за една тяхна кола. Да съгласувам ли относителното местоимение за притежание със собствениците?",
+          "targets": [
+            "gram-v050-whose-agreement"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "orth-schwa-adjective",
+              "url": "https://beron.mon.bg/rechnik/167",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-one-of-relative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=33",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "owner",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "name-v090-english-possessive-apostrophe",
+              "url": "https://beron.mon.bg/rechnik/743",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "grammar",
+          "query": "Казах на брат ми да остави обувките си отвън. Как разбирам дали „си“ тук се отнася до мен или до него?",
+          "targets": [
+            "gram-v050-control-possessor"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "gram-v050-si-benefactive",
+              "url": "https://ibl.bas.bg/rbe/%D1%81%D0%B8",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-owner-speaker",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-self-pronoun",
+              "url": "https://ibl.bas.bg/pishi_pravilno/sebe-si-ili-mene-si/",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "usage-v090-udava-otdava",
+              "url": "https://ibl.bas.bg/pishi_pravilno/341/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-conjunction-sense",
+              "url": "https://beron.mon.bg/rechnik/1402",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "grammar",
+          "query": "I want to say she handed it to him in one Bulgarian sentence. Which little pronoun represents the recipient and which the object?",
+          "targets": [
+            "syntax-v060-dative-accusative"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-dative-accusative",
+              "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=8",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "tag",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-double-object",
+              "url": "https://ibl.bas.bg/pishi_pravilno/vaprosa-shte-go-pogledna-no-nyama-da-go-otgovorya-sega/",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "grammar",
+          "query": "My friend and I are going to see a film, not referring to any particular building. Which preposition do Bulgarians use for that activity?",
+          "targets": [
+            "syntax-v060-location-activity"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "syntax-v060-location-activity",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/1050",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-pronoun-person",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "prep",
+              "url": "https://beron.mon.bg/rechnik/231",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-signal-address",
+              "url": "https://ibl.bas.bg/pishi_pravilno/mozhe-li-da-signalizirame-prokuraturata/",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "punctuation",
+          "query": "Той попита „Къде беше вчера?“ и аз искам това да стои като край на мое съобщително изречение. Точката ми остава ли след кавичките?",
+          "targets": [
+            "quote-dual-sign",
+            "format-quote-mixed-signs",
+            "quote-scope"
+          ],
+          "rank": 3,
+          "ranked": [
+            {
+              "id": "tag",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-v080-quote-question-mid-clause",
+              "url": "https://beron.mon.bg/rechnik/2714",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "quote-scope",
+              "url": "https://beron.mon.bg/rechnik/3647",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "punct-semicolon-clause",
+              "url": "https://beron.mon.bg/rechnik/2309",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "parenthesis-internal-tone",
+              "url": "https://beron.mon.bg/rechnik/3676",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "punctuation",
+          "query": "Is the comma immediately before Bulgarian и sometimes necessary because a relative clause ends there?",
+          "targets": [
+            "coord"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "coord",
+              "url": "https://beron.mon.bg/rechnik/2217",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-addendum",
+              "url": "https://beron.mon.bg/rechnik/2084",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-relative-clause",
+              "url": "https://beron.mon.bg/rechnik/2122",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-relative-object",
+              "url": "https://beron.mon.bg/rechnik/2217",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "name-v090-bulgarski-variant",
+              "url": "https://beron.mon.bg/rechnik/780",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "punctuation",
+          "query": "В скобите в края на изречението има възклицание от редактора. Основният текст е обикновено съобщение. Какви крайни знаци остават?",
+          "targets": [
+            "parenthesis-internal-tone"
+          ],
+          "rank": 5,
+          "ranked": [
+            {
+              "id": "format-quote-period",
+              "url": "https://beron.mon.bg/rechnik/3330",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "parenthesis-citation",
+              "url": "https://beron.mon.bg/rechnik/3676",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "gram-count-person-object",
+              "url": "https://beron.mon.bg/rechnik/519",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "parenthesis",
+              "url": "https://beron.mon.bg/rechnik/3676",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "parenthesis-internal-tone",
+              "url": "https://beron.mon.bg/rechnik/3676",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "punctuation",
+          "query": "Как да отбележа, че героинята започва да пита, но гласът ѝ затихва преди да довърши?",
+          "targets": [
+            "terminal-ellipsis-combined"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "stage-manner",
+              "url": "https://beron.mon.bg/rechnik/3581",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-v080-question-indirect-vs-main",
+              "url": "https://beron.mon.bg/rechnik/2881",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "names-foreign-soft-ending",
+              "url": "https://beron.mon.bg/rechnik/649",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "accent",
+              "url": "https://beron.mon.bg/rechnik/3007",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "speech-switch",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "formatting",
+          "query": "I only saw a passage from a nineteenth-century scholar reproduced in a recent article. How should my reference show which text I actually read?",
+          "targets": [
+            "format-cite-secondary"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "bibliography",
+              "url": "https://beron.mon.bg/rechnik/3476",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "format-cite-secondary",
+              "url": "https://beron.mon.bg/rechnik/3443",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "format-cite-author-year",
+              "url": "https://beron.mon.bg/rechnik/3506",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "whom",
+              "url": "https://beron.mon.bg/rechnik/530",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "thought",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "formatting",
+          "query": "Цитирам две съседни стихчета в средата на абзац от рецензията, без нови редове. Как читателят да разбере къде е била границата между тях?",
+          "targets": [
+            "format-quote-poetry"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "layout-paragraph-flow",
+              "url": "https://beron.mon.bg/rechnik/3144",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "format-quote-poetry",
+              "url": "https://beron.mon.bg/rechnik/3390",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "layout-inline-heading",
+              "url": "https://beron.mon.bg/rechnik/3144",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "format-quote-mixed-signs",
+              "url": "https://beron.mon.bg/rechnik/3647",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-v070-break-neighbor-vowels",
+              "url": "https://beron.mon.bg/rechnik/1754",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "formatting",
+          "query": "Where does the superscript marker go if the note explains a single expression within quoted speech rather than identifying its whole source?",
+          "targets": [
+            "footnote-quote-scope"
+          ],
+          "rank": 2,
+          "ranked": [
+            {
+              "id": "footnote-scope",
+              "url": "https://beron.mon.bg/rechnik/3709",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "footnote-quote-scope",
+              "url": "https://beron.mon.bg/rechnik/3723",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "dialog-quoted-in-prose",
+              "url": "https://beron.mon.bg/rechnik/3520",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "quote-abbreviation",
+              "url": "https://beron.mon.bg/rechnik/3647",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-parenthetical-function",
+              "url": "https://beron.mon.bg/rechnik/2029",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "formatting",
+          "query": "В таблицата първата колона е озаглавена „Приход“, втората „Разход“. Трябва ли да слагам точки в края на тези кратки обозначения?",
+          "targets": [
+            "layout-table-cell"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "layout-table-cell",
+              "url": "https://beron.mon.bg/rechnik/3277",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "layout-list-long-items",
+              "url": "https://beron.mon.bg/rechnik/3175",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-sub-noun",
+              "url": "https://beron.mon.bg/rechnik/1227",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "usage-v090-economical-economic",
+              "url": "https://ibl.bas.bg/pishi_pravilno/za-katchestvenite-i-otnositelnite-prilagatelni/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-slash-pairs",
+              "url": "https://beron.mon.bg/rechnik/3043",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "compounds",
+          "query": "How do I write a Bulgarian adjective meaning a twelve-minute session if the twelve is shown as digits rather than words?",
+          "targets": [
+            "compound-adj-numeral"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "compound-adj-numeral",
+              "url": "https://beron.mon.bg/rechnik/1506",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-double-prefix",
+              "url": "https://beron.mon.bg/rechnik/271",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "comp-v080-multiword-numeral-adjective",
+              "url": "https://beron.mon.bg/rechnik/1344",
+              "score": 0.333333,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "compound-adj-adverb",
+              "url": "https://beron.mon.bg/rechnik/1354",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-numeric-decimal",
+              "url": "https://beron.mon.bg/rechnik/2279",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "compounds",
+          "query": "В названието на една длъжност вече има дефис, а сега слагам още една дума отпред, че човекът е временно заместник. Три части с два дефиса ли стават?",
+          "targets": [
+            "compound-third-word"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "compound-third-word",
+              "url": "https://beron.mon.bg/rechnik/1427",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "compound-noun-head-first",
+              "url": "https://beron.mon.bg/rechnik/1427",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-double-personal-name",
+              "url": "https://beron.mon.bg/rechnik/865",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-appositive",
+              "url": "https://beron.mon.bg/rechnik/1998",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "comp-v080-derived-adjective-hyphen",
+              "url": "https://beron.mon.bg/rechnik/1326",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "compounds",
+          "query": "Изпуснах автобуса и вследствие на това закъснях. Сравнявам го с „мисля за това отдавна“. Защо двете форми не са изписани еднакво?",
+          "targets": [
+            "compound-conjunction-sense"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "usage-v090-udava-otdava",
+              "url": "https://ibl.bas.bg/pishi_pravilno/341/",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-yat-past-e-exception",
+              "url": "https://beron.mon.bg/rechnik/145",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-delay-measure",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/predlog-1/649",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-spoken-initial-name",
+              "url": "https://beron.mon.bg/rechnik/939",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-20",
+              "url": "https://beron.mon.bg/",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "naming",
+          "query": "Do I lowercase the short connecting particle inside a foreign surname when I refer to the owner by their full name rather than starting with the particle?",
+          "targets": [
+            "cap-v070-foreign-particles-position"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-foreign-particles-position",
+              "url": "https://beron.mon.bg/rechnik/934",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "owner",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-comma-address-particle",
+              "url": "https://beron.mon.bg/rechnik/2056",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-owner-nested",
+              "url": "https://beron.mon.bg/rechnik/540",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "naming",
+          "query": "Името на село съдържа старо военно звание, последвано от име на човек. Трябва ли званието да запази малката буква, както обикновено в изречение?",
+          "targets": [
+            "cap-v070-settlement-name-person"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "cap-v070-settlement-name-person",
+              "url": "https://beron.mon.bg/rechnik/955",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-appended-common-name",
+              "url": "https://beron.mon.bg/rechnik/1090",
+              "score": 0.5,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v090-formal-title-address",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-profesii-dlzhnosti-zvaniya-titli-9/1747",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-dash-expansion-da",
+              "url": "https://beron.mon.bg/rechnik/2604",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-v070-abbrev-geographic-context",
+              "url": "https://beron.mon.bg/rechnik/1874",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "naming",
+          "query": "A brand name has become a general expression for an individual machine in a character’s speech. How do I distinguish that from an official company name for capitalization?",
+          "targets": [
+            "cap-v070-product-instance"
+          ],
+          "rank": 5,
+          "ranked": [
+            {
+              "id": "sound-name",
+              "url": "https://beron.mon.bg/rechnik/588",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-08",
+              "url": "https://beron.mon.bg/rechnik/818",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-common-or-name",
+              "url": "https://beron.mon.bg/rechnik/821",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "cap-v070-spoken-initial-name",
+              "url": "https://beron.mon.bg/rechnik/939",
+              "score": 0.25,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "cap-v070-product-instance",
+              "url": "https://beron.mon.bg/rechnik/1070",
+              "score": 0.2,
+              "confidence": "strong lexical match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "usage",
+          "query": "Искам да похваля дизайн, който изглежда впечатляващо, но не твърдя, че методът работи добре. Ефектен или ефективен?",
+          "targets": [
+            "usage-v050-effective"
+          ],
+          "rank": 1,
+          "ranked": [
+            {
+              "id": "usage-v050-effective",
+              "url": "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "punct-comma-parenthetical-function",
+              "url": "https://beron.mon.bg/rechnik/2029",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-v050-greeting-gender",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10/1835",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-20",
+              "url": "https://beron.mon.bg/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "syntax-v060-share-recipient",
+              "url": "https://ibl.bas.bg/pishi_pravilno/spodelete-na-mnogo-hora/",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "usage",
+          "query": "Как да кажа, че изпращам пари от едната банкова сметка в друга, а в следващото изречение искам да посоча доводи в подкрепа на решението си?",
+          "targets": [
+            "usage-v050-prefix-transfer"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "orth-verb-root-k-g",
+              "url": "https://beron.mon.bg/rechnik/227",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-v080-question-indirect-vs-main",
+              "url": "https://beron.mon.bg/rechnik/2881",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "usage-v090-action-receipt",
+              "url": "https://ibl.bas.bg/pishi_pravilno/oshte-vednazh-za-paronimite-i-nepravilnata-im-upotreba/",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "usage-v050-address-circulation",
+              "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/628",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-polite-one-many",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "usage",
+          "query": "In Bulgarian I have an acronym for a committee but do not know whether the following past participle should be neuter or masculine. What noun should I look for?",
+          "targets": [
+            "usage-v050-initial-gender"
+          ],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "predicate",
+              "url": "https://beron.mon.bg/rechnik/331",
+              "score": 1.0,
+              "confidence": "strong lexical match"
+            },
+            {
+              "id": "polite",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "article",
+              "url": "https://beron.mon.bg/rechnik/281",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "indirect",
+              "url": "https://beron.mon.bg/rechnik/2166",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "gram-agree-gender",
+              "url": "https://ibl.bas.bg/pishi_pravilno/saglasuvayte-pravilno/",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": null,
+          "semantic_status": "active"
+        },
+        {
+          "category": "unrelated",
+          "query": "How long should I leave lentils soaking before cooking them?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained"
+        },
+        {
+          "category": "unrelated",
+          "query": "Колко килограма картофи ми трябват за вечеря за шестима?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained"
+        },
+        {
+          "category": "unrelated",
+          "query": "Give me a simple Python function that adds two lists element by element.",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained"
+        },
+        {
+          "category": "unrelated",
+          "query": "Направи кратък график за поливане на алое през зимата.",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained"
+        },
+        {
+          "category": "unrelated",
+          "query": "Create a polite appointment reminder for tomorrow at noon.",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained"
+        },
+        {
+          "category": "unrelated",
+          "query": "Измисли име на измислен космически кораб за настолна игра.",
+          "targets": [],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "cap-earth-or-ground",
+              "url": "https://beron.mon.bg/rechnik/1064",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "layout-image-key",
+              "url": "https://beron.mon.bg/rechnik/3277",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-20",
+              "url": "https://beron.mon.bg/",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "casing",
+              "url": "https://beron.mon.bg/rechnik/901",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-16",
+              "url": "https://beron.mon.bg/rechnik/3566",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": false,
+          "semantic_status": "active"
+        },
+        {
+          "category": "unrelated",
+          "query": "What is the difference between HDMI and DisplayPort?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained"
+        },
+        {
+          "category": "unrelated",
+          "query": "Шаблон за седмичен бюджет за храна и транспорт.",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained"
+        },
+        {
+          "category": "ambiguous",
+          "query": "Can you fix this?",
+          "targets": [],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "polite",
+              "url": "https://beron.mon.bg/rechnik/566",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-20",
+              "url": "https://beron.mon.bg/",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "polite-letter",
+              "url": "https://beron.mon.bg/rechnik/1146",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "compound-equal-adj",
+              "url": "https://beron.mon.bg/rechnik/1511",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-11",
+              "url": "https://beron.mon.bg/rechnik/1831",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": false,
+          "semantic_status": "active"
+        },
+        {
+          "category": "ambiguous",
+          "query": "Това правилно ли е?",
+          "targets": [],
+          "rank": null,
+          "ranked": [
+            {
+              "id": "compound-conjunction-sense",
+              "url": "https://beron.mon.bg/rechnik/1402",
+              "score": 1.0,
+              "confidence": "possible match"
+            },
+            {
+              "id": "bibliography",
+              "url": "https://beron.mon.bg/rechnik/3476",
+              "score": 0.5,
+              "confidence": "possible match"
+            },
+            {
+              "id": "orth-break-y",
+              "url": "https://beron.mon.bg/rechnik/1758",
+              "score": 0.333333,
+              "confidence": "possible match"
+            },
+            {
+              "id": "map-20",
+              "url": "https://beron.mon.bg/",
+              "score": 0.25,
+              "confidence": "possible match"
+            },
+            {
+              "id": "punct-v080-dash-demonstrative-da",
+              "url": "https://beron.mon.bg/rechnik/2599",
+              "score": 0.2,
+              "confidence": "possible match"
+            }
+          ],
+          "rejected": false,
+          "semantic_status": "active"
+        },
+        {
+          "category": "ambiguous",
+          "query": "How am I supposed to do it?",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained"
+        },
+        {
+          "category": "ambiguous",
+          "query": "Може би по друг начин.",
+          "targets": [],
+          "rank": null,
+          "ranked": [],
+          "rejected": true,
+          "semantic_status": "abstained"
+        }
+      ],
+      "sample_cli": {
+        "query": "От произношението на „говоря“ и „четат“ ми се струва, че краят на глагола е с ъ. На писане така ли е?",
+        "command": [
+          "$LOCAL_MODEL_PYTHON",
+          "-B",
+          "scripts/semantic_intent.py",
+          "--pack",
+          "$ABSOLUTE_VERIFIED_PACK_PATH",
+          "--strategy",
+          "fused",
+          "{query}"
+        ],
+        "exact_json_parity": true
+      }
+    }
+  }
+}

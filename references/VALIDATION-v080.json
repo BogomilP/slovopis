@@ -1,0 +1,358 @@
+{
+  "version": "0.8.0",
+  "checked_date": "2026-12-26",
+  "unit_and_protocol_tests": {
+    "total": 93,
+    "passed_with_verified_optional_inputs": 93,
+    "failed": 0,
+    "skipped_optional_inputs": 0,
+    "base_expected_optional_skips": 6,
+    "duration_seconds_all": 73.322,
+    "command": "python -B -m unittest discover -s tests -p test_*.py -v",
+    "scope": "Cloud Linux x86-64; no network or paid inference; separately supplied optional verified local model, BVFL source ZIP and IATE/BulSemCor source rebuilds."
+  },
+  "browser": {
+    "new_citation_audit": 25,
+    "existing_core": 23,
+    "existing_valency": 32,
+    "total_passed": 80,
+    "total_checks": 80,
+    "deterministic_browser_rankings_agree_with_actual_local_backend": 152,
+    "prior_lexicon_modes": 11,
+    "valency_full_row_and_tree_parity_cases": 13,
+    "network_requests": 0,
+    "resource_errors": 0,
+    "javascript_errors": 0,
+    "narrow_px": 384,
+    "report_sha256": {
+      "V080-AUDIT-BROWSER-ACCEPTANCE.json": "00b8203cba22d40b49bd2459828318a929447df445bb2cdcb97b6fef9aeec449",
+      "V080-BROWSER-CORE-ACCEPTANCE.json": "f47cae933ed99a0733107dcce8f2160d426453fde27de62d7146ad3775cbe917",
+      "V080-BROWSER-VALENCY-REGRESSION.json": "cd115fced7612c17a47c9e84f0c8281b04dbc45871f94222109b696e2e1ad094"
+    }
+  },
+  "pdf": {
+    "pages": 203,
+    "link_annotations": 570,
+    "distinct_uris": 362,
+    "all_card_ids_and_same_page_main_and_supporting_urls_verified": 422,
+    "audit_page": 195,
+    "out_of_bounds_spans_or_links": 0,
+    "embedded_notices": [
+      "DejaVu-notice.txt",
+      "Project-notices.txt",
+      "BVFL-source-notice.md"
+    ],
+    "visual_inspection": [
+      "cover",
+      "audit page",
+      "new compound and punctuation cards"
+    ],
+    "bytes": 815372,
+    "sha256": "fa12e849ef5bb44d9814b8268af8f8e51a468a0458edb6c0710121fb709a97b9"
+  },
+  "source_validation": {
+    "status": "nine source supplements and all lexical shards unchanged from v0.7.0; 41 manifest-listed files verified",
+    "sources": 9,
+    "manifest_files_verified": 41,
+    "prior_cards_394_exact": true,
+    "prior_cards_sha256": "c2cc90a260a3e7f5a25b774d42d1b24f2a3161d14309003e0d8587887d46116e",
+    "total_independent_cards": 422,
+    "new_cards": 28,
+    "compound_cards_added": 14,
+    "punctuation_cards_added": 14,
+    "scope_counts": {
+      "orthography": 65,
+      "capitalization": 38,
+      "grammar": 108,
+      "punctuation": 96,
+      "compounds": 45,
+      "names": 13,
+      "formatting": 73,
+      "usage": 7
+    },
+    "topic_pointers": 31,
+    "lexical_source_license_unchanged": true,
+    "official_full_rule_pages_offline": 0,
+    "full_official_dictionary_export_offline": false
+  },
+  "official_navigation_citation_audit": {
+    "status": "not extraction, rule completeness or accuracy",
+    "file": "references/BERON-COVERAGE.json",
+    "sha256": "188e1a6ca11732ef84da00698da3f25e84b1c0cb1171bd3031362fe8a2cba62e",
+    "checked_utc": "2026-12-26T18:00:06.445840+00:00",
+    "source": "https://beron.mon.bg/rechnik/0",
+    "publisher_reported_scale": {
+      "source": "https://beron.mon.bg/beron",
+      "checked_date": "2026-12-26",
+      "approximate_official_word_forms": 2400000,
+      "reported_inflection_types": 746,
+      "scope": "Publisher-reported scale of its official database, not confirmed export or denominator for independent datasets."
+    },
+    "metrics": {
+      "navigation_nodes": 339,
+      "cited_cards_ids": 224,
+      "cited_cards_or_topics_ids": 228,
+      "content_nodes": 321,
+      "cited_content_ids": 224,
+      "leaf_nodes": 266,
+      "cited_leaf_ids": 208
+    },
+    "previous_edition": "0.7.0",
+    "previous_metrics": {
+      "navigation_nodes": 339,
+      "cited_cards_ids": 200,
+      "cited_cards_or_topics_ids": 204,
+      "content_nodes": 321,
+      "cited_content_ids": 200,
+      "leaf_nodes": 266,
+      "cited_leaf_ids": 184
+    },
+    "baseline_0_6_0_metrics": {
+      "navigation_nodes": 339,
+      "cited_cards_ids": 177,
+      "cited_cards_or_topics_ids": 181,
+      "content_nodes": 321,
+      "cited_content_ids": 177,
+      "leaf_nodes": 266,
+      "cited_leaf_ids": 162
+    },
+    "new_distinct_cited_ids": 24,
+    "current_structured_source_ids_all_in_public_outline": true,
+    "official_data_offline": {
+      "full_rule_pages": 0,
+      "official_lexicon_export": false,
+      "official_pronunciation_audio_archive": false,
+      "complete_official_inflection_type_membership": false,
+      "complete_official_exception_notes": false,
+      "complete_official_current_q_and_a": false
+    }
+  },
+  "retrieval": {
+    "current_fresh_independent": {
+      "deterministic": {
+        "positive": 28,
+        "acceptable_top1": 12,
+        "acceptable_top3": 19,
+        "acceptable_top5": 20,
+        "unrelated": 6,
+        "unrelated_no_match": 6,
+        "ambiguous": 2,
+        "ambiguous_no_match": 1,
+        "elapsed_seconds_warm": 0.323,
+        "sample_exact_cli_parity": true
+      },
+      "fused": {
+        "positive": 28,
+        "acceptable_top1": 13,
+        "acceptable_top3": 21,
+        "acceptable_top5": 25,
+        "unrelated": 6,
+        "unrelated_no_match": 5,
+        "ambiguous": 2,
+        "ambiguous_no_match": 1,
+        "elapsed_seconds_warm": 0.576,
+        "sample_exact_cli_parity": true,
+        "semantic_active": 30,
+        "semantic_abstained": 6,
+        "semantic_fallback": 0
+      }
+    },
+    "repeated_v070": {
+      "deterministic": {
+        "positive": 23,
+        "acceptable_top1": 14,
+        "acceptable_top3": 19,
+        "acceptable_top5": 20,
+        "unrelated": 4,
+        "unrelated_no_match": 3,
+        "ambiguous": 0,
+        "ambiguous_no_match": 0,
+        "elapsed_seconds_warm": 0.247,
+        "sample_exact_cli_parity": true
+      },
+      "fused": {
+        "positive": 23,
+        "acceptable_top1": 17,
+        "acceptable_top3": 20,
+        "acceptable_top5": 21,
+        "unrelated": 4,
+        "unrelated_no_match": 3,
+        "ambiguous": 0,
+        "ambiguous_no_match": 0,
+        "elapsed_seconds_warm": 0.384,
+        "sample_exact_cli_parity": true,
+        "semantic_active": 24,
+        "semantic_abstained": 3,
+        "semantic_fallback": 0
+      }
+    },
+    "repeated_v060": {
+      "deterministic": {
+        "positive": 21,
+        "acceptable_top1": 9,
+        "acceptable_top3": 11,
+        "acceptable_top5": 13,
+        "unrelated": 4,
+        "unrelated_no_match": 4,
+        "ambiguous": 0,
+        "ambiguous_no_match": 0,
+        "elapsed_seconds_warm": 0.276,
+        "sample_exact_cli_parity": true
+      },
+      "fused": {
+        "positive": 21,
+        "acceptable_top1": 13,
+        "acceptable_top3": 15,
+        "acceptable_top5": 16,
+        "unrelated": 4,
+        "unrelated_no_match": 4,
+        "ambiguous": 0,
+        "ambiguous_no_match": 0,
+        "elapsed_seconds_warm": 0.424,
+        "sample_exact_cli_parity": true,
+        "semantic_active": 21,
+        "semantic_abstained": 4,
+        "semantic_fallback": 0
+      }
+    },
+    "repeated_v050": {
+      "deterministic": {
+        "positive": 24,
+        "acceptable_top1": 8,
+        "acceptable_top3": 12,
+        "acceptable_top5": 13,
+        "unrelated": 4,
+        "unrelated_no_match": 3,
+        "ambiguous": 0,
+        "ambiguous_no_match": 0,
+        "elapsed_seconds_warm": 0.246,
+        "sample_exact_cli_parity": true
+      },
+      "fused": {
+        "positive": 24,
+        "acceptable_top1": 11,
+        "acceptable_top3": 16,
+        "acceptable_top5": 17,
+        "unrelated": 4,
+        "unrelated_no_match": 3,
+        "ambiguous": 0,
+        "ambiguous_no_match": 0,
+        "elapsed_seconds_warm": 0.387,
+        "sample_exact_cli_parity": true,
+        "semantic_active": 22,
+        "semantic_abstained": 6,
+        "semantic_fallback": 0
+      }
+    },
+    "current_development_only": {
+      "deterministic": {
+        "positive": 24,
+        "acceptable_top1": 9,
+        "acceptable_top3": 13,
+        "acceptable_top5": 16,
+        "unrelated": 8,
+        "unrelated_no_match": 8,
+        "ambiguous": 4,
+        "ambiguous_no_match": 2,
+        "elapsed_seconds_warm": 0.317,
+        "sample_exact_cli_parity": true
+      },
+      "fused": {
+        "positive": 24,
+        "acceptable_top1": 11,
+        "acceptable_top3": 16,
+        "acceptable_top5": 19,
+        "unrelated": 8,
+        "unrelated_no_match": 7,
+        "ambiguous": 4,
+        "ambiguous_no_match": 2,
+        "elapsed_seconds_warm": 0.533,
+        "sample_exact_cli_parity": true,
+        "semantic_active": 27,
+        "semantic_abstained": 9,
+        "semantic_fallback": 0
+      }
+    },
+    "prior_v070_independent": {
+      "deterministic_top1_3_5": [
+        14,
+        19,
+        20
+      ],
+      "fused_top1_3_5": [
+        17,
+        20,
+        21
+      ]
+    },
+    "prior_v070_repeated_v060": {
+      "deterministic_top1_3_5": [
+        10,
+        11,
+        14
+      ],
+      "fused_top1_3_5": [
+        13,
+        15,
+        16
+      ]
+    },
+    "prior_v070_repeated_v050": {
+      "deterministic_top1_3_5": [
+        8,
+        12,
+        13
+      ],
+      "fused_top1_3_5": [
+        11,
+        16,
+        17
+      ]
+    },
+    "predeclared_development_trials": "references/RETRIEVAL-DEV-v080.json",
+    "production_scoring_and_fusion_unchanged": true,
+    "timing": "Warm in-process batch; not comparable with earlier cold CLI per-query timing; ten sampled exact cold CLI parity checks passed.",
+    "semantic_queries": 152,
+    "semantic_active": 124,
+    "semantic_abstained": 28,
+    "semantic_fallback": 0,
+    "known_misses": "Both top-five misses include borrowed compounds with optional spacing, reverse adjective base order, and legal provision numbering. Generic ambiguous prompt about how to do this returns unsupported candidates in both; E5 falsely matched a fitness daily-schedule unrelated control. Repeated v0.7 and v0.5 exact ranks unchanged; v0.6 deterministic loses one top1/top5, fused unchanged. Current dev deterministic top3 loses one while E5 top5 gains one relative to old-corpus development baseline. No held-out or repeated-result tuning; candidate retrieval not normative accuracy.",
+    "fixture_sha256": "3320f15d2b323f4322db66541f095b3c4a51b315d252364e246c4af2153e485b",
+    "development_fixture_sha256": "9840d8ef9abc75a787f741fa46121e9b0b7502b82bc82ec4242a2d0c98c97ee0",
+    "report_sha256": {
+      "V080-HELDOUT-RESULT.json": "8b3c689da1e6e2e5abc5e7a5f3217c886ee35a616d8d14e9d0589e68eccf626a",
+      "V080-V070-REGRESSION.json": "fdfd8ddf4d705e451590f79c0d3601fba9d117efdaf047bd3b168fc1bf8f2680",
+      "V080-V060-REGRESSION.json": "797beebff3657d572fd1b9d13036a7525b5346f6371865aa36700478cdfeefce",
+      "V080-V050-REGRESSION.json": "104e978e264ec0e73cfc8cd6cfa2e92d0bfe7a0bc9f6bce6866dec2be96c9483",
+      "V080-DEV-CURRENT-RESULT.json": "5b7505dd1f58dbf46b13b4d64fc2c138cb164293c120309d9615d4966eb4d519"
+    },
+    "evaluator_sha256": "395ffac4143a0c1f74bf6bd0055814d30f8ed8b20143fd429e6836ed78e015f5"
+  },
+  "bulmmlu": "No fresh BulMMLU claims; historical answer-key-blind evidence remains in previous release reports.",
+  "optional_cpu_semantic_pack": {
+    "documents": 453,
+    "views": 906,
+    "verified_model_files_unchanged": true,
+    "existing_pack_files_unchanged": 9,
+    "actual_verified_side_by_side_upgrade": true,
+    "vectors_bytes": 1391744,
+    "vectors_sha256": "a7cf6a036d3dae0c6989cfb8159ebce8b92794714ce3071438f52c6b0eddbcd4",
+    "update_zip_bytes": 1284878,
+    "update_zip_sha256": "f721bd94f6abd0f5e40fd0293662cb4c7d5e26d760b100e95d874390189ad31a",
+    "build_seconds": {
+      "startup": 2.175,
+      "encode": 10.681
+    },
+    "test_platform": "Cloud Linux x86-64 CPU; Windows hardware execution not independently tested; explicit optional pack only."
+  },
+  "historical_reports": [
+    "references/VALIDATION-v011.json",
+    "references/VALIDATION-v020.json",
+    "references/VALIDATION-v030.json",
+    "references/VALIDATION-v040.json",
+    "references/VALIDATION-v050.json",
+    "references/VALIDATION-v060.json",
+    "references/VALIDATION-v070.json"
+  ],
+  "new_release_boundary": "No unlicensed official source text/database, experimental correction/stress lab, private imports, on-device writer workflow changes, model weights, raw sources or paid inference included."
+}

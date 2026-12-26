@@ -13,12 +13,13 @@ class TestV050(unittest.TestCase):
         ranked=cli('ask',q)['results']
         self.assertEqual({r['id'] for r in ranked[:3]},ids)
         self.assertTrue(all(q in [r['url'],*r.get('supporting_urls',[])] for r in ranked[:3]))
-        self.assertEqual(len(cli('section','usage')),7)
-        self.assertEqual(len(cli('section','grammar')),108)
+        self.assertEqual(len(cli('section','usage')),19)
+        self.assertEqual(len(cli('section','grammar')),110)
     def test_explicit_coverage_limitation(self):
         rows=cli('coverage','usage')
-        self.assertEqual(len(rows),1)
+        self.assertEqual(len(rows),3)
         self.assertEqual(rows[0]['card_count'],7)
+        self.assertEqual(sum(r['card_count'] for r in rows),19)
         self.assertTrue(rows[0]['gaps'] and rows[0]['source_urls'] and rows[0]['card_ids'])
         self.assertIn('no original official',rows[0]['authority'])
         self.assertEqual(cli('coverage','zzqx_no_topic'),[])
