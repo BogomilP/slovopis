@@ -6254,5 +6254,591 @@
     "supporting_urls": [
       "https://beron.mon.bg/rechnik/1025"
     ]
+  },
+  {
+    "id": "gram-v130-conjugation-diagnostic",
+    "title": "Как да определя спрежението, когато се колебая за ние-формата?",
+    "en": "Identify conjugation through third-person present for plural ending",
+    "group": "Глаголни форми",
+    "body": "Постави глагола в сегашно време с той или тя. При обикновения модел краят -е показва първо спрежение, -и – второ, а -а/-я – трето. Това е практическа проверка за формата с ние: първите две спрежения изискват -м, третото има -ме. При особен или непознат глагол сверявай словоформите.",
+    "example": "Тя бере → ние берем. Той строи → ние строим. Тя снима → ние снимаме.",
+    "tags": "спрежение глагол трето лице единствено първо множествено сегашно време -м -ме проверка conjugation present plural third-person diagnostic",
+    "url": "https://beron.mon.bg/rechnik/558",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": [
+      "https://beron.mon.bg/leksema/54c2af0c34c1dc6e1bf53dd4a35ab130"
+    ]
+  },
+  {
+    "id": "gram-v130-half-numeral",
+    "title": "Половин или половината: кога думата променя формата си?",
+    "en": "Invariant fractional numeral versus definite noun половина",
+    "group": "Граматика / Числителни",
+    "body": "Числителното половин не се изменя според рода на думата след него. Когато назоваваш частта самостоятелно като предмет на изказването, можеш да използваш съществителното половина и неговата членувана форма половината. Не образувай форма в среден род половино.",
+    "example": "Донеси половин лимон, половин филия хляб и половин яйце. / Половината от яйцето е за салатата.",
+    "tags": "половин половина половината половино числително дроб част неизменяемо съгласуване half fractional numeral",
+    "url": "https://ibl.bas.bg/pishi_pravilno/polovin-polovina-polovino/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v130-common-gender-person",
+    "title": "Близък роднина или близка роднина според човека?",
+    "en": "Agreement with common-gender personal nouns",
+    "group": "Граматика / Съгласуване",
+    "body": "При съществителни от общ род като роднина формата на определението зависи от пола на конкретния човек, а не от края -а или -я. Това не е универсално правило за всички названия на хора, тъй като много имена имат собствен установен граматичен род.",
+    "example": "На гарата ме чакаше един далечен роднина. / На следващия ден ми се обади една близка роднина.",
+    "tags": "роднина общ род мъж жена съгласуване определение балама пияница common-gender noun",
+    "url": "https://ibl.bas.bg/pishi_pravilno/tvoyat-rodnina-e-golyam-haymana-a-pak-tyahnata-rodnina-v-strashna-hayta/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v130-archaic-frozen-plural",
+    "title": "Защо в израз за закрито заседание се среща врата с множествено определение?",
+    "en": "Historical plural forms preserved in fixed expressions",
+    "group": "Граматика / Число на съществителните",
+    "body": "В някои установени словосъчетания и собствени имена думата врата пази стария си множествен облик и определението остава в множествено число. Това не отменя съвременната парадигма врата – врати за свободни словосъчетания. Подобни исторически форми се срещат и при уста и кола в отделни фразеологизми. Не създавай нови множествени форми по аналогия с тях.",
+    "example": "Комисията заседава при затворени врата. / Работникът смени две от входните врати.",
+    "tags": "врата врати затворени врата архаична множествена форма уста кола фразеологизъм historical plural agreement",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-starite-vrata/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v130-count-meter-instrument",
+    "title": "Измервателна единица и уред: къде остава ъ при броене?",
+    "en": "Different count forms of metre and meter instruments",
+    "group": "Бройна форма",
+    "body": "При единицата за дължина метър и нейните производни за единици, както и при литър, бройната форма обичайно няма ъ. При сложни названия на измервателни уреди с -метър буквата ъ се запазва в бройната форма. Не прилагай сляпо окончанието на единицата към името на уреда.",
+    "example": "Кабелът е четири метра. / Техникът поръча три амперметъра и няколко литра масло.",
+    "tags": "метър метра -метър амперметър термометър бройна форма литър вметнато ъ meter instrument count form",
+    "url": "https://ibl.bas.bg/pishi_pravilno/dva-metra-i-dva-termometara/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v130-neuter-e-adjectives",
+    "title": "Бивше, висше, овче: защо средният род завършва на е?",
+    "en": "Neuter ending -е of selected adjectives and possessives",
+    "group": "Граматика / Съгласуване",
+    "body": "Прилагателните бивш, нисш и висш имат в среден род окончание -е. Същото е характерно за определени прилагателни на -ши и -чи, например овчи и кокоши, както и за местоименията наш и ваш. Не извеждай средния род механично чрез обичайното -о.",
+    "example": "Бивше училище ще стане културен център. / На рафта има кокоше яйце. / Това е ваше решение.",
+    "tags": "бивше висше нисше овче кокоше наше ваше среден род окончание -е прилагателно neuter adjective possessive",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-okontchanieto-za-sreden-rod-na-prilagatelnite-bivsh-nissh-ovtchi/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v130-experiencer-pronoun-case",
+    "title": "Аз ми се или на мен ми се: коя пълна форма е правилна?",
+    "en": "Accusative and dative full pronouns in experiencer constructions",
+    "group": "Граматика / Местоимения",
+    "body": "При изрази за усещане, желание или състояние кратката форма ме или ми може да показва преживяващото лице, без то да е подлог. Ако го назовеш и с пълно местоимение за ударение, избери съответно винителна или съчетание с на, а не именителната форма аз.",
+    "example": "Мен ме засърбя ръката. / На мен ми се чете книга. / Аз предпочитам да чета вечер.",
+    "tags": "аз ме аз ми на мен ме ми мене дателна винителна форма усещане безличен глагол experiencer case emphasized pronoun",
+    "url": "https://ibl.bas.bg/pishi_pravilno/otnovo-za-lipsata-na-padezhi-v-balgarskiya-ezik/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v130-past-participle-post-sibilant",
+    "title": "Греша: каква е миналата причастна форма след ш?",
+    "en": "Vowel in selected past active participles of second-conjugation sibilant verbs",
+    "group": "Глаголни форми",
+    "body": "За глагола греша в минало неопределено време употреби причастието грешал, съответно грешали в множествено число. Формите жужали и звучали също показват модела с а след ш, ж или ч в тези глаголи. Не създавай грешели по аналогия с други причастия и не пренасяй този лексикален модел механично върху всеки глагол.",
+    "example": "При тези изчисления няколко пъти сме грешали.",
+    "tags": "греша грешали грешели минало деятелно причастие ж ч ш минало неопределено време second conjugation sibilant past participle",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1514",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=57"
+    ]
+  },
+  {
+    "id": "gram-v130-fern-gender",
+    "title": "Папратът или папратта при описание на растение?",
+    "en": "Gender difference between generic fern and established botanical names",
+    "group": "Граматика / Съгласуване",
+    "body": "В обща употреба папрат е съществително от мъжки род. В установените ботанически названия на видове, в които има определение към него, е запазено съгласуването в женски род. Провери дали описваш растението общо, или използваш конкретно название на вид.",
+    "example": "Папратът се разрасна под дървото. / В каталога е включена орлова папрат.",
+    "tags": "папрат папратът папратта ботаника видове род съгласуване fern masculine feminine",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/1539",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v130-gas-gender",
+    "title": "Газът или газта: смисълът определя рода",
+    "en": "Gender of газ according to its meaning",
+    "group": "Граматика / Съгласуване",
+    "body": "За газообразно вещество или газообразно гориво употребявай мъжки род; затова природен газ се членува газът/газа според синтаксиса. Женският род газта принадлежи към отделното значение на течно гориво, получено от нефт. Не пренасяй женския род върху природния газ.",
+    "example": "В блока спря природният газ. / За старата лампа имаше малко газ, която държаха в бидон.",
+    "tags": "газ газът газа газта природен газ течна газ керосин значение род gas masculine feminine petroleum",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/544",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=46"
+    ]
+  },
+  {
+    "id": "gram-v130-attache-gender",
+    "title": "Аташе: от кой род е названието въпреки края е?",
+    "en": "Masculine noun аташе with plural -та",
+    "group": "Граматика",
+    "body": "Дипломатическото название аташе е от мъжки род въпреки завършека -е. Обикновеното му множествено число е аташета. Когато броиш лица, може да употребиш числителна форма за мъже и същото множествено число, вместо да извеждаш бройна форма за предмети.",
+    "example": "Новият аташе беше представен на срещата. / В делегацията участваха трима аташета.",
+    "tags": "аташе аташета аташето род мъжки дипломат длъжност числително attache masculine plural",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/928",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "gram-v130-motion-perfective-standard",
+    "title": "Вляза, изляза, сляза: кои са книжовните свършени глаголи?",
+    "en": "Standard perfective motion verbs versus colloquial -зна forms",
+    "group": "Глаголни форми",
+    "body": "В неутрален и официален текст употребявай свършените глаголи вляза, изляза и сляза, а не разговорните варианти на -зна. При изменение следвай установената парадигма: влязох, излезе, слязъл и съответните останали форми. Разговорните форми могат да бъдат уместни при предаване на речта на герой.",
+    "example": "След обявяването ще вляза в залата, а по-късно ще изляза през страничния вход. / Той вече е слязъл от автобуса.",
+    "tags": "вляза влезна изляза излезна сляза слезна свършен вид книжовна разговорна форма perfective verbs come in go out descend",
+    "url": "https://ibl.bas.bg/pishi_pravilno/vlezna-ili-vlyaza/",
+    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+    "supporting_urls": []
+  },
+  {
+    "id": "punct-v130-neither-no-closing",
+    "title": "Нито …, нито … и следващо действие: нужен ли е знак пред и?",
+    "en": "No closing comma after coordinated neither–nor objects",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Запетаята между членовете на една отрицателна поредица не я превръща във вметнат израз. Ако след последния член единично и свързва самостойно следващо действие, не добавяй знак само за да „затвориш“ поредицата. Друга независима синтактична граница може да изисква запетая; търси нейното основание.",
+    "example": "Не намерих нито касовата бележка, нито гаранционната карта и реших да потърся електронно копие.",
+    "tags": "нито нито и запетая след изброяване край отрицателна поредица repeated neither nor closing comma before and coordination",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/zapetaya-2/2675",
+    "authority": "Independent original examples and practical guidance based on the linked public primary consultation or spelling rule; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1947",
+      "https://beron.mon.bg/rechnik/2217"
+    ]
+  },
+  {
+    "id": "punct-v130-nito-che",
+    "title": "Нито че: къде точно да стои запетаята?",
+    "en": "Comma before neither introducing a second that-clause",
+    "group": "Пунктуация / Разширени граници",
+    "body": "При отрицателно съобщение с две успоредни съдържателни части, въведени с че и нито че, отдели втората част пред нито. Не вмъквай допълнителен знак между нито и че в този строеж: те въвеждат същата следваща зависима част, а не две самостоятелни степени на влагане.",
+    "example": "Не твърдя, че ремонтът е лесен, нито че можем да приключим днес.",
+    "tags": "нито че че нито отрицание успоредни подчинени съдържателни части comma neither that conjunction consecutive same clause",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1238",
+    "authority": "Independent original examples and practical guidance based on the linked public primary consultation or spelling rule; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2100",
+      "https://beron.mon.bg/rechnik/2252"
+    ]
+  },
+  {
+    "id": "punct-v130-li-iterative",
+    "title": "„Чакаше ли, чакаше“: запетая при повторено действие",
+    "en": "Comma after li in a repeated-action expression",
+    "group": "Пунктуация / Разширени граници",
+    "body": "В усилваща конструкция, в която глаголът се повтаря след частицата ли, двата глаголни израза образуват последователни части на сложното изречение. Отдели ги след ли, дори целият изказ да не е въпрос. Не прилагай този модел към всяка въпросителна частица.",
+    "example": "Вятърът духаше ли, духаше. / Духа ли вятърът?",
+    "tags": "повторено действие ли повтаряне глагол усилване запетая след ли iterative verb repetition comma after li",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1117",
+    "authority": "Independent original examples and practical guidance based on the linked public primary consultation or spelling rule; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2094"
+    ]
+  },
+  {
+    "id": "punct-v130-fronted-subordinate-object",
+    "title": "„Пари ако няма…“: думата пред ако може да е част от условието",
+    "en": "Fronted constituent before a subordinate conjunction",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Не определяй началото на подчинената част само по мястото на съюза. В експресивен словоред допълнение от условната част може да се появи пред ако. Ако преместваш това допълнение след сказуемото, без да променяш смисъла на условието, няма основание за запетая точно пред ако. Маркирай края на цялата условна част.",
+    "example": "Помощ ако поискаш, ще дойда. (= Ако поискаш помощ, ще дойда.) / Ще дойда, ако поискаш помощ.",
+    "tags": "ако пред съюза изнесено допълнение инверсия словоред подчинено условие fronted subordinate object inversion comma before if",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/ne-se-pishe-zapetaya-4/2761",
+    "authority": "Independent original examples and practical guidance based on the linked public primary consultation or spelling rule; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2100"
+    ]
+  },
+  {
+    "id": "punct-v130-temporal-adverb-boundary",
+    "title": "Веднага, щом или , веднъж щом: кое наречие към коя част принадлежи?",
+    "en": "Immediately versus once temporal conjunction boundary",
+    "group": "Пунктуация / Разширени граници",
+    "body": "При изказ като „ще отговоря веднага, щом…“ веднага уточнява главното действие и не отменя запетаята пред щом. При конструкция с веднъж щом, която въвежда следващото условие за настъпването на събитието, границата е пред веднъж. Не третирай такива наречия като автоматични изключения от общата пунктуация. Сравни действително уточняващото само ако.",
+    "example": "Ще включа лампите веднага, щом се стъмни. / Ще преминем към монтажа, веднъж щом изсъхне основата. / Ще започнем само ако имаме разрешение.",
+    "tags": "веднага щом веднъж щом наречие уточняваща дума само ако запетая времева граница immediately as soon as once comma placement",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1484",
+    "authority": "Independent original examples and practical guidance based on the linked public primary consultation or spelling rule; not the official text.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2477",
+      "https://beron.mon.bg/rechnik/2210"
+    ]
+  },
+  {
+    "id": "punct-v130-syakash-adverb-conjunction",
+    "title": "Сякаш: сравнение с отделно действие или оттенък на едно действие?",
+    "en": "Syakash as adverb versus subordinating conjunction",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Първо установи дали сякаш свързва две части със собствени сказуеми, или само изразява привидност около едно сказуемо. В първия случай отдели зависимото сравнение. Във втория само поради сякаш не поставяй запетая.",
+    "example": "Тя се дръпна, сякаш не го познаваше. / Тя сякаш се изплаши.",
+    "tags": "сякаш наречие съюз сравнение привидност запетая as if seemingly comparative clause adverb conjunction",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2729",
+    "authority": "Independent original examples and practical guidance based on the linked public primary consultation or spelling rule; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2100"
+    ]
+  },
+  {
+    "id": "punct-v130-interrupted-complex-conjunction",
+    "title": "Как се изписва без … да, ако между думите има вметнато пояснение?",
+    "en": "Parenthetical interruption inside bez da conjunction",
+    "group": "Пунктуация / Разширени граници",
+    "body": "В обичайния случай не разделяй без да с пунктуация по средата. Но ако между съставките действително включиш отделим вметнат коментар, огради този коментар от двете страни; запетаята пред целия зависим строеж също остава. Това е отделно основание за запетаи, а не промяна на общия правопис на съюза.",
+    "example": "Той си тръгна, без да се сбогува. / Той си тръгна, без, разбира се, да забрави ключа.",
+    "tags": "без да разбира се вметнат израз в сложен съюз прекъсване три запетаи interrupted multiword conjunction parenthetical comma",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/v-slozhnoto-izrechenie-4/2688",
+    "authority": "Independent original examples and practical guidance based on the linked public primary consultation or spelling rule; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2100",
+      "https://beron.mon.bg/rechnik/2029"
+    ]
+  },
+  {
+    "id": "punct-v130-inclusive-date",
+    "title": "Валидно до дадена дата включително: има ли запетая?",
+    "en": "Inclusive end date without comma before vklyuchitelno",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато включително уточнява крайната дата на непрекъснат срок, то принадлежи към този времеви израз. Не го отделяй само защото е в края на съобщението. Други употреби на думата, например присъединени уточнения, трябва да се оценяват според тяхната собствена синтактична роля.",
+    "example": "Заявления се приемат до 18 септември включително.",
+    "tags": "включително срок дата крайна дата период запетая до inclusive through end date without comma",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/1943",
+    "authority": "Independent original examples and practical guidance based on the linked public primary consultation or spelling rule; not the official text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "punct-v130-conjunction-vocative",
+    "title": "Обръщение непосредствено след но: защо има запетая?",
+    "en": "Vocative immediately after short conjunction",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Ако след краткия съюз действително се обръщаш към някого, не прилагай автоматично изключението за кратък съюз пред обособена или вметната част. Обръщението си запазва собствените граници, дори да стои непосредствено след но. В диалог сравни директното обръщение с подлог, за който се говори.",
+    "example": "Но, Мария, вратата вече е заключена. / Но Мария вече е заключила вратата.",
+    "tags": "но обръщение след едносричен съюз запетая пред име vocative after short conjunction but comma direct address",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/1164",
+    "authority": "Independent original examples and practical guidance based on the linked public primary consultation or spelling rule; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2056",
+      "https://beron.mon.bg/rechnik/2263"
+    ]
+  },
+  {
+    "id": "punct-v130-hyphen-analytical-segments",
+    "title": "Дефис за анализ на дума, а не за обичайния ѝ правопис",
+    "en": "Hyphen for deliberate meaningful word segmentation",
+    "group": "Пунктуация / Разширени граници",
+    "body": "В обяснение на строежа или играта на думи може съзнателно да отделиш смислови елементи вътре в една дума с дефис. Нека контекстът показва, че изписването е демонстративно. Това не е основание да разсичаш думата по същия начин в обикновен текст или да представяш произволен анализ като етимология.",
+    "example": "При анализа на „подземен“ подчертаваме представката, като показваме „под-земен“. / В нормален текст: подземен проход.",
+    "tags": "дефис смислова част вътре в дума анализ морфема представа представка демонстративно деление hyphen meaningful segments word analysis",
+    "url": "https://beron.mon.bg/rechnik/2983",
+    "authority": "Independent original examples and practical guidance based on the linked public primary consultation or spelling rule; not the official text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "comp-v130-alphanumeric-qualifier",
+    "title": "3D модел или 3D-модел: кога числото не изисква дефис?",
+    "en": "Alphanumeric abbreviation before a noun versus a numeral-based adjective",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Провери какво всъщност стои пред съществителното. Когато цифрово-буквеното съкращение уточнява следващото име, както при 3D, то стои отделно. За разлика от него цифровата част на действително сложно прилагателно се свързва с дефис. При техническо название, започващо с отделна гръцка буква или с името ѝ, също може да се изисква дефис. Не променяй означения на модели и марки по обща аналогия.",
+    "example": "Студиото създаде 3D модел с 12-метрова основа. / В отчета се разглеждат делта-вълни.",
+    "tags": "3D модел 3D принтер цифра буква съкращение дефис делта вълни compound alphanumeric acronym numeral adjective technical label",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1018",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1274",
+      "https://beron.mon.bg/rechnik/1264",
+      "https://beron.mon.bg/rechnik/1506"
+    ]
+  },
+  {
+    "id": "comp-v130-pr-script-word",
+    "title": "PR, ПР или пиар: какво е съкращение и какво е дума?",
+    "en": "PR acronym script versus the lexicalized Cyrillic word",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "При запазване на английското инициално съкращение PR използвай латиницата, а следващото съществително остави отделно. ИБЕ не препоръчва механичното му изписване като ПР, тъй като няма българско словосъчетание с тези начални букви, което да стои зад него. Когато употребяваш утвърдената нарицателна дума, пиши пиар като една дума. В официален документ можеш да предпочетеш пълното българско название връзки с обществеността.",
+    "example": "Фирмата търси PR специалист. / Тя има опит в пиара и в организирането на събития.",
+    "tags": "PR ПР пиар връзки с обществеността латиница кирилица буквеното съкращение слято public relations initialism transliteration lexicalized noun",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/transliteratsiya-zakon-za-transliteratsiya-3/2117",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1300",
+      "https://beron.mon.bg/rechnik/1274"
+    ]
+  },
+  {
+    "id": "comp-v130-ne-mnogo-scope",
+    "title": "Не много или немного: кое точно отричам?",
+    "en": "Negative degree modifier versus lexicalized quantity adverb",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "При отрицание на степенуващото много пред прилагателно частицата остава отделна: не много. Когато употребяваш една дума със значение сравнително малко, възможна е речниковата форма немного. Преди да слееш, замести с малко и провери дали не се променя смисълът на цялото описание. В много ситуации изразът с малко ще е и по-ясен.",
+    "example": "Получихме не много подробен отговор. / Беше преди немного години.",
+    "tags": "не много подробен немного наречие отрицание степен количество наречие negative intensifier not very quantity few years spelling",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/otritsatelna-chastitsa-ne-9/1912",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1689"
+    ]
+  },
+  {
+    "id": "comp-v130-nared-turn",
+    "title": "Наред ли е всичко, или е дошъл нечий ред?",
+    "en": "Наред versus на ред depending on state or turn",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Ако наречието характеризира състояние като нормално или добро, използвай наред. Ако става дума за реда на даден участник в опашка, игра или процедура, запази самостоятелното съществително ред и предлога на. В разговорен текст и двете форми могат да се срещнат след съм, затова самият глагол не е достатъчен за решението.",
+    "example": "След проверката всичко беше наред. / След теб аз съм на ред да хвърля зара.",
+    "tags": "наред на ред всичко е наред мой ред опашка turn state alright queue adverb phrase",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2107",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1383"
+    ]
+  },
+  {
+    "id": "comp-v130-future-adverbs",
+    "title": "Занапред и оттук нататък: как се изписва обещание за бъдещето?",
+    "en": "Future-reference adverb and two-word adverbial expression",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "В значението за бъдещото време занапред е една установена дума. В израза оттук нататък първата дума оттук е слята, но нататък остава отделно. Не създавай трета графична форма само защото изразът се възприема като смислово единство.",
+    "example": "Занапред ще пазим копие от всяка сметка. / Оттук нататък всяка промяна ще се записва в дневника.",
+    "tags": "занапред за напред оттук нататък от тук нататък бъдеще наречие from now on henceforth adverb word boundary",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/364",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/315",
+      "https://beron.mon.bg/rechnik/1371"
+    ]
+  },
+  {
+    "id": "comp-v130-language-speaking-participle",
+    "title": "Френскоговорещ или френскоговорящ: коя е съставката на сложното определение?",
+    "en": "Language-speaking compound adjective and Bulgarian participial ending",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Утвърденото сложно определение за човек, който говори френски, се пише френскоговорещ, без интервал или дефис. Втората основа произлиза от българското причастие говорещ, не от форма с -ящ. Ако не си сигурен коя сложна дума е утвърдена за конкретен език, употреби прозрачно словосъчетание с относително изречение.",
+    "example": "Френскоговорещите посетители получиха карта на френски. / Посетителите, които говорят френски, получиха същата карта.",
+    "tags": "френскоговорещ френскоговорящ говорещ език съставно прилагателно причастие French speaking participle ending compound",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-i-prichastiya-svetlosin-cherno-byal-25-metrov-mnogoobeshchavashch-1/35",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1363"
+    ]
+  },
+  {
+    "id": "comp-v130-omega-numeric-label",
+    "title": "Омега-3: дефис, интервал или главна буква?",
+    "en": "Greek letter name followed by a numeral in a nutritional term",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "В общоприетото название омега-3 мастни киселини числовата част е свързана с първата чрез дефис, а след това има интервал пред мастни киселини. Омега не е собствено име в тази употреба, затова в средата на изречението започва с малка буква. Не извеждай от това правописа на всички химични символи, формули или търговски имена.",
+    "example": "В текста на етикета е посочено съдържанието на омега-3 мастни киселини.",
+    "tags": "омега-3 омега 3 мастни киселини дефис малка буква гръцка буква цифра omega 3 Greek letter numeral nutritional term",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/889",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/888"
+    ]
+  },
+  {
+    "id": "comp-v130-member-state-apposition",
+    "title": "Страна членка: защо дефисът и дългото тире не са взаимозаменяеми?",
+    "en": "Separate noun phrase versus detached explanatory apposition",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Когато обозначаваш категорията страна членка, наблюдавай граматичните форми: страната членка, страните членки. Първото съществително запазва самостоятелността си и двете думи не се свързват с дефис. Ако след страната вмъкнеш обособено пояснение за членството ѝ, можеш да го отделиш с дълго тире и съответния затварящ знак. Това вече е пунктуационно решение, а не правопис на сложна дума.",
+    "example": "Страните членки обсъдиха предложението. / Държавата – членка на съюза, изпрати свой представител.",
+    "tags": "страна членка страната членка страни членки дефис дълго тире приложение граматично членуване member state noun phrase detached apposition",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/320",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1427"
+    ]
+  },
+  {
+    "id": "cap-v130-internet-network",
+    "title": "Интернет и мрежата: собствени имена ли са?",
+    "en": "Lowercase internet and the network in ordinary prose",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "В съвременния български книжовен текст интернет като название на мрежа се употребява с малка буква. Същото е в обичайната пояснителна употреба пред друго съществително. Ако думата мрежа замества именно интернет, това само по себе си също не я превръща в собствено име. Остави главната буква за начало на изречение или действително установено официално име.",
+    "example": "Проверих информацията в интернет. / За час мрежата беше недостъпна. / Данните се предават през интернет връзка.",
+    "tags": "интернет Интернет мрежата интернет връзка главна малка буква internet web network lowercase capitalization",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-ot-internet-komunikatsiyata-internet-gugl-9/368",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-ot-internet-komunikatsiyata-internet-gugl-9/1905",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/885"
+    ]
+  },
+  {
+    "id": "cap-v130-constellation-cyclone",
+    "title": "Съзвездие и циклон с име: защо кавичките са различни?",
+    "en": "Proper constellation names versus named cyclones",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "В астрономически текст името на съзвездие запазва началната главна буква, без кавички. За присвоено име на циклон, което стои като приложение към общото название, употреби кавички около самото име. И в двата случая думата за вид на обекта остава нарицателна, освен когато започва изречението. При други природни или научни обекти провери собствената им конвенция.",
+    "example": "Наблюдавахме съзвездието Лира. / В условна метеорологична сводка: циклонът „Елена“ се придвижва на север.",
+    "tags": "съзвездие Лира Орион циклон ураган име главна буква кавички astronomy constellation named cyclone storm quotation",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nazvaniya-na-astronomicheski-obekti-i-prirodni-yavleniya-szvezdie-orion-uragant-katrina-6/1825",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nazvaniya-na-astronomicheski-obekti-i-prirodni-yavleniya-szvezdie-orion-uragant-katrina-6"
+    ]
+  },
+  {
+    "id": "cap-v130-biblical-book-title",
+    "title": "Библейска книга или обикновено заглавие: кога няма кавички?",
+    "en": "Biblical book names without quotation marks",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Не пренасяй общия модел за цитирани заглавия върху традиционните названия на библейските книги. Когато посочваш конкретна библейска книга, използвай установеното ѝ собствено име с главна буква, без кавички. За заглавие на друго произведение, включително съвременно религиозно издание, провери обичайното правило за заглавия.",
+    "example": "Четохме откъс от книгата Изход. / Авторът представи книгата си „Истории от древността“ (условно заглавие).",
+    "tags": "Библия библейски книги Изход Битие Апокалипсис заглавие кавички sacred biblical book titles quotation marks uppercase",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-zaglaviya-4/1740",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "cap-v130-nobel-derived-use",
+    "title": "Нобелова награда, но нобелова реч: какво означава прилагателното?",
+    "en": "Award name versus an adjective denoting the recipient's speech",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "В установеното име Нобелова награда прилагателното е част от собственото название. При употребата нобелова реч, когато имаш предвид реч на носител на наградата, формата не назовава притежание или самото отличие и остава с малка буква. Ако говориш за действителна реч на Алфред Нобел, по-ясно е да го посочиш направо.",
+    "example": "Лауреатът на Нобеловата награда подготви своята нобелова реч.",
+    "tags": "Нобелова награда нобелова реч лауреат притежателно прилагателно качествено значение proper named award nobel speech derived adjective",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-obrazuvani-ot-sobstveni-imena-7/1726",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1100"
+    ]
+  },
+  {
+    "id": "cap-v130-resort-settlement-name",
+    "title": "Курортен комплекс: кога името се пише без кавички?",
+    "en": "Named resorts with settlement status versus named commercial facilities",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "При курортно селище или комплекс със статут на населено място името му се изписва като географско название, без да се огражда в кавички. Различавай го от търговското название на хотел или друг обект в самия курорт. При колебание установи официалния статут и точното название, вместо да решаваш само по думата комплекс.",
+    "example": "Почивахме в курортния комплекс Албена. / Настанихме се в хотел „Морски залив“ (условно име).",
+    "tags": "курортен комплекс Албена Златни пясъци населено място хотел кавички собствено географско име resort settlement commercial facility quotation",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-imena-na-topografski-obekti-yazoviri-mestnosti-kurortni-kompleksi-letishcha-magistrali-i-dr-10/870",
+    "authority": "Original independent case-specific guidance grounded in the linked IBE language consultation; not the official text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "cap-v130-title-possessive-component",
+    "title": "Дядо-Иванов или Бачо-Киров: главна ли е първата съставка?",
+    "en": "Ordinary appellative before a possessive adjective versus a fixed personal appellation",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Когато пред притежателно прилагателно от лично име стои общо название за родство или длъжност, то може да се свърже с дефис, без да получава главна буква. Ако първата дума е утвърдена част от собственото име или прозвището на лицето, при съответното сложно притежателно определение и тя запазва главната си буква. Не приемай всяко роднинско обръщение за име.",
+    "example": "След ремонта дядо-Ивановата работилница отново отвори. / Учениците подготвиха изложба за Бачо-Кировото дело.",
+    "tags": "дядо-Иванов чичо име професор притежателно прилагателно прозвище Бачо-Киров титла дефис capitalized appellation ordinary title hyphen possessive adjective",
+    "url": "https://beron.mon.bg/rechnik/1330",
+    "authority": "Original independent explanatory note anchored in the linked official БЕРОН rule; not the source text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1485"
+    ]
+  },
+  {
+    "id": "cap-v130-two-author-adjective",
+    "title": "Прилагателно от имената на двама автори или от две обикновени определения?",
+    "en": "Two coequal proper names in a compound adjective",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "При сложно прилагателно, в което са представени две равноправни собствени имена, дефисът съхранява границата между основите и всяка започва с главна буква. Когато сложното определение се състои от две нарицателни прилагателни, равноправието само по себе си не поражда главни букви. При установени научни названия сверявай точното им изписване.",
+    "example": "Условно име на метод от двама съавтори: Иванов-Петров метод. / Обсъдихме българо-италианско сътрудничество.",
+    "tags": "двама автори две собствени имена прилагателно Иванов-Петров равноправни дефис главни букви coauthor eponym compound proper names",
+    "url": "https://beron.mon.bg/rechnik/1518",
+    "authority": "Original independent explanatory note anchored in the linked official БЕРОН rule; not the source text.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1511"
+    ]
+  },
+  {
+    "id": "usage-v130-purpose-cause",
+    "title": "Заради и поради: причина или цел на действието?",
+    "en": "Cause versus intended beneficiary or purpose with zaradi and poradi",
+    "group": "Лексика / Съчетаемост и значение",
+    "body": "Когато посочваш причината за събитие, заради и поради могат да вършат една и съща работа. Заради обаче може да посочи и онова, в чиято полза или с чиято цел правиш нещо. При този прочит замяната с поради превръща намерението в причина. Не уеднаквявай предлозите, без да уточниш смисъла.",
+    "example": "Срещата закъсня заради бурята. / Срещата закъсня поради бурята. / Той работи допълнително заради децата си, за да им осигури образование.",
+    "tags": "заради поради причина цел намерение полза предлог причина предназначение cause reason purpose beneficiary preposition",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2530",
+    "authority": "Original independent case-specific guidance grounded in a linked IBE consultation; not the source text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v130-principle-adverb",
+    "title": "Принципно или по принцип в смисъл „в общи линии“?",
+    "en": "Accepted adverb principle-based/general agreement",
+    "group": "Лексика / Съчетаемост и значение",
+    "body": "В изречение, в което се отчитат главните положения, без да се уточняват всички подробности, и принципно, и по принцип могат да изразят общо съгласие или становище. Не поправяй едно от двете само заради избрания израз. Увери се, че не става дума за принципност като самостоятелна нравствена характеристика.",
+    "example": "Принципно сме съгласни с предложената промяна, но ще обсъдим срока. / По принцип сме съгласни с предложената промяна.",
+    "tags": "принципно по принцип общо взето в общи линии допустима употреба съгласие adverb in principle general agreement lexical choice",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1848",
+    "authority": "Original independent case-specific guidance grounded in a linked IBE consultation; not the source text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v130-sarma-thread",
+    "title": "Сърма или сарма: метална нишка или ястие?",
+    "en": "Metallic embroidery thread versus stuffed leaf roll",
+    "group": "Лексика / Пароними",
+    "body": "Сърма е названието на декоративна метална нишка, а сарма е названието на ястието с увита плънка. Това са две различни думи, не правописни варианти на една и съща дума. Ако отбелязваш ударението за учебна или произносителна цел, първата е съ̀рма, втората сарма̀; в обичаен текст остави думите без добавени знаци за ударение.",
+    "example": "Тя извеза ръба на шапката със сърма. / За обяд сервираха сарми с ориз и гъби.",
+    "tags": "сърма сарма сарми нишка украса бродерия ястие плънка ударение paronym embroidery metallic thread stuffed roll food stress",
+    "url": "https://ibl.bas.bg/pishi_pravilno/sarma-ili-sarma-vsashtnost-i-dvete/",
+    "authority": "Original descriptive lexical guidance informed by the linked IBE article; not an exhaustive dictionary entry or full norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v130-interest-doublet",
+    "title": "Заинтересован или заинтересуван: полза и любопитство",
+    "en": "Accepted variants with distinction between stake and curiosity",
+    "group": "Лексика / Съчетаемост и значение",
+    "body": "И двете форми са допустими. При участие с изгода или залог естественият избор често е заинтересован, а при проявено любопитство към темата – заинтересуван. Това е наблюдавана разлика в употребата, а не основание всяка друга употреба автоматично да се обявява за грешка. Запази контекста и намерението на автора.",
+    "example": "В спора участваха всички заинтересовани страни. / Посетителите изглеждаха заинтересувани от изложението на дизайнера.",
+    "tags": "заинтересован заинтересуван заинтересовани страни интерес любопитство изгода залог дублет stake interested curiosity variant",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/440",
+    "authority": "Original independent case-specific guidance grounded in a linked IBE consultation; distinction in usage, not categorical exclusion.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v130-niece-doublet",
+    "title": "Племенница или племенничка: допустими названия на роднинската връзка",
+    "en": "Two accepted Bulgarian forms for niece",
+    "group": "Лексика / Съчетаемост и значение",
+    "body": "За дъщеря на брат ти или сестра ти книжовният език допуска както племенница, така и племенничка. Не приемай втората форма непременно за грешка или за задължително умалително означение на възрастта. При редакция избери според естествения глас на автора, а не чрез механична замяна.",
+    "example": "Племенницата ми завърши университета. / Племенничката ми ще дойде на вечеря.",
+    "tags": "племенница племенничка племенницата племенничката роднинство правилни варианти niece kinship accepted variants",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sinonimi-antonimi-omonimi-paronimi-2/2718",
+    "authority": "Original independent case-specific guidance grounded in a linked IBE consultation; not the source text.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v130-year-preposition",
+    "title": "В или през дадена година при означаване на време?",
+    "en": "Temporal year preference versus a particular point in time",
+    "group": "Лексика / Съчетаемост и значение",
+    "body": "При назоваване на конкретна календарна година обичайният предпочитан предлог е през. Предлогът в е подходящ при посочване на определен час, конкретна част от седмицата или годината и други установени времеви съчетания. При годината става дума за предпочитана употреба, а не за автоматично обявяване на всяко в с година за неправилно.",
+    "example": "Сградата е обновена през 1998 г. / Архивът отваря в десет часа. / Срещата е в края на месеца.",
+    "tags": "през в година календарна година конкретно време час предлог предпочитан през 1998 temporal preposition year time point",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1024",
+    "authority": "Original independent case-specific guidance grounded in a linked IBE consultation; stated preference, not categorical norm.",
+    "supporting_urls": []
+  },
+  {
+    "id": "usage-v130-industrial-revolution",
+    "title": "Индустриална или промишлена революция: нужно ли е да се сменя терминът?",
+    "en": "Two accepted names for the Industrial Revolution",
+    "group": "Лексика / Съчетаемост и значение",
+    "body": "Когато говориш за историческото преобразуване на производството чрез нови технологии и организация, и индустриална революция, и промишлена революция са допустими названия на това явление. При оформяне на свързан текст може да запазиш последователен термин, без да обявяваш другото название за грешно. Главните букви в конкретно заглавие или собствено име са отделен въпрос.",
+    "example": "Докладът проследява индустриалната революция в Европа. / Учебникът разглежда причините за промишлената революция.",
+    "tags": "индустриална промишлена революция индустрия промишленост историческо понятие допустими названия industrial revolution accepted terms terminology",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/441",
+    "authority": "Original independent case-specific guidance grounded in a linked IBE consultation; terminology equivalence, not source text.",
+    "supporting_urls": []
   }
 ]

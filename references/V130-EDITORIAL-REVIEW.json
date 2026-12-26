@@ -1,0 +1,633 @@
+{
+  "status": "44 distinct independent original cards reviewed against prior corpus and selected primary public linguistic sources; no official source body or outline copied. Draft selection and final wording frozen before independent test.",
+  "checked_date": "2026-12-26",
+  "new_count": 44,
+  "review": [
+    {
+      "id": "gram-v130-conjugation-diagnostic",
+      "checked_date": "2026-12-26",
+      "source_url": "https://beron.mon.bg/rechnik/558",
+      "supporting_urls": [
+        "https://beron.mon.bg/leksema/54c2af0c34c1dc6e1bf53dd4a35ab130"
+      ],
+      "review": {
+        "id": "gram-v130-conjugation-diagnostic",
+        "status": "source checked",
+        "evidence": "BERON rule 23 terminal leaf in general-rule navigation verifies first/second plural ending. The supporting BERON lexeme explicitly explains classification by third-person vowel. Existing gram-verb-me tells which endings go with each conjugation, but not how to diagnose conjugation from third person."
+      }
+    },
+    {
+      "id": "gram-v130-half-numeral",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/pishi_pravilno/polovin-polovina-polovino/",
+      "supporting_urls": [],
+      "review": {
+        "id": "gram-v130-half-numeral",
+        "status": "source checked",
+        "evidence": "Full IBE article explicitly distinguishes invariant numeral and feminine noun; earlier numerals address other gender/quantity questions, not this contrast."
+      }
+    },
+    {
+      "id": "gram-v130-common-gender-person",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/pishi_pravilno/tvoyat-rodnina-e-golyam-haymana-a-pak-tyahnata-rodnina-v-strashna-hayta/",
+      "supporting_urls": [],
+      "review": {
+        "id": "gram-v130-common-gender-person",
+        "status": "source checked",
+        "evidence": "Full IBE article confirms norm for common-gender names, distinct from existing fixed grammatical-gender and profession cards."
+      }
+    },
+    {
+      "id": "gram-v130-archaic-frozen-plural",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/pishi_pravilno/za-starite-vrata/",
+      "supporting_urls": [],
+      "review": {
+        "id": "gram-v130-archaic-frozen-plural",
+        "status": "source checked",
+        "evidence": "Full IBE article documents historical forms and contrasts modern plural. Original examples use a fixed term but new independent sentence."
+      }
+    },
+    {
+      "id": "gram-v130-count-meter-instrument",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/pishi_pravilno/dva-metra-i-dva-termometara/",
+      "supporting_urls": [],
+      "review": {
+        "id": "gram-v130-count-meter-instrument",
+        "status": "source checked",
+        "evidence": "Full IBE article line 11 isolates instrument vs unit distinction; older schwa/count cards give general forms and other examples but not this contrast."
+      }
+    },
+    {
+      "id": "gram-v130-neuter-e-adjectives",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/pishi_pravilno/za-okontchanieto-za-sreden-rod-na-prilagatelnite-bivsh-nissh-ovtchi/",
+      "supporting_urls": [],
+      "review": {
+        "id": "gram-v130-neuter-e-adjectives",
+        "status": "source checked",
+        "evidence": "Full IBE article verifies these groups and rejects -о variants. Existing agreement cards do not cover the lexical endings."
+      }
+    },
+    {
+      "id": "gram-v130-experiencer-pronoun-case",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/pishi_pravilno/otnovo-za-lipsata-na-padezhi-v-balgarskiya-ezik/",
+      "supporting_urls": [],
+      "review": {
+        "id": "gram-v130-experiencer-pronoun-case",
+        "status": "source checked",
+        "evidence": "Full IBE article identifies this precise pronoun case error; existing experiencer card focuses grammatical subject and full/short noun article, not full personal pronoun choice."
+      }
+    },
+    {
+      "id": "gram-v130-past-participle-post-sibilant",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1514",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=57"
+      ],
+      "review": {
+        "id": "gram-v130-past-participle-post-sibilant",
+        "status": "source checked",
+        "evidence": "Exact IBE answer cites OPR verbs 2016 and monitoring publication clarifies the relevant second-conjugation root and stress conditions. Earlier participle card concerns tense rather than vowel spelling."
+      }
+    },
+    {
+      "id": "gram-v130-fern-gender",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/1539",
+      "supporting_urls": [],
+      "review": {
+        "id": "gram-v130-fern-gender",
+        "status": "source checked",
+        "evidence": "Exact full IBE answer distinguishes botanical naming from general masculine use. No prior card for папрат."
+      }
+    },
+    {
+      "id": "gram-v130-gas-gender",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/544",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=46"
+      ],
+      "review": {
+        "id": "gram-v130-gas-gender",
+        "status": "source checked",
+        "evidence": "Exact IBE consultation and independently opened IBE monitoring publication (section 9.1) distinguish meanings and genders. No source-specific prior card."
+      }
+    },
+    {
+      "id": "gram-v130-attache-gender",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/928",
+      "supporting_urls": [],
+      "review": {
+        "id": "gram-v130-attache-gender",
+        "status": "source checked",
+        "evidence": "Exact full IBE consultation confirms gender, plural and person counting. Related guru card concerns different lexical form rather than this ending."
+      }
+    },
+    {
+      "id": "gram-v130-motion-perfective-standard",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/pishi_pravilno/vlezna-ili-vlyaza/",
+      "supporting_urls": [],
+      "review": {
+        "id": "gram-v130-motion-perfective-standard",
+        "status": "source checked",
+        "evidence": "Full IBE article explicitly contrasts these forms and tenses. Existing cards on aspect and schwa do not address colloquial -зна variants."
+      }
+    },
+    {
+      "id": "punct-v130-neither-no-closing",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/zapetaya-2/2675",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/1947",
+        "https://beron.mon.bg/rechnik/2217"
+      ],
+      "review": {
+        "id": "punct-v130-neither-no-closing",
+        "validation": "Primary official BЕRON or IBE case-specific source verified; independent explanation and examples.",
+        "distinctness": "Prior repeat explains internal commas; coord explains closing actual subordinate, not false closing of coordinated objects before i. Existing IDs only.",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/zapetaya-2/2675",
+          "https://beron.mon.bg/rechnik/1947",
+          "https://beron.mon.bg/rechnik/2217"
+        ]
+      }
+    },
+    {
+      "id": "punct-v130-nito-che",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1238",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/2100",
+        "https://beron.mon.bg/rechnik/2252"
+      ],
+      "review": {
+        "id": "punct-v130-nito-che",
+        "validation": "Primary official BЕRON or IBE case-specific source verified; independent explanation and examples.",
+        "distinctness": "Different from adjacent conjunctions with nested different clauses; specific coordinate+subordinate same dependent-clause pattern. Existing IDs only.",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1238",
+          "https://beron.mon.bg/rechnik/2100",
+          "https://beron.mon.bg/rechnik/2252"
+        ]
+      }
+    },
+    {
+      "id": "punct-v130-li-iterative",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1117",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/2094"
+      ],
+      "review": {
+        "id": "punct-v130-li-iterative",
+        "validation": "Primary official BЕRON or IBE case-specific source verified; independent explanation and examples.",
+        "distinctness": "Specific emphatic repeated verbal clauses absent from general asyndetic rule and alternative-question card. Existing ID only.",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1117",
+          "https://beron.mon.bg/rechnik/2094"
+        ]
+      }
+    },
+    {
+      "id": "punct-v130-fronted-subordinate-object",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/ne-se-pishe-zapetaya-4/2761",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/2100"
+      ],
+      "review": {
+        "id": "punct-v130-fronted-subordinate-object",
+        "validation": "Primary official BЕRON or IBE case-specific source verified; independent explanation and examples.",
+        "distinctness": "Preposed condition already covers conjunction-initial cases, not word belonging to subordinate before conjunction. Existing ID.",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/ne-se-pishe-zapetaya-4/2761",
+          "https://beron.mon.bg/rechnik/2100"
+        ]
+      }
+    },
+    {
+      "id": "punct-v130-temporal-adverb-boundary",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1484",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2477",
+        "https://beron.mon.bg/rechnik/2210"
+      ],
+      "review": {
+        "id": "punct-v130-temporal-adverb-boundary",
+        "validation": "Primary official BЕRON or IBE case-specific source verified; independent explanation and examples.",
+        "distinctness": "Specific negative contrast to only-when; sources verify both different attachment locations. Existing ID.",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1484",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2477",
+          "https://beron.mon.bg/rechnik/2210"
+        ]
+      }
+    },
+    {
+      "id": "punct-v130-syakash-adverb-conjunction",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2729",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/2100"
+      ],
+      "review": {
+        "id": "punct-v130-syakash-adverb-conjunction",
+        "validation": "Primary official BЕRON or IBE case-specific source verified; independent explanation and examples.",
+        "distinctness": "Distinct lexical diagnostic from kato-che-li (v110); not all as-if expressions interchangeable. Existing ID.",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2729",
+          "https://beron.mon.bg/rechnik/2100"
+        ]
+      }
+    },
+    {
+      "id": "punct-v130-interrupted-complex-conjunction",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/v-slozhnoto-izrechenie-4/2688",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/2100",
+        "https://beron.mon.bg/rechnik/2029"
+      ],
+      "review": {
+        "id": "punct-v130-interrupted-complex-conjunction",
+        "validation": "Primary official BЕRON or IBE case-specific source verified; independent explanation and examples.",
+        "distinctness": "Prior complex conjunction and parenthetical notes do not cover inserted phrase inside conjunction; exact case verified. Existing IDs.",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/v-slozhnoto-izrechenie-4/2688",
+          "https://beron.mon.bg/rechnik/2100",
+          "https://beron.mon.bg/rechnik/2029"
+        ]
+      }
+    },
+    {
+      "id": "punct-v130-inclusive-date",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/1943",
+      "supporting_urls": [],
+      "review": {
+        "id": "punct-v130-inclusive-date",
+        "validation": "Primary official BЕRON or IBE case-specific source verified; independent explanation and examples.",
+        "distinctness": "Distinct practical end-date construction from existing numerical dates and temporal clause cards; not an unrestricted claim about all uses of including. No new BЕRON ID.",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/1943"
+        ]
+      }
+    },
+    {
+      "id": "punct-v130-conjunction-vocative",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/1164",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/2056",
+        "https://beron.mon.bg/rechnik/2263"
+      ],
+      "review": {
+        "id": "punct-v130-conjunction-vocative",
+        "validation": "Primary official BЕRON or IBE case-specific source verified; independent explanation and examples.",
+        "distinctness": "Address generic and short-conj-detached do not specify the vocative exception. Existing IDs.",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/1164",
+          "https://beron.mon.bg/rechnik/2056",
+          "https://beron.mon.bg/rechnik/2263"
+        ]
+      }
+    },
+    {
+      "id": "punct-v130-hyphen-analytical-segments",
+      "checked_date": "2026-12-26",
+      "source_url": "https://beron.mon.bg/rechnik/2983",
+      "supporting_urls": [],
+      "review": {
+        "id": "punct-v130-hyphen-analytical-segments",
+        "validation": "Primary official BЕRON or IBE case-specific source verified; independent explanation and examples.",
+        "distinctness": "Existing hyphen/line-break and phrase-hyphen notes do not address intentional meaning-based segmentation within word. New verified terminal content reference /2983 (§114.8), under hyphen /2954; not inferred from unrelated abbreviation title.",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/2983"
+        ]
+      }
+    },
+    {
+      "id": "comp-v130-alphanumeric-qualifier",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1018",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/1274",
+        "https://beron.mon.bg/rechnik/1264",
+        "https://beron.mon.bg/rechnik/1506"
+      ],
+      "review": {
+        "id": "comp-v130-alphanumeric-qualifier",
+        "scope": "3D mixed numeral-letter abbreviation is the distinct case beyond older pure initialism and numeral-adjective notes; /1264 supplies the explicit single-letter contrast.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "comp-v130-pr-script-word",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/transliteratsiya-zakon-za-transliteratsiya-3/2117",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/1300",
+        "https://beron.mon.bg/rechnik/1274"
+      ],
+      "review": {
+        "id": "comp-v130-pr-script-word",
+        "scope": "Specific IBE script recommendation, not categorical prohibition; /1300 verifies lexicalized common noun.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "comp-v130-ne-mnogo-scope",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/otritsatelna-chastitsa-ne-9/1912",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/1689"
+      ],
+      "review": {
+        "id": "comp-v130-ne-mnogo-scope",
+        "scope": "New scope of negation over a degree modifier rather than a standalone adjective, noun, verb or participle.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "comp-v130-nared-turn",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2107",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/1383"
+      ],
+      "review": {
+        "id": "comp-v130-nared-turn",
+        "scope": "Explicit minimal sense distinction in same verb construction, not prior накуп/на куп or generic adverb formation.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "comp-v130-future-adverbs",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/364",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/315",
+        "https://beron.mon.bg/rechnik/1371"
+      ],
+      "review": {
+        "id": "comp-v130-future-adverbs",
+        "scope": "Concrete future-reference spellings, not the previously covered separate from-elsewhere construction.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "comp-v130-language-speaking-participle",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-i-prichastiya-svetlosin-cherno-byal-25-metrov-mnogoobeshchavashch-1/35",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/1363"
+      ],
+      "review": {
+        "id": "comp-v130-language-speaking-participle",
+        "scope": "Explicit distinction of correct Bulgarian participial ending in compound, absent in generic prior participial note. Do not extrapolate to all language names.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "comp-v130-omega-numeric-label",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/889",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/888"
+      ],
+      "review": {
+        "id": "comp-v130-omega-numeric-label",
+        "scope": "Distinct numeral after letter name, rather than a letter before a following noun or numeral before adjective; orthographic only, no health claim.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "comp-v130-member-state-apposition",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/320",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/1427"
+      ],
+      "review": {
+        "id": "comp-v130-member-state-apposition",
+        "scope": "New practical legal-text difference between independent noun phrase and punctuation marking a detached apposition, not the generic compound-head inflection test.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "cap-v130-internet-network",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-ot-internet-komunikatsiyata-internet-gugl-9/368",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-ot-internet-komunikatsiyata-internet-gugl-9/1905",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/885"
+      ],
+      "review": {
+        "id": "cap-v130-internet-network",
+        "scope": "Distinct capitalization in three digital communication uses. Previous compound note concerns spacing only.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "cap-v130-constellation-cyclone",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nazvaniya-na-astronomicheski-obekti-i-prirodni-yavleniya-szvezdie-orion-uragant-katrina-6/1825",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nazvaniya-na-astronomicheski-obekti-i-prirodni-yavleniya-szvezdie-orion-uragant-katrina-6"
+      ],
+      "review": {
+        "id": "cap-v130-constellation-cyclone",
+        "scope": "Direct constellation consultation verified, second answer on named cyclones verified on official category page; direct cyclone URL /2535 not accessible via tool so deliberately not cited. Fictional storm explicitly hypothetical.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "cap-v130-biblical-book-title",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-zaglaviya-4/1740",
+      "supporting_urls": [],
+      "review": {
+        "id": "cap-v130-biblical-book-title",
+        "scope": "Adds explicit quotation-mark exception for biblical book names beyond earlier sacred-name capitalization.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "cap-v130-nobel-derived-use",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-obrazuvani-ot-sobstveni-imena-7/1726",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/1100"
+      ],
+      "review": {
+        "id": "cap-v130-nobel-derived-use",
+        "scope": "Specific eponym distinction (actual award vs recipient's speech), not generic award quotation or possessive adjective.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "cap-v130-resort-settlement-name",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-imena-na-topografski-obekti-yazoviri-mestnosti-kurortni-kompleksi-letishcha-magistrali-i-dr-10/870",
+      "supporting_urls": [],
+      "review": {
+        "id": "cap-v130-resort-settlement-name",
+        "scope": "Distinct official-status criterion for resort names. General place/name or quoted-name notes do not cover the status exception.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "cap-v130-title-possessive-component",
+      "checked_date": "2026-12-26",
+      "source_url": "https://beron.mon.bg/rechnik/1330",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/1485"
+      ],
+      "review": {
+        "id": "cap-v130-title-possessive-component",
+        "scope": "Genuinely new contrast: ordinary title before possessive stays lowercase unlike title incorporated into established proper name. Prior compound-possessive card dealt with two person-name components.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "cap-v130-two-author-adjective",
+      "checked_date": "2026-12-26",
+      "source_url": "https://beron.mon.bg/rechnik/1518",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/1511"
+      ],
+      "review": {
+        "id": "cap-v130-two-author-adjective",
+        "scope": "Specific coequal proper-name versus common coordinated adjective contrast, not the old single individual's full-name possessive. Invented name explicitly hypothetical.",
+        "checked_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "usage-v130-purpose-cause",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2530",
+      "supporting_urls": [],
+      "review": {
+        "id": "usage-v130-purpose-cause",
+        "status": "primary source checked, original independent examples",
+        "distinctness": "The consultation permits cause synonymy but distinguishes purpose; no earlier card addresses this preposition contrast.",
+        "checked_date": "2026-12-26",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2530"
+        ]
+      }
+    },
+    {
+      "id": "usage-v130-principle-adverb",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1848",
+      "supporting_urls": [],
+      "review": {
+        "id": "usage-v130-principle-adverb",
+        "status": "primary source checked, original independent examples",
+        "distinctness": "Source says one adverb sense overlaps the phrase; avoid universal substitution. Distinct from compound/separate writing of other prepositional expressions.",
+        "checked_date": "2026-12-26",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1848"
+        ]
+      }
+    },
+    {
+      "id": "usage-v130-sarma-thread",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/pishi_pravilno/sarma-ili-sarma-vsashtnost-i-dvete/",
+      "supporting_urls": [],
+      "review": {
+        "id": "usage-v130-sarma-thread",
+        "status": "primary source checked, original independent examples",
+        "distinctness": "Primary article distinguishes both lexical meanings and stress. No earlier card contains these paronyms.",
+        "checked_date": "2026-12-26",
+        "source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/sarma-ili-sarma-vsashtnost-i-dvete/"
+        ]
+      }
+    },
+    {
+      "id": "usage-v130-interest-doublet",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/440",
+      "supporting_urls": [],
+      "review": {
+        "id": "usage-v130-interest-doublet",
+        "status": "primary source checked, original independent examples",
+        "distinctness": "Source explicitly treats both variants as acceptable and reports observed semantic tendencies. No corresponding existing note.",
+        "checked_date": "2026-12-26",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/440"
+        ]
+      }
+    },
+    {
+      "id": "usage-v130-niece-doublet",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sinonimi-antonimi-omonimi-paronimi-2/2718",
+      "supporting_urls": [],
+      "review": {
+        "id": "usage-v130-niece-doublet",
+        "status": "primary source checked, original independent examples",
+        "distinctness": "Source expressly says both are standard with same kinship meaning. Distinct from generic diminutive explanations.",
+        "checked_date": "2026-12-26",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/sinonimi-antonimi-omonimi-paronimi-2/2718"
+        ]
+      }
+    },
+    {
+      "id": "usage-v130-year-preposition",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1024",
+      "supporting_urls": [],
+      "review": {
+        "id": "usage-v130-year-preposition",
+        "status": "primary source checked, original independent examples",
+        "distinctness": "Source says предпочита през for a year and describes in-time expressions; previous cards address preposition doubling or numeric formatting, not this lexical selection.",
+        "checked_date": "2026-12-26",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1024"
+        ]
+      }
+    },
+    {
+      "id": "usage-v130-industrial-revolution",
+      "checked_date": "2026-12-26",
+      "source_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/441",
+      "supporting_urls": [],
+      "review": {
+        "id": "usage-v130-industrial-revolution",
+        "status": "primary source checked, original independent examples",
+        "distinctness": "Source explicitly accepts both names of the historical process; no earlier source note on the pair.",
+        "checked_date": "2026-12-26",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/441"
+        ]
+      }
+    }
+  ],
+  "excluded_or_overlapping_references": {
+    "93": "Letter/sign punctuation overview already substantively represented; no duplicate card.",
+    "1122": "Existing subtitle/casing guidance.",
+    "1126": "Existing stage-action/manner/end guidance.",
+    "1133": "Existing table cell casing guidance.",
+    "982": "Existing directional geographic region card.",
+    "996": "Existing measure/currency capitalization card.",
+    "2823": "Existing decimal punctuation guidance.",
+    "2830": "Existing ordinal number punctuation guidance.",
+    "2846": "Existing rubric/list punctuation guidance.",
+    "2398": "Existing direct-speech colon guidance.",
+    "2404": "Existing semidirect-speech colon guidance."
+  }
+}

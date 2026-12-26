@@ -40,6 +40,9 @@ def run(root=ROOT):
         chain=f'Full v{full} navigation snapshot from {base_date}; cumulative checks through archived v{previous} and current v{report["edition"]}.' if full!=previous else f'Inherited complete v{full} navigation snapshot from {base_date}.'
         pointer_label='existing topic pointer' if promotions==1 else 'existing topic pointers'
         detail=f'{chain} {nnew} newly cited exact terminal rule references verified individually in this edition; {promotions} {pointer_label} promoted to direct-card citations (no additional combined IDs). The full navigation was not re-enumerated for this edition. This is citation breadth, not a live check or reproduction of БЕРОН.'
+        if report['incremental_delta'].get('previous_audit_was_carry_forward') is True:
+            checked_edition=report['incremental_delta']['previous_source_check_edition']
+            detail=f'Full v{full} navigation snapshot from {base_date}; cumulative checks through v{checked_edition}, preserved unchanged in archived v{previous}, then {nnew} newly cited exact terminal rule references verified individually in v{report["edition"]}. {promotions} {pointer_label} promoted to direct-card citations. The full navigation was not re-enumerated for this edition. This is citation breadth, not a live check or reproduction of БЕРОН.'
         if report['incremental_delta'].get('carry_forward_unchanged') is True:
             html=html.replace('Проверено спрямо публичната навигация на официалния източник на','Последна действителна проверка на официалните препратки:')
             detail=f'Full v{full} navigation snapshot from {base_date}; exact cumulative source checks through archived v{previous}, carried forward unchanged in retrieval-only v{report["edition"]}. No new source check, terminal references, pointer promotions, or full navigation enumeration. This is citation breadth, not a live check or reproduction of БЕРОН.'

@@ -1,0 +1,80 @@
+{
+  "checked_date": "2026-12-26",
+  "scope": "Candidate source licence/access audit only, no source corpus acquired, transformed, indexed or included in release; no outreach.",
+  "candidates": [
+    {
+      "name": "UD Bulgarian BTB",
+      "source": "https://universaldependencies.org/treebanks/bg_btb/index.html",
+      "release": "UD 2.19",
+      "commit": "54cbe8981f4d675fea207043780ea70d0969de06",
+      "repository": "https://github.com/UniversalDependencies/UD_Bulgarian-BTB/tree/54cbe8981f4d675fea207043780ea70d0969de06",
+      "license_table": "https://github.com/UniversalDependencies/LICENSE/blob/master/license-ud-2.19.html",
+      "license": "CC BY-NC-SA 3.0",
+      "license_mismatch": "Pinned LICENSE text and README/global licence table identify 3.0, two embedded URLs point to 4.0; both constrain noncommercial use. No inference of commercial rights.",
+      "metadata_sha256": {
+        "LICENSE.txt": "c449a50fe74e8bed12b4a3f1dfe44f9028b05742df46d1fa355269513cb66916",
+        "README.md": "86150ea695167dff88622a2ddbb4c1f9055a7312b5325b53180e0a6ebd96633a",
+        "stats.xml": "aa2cc5292e17d94b60008da3600ae804a1a0e1d26ff016e6db1308e37c3f3fc1"
+      },
+      "publisher_stats": {
+        "tokens": 156149,
+        "sentences": 11138,
+        "distinct_lemmas": 14885,
+        "dependency_relations": 35,
+        "pos_tags": 16,
+        "morphological_features": 51
+      },
+      "status": "excluded_noncommercial_license",
+      "raw_corpus_acquired": false,
+      "aggregate_built": false
+    },
+    {
+      "name": "BulEnAC",
+      "source": "https://dcl.bas.bg/en/resources_list/bulenac/",
+      "repository": "https://github.com/DCL-IBL/BulEnAC",
+      "repository_head": "4c352f84abae17626e89e22cdce641517dee3142",
+      "publisher_license": "CC BY-SA 4.0",
+      "exact_archive_status": "No current downloadable exact data archive found or verified; official repository only README, no release or tag, older catalogue access upon request, historical URL returned 404.",
+      "publisher_stats": {
+        "bg_tokens": 176397,
+        "bg_sentences": 14667,
+        "en_tokens": 190468,
+        "en_sentences": 15718,
+        "total_tokens": 366865,
+        "mean_clauses_per_bg_sentence": 1.67
+      },
+      "access_evidence": [
+        {
+          "url": "https://dcl.bas.bg/en/resources_list/bulenac/",
+          "observed": "Publisher explicitly identifies CC BY-SA 4.0 and description of data; a direct HTTPS GET returned 35,272 bytes, no archive links in anchors; later retry timed out."
+        },
+        {
+          "url": "https://dcl.bas.bg/resources_list/bulenac/",
+          "observed": "Publisher explicitly identifies CC BY-SA 4.0; direct GET HTTP 200, 45,084 bytes, no archive links in anchors.",
+          "metadata_page_sha256": "cbf09364b52165615771bc3a5f3f51dab4f0b2cf260a60754fad399bd050f618"
+        },
+        {
+          "url": "https://dcl.bas.bg/corpora_bg.html#BulEnAC",
+          "observed": "Earlier publisher catalog specifies access on request, not direct download."
+        },
+        {
+          "url": "https://dcl.bas.bg/clauseAlignedCorpus.html",
+          "observed": "Historical publisher description HTTP 200, no archive links.",
+          "metadata_page_sha256": "1e1ebff5a8d281bb7e833b5b3d52f8281b1a2e9a7df513e58814c39b7793d81d"
+        },
+        {
+          "url": "https://dcl.bas.bg/bulenac/",
+          "observed": "Historical URL cited by an institutional research publication, direct GET HTTP 404."
+        },
+        {
+          "url": "https://github.com/DCL-IBL/BulEnAC",
+          "observed": "Live unauthenticated GitHub metadata lists README.md as the only file, 55 bytes; no releases or tags; HEAD 4c352f84abae17626e89e22cdce641517dee3142. No corpus archive or exact corpus license in the repository."
+        }
+      ],
+      "status": "blocked_no_authorized_archive_located",
+      "raw_corpus_acquired": false,
+      "aggregate_built": false,
+      "future_if_licensed_archive_is_obtained": "Bulgarian-only conjunction markers, clause relation categories, relative positions and aggregate counts; preserve source attribution/share-alike and annotation uncertainty; no raw sentences or normative claims."
+    }
+  ]
+}

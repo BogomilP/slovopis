@@ -762,6 +762,28 @@
           "gaps": [
             "Selected compositional and lexical distinctions; not automatic syntactic parsing or comprehensive morphology."
           ]
+        },
+        {
+          "label": "Форми, съгласуване, броене и особен род · 0.13",
+          "new_card_ids": [
+            "gram-v130-conjugation-diagnostic",
+            "gram-v130-half-numeral",
+            "gram-v130-common-gender-person",
+            "gram-v130-archaic-frozen-plural",
+            "gram-v130-count-meter-instrument",
+            "gram-v130-neuter-e-adjectives",
+            "gram-v130-experiencer-pronoun-case",
+            "gram-v130-past-participle-post-sibilant",
+            "gram-v130-fern-gender",
+            "gram-v130-gas-gender",
+            "gram-v130-attache-gender",
+            "gram-v130-motion-perfective-standard"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "Selected form diagnostics, lexical gender and historical exceptions; not comprehensive morphology or automatic parsing."
+          ]
         }
       ]
     },
@@ -1119,6 +1141,26 @@
           "gaps": [
             "Selected syntax and typographic choices with context; not a full transcription or automatic punctuation."
           ]
+        },
+        {
+          "label": "Съюзни граници, обособяване, дати и графична демонстрация · 0.13",
+          "new_card_ids": [
+            "punct-v130-neither-no-closing",
+            "punct-v130-nito-che",
+            "punct-v130-li-iterative",
+            "punct-v130-fronted-subordinate-object",
+            "punct-v130-temporal-adverb-boundary",
+            "punct-v130-syakash-adverb-conjunction",
+            "punct-v130-interrupted-complex-conjunction",
+            "punct-v130-inclusive-date",
+            "punct-v130-conjunction-vocative",
+            "punct-v130-hyphen-analytical-segments"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "Selected context-specific subordinate and coordinate boundaries and analytical marks; structure and meaning must be verified, not automatic punctuation."
+          ]
         }
       ],
       "aggregate_section_ids": [
@@ -1364,6 +1406,23 @@
           "gaps": [
             "Consultation-specific examples and readily defensible narrow distinctions; verify exact official names and scientific conventions."
           ]
+        },
+        {
+          "label": "Контекстни имена, научни и религиозни названия · 0.13",
+          "new_card_ids": [
+            "cap-v130-internet-network",
+            "cap-v130-constellation-cyclone",
+            "cap-v130-biblical-book-title",
+            "cap-v130-nobel-derived-use",
+            "cap-v130-resort-settlement-name",
+            "cap-v130-title-possessive-component",
+            "cap-v130-two-author-adjective"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "Verified named-object distinctions and exact lexical uses; check established names, statutory status and specialty conventions."
+          ]
         }
       ]
     },
@@ -1603,6 +1662,24 @@
           "verified_reference_urls": [],
           "gaps": [
             "Selected word-formation cases and established spellings; not every productive derivative or exception."
+          ]
+        },
+        {
+          "label": "Графични съчетания, частици, наречия и приложения · 0.13",
+          "new_card_ids": [
+            "comp-v130-alphanumeric-qualifier",
+            "comp-v130-pr-script-word",
+            "comp-v130-ne-mnogo-scope",
+            "comp-v130-nared-turn",
+            "comp-v130-future-adverbs",
+            "comp-v130-language-speaking-participle",
+            "comp-v130-omega-numeric-label",
+            "comp-v130-member-state-apposition"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "Selected word-boundary and graphical case distinctions; not all productive compounds or scientific notations."
           ]
         }
       ]
@@ -1857,6 +1934,23 @@
           "gaps": [
             "Selected register-sensitive terms and legitimate verbal alternatives; context/explicit usage source determine a decision.",
             "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ]
+        },
+        {
+          "label": "Лексикални разграничения и допустими варианти · 0.13",
+          "new_card_ids": [
+            "usage-v130-purpose-cause",
+            "usage-v130-principle-adverb",
+            "usage-v130-sarma-thread",
+            "usage-v130-interest-doublet",
+            "usage-v130-niece-doublet",
+            "usage-v130-year-preposition",
+            "usage-v130-industrial-revolution"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [],
+          "gaps": [
+            "Selected paronym/semantic and acceptable-variant guidance; not a full dictionary or universal register judgment."
           ]
         }
       ]

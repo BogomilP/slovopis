@@ -125,6 +125,16 @@ def _validate_incremental(report, cards, topics, directory):
             or old['source_response_sha256'] != report['source_response_sha256']
             or tuple(map(int,old['edition'].split('.'))) >= tuple(map(int,report['edition'].split('.')))):
             raise ValueError('incremental baseline metadata differs')
+        previous_delta = old.get('incremental_delta') or {}
+        previous_was_carry = previous_delta.get('carry_forward_unchanged') is True
+        if previous_was_carry and not carry_forward:
+            previous_check_edition = previous_delta.get('previous_source_check_edition',old['previous_edition'])
+            if (delta.get('previous_audit_was_carry_forward') is not True
+                or delta.get('previous_source_check_edition') != previous_check_edition
+                or report['checked_utc'] <= old['checked_utc']):
+                raise ValueError('incremental audit after carry-forward lineage differs')
+        elif delta.get('previous_audit_was_carry_forward',False) is not previous_was_carry and not carry_forward:
+            raise ValueError('incremental previous carry-forward marker differs')
         if carry_forward and (
                 delta['new_reference_ids'] != [] or delta.get('promoted_pointer_ids') != []
                 or report['checked_utc'] != old['checked_utc']

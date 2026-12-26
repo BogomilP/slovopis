@@ -705,10 +705,22 @@
         "gram-v110-reflexive-short-speaker",
         "gram-v110-interrogative-whose",
         "gram-v110-imperfective-yavam",
-        "gram-v110-come-imperative"
+        "gram-v110-come-imperative",
+        "gram-v130-conjugation-diagnostic",
+        "gram-v130-half-numeral",
+        "gram-v130-common-gender-person",
+        "gram-v130-archaic-frozen-plural",
+        "gram-v130-count-meter-instrument",
+        "gram-v130-neuter-e-adjectives",
+        "gram-v130-experiencer-pronoun-case",
+        "gram-v130-past-participle-post-sibilant",
+        "gram-v130-fern-gender",
+        "gram-v130-gas-gender",
+        "gram-v130-attache-gender",
+        "gram-v130-motion-perfective-standard"
       ],
-      "count": 127,
-      "new_card_count": 77,
+      "count": 139,
+      "new_card_count": 89,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/288",
         "https://beron.mon.bg/rechnik/300",
@@ -832,7 +844,22 @@
         "https://ibl.bas.bg/pishi_pravilno/tchiy-interes-i-tchii-interesi/",
         "https://ibl.bas.bg/pishi_pravilno/namalyam-i-otsenyam-vmesto-namalyavam-i-otsenyavam/",
         "https://ibl.bas.bg/pishi_pravilno/kratka-istoriya-na-ela-elate/",
-        "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940"
+        "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940",
+        "https://beron.mon.bg/rechnik/558",
+        "https://ibl.bas.bg/pishi_pravilno/polovin-polovina-polovino/",
+        "https://ibl.bas.bg/pishi_pravilno/tvoyat-rodnina-e-golyam-haymana-a-pak-tyahnata-rodnina-v-strashna-hayta/",
+        "https://ibl.bas.bg/pishi_pravilno/za-starite-vrata/",
+        "https://ibl.bas.bg/pishi_pravilno/dva-metra-i-dva-termometara/",
+        "https://ibl.bas.bg/pishi_pravilno/za-okontchanieto-za-sreden-rod-na-prilagatelnite-bivsh-nissh-ovtchi/",
+        "https://ibl.bas.bg/pishi_pravilno/otnovo-za-lipsata-na-padezhi-v-balgarskiya-ezik/",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1514",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/1539",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/544",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/928",
+        "https://ibl.bas.bg/pishi_pravilno/vlezna-ili-vlyaza/",
+        "https://beron.mon.bg/leksema/54c2af0c34c1dc6e1bf53dd4a35ab130",
+        "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=57",
+        "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=46"
       ],
       "areas": [
         {
@@ -1505,6 +1532,59 @@
             "gram-v110-come-imperative"
           ],
           "count": 9
+        },
+        {
+          "label": "Форми, съгласуване, броене и особен род · 0.13",
+          "new_card_ids": [
+            "gram-v130-conjugation-diagnostic",
+            "gram-v130-half-numeral",
+            "gram-v130-common-gender-person",
+            "gram-v130-archaic-frozen-plural",
+            "gram-v130-count-meter-instrument",
+            "gram-v130-neuter-e-adjectives",
+            "gram-v130-experiencer-pronoun-case",
+            "gram-v130-past-participle-post-sibilant",
+            "gram-v130-fern-gender",
+            "gram-v130-gas-gender",
+            "gram-v130-attache-gender",
+            "gram-v130-motion-perfective-standard"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://beron.mon.bg/rechnik/558",
+            "https://ibl.bas.bg/pishi_pravilno/polovin-polovina-polovino/",
+            "https://ibl.bas.bg/pishi_pravilno/tvoyat-rodnina-e-golyam-haymana-a-pak-tyahnata-rodnina-v-strashna-hayta/",
+            "https://ibl.bas.bg/pishi_pravilno/za-starite-vrata/",
+            "https://ibl.bas.bg/pishi_pravilno/dva-metra-i-dva-termometara/",
+            "https://ibl.bas.bg/pishi_pravilno/za-okontchanieto-za-sreden-rod-na-prilagatelnite-bivsh-nissh-ovtchi/",
+            "https://ibl.bas.bg/pishi_pravilno/otnovo-za-lipsata-na-padezhi-v-balgarskiya-ezik/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1514",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/1539",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/544",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/928",
+            "https://ibl.bas.bg/pishi_pravilno/vlezna-ili-vlyaza/",
+            "https://beron.mon.bg/leksema/54c2af0c34c1dc6e1bf53dd4a35ab130",
+            "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=57",
+            "https://ibl.bas.bg/wp-content/uploads/2023/06/3_MONITORING_2018-2020_str.-1-751.pdf#page=46"
+          ],
+          "gaps": [
+            "Selected form diagnostics, lexical gender and historical exceptions; not comprehensive morphology or automatic parsing."
+          ],
+          "card_ids": [
+            "gram-v130-conjugation-diagnostic",
+            "gram-v130-half-numeral",
+            "gram-v130-common-gender-person",
+            "gram-v130-archaic-frozen-plural",
+            "gram-v130-count-meter-instrument",
+            "gram-v130-neuter-e-adjectives",
+            "gram-v130-experiencer-pronoun-case",
+            "gram-v130-past-participle-post-sibilant",
+            "gram-v130-fern-gender",
+            "gram-v130-gas-gender",
+            "gram-v130-attache-gender",
+            "gram-v130-motion-perfective-standard"
+          ],
+          "count": 12
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -1623,10 +1703,20 @@
         "punct-v110-repeat-i-different-level",
         "punct-v110-kakto-sledva",
         "punct-v110-number-thousands-spacing",
-        "punct-v110-slash-fraction-versus-verse"
+        "punct-v110-slash-fraction-versus-verse",
+        "punct-v130-neither-no-closing",
+        "punct-v130-nito-che",
+        "punct-v130-li-iterative",
+        "punct-v130-fronted-subordinate-object",
+        "punct-v130-temporal-adverb-boundary",
+        "punct-v130-syakash-adverb-conjunction",
+        "punct-v130-interrupted-complex-conjunction",
+        "punct-v130-inclusive-date",
+        "punct-v130-conjunction-vocative",
+        "punct-v130-hyphen-analytical-segments"
       ],
-      "count": 112,
-      "new_card_count": 30,
+      "count": 122,
+      "new_card_count": 40,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/1944",
         "https://beron.mon.bg/rechnik/1947",
@@ -1720,7 +1810,17 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-prepinatelni-znatsi-9/2132",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2257",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2096",
-        "https://beron.mon.bg/rechnik/3390"
+        "https://beron.mon.bg/rechnik/3390",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/zapetaya-2/2675",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1238",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1117",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/ne-se-pishe-zapetaya-4/2761",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1484",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2729",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/v-slozhnoto-izrechenie-4/2688",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/1943",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/1164",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2477"
       ],
       "areas": [
         {
@@ -2267,6 +2367,60 @@
             "punct-v110-slash-fraction-versus-verse"
           ],
           "count": 11
+        },
+        {
+          "label": "Съюзни граници, обособяване, дати и графична демонстрация · 0.13",
+          "new_card_ids": [
+            "punct-v130-neither-no-closing",
+            "punct-v130-nito-che",
+            "punct-v130-li-iterative",
+            "punct-v130-fronted-subordinate-object",
+            "punct-v130-temporal-adverb-boundary",
+            "punct-v130-syakash-adverb-conjunction",
+            "punct-v130-interrupted-complex-conjunction",
+            "punct-v130-inclusive-date",
+            "punct-v130-conjunction-vocative",
+            "punct-v130-hyphen-analytical-segments"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/zapetaya-2/2675",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1238",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1117",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/ne-se-pishe-zapetaya-4/2761",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1484",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2729",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/v-slozhnoto-izrechenie-4/2688",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/1943",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/1164",
+            "https://beron.mon.bg/rechnik/2983",
+            "https://beron.mon.bg/rechnik/1947",
+            "https://beron.mon.bg/rechnik/2217",
+            "https://beron.mon.bg/rechnik/2100",
+            "https://beron.mon.bg/rechnik/2252",
+            "https://beron.mon.bg/rechnik/2094",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2477",
+            "https://beron.mon.bg/rechnik/2210",
+            "https://beron.mon.bg/rechnik/2029",
+            "https://beron.mon.bg/rechnik/2056",
+            "https://beron.mon.bg/rechnik/2263"
+          ],
+          "gaps": [
+            "Selected context-specific subordinate and coordinate boundaries and analytical marks; structure and meaning must be verified, not automatic punctuation."
+          ],
+          "card_ids": [
+            "punct-v130-neither-no-closing",
+            "punct-v130-nito-che",
+            "punct-v130-li-iterative",
+            "punct-v130-fronted-subordinate-object",
+            "punct-v130-temporal-adverb-boundary",
+            "punct-v130-syakash-adverb-conjunction",
+            "punct-v130-interrupted-complex-conjunction",
+            "punct-v130-inclusive-date",
+            "punct-v130-conjunction-vocative",
+            "punct-v130-hyphen-analytical-segments"
+          ],
+          "count": 10
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -2333,10 +2487,17 @@
         "cap-v110-taxon-rank",
         "cap-v110-breed-named-variety",
         "cap-v110-award-name-quoted",
-        "cap-v110-geographic-medical-term"
+        "cap-v110-geographic-medical-term",
+        "cap-v130-internet-network",
+        "cap-v130-constellation-cyclone",
+        "cap-v130-biblical-book-title",
+        "cap-v130-nobel-derived-use",
+        "cap-v130-resort-settlement-name",
+        "cap-v130-title-possessive-component",
+        "cap-v130-two-author-adjective"
       ],
-      "count": 60,
-      "new_card_count": 36,
+      "count": 67,
+      "new_card_count": 43,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/821",
         "https://beron.mon.bg/rechnik/901",
@@ -2407,7 +2568,20 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/1882",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1091",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/1480",
-        "https://beron.mon.bg/rechnik/1025"
+        "https://beron.mon.bg/rechnik/1025",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-ot-internet-komunikatsiyata-internet-gugl-9/368",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nazvaniya-na-astronomicheski-obekti-i-prirodni-yavleniya-szvezdie-orion-uragant-katrina-6/1825",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-zaglaviya-4/1740",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-obrazuvani-ot-sobstveni-imena-7/1726",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-imena-na-topografski-obekti-yazoviri-mestnosti-kurortni-kompleksi-letishcha-magistrali-i-dr-10/870",
+        "https://beron.mon.bg/rechnik/1330",
+        "https://beron.mon.bg/rechnik/1518",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-ot-internet-komunikatsiyata-internet-gugl-9/1905",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/885",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nazvaniya-na-astronomicheski-obekti-i-prirodni-yavleniya-szvezdie-orion-uragant-katrina-6",
+        "https://beron.mon.bg/rechnik/1100",
+        "https://beron.mon.bg/rechnik/1485",
+        "https://beron.mon.bg/rechnik/1511"
       ],
       "areas": [
         {
@@ -2747,6 +2921,47 @@
             "cap-v110-geographic-medical-term"
           ],
           "count": 6
+        },
+        {
+          "label": "Контекстни имена, научни и религиозни названия · 0.13",
+          "new_card_ids": [
+            "cap-v130-internet-network",
+            "cap-v130-constellation-cyclone",
+            "cap-v130-biblical-book-title",
+            "cap-v130-nobel-derived-use",
+            "cap-v130-resort-settlement-name",
+            "cap-v130-title-possessive-component",
+            "cap-v130-two-author-adjective"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-ot-internet-komunikatsiyata-internet-gugl-9/368",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nazvaniya-na-astronomicheski-obekti-i-prirodni-yavleniya-szvezdie-orion-uragant-katrina-6/1825",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-zaglaviya-4/1740",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-obrazuvani-ot-sobstveni-imena-7/1726",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-imena-na-topografski-obekti-yazoviri-mestnosti-kurortni-kompleksi-letishcha-magistrali-i-dr-10/870",
+            "https://beron.mon.bg/rechnik/1330",
+            "https://beron.mon.bg/rechnik/1518",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-ot-internet-komunikatsiyata-internet-gugl-9/1905",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/885",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nazvaniya-na-astronomicheski-obekti-i-prirodni-yavleniya-szvezdie-orion-uragant-katrina-6",
+            "https://beron.mon.bg/rechnik/1100",
+            "https://beron.mon.bg/rechnik/1485",
+            "https://beron.mon.bg/rechnik/1511"
+          ],
+          "gaps": [
+            "Verified named-object distinctions and exact lexical uses; check established names, statutory status and specialty conventions."
+          ],
+          "card_ids": [
+            "cap-v130-internet-network",
+            "cap-v130-constellation-cyclone",
+            "cap-v130-biblical-book-title",
+            "cap-v130-nobel-derived-use",
+            "cap-v130-resort-settlement-name",
+            "cap-v130-title-possessive-component",
+            "cap-v130-two-author-adjective"
+          ],
+          "count": 7
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -2815,10 +3030,18 @@
         "comp-v110-author-style-compound",
         "comp-v110-negative-action-noun",
         "comp-v110-svrakh-prefix",
-        "comp-v110-origin-from-elsewhere"
+        "comp-v110-origin-from-elsewhere",
+        "comp-v130-alphanumeric-qualifier",
+        "comp-v130-pr-script-word",
+        "comp-v130-ne-mnogo-scope",
+        "comp-v130-nared-turn",
+        "comp-v130-future-adverbs",
+        "comp-v130-language-speaking-participle",
+        "comp-v130-omega-numeric-label",
+        "comp-v130-member-state-apposition"
       ],
-      "count": 62,
-      "new_card_count": 35,
+      "count": 70,
+      "new_card_count": 43,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/1213",
         "https://beron.mon.bg/rechnik/1227",
@@ -2883,7 +3106,19 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/1923",
         "https://beron.mon.bg/rechnik/1596",
         "https://beron.mon.bg/rechnik/1318",
-        "https://beron.mon.bg/rechnik/1100"
+        "https://beron.mon.bg/rechnik/1100",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1018",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/transliteratsiya-zakon-za-transliteratsiya-3/2117",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/otritsatelna-chastitsa-ne-9/1912",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2107",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/364",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-i-prichastiya-svetlosin-cherno-byal-25-metrov-mnogoobeshchavashch-1/35",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/889",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/320",
+        "https://beron.mon.bg/rechnik/1264",
+        "https://beron.mon.bg/rechnik/1300",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/315",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/888"
       ],
       "areas": [
         {
@@ -3227,6 +3462,55 @@
             "comp-v110-origin-from-elsewhere"
           ],
           "count": 7
+        },
+        {
+          "label": "Графични съчетания, частици, наречия и приложения · 0.13",
+          "new_card_ids": [
+            "comp-v130-alphanumeric-qualifier",
+            "comp-v130-pr-script-word",
+            "comp-v130-ne-mnogo-scope",
+            "comp-v130-nared-turn",
+            "comp-v130-future-adverbs",
+            "comp-v130-language-speaking-participle",
+            "comp-v130-omega-numeric-label",
+            "comp-v130-member-state-apposition"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1018",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/transliteratsiya-zakon-za-transliteratsiya-3/2117",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/otritsatelna-chastitsa-ne-9/1912",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2107",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/364",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-i-prichastiya-svetlosin-cherno-byal-25-metrov-mnogoobeshchavashch-1/35",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/889",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/320",
+            "https://beron.mon.bg/rechnik/1274",
+            "https://beron.mon.bg/rechnik/1264",
+            "https://beron.mon.bg/rechnik/1506",
+            "https://beron.mon.bg/rechnik/1300",
+            "https://beron.mon.bg/rechnik/1689",
+            "https://beron.mon.bg/rechnik/1383",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/315",
+            "https://beron.mon.bg/rechnik/1371",
+            "https://beron.mon.bg/rechnik/1363",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/888",
+            "https://beron.mon.bg/rechnik/1427"
+          ],
+          "gaps": [
+            "Selected word-boundary and graphical case distinctions; not all productive compounds or scientific notations."
+          ],
+          "card_ids": [
+            "comp-v130-alphanumeric-qualifier",
+            "comp-v130-pr-script-word",
+            "comp-v130-ne-mnogo-scope",
+            "comp-v130-nared-turn",
+            "comp-v130-future-adverbs",
+            "comp-v130-language-speaking-participle",
+            "comp-v130-omega-numeric-label",
+            "comp-v130-member-state-apposition"
+          ],
+          "count": 8
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -3723,10 +4007,17 @@
         "usage-v090-incurable-indelible",
         "usage-v090-opponent-contest",
         "usage-v090-expertise-ambiguity",
-        "usage-v090-udava-otdava"
+        "usage-v090-udava-otdava",
+        "usage-v130-purpose-cause",
+        "usage-v130-principle-adverb",
+        "usage-v130-sarma-thread",
+        "usage-v130-interest-doublet",
+        "usage-v130-niece-doublet",
+        "usage-v130-year-preposition",
+        "usage-v130-industrial-revolution"
       ],
-      "count": 19,
-      "new_card_count": 19,
+      "count": 26,
+      "new_card_count": 26,
       "verified_reference_urls": [
         "https://ibl.bas.bg/rbe/%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0%D1%82",
         "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
@@ -3750,7 +4041,14 @@
         "https://ibl.bas.bg/pishi_pravilno/za-neizletchimite-sledi/",
         "https://ibl.bas.bg/pishi_pravilno/ne-vseki-protivnik-e-oponent/",
         "https://ibl.bas.bg/pishi_pravilno/imate-li-ekspertiza/",
-        "https://ibl.bas.bg/pishi_pravilno/341/"
+        "https://ibl.bas.bg/pishi_pravilno/341/",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2530",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1848",
+        "https://ibl.bas.bg/pishi_pravilno/sarma-ili-sarma-vsashtnost-i-dvete/",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/440",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/sinonimi-antonimi-omonimi-paronimi-2/2718",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1024",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/441"
       ],
       "areas": [
         {
@@ -3858,6 +4156,41 @@
             "usage-v090-udava-otdava"
           ],
           "count": 3
+        },
+        {
+          "label": "Лексикални разграничения и допустими варианти · 0.13",
+          "new_card_ids": [
+            "usage-v130-purpose-cause",
+            "usage-v130-principle-adverb",
+            "usage-v130-sarma-thread",
+            "usage-v130-interest-doublet",
+            "usage-v130-niece-doublet",
+            "usage-v130-year-preposition",
+            "usage-v130-industrial-revolution"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2530",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1848",
+            "https://ibl.bas.bg/pishi_pravilno/sarma-ili-sarma-vsashtnost-i-dvete/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/440",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sinonimi-antonimi-omonimi-paronimi-2/2718",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1024",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/441"
+          ],
+          "gaps": [
+            "Selected paronym/semantic and acceptable-variant guidance; not a full dictionary or universal register judgment."
+          ],
+          "card_ids": [
+            "usage-v130-purpose-cause",
+            "usage-v130-principle-adverb",
+            "usage-v130-sarma-thread",
+            "usage-v130-interest-doublet",
+            "usage-v130-niece-doublet",
+            "usage-v130-year-preposition",
+            "usage-v130-industrial-revolution"
+          ],
+          "count": 7
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -4076,9 +4409,21 @@
         "gram-v110-reflexive-short-speaker",
         "gram-v110-interrogative-whose",
         "gram-v110-imperfective-yavam",
-        "gram-v110-come-imperative"
+        "gram-v110-come-imperative",
+        "gram-v130-conjugation-diagnostic",
+        "gram-v130-half-numeral",
+        "gram-v130-common-gender-person",
+        "gram-v130-archaic-frozen-plural",
+        "gram-v130-count-meter-instrument",
+        "gram-v130-neuter-e-adjectives",
+        "gram-v130-experiencer-pronoun-case",
+        "gram-v130-past-participle-post-sibilant",
+        "gram-v130-fern-gender",
+        "gram-v130-gas-gender",
+        "gram-v130-attache-gender",
+        "gram-v130-motion-perfective-standard"
       ],
-      "count": 127,
+      "count": 139,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "punctuation": {
@@ -4195,9 +4540,19 @@
         "punct-v110-repeat-i-different-level",
         "punct-v110-kakto-sledva",
         "punct-v110-number-thousands-spacing",
-        "punct-v110-slash-fraction-versus-verse"
+        "punct-v110-slash-fraction-versus-verse",
+        "punct-v130-neither-no-closing",
+        "punct-v130-nito-che",
+        "punct-v130-li-iterative",
+        "punct-v130-fronted-subordinate-object",
+        "punct-v130-temporal-adverb-boundary",
+        "punct-v130-syakash-adverb-conjunction",
+        "punct-v130-interrupted-complex-conjunction",
+        "punct-v130-inclusive-date",
+        "punct-v130-conjunction-vocative",
+        "punct-v130-hyphen-analytical-segments"
       ],
-      "count": 112,
+      "count": 122,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "1936": {
@@ -4314,9 +4669,19 @@
         "punct-v110-repeat-i-different-level",
         "punct-v110-kakto-sledva",
         "punct-v110-number-thousands-spacing",
-        "punct-v110-slash-fraction-versus-verse"
+        "punct-v110-slash-fraction-versus-verse",
+        "punct-v130-neither-no-closing",
+        "punct-v130-nito-che",
+        "punct-v130-li-iterative",
+        "punct-v130-fronted-subordinate-object",
+        "punct-v130-temporal-adverb-boundary",
+        "punct-v130-syakash-adverb-conjunction",
+        "punct-v130-interrupted-complex-conjunction",
+        "punct-v130-inclusive-date",
+        "punct-v130-conjunction-vocative",
+        "punct-v130-hyphen-analytical-segments"
       ],
-      "count": 112,
+      "count": 122,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "capitalization": {
@@ -4381,9 +4746,16 @@
         "cap-v110-taxon-rank",
         "cap-v110-breed-named-variety",
         "cap-v110-award-name-quoted",
-        "cap-v110-geographic-medical-term"
+        "cap-v110-geographic-medical-term",
+        "cap-v130-internet-network",
+        "cap-v130-constellation-cyclone",
+        "cap-v130-biblical-book-title",
+        "cap-v130-nobel-derived-use",
+        "cap-v130-resort-settlement-name",
+        "cap-v130-title-possessive-component",
+        "cap-v130-two-author-adjective"
       ],
-      "count": 60,
+      "count": 67,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "818": {
@@ -4448,9 +4820,16 @@
         "cap-v110-taxon-rank",
         "cap-v110-breed-named-variety",
         "cap-v110-award-name-quoted",
-        "cap-v110-geographic-medical-term"
+        "cap-v110-geographic-medical-term",
+        "cap-v130-internet-network",
+        "cap-v130-constellation-cyclone",
+        "cap-v130-biblical-book-title",
+        "cap-v130-nobel-derived-use",
+        "cap-v130-resort-settlement-name",
+        "cap-v130-title-possessive-component",
+        "cap-v130-two-author-adjective"
       ],
-      "count": 60,
+      "count": 67,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "compounds": {
@@ -4517,9 +4896,17 @@
         "comp-v110-author-style-compound",
         "comp-v110-negative-action-noun",
         "comp-v110-svrakh-prefix",
-        "comp-v110-origin-from-elsewhere"
+        "comp-v110-origin-from-elsewhere",
+        "comp-v130-alphanumeric-qualifier",
+        "comp-v130-pr-script-word",
+        "comp-v130-ne-mnogo-scope",
+        "comp-v130-nared-turn",
+        "comp-v130-future-adverbs",
+        "comp-v130-language-speaking-participle",
+        "comp-v130-omega-numeric-label",
+        "comp-v130-member-state-apposition"
       ],
-      "count": 62,
+      "count": 70,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "1213": {
@@ -4586,9 +4973,17 @@
         "comp-v110-author-style-compound",
         "comp-v110-negative-action-noun",
         "comp-v110-svrakh-prefix",
-        "comp-v110-origin-from-elsewhere"
+        "comp-v110-origin-from-elsewhere",
+        "comp-v130-alphanumeric-qualifier",
+        "comp-v130-pr-script-word",
+        "comp-v130-ne-mnogo-scope",
+        "comp-v130-nared-turn",
+        "comp-v130-future-adverbs",
+        "comp-v130-language-speaking-participle",
+        "comp-v130-omega-numeric-label",
+        "comp-v130-member-state-apposition"
       ],
-      "count": 62,
+      "count": 70,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "names": {
@@ -4803,11 +5198,18 @@
         "usage-v090-incurable-indelible",
         "usage-v090-opponent-contest",
         "usage-v090-expertise-ambiguity",
-        "usage-v090-udava-otdava"
+        "usage-v090-udava-otdava",
+        "usage-v130-purpose-cause",
+        "usage-v130-principle-adverb",
+        "usage-v130-sarma-thread",
+        "usage-v130-interest-doublet",
+        "usage-v130-niece-doublet",
+        "usage-v130-year-preposition",
+        "usage-v130-industrial-revolution"
       ],
-      "count": 19,
+      "count": 26,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     }
   },
-  "unique_new_card_count": 232
+  "unique_new_card_count": 276
 }

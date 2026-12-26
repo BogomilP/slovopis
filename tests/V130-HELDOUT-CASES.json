@@ -1,0 +1,814 @@
+{
+  "design": "Independent writer composed one new BG/EN practical retrieval query for each of the 44 frozen v0.13 cards, with balanced languages per category; positive factual premises were separately checked against primary linked official БЕРОН or IBE consultation pages. Some questions deliberately focus on a narrow supported fact rather than all claims in the card. Notes identify the relevant official evidence, paraphrased facts and where useful a new example/correct choice; acceptable variants and preferences are not scored as binary correctness. No source prose or examples reproduced. All 44 query premises verified, some by primary plus a directly viewed supporting source. Subject and source_validation are for analysis only, not retrieval input. 8 unrelated and 6 underspecified controls have no targets. No aliases, old fixtures, scoring implementation or results accessed; no ranking calls made. Frozen before measuring; never tune to this fixture. This measures retrieval only, not automatic proofreading accuracy or universal correctness.",
+  "canonical_sha256": "a795e3aebbf2fa462ccbe115c4b020c0fc64fa176bd6f7a9ad1da6b187d125cc",
+  "cases": [
+    {
+      "category": "positive",
+      "query": "За да редактирам „Ние носиме багажа“, първо проверявам глагола с той: „той носи“. Помага ли последната гласна да избера правилния завършек за ние?",
+      "targets": [
+        "gram-v130-conjugation-diagnostic"
+      ],
+      "subject": "grammar",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/558",
+          "https://beron.mon.bg/leksema/54c2af0c34c1dc6e1bf53dd4a35ab130"
+        ],
+        "factual_note": "носѝ → носим; сегашното трето лице на -и е второ спрежение, с окончание -м в първо лице множествено число."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "My Bulgarian recipe says „Добави половино яйце“. Since it refers to a neuter noun, does the fraction word really have to agree with it?",
+      "targets": [
+        "gram-v130-half-numeral"
+      ],
+      "subject": "grammar",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/polovin-polovina-polovino/"
+        ],
+        "factual_note": "половин яйце; числителното не се изменя по род, а половина е самостоятелно съществително."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В биографичен текст става дума за чичо ми: „Той е моята най-близка роднина“. Трябва ли да променя определението, макар думата да завършва на -а?",
+      "targets": [
+        "gram-v130-common-gender-person"
+      ],
+      "subject": "grammar",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/tvoyat-rodnina-e-golyam-haymana-a-pak-tyahnata-rodnina-v-strashna-hayta/"
+        ],
+        "factual_note": "При назовано лице от мъжки пол: мой най-близък роднина; съгласуването с роднина е според пола."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "The manuscript says „Заседанието се проведе при закрити врата“. Is this an old fixed plural, or should the adjective be singular because врата looks singular now?",
+      "targets": [
+        "gram-v130-archaic-frozen-plural"
+      ],
+      "subject": "grammar",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/za-starite-vrata/"
+        ],
+        "factual_note": "при закрити врата е установено съчетание със запазена стара форма за множествено число."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В поръчка имам шест метъра кабел и шест барометъра. Какъв е правилният запис на двата броя, след като и двете названия завършват на метър?",
+      "targets": [
+        "gram-v130-count-meter-instrument"
+      ],
+      "subject": "grammar",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/dva-metra-i-dva-termometara/"
+        ],
+        "factual_note": "шест метра, шест барометъра; при мерната единица ъ изпада, но при уреда се запазва."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "In a Bulgarian menu I have „зайчо месо“, while in a letter I have „вашо мнение“. Are the two neuter endings standard?",
+      "targets": [
+        "gram-v130-neuter-e-adjectives"
+      ],
+      "subject": "grammar",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/za-okontchanieto-za-sreden-rod-na-prilagatelnite-bivsh-nissh-ovtchi/"
+        ],
+        "factual_note": "зайче месо, ваше мнение; при тези думи средният род завършва на -е."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В разказ има изречение „Аз ми се спи още“. Коя пълна форма трябва да придружава ми, ако героят подчертава точно себе си?",
+      "targets": [
+        "gram-v130-experiencer-pronoun-case"
+      ],
+      "subject": "grammar",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/otnovo-za-lipsata-na-padezhi-v-balgarskiya-ezik/"
+        ],
+        "factual_note": "На мен ми се спи; преживяващото лице с дателна кратка форма не се представя чрез аз."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "In „Признаха, че многократно са грешели“, which past active participle should I use for the verb греша?",
+      "targets": [
+        "gram-v130-past-participle-post-sibilant"
+      ],
+      "subject": "grammar",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1514"
+        ],
+        "factual_note": "грешали; за този глагол книжовната причастна форма е с а след ш."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Описвам растение в градината, не неговия ботанически вид. „Папратта изсъхна през зимата“ или форма с член за мъжки род?",
+      "targets": [
+        "gram-v130-fern-gender"
+      ],
+      "subject": "grammar",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/1539"
+        ],
+        "factual_note": "Папратът изсъхна; общо название в мъжки род. В установени ботанически названия с определение е възможен женски род."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "A report reads „Природната газ поскъпна“. Is the noun for the gaseous fuel grammatically feminine in this context?",
+      "targets": [
+        "gram-v130-gas-gender"
+      ],
+      "subject": "grammar",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/544"
+        ],
+        "factual_note": "Природният газ поскъпна; природен газ е словосъчетание в мъжки род."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В съобщение от посолството пише „Новото аташе пристигна“. Окончанието на названието достатъчно ли е да определя рода?",
+      "targets": [
+        "gram-v130-attache-gender"
+      ],
+      "subject": "grammar",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/rod-na-sshchestvitelnite-gazt-gazta-2/928"
+        ],
+        "factual_note": "Новият аташе пристигна; названието е от мъжки род въпреки финалното е."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "A formal Bulgarian announcement says „След сигнала ще излезнем“. Is the -зна motion-verb variant suitable here, or should I use the standard perfective conjugation?",
+      "targets": [
+        "gram-v130-motion-perfective-standard"
+      ],
+      "subject": "grammar",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/vlezna-ili-vlyaza/"
+        ],
+        "factual_note": "След сигнала ще излезем; книжовният свършен глагол е изляза, разговорният вариант е излезна."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Не чух нито стъпки, нито гласове и затворих вратата. Нужна ли е още една запетая след гласове, за да затворя отрицателното изброяване?",
+      "targets": [
+        "punct-v130-neither-no-closing"
+      ],
+      "subject": "punctuation",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/zapetaya-2/2675"
+        ],
+        "factual_note": "Не; еднородните членове с повторено нито не са обособена част и единичното и не изисква затварящ знак."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "In „Не обещавам, че ще отворим магазина, нито че ще приемаме поръчки“, should there be an extra comma after нито?",
+      "targets": [
+        "punct-v130-nito-che"
+      ],
+      "subject": "punctuation",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1238"
+        ],
+        "factual_note": "No extra comma between нито and че; a comma precedes нито in this clause structure."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Разказвачът иска да подчертае продължителността: „Дъждът валеше ли валеше“. Къде е нужна запетая, след като това не е въпрос?",
+      "targets": [
+        "punct-v130-li-iterative"
+      ],
+      "subject": "punctuation",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1117"
+        ],
+        "factual_note": "Дъждът валеше ли, валеше; повторените безсъюзни части се разделят след ли."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "In an emphatic line „Съвет ако ти трябва, ще ти помогна“, does a comma belong before ако, even though съвет belongs with the conditional verb?",
+      "targets": [
+        "punct-v130-fronted-subordinate-object"
+      ],
+      "subject": "punctuation",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/ne-se-pishe-zapetaya-4/2761"
+        ],
+        "factual_note": "No; the fronted noun is internal to the conditional clause. The boundary comes after трябва."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Пиша две обещания: „Ще се обадя веднага щом пристигна“ и „Ще изпратя договора веднъж щом го подпишем“. Къде се разполага границата в двете конструкции?",
+      "targets": [
+        "punct-v130-temporal-adverb-boundary"
+      ],
+      "subject": "punctuation",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1484",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2477"
+        ],
+        "factual_note": "Ще се обадя веднага, щом пристигна; Ще изпратя договора, веднъж щом го подпишем. Двете синтактични позиции се различават."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Compare „Стаята сякаш се смали“ with „Той говореше сякаш всички го зарязаха“. Does сякаш take the same punctuation in both?",
+      "targets": [
+        "punct-v130-syakash-adverb-conjunction"
+      ],
+      "subject": "punctuation",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2729"
+        ],
+        "factual_note": "No comma in the single-predicate first example; insert one before сякаш in the second clause-introducing example."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Искам да вмъкна „естествено“ между без и да в изречението „Той замина, без да наруши уговорката“. Как да останат пунктуационните граници, ако естествено е отделим коментар?",
+      "targets": [
+        "punct-v130-interrupted-complex-conjunction"
+      ],
+      "subject": "punctuation",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/v-slozhnoto-izrechenie-4/2688"
+        ],
+        "factual_note": "Той замина, без, естествено, да наруши уговорката; запазва се границата на подчиненото изречение и се огражда вметнатият коментар."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Our exhibition remains open until 7 October inclusive. In „Изложбата е отворена до 7 октомври включително“, does the last word need to be isolated by a comma?",
+      "targets": [
+        "punct-v130-inclusive-date"
+      ],
+      "subject": "punctuation",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/1943"
+        ],
+        "factual_note": "No comma before включително when it belongs to the end-date expression."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В реплика героинята се обръща към брат си: „Но Петре не ти ли казах?“. След но обикновено няма запетая пред някои вметнати части; важи ли това и тук?",
+      "targets": [
+        "punct-v130-conjunction-vocative"
+      ],
+      "subject": "punctuation",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-5/1164"
+        ],
+        "factual_note": "Но, Петре, не ти ли казах?; действителното обръщение се огражда от двете страни."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "In a Bulgarian morphology worksheet, I want to display the prefix in надпис as „над-пис“. May I use a hyphen for this demonstration without treating it as the everyday spelling?",
+      "targets": [
+        "punct-v130-hyphen-analytical-segments"
+      ],
+      "subject": "punctuation",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/2983"
+        ],
+        "factual_note": "Yes, a hyphen may show analytical segmentation in a clearly demonstrative context; ordinary spelling stays надпис."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "За конкурс проектирам макет и пиша „Прикачете 3D-модела“. Ако 3D е буквено-цифрово съкращение, запазвам ли дефиса при членуваното съществително?",
+      "targets": [
+        "comp-v130-alphanumeric-qualifier"
+      ],
+      "subject": "compounds",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1018"
+        ],
+        "factual_note": "Прикачете 3D модела; цифрово-буквеното съкращение и следващото съществително са отделни."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "A recruitment ad replaces the English initialism PR with Cyrillic ПР in „Търсим ПР консултант“. Is that mechanical letter substitution recommended in Bulgarian?",
+      "targets": [
+        "comp-v130-pr-script-word"
+      ],
+      "subject": "compounds",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/transliteratsiya-zakon-za-transliteratsiya-3/2117"
+        ],
+        "factual_note": "The language consultation advises against converting PR to ПР when no corresponding Bulgarian expansion has those initials."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "„Получихме немного убедително предложение“ при значение просто не особено убедително. Трябва ли не да е част от наречието, или остава отделна частица?",
+      "targets": [
+        "comp-v130-ne-mnogo-scope"
+      ],
+      "subject": "compounds",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/otritsatelna-chastitsa-ne-9/1912"
+        ],
+        "factual_note": "не много убедително; отрицанието е към усилващото много. немного е отделна лексема със значение сравнително малко."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "During a board game the next player says „Сега аз съм наред“. He means his turn has arrived, not that he is fine. How should the two words be written?",
+      "targets": [
+        "comp-v130-nared-turn"
+      ],
+      "subject": "compounds",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2107"
+        ],
+        "factual_note": "Сега аз съм на ред; the literal turn is a prepositional phrase. наред means in order/in good condition."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В бележка до колегите имам „За напред приемаме само електронни заявления“, а после „От тук нататък“. Как се разделят думите в двата израза за бъдещето?",
+      "targets": [
+        "comp-v130-future-adverbs"
+      ],
+      "subject": "compounds",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/364",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/315"
+        ],
+        "factual_note": "Занапред; Оттук нататък. Първите две наречия са слети, нататък остава отделно."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "I am writing a sign for visitors who speak French. Is „френско говорящи гости“ correct, or is there a standard fused participial adjective with a different vowel?",
+      "targets": [
+        "comp-v130-language-speaking-participle"
+      ],
+      "subject": "compounds",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-i-prichastiya-svetlosin-cherno-byal-25-metrov-mnogoobeshchavashch-1/35"
+        ],
+        "factual_note": "френскоговорещи гости; both the fusion and the ending -ещ are standard."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "На опаковката пише „богат на Омега 3 мастни киселини“. Как да оформя първата съставка, след като е в средата на изречението?",
+      "targets": [
+        "comp-v130-omega-numeric-label"
+      ],
+      "subject": "compounds",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/889",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/888"
+        ],
+        "factual_note": "богат на омега-3 мастни киселини; малка буква и дефис между буквено название и цифра."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "A Bulgarian legal draft reads „правата на държавите-членки“ for the category of members. If I use страна instead, must I hyphenate страните-членки or write the two nouns separately?",
+      "targets": [
+        "comp-v130-member-state-apposition"
+      ],
+      "subject": "compounds",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/320"
+        ],
+        "factual_note": "страните членки; when first noun changes for number/definiteness, the categorical phrase stays separate."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В текст за онлайн услугите авторът изписва „достъп до Интернет“ с главна буква. Не посочва търговско название. Има ли основание за главна?",
+      "targets": [
+        "cap-v130-internet-network"
+      ],
+      "subject": "capitalization",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-ot-internet-komunikatsiyata-internet-gugl-9/368"
+        ],
+        "factual_note": "достъп до интернет; в тази обикновена употреба думата не е собствено име."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "A science magazine mentions „съзвездието Лебед“ and an assigned name for a cyclone. Are their Bulgarian quotation-mark conventions identical?",
+      "targets": [
+        "cap-v130-constellation-cyclone"
+      ],
+      "subject": "capitalization",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nazvaniya-na-astronomicheski-obekti-i-prirodni-yavleniya-szvezdie-orion-uragant-katrina-6/1825",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-nazvaniya-na-astronomicheski-obekti-i-prirodni-yavleniya-szvezdie-orion-uragant-katrina-6"
+        ],
+        "factual_note": "No; constellation names are capitalized without quotation marks, while assigned cyclone names are quoted."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В статия за религията съм посочил „прочетох книгата „Йона““. Запазва ли се този модел на кавички, когато е традиционно название на библейската книга?",
+      "targets": [
+        "cap-v130-biblical-book-title"
+      ],
+      "subject": "capitalization",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-zaglaviya-4/1740"
+        ],
+        "factual_note": "книгата Йона, без кавички; традиционното название на библейска книга е собствено име."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "A journalist writes about the speech by someone awarded the Nobel Prize, not about Alfred Nobel’s own speech. Is initial capital required in „нобелова реч“ when reporting that speech?",
+      "targets": [
+        "cap-v130-nobel-derived-use"
+      ],
+      "subject": "capitalization",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelni-obrazuvani-ot-sobstveni-imena-7/1726"
+        ],
+        "factual_note": "The consulted exact expression нобелова реч is lowercase when it denotes a laureate’s speech, not possession by Nobel."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Пиша маршрут „От Балчик до курортния комплекс „Златни пясъци““. Кавичките нужни ли са, ако комплексът има статут на населено място?",
+      "targets": [
+        "cap-v130-resort-settlement-name"
+      ],
+      "subject": "capitalization",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-imena-na-topografski-obekti-yazoviri-mestnosti-kurortni-kompleksi-letishcha-magistrali-i-dr-10/870"
+        ],
+        "factual_note": "Златни пясъци без кавички при статут на населено място."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "For a compound possessive description of a hypothesis belonging to Professor Nikolov, I write „професор-Николова хипотеза“. Is there a reason to capitalise професор as well when it is simply an ordinary title?",
+      "targets": [
+        "cap-v130-title-possessive-component"
+      ],
+      "subject": "capitalization",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1330",
+          "https://beron.mon.bg/rechnik/1485"
+        ],
+        "factual_note": "The ordinary apposition remains lowercase and the personal-name derivative uppercase, joined by a hyphen; titles fixed in a proper name use different casing."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "Условно въвеждам научен метод, кръстен равноправно на съавторите Димов и Колев. В определението „Димов-Колев метод“ и двете основи ли започват с главна буква?",
+      "targets": [
+        "cap-v130-two-author-adjective"
+      ],
+      "subject": "capitalization",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://beron.mon.bg/rechnik/1518"
+        ],
+        "factual_note": "При две равностойни собствени имена двете части на сложното прилагателно са с главни букви и дефис."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "In „Тя пое допълнителна смяна заради семейството си“, I mean for the family’s benefit. Can I replace that preposition with поради without changing the relation?",
+      "targets": [
+        "usage-v130-purpose-cause"
+      ],
+      "subject": "usage",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2530"
+        ],
+        "factual_note": "Not without changing the intended purpose/beneficiary into a cause; the prepositions overlap in causal cases."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "На събрание казах „Принципно подкрепям проекта, подробностите ще обсъдим после“. Редакторът твърди, че само по принцип е правилно в този смисъл. Основателно ли е?",
+      "targets": [
+        "usage-v130-principle-adverb"
+      ],
+      "subject": "usage",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1848"
+        ],
+        "factual_note": "И принципно, и по принцип са допустими в значението общо взето, с оглед основното."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "A Bulgarian craft catalogue mentions metallic embroidery thread and a menu mentions cabbage rolls. I have written сърма for both. Are they the same spelling?",
+      "targets": [
+        "usage-v130-sarma-thread"
+      ],
+      "subject": "usage",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/sarma-ili-sarma-vsashtnost-i-dvete/"
+        ],
+        "factual_note": "сърма is metallic decorative thread; сарма is the dish. They are distinct words, not freely interchangeable spellings."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В договор говорим за заинтересованите участници, а в репортаж за гости, заинтересувани от изложението. Нормативно ли трябва да заменя едната форма навсякъде?",
+      "targets": [
+        "usage-v130-interest-doublet"
+      ],
+      "subject": "usage",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/prichastiya-lyubeshch-ili-lyubyashch-videli-ili-vidyali-preodoleni-ili-preodolyani-8/440"
+        ],
+        "factual_note": "И двете са дублетни; налице е предпочитание за залог/полза спрямо проявен интерес, не универсална забрана."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "In a family announcement, the woman refers to her sister’s adult daughter as племенничка. Is that only a child-specific diminutive, requiring replacement by племенница?",
+      "targets": [
+        "usage-v130-niece-doublet"
+      ],
+      "subject": "usage",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/sinonimi-antonimi-omonimi-paronimi-2/2718"
+        ],
+        "factual_note": "Both племенничка and племенница are literary forms for a niece; age is not a required distinction."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "В историческа справка пиша „Фабриката е основана в 1928 г.“. Кой предлог е предпочитан с конкретна календарна година и означава ли това безусловна забрана на в?",
+      "targets": [
+        "usage-v130-year-preposition"
+      ],
+      "subject": "usage",
+      "language": "bg",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1024"
+        ],
+        "factual_note": "През 1928 г. е предпочитаната употреба; източникът посочва предпочитание, не формулира абсолютна забрана."
+      }
+    },
+    {
+      "category": "positive",
+      "query": "A translator rendered the historical transformation of manufacturing as промишлена революция instead of индустриална революция. Does the Bulgarian term need correction solely because of that choice?",
+      "targets": [
+        "usage-v130-industrial-revolution"
+      ],
+      "subject": "usage",
+      "language": "en",
+      "source_validation": {
+        "status": "verified_query_premise",
+        "source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/441"
+        ],
+        "factual_note": "Both names are correct for the historical transformation of production; choose terminology consistently."
+      }
+    },
+    {
+      "category": "unrelated",
+      "query": "Може ли да замразя крем карамел след изпичане?",
+      "targets": [],
+      "subject": "food",
+      "language": "bg"
+    },
+    {
+      "category": "unrelated",
+      "query": "What is the battery capacity of a cordless drill?",
+      "targets": [],
+      "subject": "tools",
+      "language": "en"
+    },
+    {
+      "category": "unrelated",
+      "query": "Колко вода се побира в стандартна вана?",
+      "targets": [],
+      "subject": "home",
+      "language": "bg"
+    },
+    {
+      "category": "unrelated",
+      "query": "How much space does a mature basil plant need?",
+      "targets": [],
+      "subject": "gardening",
+      "language": "en"
+    },
+    {
+      "category": "unrelated",
+      "query": "Кога се сменя филтърът на кана за питейна вода?",
+      "targets": [],
+      "subject": "maintenance",
+      "language": "bg"
+    },
+    {
+      "category": "unrelated",
+      "query": "Why does a bicycle chain slip uphill?",
+      "targets": [],
+      "subject": "cycling",
+      "language": "en"
+    },
+    {
+      "category": "unrelated",
+      "query": "Може ли да измия стъклен капак в съдомиялна?",
+      "targets": [],
+      "subject": "appliances",
+      "language": "bg"
+    },
+    {
+      "category": "unrelated",
+      "query": "How should a telescope be stored in a damp garage?",
+      "targets": [],
+      "subject": "astronomy",
+      "language": "en"
+    },
+    {
+      "category": "ambiguous",
+      "query": "В тази фраза май думата трябва да е с друг край?",
+      "targets": [],
+      "subject": "grammar",
+      "language": "bg"
+    },
+    {
+      "category": "ambiguous",
+      "query": "Would you change the punctuation in that passage?",
+      "targets": [],
+      "subject": "punctuation",
+      "language": "en"
+    },
+    {
+      "category": "ambiguous",
+      "query": "Кое от двете словосъчетания е стилово по-подходящо?",
+      "targets": [],
+      "subject": "usage",
+      "language": "bg"
+    },
+    {
+      "category": "ambiguous",
+      "query": "Does this proper name belong inside quotation marks?",
+      "targets": [],
+      "subject": "capitalization",
+      "language": "en"
+    },
+    {
+      "category": "ambiguous",
+      "query": "Трябва ли да има интервал в това съчетание?",
+      "targets": [],
+      "subject": "compounds",
+      "language": "bg"
+    },
+    {
+      "category": "ambiguous",
+      "query": "Is the formal form of that word preferable here?",
+      "targets": [],
+      "subject": "grammar",
+      "language": "en"
+    }
+  ]
+}
