@@ -1,0 +1,372 @@
+{
+  "version": "0.15.0",
+  "checked_date": "2026-12-26",
+  "unit_and_protocol_tests": {
+    "total": 148,
+    "passed_with_verified_optional_inputs": 148,
+    "failed": 0,
+    "skipped_optional_inputs": 0,
+    "duration_seconds_all": 98.942,
+    "initial_expected_sha_assertion": "147/148 initial pass; previous corpus SHA in field-index test intentionally changed with six cards; updated assertion to exact new hash and reran all 148 successfully, retaining separate old prefix verification. No ranking/data fix or tuning.",
+    "dedicated_source_audit_tests": 15,
+    "source_authority_tests": 4,
+    "authority_inventory_tests": 2,
+    "command": "python -B -m unittest discover -s tests -p test_*.py -v",
+    "scope": "Cloud Linux x86-64, verified optional raw licensed test inputs, local CPU E5, no provider calls, no user computer model execution.",
+    "fresh_extracted_base": {
+      "total": 148,
+      "passed": 140,
+      "skipped_optional_inputs": 8,
+      "failed": 0,
+      "duration_seconds": 49.483,
+      "pre_release_staged_tree": "ac750894dd55d7f3c1977bbc8b0dfcc2149982a2",
+      "verification": "Fresh independent archive of staged contents: integrity passed, exact CLI new rule source family ibe_explainer with no edit authorization, base suite passed. Only validation record and checksums added after this run; final tagged archive will be separately checksum-verified."
+    }
+  },
+  "browser": {
+    "total_passed": 104,
+    "total_checks": 104,
+    "ranking_acceptance": 22,
+    "source_audit_acceptance": 29,
+    "source_crosswalk_acceptance": 21,
+    "legacy_valency": 32,
+    "full_browser_python_rank_score_confidence_why_url_advisory_source_family_scope_and_mode_parity": 1014,
+    "unscoped_classic": 457,
+    "unscoped_fielded": 457,
+    "scoped_classic": 28,
+    "scoped_fielded": 28,
+    "technical_contract_probes_each_mode": 22,
+    "live_dom_probes": 48,
+    "source_crosswalk_exact_id_and_url_rules_and_coverage_parity": 92,
+    "standalone_crosswalk_source_links_and_rows": 23,
+    "prior_lexicon_modes": 11,
+    "valency_full_row_and_tree_parity_cases": 13,
+    "network_requests": 0,
+    "resource_errors": 0,
+    "javascript_errors": 0,
+    "narrow_px": 384,
+    "report_sha256": {
+      "V150-BROWSER-RANKING-ACCEPTANCE.json": "72fae3f890e92201bd953ee10b9a535ed8d0e47666ef5cb57925816af19e8ec7",
+      "V150-AUDIT-BROWSER-ACCEPTANCE.json": "9ef78235b3835e85356da358c5d04b972a41131286475f66d54532e49e9996a8",
+      "V150-CROSSWALK-BROWSER-ACCEPTANCE.json": "697b36bfeafdcc8ddc3a09a2f0a612811c652bce58377de7a8523434d9c74d40",
+      "V150-BROWSER-VALENCY-REGRESSION.json": "fa8c5f45179028f83de2d72ec0b53aeb84c9428ef5f5ee39b80885dae4992cd7"
+    },
+    "runner_sha256": {
+      "evaluate_v150_browser_ranking.py": "667fb47d8ecb9c492fec26985d51f3e05bc7e0de3446cc3a06a6f4d2ee8a6eab",
+      "evaluate_v150_audit_browser.py": "6f0a4b7b465f76395ff487005eabcef73c3bb79ee8ac9c18597c4cd15bd34526",
+      "evaluate_v140_crosswalk_browser.py": "45905220aa09e52b5b66a83311db597d9ef58f4b916c3a74755ccdebd4056864",
+      "evaluate_v060_browser.py": "bce5b1151d3a761e242a10b396962d8eced0ca8db52d7dfa1da87ed404bdc363"
+    }
+  },
+  "pdf": {
+    "pages": 286,
+    "link_annotations": 843,
+    "distinct_uris": 558,
+    "all_card_ids_and_same_page_main_and_supporting_urls_verified": 582,
+    "authority_page": [
+      285
+    ],
+    "audit_page": [
+      273
+    ],
+    "new_note_pages": [
+      265,
+      266,
+      267
+    ],
+    "source_crosswalk_exact_urls_verified": 23,
+    "out_of_bounds_spans_or_links": 0,
+    "embedded_notices": [
+      "DejaVu-notice.txt",
+      "Project-notices.txt",
+      "BVFL-source-notice.md"
+    ],
+    "bytes": 1132802,
+    "sha256": "5aec2a70d4798b15492e8cee6d4ea9403c1999e6303f11cea079ab070bf28bcd",
+    "rendered_visual_sample": [
+      1,
+      265,
+      266,
+      267,
+      273,
+      285,
+      286
+    ],
+    "visual_inspection": "Contact sheet of cover, all new-note pages 265–267, dated audit p273, source authority p285 and final provenance p286 viewed; no overlap, clipping, missing glyph or readability defect. All 286 page geometry and 582 exact main/supporting same-page citations checked; all 23 crosswalk URLs still linked."
+  },
+  "independent_retrieval": {
+    "fresh_positives": 20,
+    "fresh_new_specific_positives": 12,
+    "fresh_existing_facts_positives": 8,
+    "unrelated": 4,
+    "ambiguous": 4,
+    "frozen_fixture_sha256": "2e13066285b0e70b817dc5d2a3282e875e8dc2888a3f8a48ec045dea1ff66013",
+    "protocol_sha256": "93071b0603bd09f239179700e5baa46f7adf695261059b3212065b06a6f8d3c1",
+    "report_sha256": "f5df6d5a4f1f9bc98b152b839f31005a0d094d64f3271206449dfda36297d4fc",
+    "evaluator_sha256": "d2d9e83d351b19b3bc4cf9633de509d9af954d8157f0593a62954d04b8c07990",
+    "metrics": {
+      "classic": {
+        "metrics": {
+          "positive": 20,
+          "top1": 13,
+          "top3": 15,
+          "top5": 18,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 3,
+          "elapsed_warm_seconds": 1.229
+        },
+        "fresh_new_fact_only": {
+          "positive": 12,
+          "top1": 9,
+          "top3": 10,
+          "top5": 11,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "fresh_applicable_current": {
+          "positive": 8,
+          "top1": 4,
+          "top3": 5,
+          "top5": 7,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 3
+        },
+        "fresh_applicable_v140_baseline": {
+          "positive": 8,
+          "top1": 4,
+          "top3": 5,
+          "top5": 7,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 3
+        }
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 20,
+          "top1": 15,
+          "top3": 18,
+          "top5": 19,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4,
+          "elapsed_warm_seconds": 1.141
+        },
+        "fresh_new_fact_only": {
+          "positive": 12,
+          "top1": 10,
+          "top3": 12,
+          "top5": 12,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "fresh_applicable_current": {
+          "positive": 8,
+          "top1": 5,
+          "top3": 6,
+          "top5": 7,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "fresh_applicable_v140_baseline": {
+          "positive": 8,
+          "top1": 5,
+          "top3": 6,
+          "top5": 7,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        }
+      },
+      "fused": {
+        "metrics": {
+          "positive": 20,
+          "top1": 13,
+          "top3": 16,
+          "top5": 16,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4,
+          "elapsed_warm_seconds": 4.679
+        },
+        "fresh_new_fact_only": {
+          "positive": 12,
+          "top1": 9,
+          "top3": 11,
+          "top5": 11,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "fresh_applicable_current": {
+          "positive": 8,
+          "top1": 4,
+          "top3": 5,
+          "top5": 5,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "fresh_applicable_v140_baseline": {
+          "positive": 8,
+          "top1": 4,
+          "top3": 5,
+          "top5": 6,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        }
+      }
+    },
+    "new_queries_cross_mode_top_five_union": 12,
+    "fresh_release_gate": {
+      "all_six_notes_retrieved": true,
+      "new_queries_union_top5_at_least_10_of_12": true,
+      "classic_new_top5_at_least_6": true,
+      "alternate_or_fused_new_top5_at_least_8": true,
+      "all_modes_unrelated_abstain_at_least_3_of_4": true
+    },
+    "historical_gates": {
+      "classic": {
+        "passed": true,
+        "criteria": {
+          "v140_top3_within_two": true,
+          "v140_top5_within_two": true,
+          "historical_net_top5_within_five": true,
+          "individual_top5_within_three": true,
+          "negative_abstention_within_one_per_fixture": true,
+          "applicable_fresh_top3_within_two": true,
+          "applicable_fresh_top5_within_two": true
+        },
+        "net_top5_delta": 0
+      },
+      "fielded": {
+        "passed": true,
+        "criteria": {
+          "v140_top3_within_two": true,
+          "v140_top5_within_two": true,
+          "historical_net_top5_within_five": true,
+          "individual_top5_within_three": true,
+          "negative_abstention_within_one_per_fixture": true,
+          "applicable_fresh_top3_within_two": true,
+          "applicable_fresh_top5_within_two": true
+        },
+        "net_top5_delta": 2
+      },
+      "fused": {
+        "passed": true,
+        "criteria": {
+          "v140_top3_within_two": true,
+          "v140_top5_within_two": true,
+          "historical_net_top5_within_five": true,
+          "individual_top5_within_three": true,
+          "negative_abstention_within_one_per_fixture": true,
+          "applicable_fresh_top3_within_two": true,
+          "applicable_fresh_top5_within_two": true
+        },
+        "net_top5_delta": 1
+      }
+    },
+    "cold_cli_exact_json_matches": 35,
+    "all_context_gates_preserved": true,
+    "meaning": "Evidence retrieval only, no normative or proofreading verdict; no post-test tuning."
+  },
+  "content_and_authority": {
+    "original_cards": 582,
+    "new_ibe_only_notes": 6,
+    "prior_576_cards_sha256": "7ce4a6148203ab9e73d272fa81477d1d816dfff018dcdde069cfd0a3e23c66fb",
+    "card_corpus_sha256": "cd4e1a605e44fdd0f498e069804b797f1d36e8752bb3d0fd6c9d7b1998f598e8",
+    "topic_pointers": 31,
+    "formatting_BERON_3080_cards": 73,
+    "dialogue_BERON_3520_cards": 9,
+    "read_only_mcp_tools": 22,
+    "primary_main_urls": 582,
+    "structured_citation_occurrences": 752,
+    "distinct_structured_urls": 510,
+    "explicitly_descriptive_cards": 37,
+    "authority_registry_sha256": "d06ac5461689a485abc9390e8e241437504aa214d611942821944ab1cdab6ac6",
+    "editorial_review_sha256": "424f6c49b349bb593c48a3bb7e17569eae96df89b02a63dd75ee06c8fe351369",
+    "supplement_manifest_sha256": "50c41edafee9858b224854983e8e1e72f2385fa35519838aae7b9703f93187d4",
+    "supplements_count": 9,
+    "crosswalk_unchanged_sha256": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
+    "preserved_older_audit_sha256": "4f0be6c02ace83709055335a5c9a67dfc095b6c4d554fa19c48b32e5b890a5d7",
+    "beron_audit_sha256": "7c2bf793d2e5ad61fbc446198345681eacb50bcbe67fa85682526e3d78833353",
+    "beron_standard_metrics": {
+      "navigation_nodes": 339,
+      "cited_cards_ids": 263,
+      "cited_cards_or_topics_ids": 266,
+      "content_nodes": 321,
+      "cited_content_ids": 262,
+      "leaf_nodes": 266,
+      "cited_leaf_ids": 246
+    },
+    "no_fresh_BERON_check": true,
+    "new_BERON_ids": 0
+  },
+  "optional_semantic_pack": {
+    "documents": 613,
+    "views": 1226,
+    "vectors_bytes": 1883264,
+    "vectors_sha256": "877df72d2dd18c0e9b4fe3fd13bc4276d19331a2778261e7a0ff658190c81d4b",
+    "update_zip_bytes": 1738683,
+    "update_zip_sha256": "3a95e1527edd8890c0783b8e1ca6aeae562989b6c215628364f0b4cf2dfbb43f",
+    "old_nine_files_unchanged": true,
+    "verified_side_by_side_upgrade": true,
+    "model_startup_seconds": 1.011,
+    "build_seconds": 17.765,
+    "runtime": "Linux CPU only; Windows hardware not tested; unchanged pinned model/tokenizer, vector-only update."
+  },
+  "previous_validations": [
+    "references/VALIDATION-v140.json",
+    "references/VALIDATION-v130.json",
+    "references/VALIDATION-v120.json"
+  ],
+  "limits": [
+    "No whole authoritative text/official lexicon export, audio, complete inflection assignments, exceptions or current Q&A. A source URL or family does not attest applicability or correctness.",
+    "IBE primary source facts independently explained and narrowly source-checked; not full extraction or official endorsement.",
+    "Open descriptive corpora, lexicons, morphology and parser output not equivalent to official rule facts. No automatic editing, correction or permission to change user text.",
+    "Indirect queries remain imperfect; repeated diagnostics not independent statistical proof. No licensed source-data expansion.",
+    "Optional E5 executed Linux CPU; Windows hardware not verified. No installed High Council/runtime modification. Experimental contextual parser remains outside stable."
+  ]
+}

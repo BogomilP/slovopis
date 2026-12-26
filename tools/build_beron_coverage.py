@@ -53,7 +53,8 @@ def run(root=ROOT):
         if report['incremental_delta'].get('non_beron_append_unchanged') is True:
             html=html.replace('Проверено спрямо публичната навигация на официалния източник на','Последна действителна проверка на официалните препратки:')
             added=report['incremental_delta']['appended_ibl_card_count']
-            detail=f'Full v{full} navigation baseline from {base_date}; exact cumulative source checks and independent metadata observation through v{previous}, carried forward unchanged. v{report["edition"]} adds {added} IBL-only consultation cards; no new БЕРОН source check, metadata count check, citation IDs, pointer promotions or enumeration. The separate v{previous} crosswalk is inherited unchanged. This is citation breadth, not a live check or reproduction of БЕРОН.'
+            actual_check=report["incremental_delta"]["previous_source_check_edition"]
+            detail=f'Full v{full} navigation baseline from {base_date}; exact cumulative source checks and independent metadata observation through v{actual_check}, carried forward unchanged. v{report["edition"]} adds {added} IBL-only consultation cards; no new БЕРОН source check, metadata count check, citation IDs, pointer promotions or enumeration. The separate v{actual_check} crosswalk is inherited unchanged. This is citation breadth, not a live check or reproduction of БЕРОН.'
         html=html.replace(original,e(detail))
     (Path(root)/'BERON-COVERAGE.html').write_text(html,encoding='utf-8')
 

@@ -20,7 +20,7 @@ class CrosswalkTests(unittest.TestCase):
   self.assertEqual(len(self.rows),23)
   self.assertEqual({r['source_id'] for r in self.rows},IDS)
   self.assertEqual(Counter(x['status'] for x in self.rows),{'related':18,'partial':2,'new_note':3})
-  self.assertEqual(len(self.cards),582)
+  self.assertEqual(len(self.cards),600)
   self.assertEqual(hashlib.sha256((json.dumps(self.cards[:576],ensure_ascii=False,indent=2)+'\n').encode()).hexdigest(),'7ce4a6148203ab9e73d272fa81477d1d816dfff018dcdde069cfd0a3e23c66fb')
   self.assertEqual(hashlib.sha256((ROOT/'references/BERON-SOURCE-CROSSWALK.json').read_bytes()).hexdigest(),'31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05')
   self.assertEqual(hashlib.sha256((json.dumps(self.cards[:574],ensure_ascii=False,indent=2)+'\n').encode()).hexdigest(),'a795e3aebbf2fa462ccbe115c4b020c0fc64fa176bd6f7a9ad1da6b187d125cc')

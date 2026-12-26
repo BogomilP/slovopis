@@ -1,26 +1,27 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "checked_date": "2026-12-26",
   "unit_and_protocol_tests": {
-    "total": 148,
-    "passed_with_verified_optional_inputs": 148,
+    "total": 154,
+    "passed_with_verified_optional_inputs": 154,
     "failed": 0,
     "skipped_optional_inputs": 0,
-    "duration_seconds_all": 98.942,
-    "initial_expected_sha_assertion": "147/148 initial pass; previous corpus SHA in field-index test intentionally changed with six cards; updated assertion to exact new hash and reran all 148 successfully, retaining separate old prefix verification. No ranking/data fix or tuning.",
-    "dedicated_source_audit_tests": 15,
+    "duration_seconds_all": 103.018,
+    "initial_test_only_corrections": "First full run exposed 10 assertions of stale v0.15 aggregate counts/archive parent and 16 new subtest mismatches comparing one-item direct ask metadata with MCP full-query metadata. Updated only test expectations to exact independently rebuilt v0.16 counts and preserved archive chain; test compares full-query metadata plus one-item paginated result per existing contract. Rerun 154/154 passed. No runtime, authored data, aliases, ranking or evaluation modifications after frozen retrieval.",
+    "dedicated_source_audit_tests": 18,
     "source_authority_tests": 4,
-    "authority_inventory_tests": 2,
+    "authority_inventory_tests_v150": 2,
+    "new_v160_case_inventory_tests": 3,
     "command": "python -B -m unittest discover -s tests -p test_*.py -v",
-    "scope": "Cloud Linux x86-64, verified optional raw licensed test inputs, local CPU E5, no provider calls, no user computer model execution.",
+    "scope": "Cloud Linux x86-64, verified optional raw licensed test inputs, local CPU E5 only, no provider calls, no user computer model execution.",
     "fresh_extracted_base": {
-      "total": 148,
-      "passed": 140,
+      "total": 154,
+      "passed": 146,
       "skipped_optional_inputs": 8,
       "failed": 0,
-      "duration_seconds": 49.483,
-      "pre_release_staged_tree": "ac750894dd55d7f3c1977bbc8b0dfcc2149982a2",
-      "verification": "Fresh independent archive of staged contents: integrity passed, exact CLI new rule source family ibe_explainer with no edit authorization, base suite passed. Only validation record and checksums added after this run; final tagged archive will be separately checksum-verified."
+      "duration_seconds": 48.822,
+      "pre_release_staged_tree": "57c5aae1f7e95bc6df257031231d57c78970871b",
+      "verification": "Fresh independent archive of staged contents: integrity passed and exact v160 CLI lookup preserves IBE source family and no-edit authorization. Base suite passed. Final validation record and semantic ZIP documentation corrected closed-archive size/hash plus checksum list after this run; no source, notes, ranking or runtime changes; final tagged archive will be separately checksum-verified."
     }
   },
   "browser": {
@@ -30,11 +31,11 @@
     "source_audit_acceptance": 29,
     "source_crosswalk_acceptance": 21,
     "legacy_valency": 32,
-    "full_browser_python_rank_score_confidence_why_url_advisory_source_family_scope_and_mode_parity": 1014,
-    "unscoped_classic": 457,
-    "unscoped_fielded": 457,
-    "scoped_classic": 28,
-    "scoped_fielded": 28,
+    "full_browser_python_rank_score_confidence_why_url_advisory_source_family_scope_and_mode_parity": 1094,
+    "unscoped_classic": 491,
+    "unscoped_fielded": 491,
+    "scoped_classic": 34,
+    "scoped_fielded": 34,
     "technical_contract_probes_each_mode": 22,
     "live_dom_probes": 48,
     "source_crosswalk_exact_id_and_url_rules_and_coverage_parity": 92,
@@ -46,33 +47,39 @@
     "javascript_errors": 0,
     "narrow_px": 384,
     "report_sha256": {
-      "V150-BROWSER-RANKING-ACCEPTANCE.json": "72fae3f890e92201bd953ee10b9a535ed8d0e47666ef5cb57925816af19e8ec7",
-      "V150-AUDIT-BROWSER-ACCEPTANCE.json": "9ef78235b3835e85356da358c5d04b972a41131286475f66d54532e49e9996a8",
-      "V150-CROSSWALK-BROWSER-ACCEPTANCE.json": "697b36bfeafdcc8ddc3a09a2f0a612811c652bce58377de7a8523434d9c74d40",
-      "V150-BROWSER-VALENCY-REGRESSION.json": "fa8c5f45179028f83de2d72ec0b53aeb84c9428ef5f5ee39b80885dae4992cd7"
+      "V160-BROWSER-RANKING-ACCEPTANCE.json": "24477993fe5af479a6efebc09e5bd41e3c9b9e3946db9553b06c34b69ffc4c5e",
+      "V160-AUDIT-BROWSER-ACCEPTANCE.json": "5cae2c2eea9555183a5453caf3a6dd1e0b0ba4ba17c0d3e28466764c5d743e0e",
+      "V160-CROSSWALK-BROWSER-ACCEPTANCE.json": "3e9563f5109d923395a9c02281e1cead9fa9d8748751407dd74d5f17eb374344",
+      "V160-BROWSER-VALENCY-REGRESSION.json": "fa8c5f45179028f83de2d72ec0b53aeb84c9428ef5f5ee39b80885dae4992cd7"
     },
     "runner_sha256": {
-      "evaluate_v150_browser_ranking.py": "667fb47d8ecb9c492fec26985d51f3e05bc7e0de3446cc3a06a6f4d2ee8a6eab",
-      "evaluate_v150_audit_browser.py": "6f0a4b7b465f76395ff487005eabcef73c3bb79ee8ac9c18597c4cd15bd34526",
+      "evaluate_v160_browser_ranking.py": "49c762996a94517f79b583d50641dc4c7c79dab2c8e74e9dbda4301dd937d8cf",
+      "evaluate_v160_audit_browser.py": "c239f9e51fe357a4359d465c0204d0523ad7c56926188c87d908f05ac0bdd0e6",
       "evaluate_v140_crosswalk_browser.py": "45905220aa09e52b5b66a83311db597d9ef58f4b916c3a74755ccdebd4056864",
-      "evaluate_v060_browser.py": "bce5b1151d3a761e242a10b396962d8eced0ca8db52d7dfa1da87ed404bdc363"
+      "evaluate_v060_browser_core.py": "2a5cf95c6ed3fde7ab2396b39448e0a6a26821c504c1be7444fe203796bb9c56"
     }
   },
   "pdf": {
-    "pages": 286,
-    "link_annotations": 843,
-    "distinct_uris": 558,
-    "all_card_ids_and_same_page_main_and_supporting_urls_verified": 582,
+    "pages": 295,
+    "link_annotations": 862,
+    "distinct_uris": 577,
+    "all_card_ids_and_same_page_main_and_supporting_urls_verified": 600,
     "authority_page": [
-      285
+      294
     ],
     "audit_page": [
-      273
+      282
     ],
     "new_note_pages": [
-      265,
-      266,
-      267
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276
     ],
     "source_crosswalk_exact_urls_verified": 23,
     "out_of_bounds_spans_or_links": 0,
@@ -81,257 +88,267 @@
       "Project-notices.txt",
       "BVFL-source-notice.md"
     ],
-    "bytes": 1132802,
-    "sha256": "5aec2a70d4798b15492e8cee6d4ea9403c1999e6303f11cea079ab070bf28bcd",
+    "bytes": 1164250,
+    "sha256": "2755f25be41878d097fb9960c02ee78d15ac49466b4f90f6e23008a4573d1233",
     "rendered_visual_sample": [
       1,
-      265,
-      266,
-      267,
+      268,
+      269,
+      270,
+      271,
+      272,
       273,
-      285,
-      286
+      274,
+      275,
+      276,
+      282,
+      294,
+      295
     ],
-    "visual_inspection": "Contact sheet of cover, all new-note pages 265–267, dated audit p273, source authority p285 and final provenance p286 viewed; no overlap, clipping, missing glyph or readability defect. All 286 page geometry and 582 exact main/supporting same-page citations checked; all 23 crosswalk URLs still linked."
+    "visual_inspection": "Rendered and viewed contact sheet of cover, all nine new-note pages, inherited audit, source authority and provenance; no overlap, clipping, missing glyph or visible layout defect. All page geometry and 600 exact main/supporting same-page citations checked; all 23 crosswalk URLs still linked."
   },
   "independent_retrieval": {
-    "fresh_positives": 20,
-    "fresh_new_specific_positives": 12,
+    "fresh_positives": 26,
+    "fresh_new_specific_positives": 18,
     "fresh_existing_facts_positives": 8,
     "unrelated": 4,
     "ambiguous": 4,
-    "frozen_fixture_sha256": "2e13066285b0e70b817dc5d2a3282e875e8dc2888a3f8a48ec045dea1ff66013",
-    "protocol_sha256": "93071b0603bd09f239179700e5baa46f7adf695261059b3212065b06a6f8d3c1",
-    "report_sha256": "f5df6d5a4f1f9bc98b152b839f31005a0d094d64f3271206449dfda36297d4fc",
-    "evaluator_sha256": "d2d9e83d351b19b3bc4cf9633de509d9af954d8157f0593a62954d04b8c07990",
+    "frozen_fixture_sha256": "a39218240d851af922e8d59a073724e81e3676990ce8b8653c6710cb11cab1bd",
+    "protocol_sha256": "111f151e7d14c580269cf41ecd48c85d56a765af67d5a46c54dd2190fc4b495f",
+    "report_sha256": "9bc6f68a526590dcb2ee595751ab8cbf8ccb5b4983bfdca1d4ca1bc22e559aba",
+    "evaluator_sha256": "bb035568d859cdd6ad25fdd53bf5e1a47644b1d6010865b63eb5eb9674757592",
     "metrics": {
       "classic": {
         "metrics": {
-          "positive": 20,
-          "top1": 13,
-          "top3": 15,
-          "top5": 18,
+          "positive": 26,
+          "top1": 16,
+          "top3": 22,
+          "top5": 22,
           "unrelated": 4,
           "unrelated_rejected": 3,
           "ambiguous": 4,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 3,
-          "ambiguous_clarify_or_abstain": 3,
-          "elapsed_warm_seconds": 1.229
-        },
-        "fresh_new_fact_only": {
-          "positive": 12,
-          "top1": 9,
-          "top3": 10,
-          "top5": 11,
-          "unrelated": 0,
-          "unrelated_rejected": 0,
-          "ambiguous": 0,
           "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 0,
-          "ambiguous_clarify_or_abstain": 0
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 1,
+          "elapsed_warm_seconds": 1.346
         },
         "fresh_applicable_current": {
           "positive": 8,
-          "top1": 4,
-          "top3": 5,
-          "top5": 7,
-          "unrelated": 4,
-          "unrelated_rejected": 3,
-          "ambiguous": 4,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 3,
-          "ambiguous_clarify_or_abstain": 3
-        },
-        "fresh_applicable_v140_baseline": {
-          "positive": 8,
-          "top1": 4,
-          "top3": 5,
-          "top5": 7,
-          "unrelated": 4,
-          "unrelated_rejected": 3,
-          "ambiguous": 4,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 3,
-          "ambiguous_clarify_or_abstain": 3
-        }
-      },
-      "fielded": {
-        "metrics": {
-          "positive": 20,
-          "top1": 15,
-          "top3": 18,
-          "top5": 19,
-          "unrelated": 4,
-          "unrelated_rejected": 3,
-          "ambiguous": 4,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 4,
-          "elapsed_warm_seconds": 1.141
-        },
-        "fresh_new_fact_only": {
-          "positive": 12,
-          "top1": 10,
-          "top3": 12,
-          "top5": 12,
-          "unrelated": 0,
-          "unrelated_rejected": 0,
-          "ambiguous": 0,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 0,
-          "ambiguous_clarify_or_abstain": 0
-        },
-        "fresh_applicable_current": {
-          "positive": 8,
-          "top1": 5,
-          "top3": 6,
-          "top5": 7,
-          "unrelated": 4,
-          "unrelated_rejected": 3,
-          "ambiguous": 4,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 4
-        },
-        "fresh_applicable_v140_baseline": {
-          "positive": 8,
-          "top1": 5,
-          "top3": 6,
-          "top5": 7,
-          "unrelated": 4,
-          "unrelated_rejected": 3,
-          "ambiguous": 4,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 4
-        }
-      },
-      "fused": {
-        "metrics": {
-          "positive": 20,
-          "top1": 13,
-          "top3": 16,
-          "top5": 16,
-          "unrelated": 4,
-          "unrelated_rejected": 3,
-          "ambiguous": 4,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 4,
-          "ambiguous_clarify_or_abstain": 4,
-          "elapsed_warm_seconds": 4.679
-        },
-        "fresh_new_fact_only": {
-          "positive": 12,
-          "top1": 9,
-          "top3": 11,
-          "top5": 11,
-          "unrelated": 0,
-          "unrelated_rejected": 0,
-          "ambiguous": 0,
-          "ambiguous_rejected": 0,
-          "unrelated_clarify_or_abstain": 0,
-          "ambiguous_clarify_or_abstain": 0
-        },
-        "fresh_applicable_current": {
-          "positive": 8,
-          "top1": 4,
+          "top1": 3,
           "top3": 5,
           "top5": 5,
           "unrelated": 4,
           "unrelated_rejected": 3,
           "ambiguous": 4,
-          "ambiguous_rejected": 1,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 1
+        },
+        "fresh_applicable_v150_baseline": {
+          "positive": 8,
+          "top1": 3,
+          "top3": 5,
+          "top5": 5,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 1
+        },
+        "fresh_new_fact_only": {
+          "positive": 18,
+          "top1": 13,
+          "top3": 17,
+          "top5": 17,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        }
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 26,
+          "top1": 19,
+          "top3": 20,
+          "top5": 21,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4,
+          "elapsed_warm_seconds": 1.417
+        },
+        "fresh_applicable_current": {
+          "positive": 8,
+          "top1": 3,
+          "top3": 3,
+          "top5": 4,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
           "unrelated_clarify_or_abstain": 4,
           "ambiguous_clarify_or_abstain": 4
         },
-        "fresh_applicable_v140_baseline": {
+        "fresh_applicable_v150_baseline": {
           "positive": 8,
-          "top1": 4,
+          "top1": 3,
+          "top3": 3,
+          "top5": 4,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "fresh_new_fact_only": {
+          "positive": 18,
+          "top1": 16,
+          "top3": 17,
+          "top5": 17,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        }
+      },
+      "fused": {
+        "metrics": {
+          "positive": 26,
+          "top1": 16,
+          "top3": 22,
+          "top5": 23,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 4,
+          "elapsed_warm_seconds": 3.684
+        },
+        "fresh_applicable_current": {
+          "positive": 8,
+          "top1": 3,
           "top3": 5,
           "top5": 6,
           "unrelated": 4,
           "unrelated_rejected": 3,
           "ambiguous": 4,
-          "ambiguous_rejected": 1,
-          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 3,
           "ambiguous_clarify_or_abstain": 4
+        },
+        "fresh_applicable_v150_baseline": {
+          "positive": 8,
+          "top1": 2,
+          "top3": 5,
+          "top5": 6,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "fresh_new_fact_only": {
+          "positive": 18,
+          "top1": 13,
+          "top3": 17,
+          "top5": 17,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
         }
       }
     },
-    "new_queries_cross_mode_top_five_union": 12,
-    "fresh_release_gate": {
-      "all_six_notes_retrieved": true,
-      "new_queries_union_top5_at_least_10_of_12": true,
-      "classic_new_top5_at_least_6": true,
-      "alternate_or_fused_new_top5_at_least_8": true,
-      "all_modes_unrelated_abstain_at_least_3_of_4": true
-    },
+    "cross_mode_top5_union_new_prompts": 18,
+    "new_notes_all_retrieved_at_least_once": true,
+    "never_retrieved_new": [],
+    "all_prospective_retrieval_gates_passed": true,
+    "historical_diagnostics_repeated": 11,
     "historical_gates": {
       "classic": {
         "passed": true,
         "criteria": {
-          "v140_top3_within_two": true,
-          "v140_top5_within_two": true,
+          "v150_top3_within_two": true,
+          "v150_top5_within_two": true,
           "historical_net_top5_within_five": true,
           "individual_top5_within_three": true,
           "negative_abstention_within_one_per_fixture": true,
           "applicable_fresh_top3_within_two": true,
           "applicable_fresh_top5_within_two": true
         },
-        "net_top5_delta": 0
+        "net_top5_delta": -4
       },
       "fielded": {
         "passed": true,
         "criteria": {
-          "v140_top3_within_two": true,
-          "v140_top5_within_two": true,
+          "v150_top3_within_two": true,
+          "v150_top5_within_two": true,
           "historical_net_top5_within_five": true,
           "individual_top5_within_three": true,
           "negative_abstention_within_one_per_fixture": true,
           "applicable_fresh_top3_within_two": true,
           "applicable_fresh_top5_within_two": true
         },
-        "net_top5_delta": 2
+        "net_top5_delta": -2
       },
       "fused": {
         "passed": true,
         "criteria": {
-          "v140_top3_within_two": true,
-          "v140_top5_within_two": true,
+          "v150_top3_within_two": true,
+          "v150_top5_within_two": true,
           "historical_net_top5_within_five": true,
           "individual_top5_within_three": true,
           "negative_abstention_within_one_per_fixture": true,
           "applicable_fresh_top3_within_two": true,
           "applicable_fresh_top5_within_two": true
         },
-        "net_top5_delta": 1
+        "net_top5_delta": -3
       }
     },
-    "cold_cli_exact_json_matches": 35,
+    "cold_cli_exact_json_matches": 38,
     "all_context_gates_preserved": true,
-    "meaning": "Evidence retrieval only, no normative or proofreading verdict; no post-test tuning."
+    "no_post_test_tuning": true,
+    "limitations": "Retrieval candidates, not answer correctness or grammar checking. No raw abstention on four underspecified prompts in each mode; matched references still require context. Individual prior-fixture losses remain; all thresholds were fixed before outputs."
   },
   "content_and_authority": {
-    "original_cards": 582,
-    "new_ibe_only_notes": 6,
-    "prior_576_cards_sha256": "7ce4a6148203ab9e73d272fa81477d1d816dfff018dcdde069cfd0a3e23c66fb",
-    "card_corpus_sha256": "cd4e1a605e44fdd0f498e069804b797f1d36e8752bb3d0fd6c9d7b1998f598e8",
+    "original_cards": 600,
+    "new_ibe_only_notes": 18,
+    "new_primary_ibe_consultations": 12,
+    "new_primary_ibe_explainers": 6,
+    "new_supporting_ibe_consultations": 1,
+    "prior_582_cards_sha256": "cd4e1a605e44fdd0f498e069804b797f1d36e8752bb3d0fd6c9d7b1998f598e8",
+    "prior_ibe_archive_sha256": "d06ac5461689a485abc9390e8e241437504aa214d611942821944ab1cdab6ac6",
+    "card_corpus_sha256": "337245af6173e44b29510dcd8f7d28f1f20c67389846c2639a719b4cadbae27f",
     "topic_pointers": 31,
     "formatting_BERON_3080_cards": 73,
     "dialogue_BERON_3520_cards": 9,
+    "thematic_formatting_cards": 74,
     "read_only_mcp_tools": 22,
-    "primary_main_urls": 582,
-    "structured_citation_occurrences": 752,
-    "distinct_structured_urls": 510,
+    "primary_main_urls": 600,
+    "structured_citation_occurrences": 771,
+    "distinct_structured_urls": 529,
     "explicitly_descriptive_cards": 37,
-    "authority_registry_sha256": "d06ac5461689a485abc9390e8e241437504aa214d611942821944ab1cdab6ac6",
-    "editorial_review_sha256": "424f6c49b349bb593c48a3bb7e17569eae96df89b02a63dd75ee06c8fe351369",
+    "authority_registry_sha256": "73c2554e9d91a2cd9c22df01fc0aff4a52ff2c5dc0196287421883c75cb59500",
+    "editorial_review_sha256": "a734a7a5e65e8252db608655550c134a8fb02f8193a6dc964644ff5209288834",
     "supplement_manifest_sha256": "50c41edafee9858b224854983e8e1e72f2385fa35519838aae7b9703f93187d4",
     "supplements_count": 9,
     "crosswalk_unchanged_sha256": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
-    "preserved_older_audit_sha256": "4f0be6c02ace83709055335a5c9a67dfc095b6c4d554fa19c48b32e5b890a5d7",
-    "beron_audit_sha256": "7c2bf793d2e5ad61fbc446198345681eacb50bcbe67fa85682526e3d78833353",
+    "preserved_older_audit_sha256": "7c2bf793d2e5ad61fbc446198345681eacb50bcbe67fa85682526e3d78833353",
+    "last_actual_source_check_edition": "0.14.0",
+    "beron_audit_sha256": "feef56ccdeb335d8747751d1cbe0c38695ea6ec257ebbec6fc2392440810f8d4",
     "beron_standard_metrics": {
       "navigation_nodes": 339,
       "cited_cards_ids": 263,
@@ -345,19 +362,20 @@
     "new_BERON_ids": 0
   },
   "optional_semantic_pack": {
-    "documents": 613,
-    "views": 1226,
-    "vectors_bytes": 1883264,
-    "vectors_sha256": "877df72d2dd18c0e9b4fe3fd13bc4276d19331a2778261e7a0ff658190c81d4b",
-    "update_zip_bytes": 1738683,
-    "update_zip_sha256": "3a95e1527edd8890c0783b8e1ca6aeae562989b6c215628364f0b4cf2dfbb43f",
+    "documents": 631,
+    "views": 1262,
+    "vectors_bytes": 1938560,
+    "vectors_sha256": "cffaaf1cb7428fe51c3060dd118d1d29e367deec6e151cce174f03c554dfb0b2",
+    "update_zip_bytes": 1789635,
+    "update_zip_sha256": "6a7a849a33613332660e91cb8630c4aa0a2e17d69fd6dd8c782ffb60e50c5690",
     "old_nine_files_unchanged": true,
     "verified_side_by_side_upgrade": true,
-    "model_startup_seconds": 1.011,
-    "build_seconds": 17.765,
-    "runtime": "Linux CPU only; Windows hardware not tested; unchanged pinned model/tokenizer, vector-only update."
+    "model_startup_seconds": 1.882,
+    "build_seconds": 19.031,
+    "runtime": "Linux CPU only; Windows hardware not tested; unchanged pinned model/tokenizer, vector-only update. Exact new card returned with ibe_consultation source_family and active model."
   },
   "previous_validations": [
+    "references/VALIDATION-v150.json",
     "references/VALIDATION-v140.json",
     "references/VALIDATION-v130.json",
     "references/VALIDATION-v120.json"
@@ -367,6 +385,7 @@
     "IBE primary source facts independently explained and narrowly source-checked; not full extraction or official endorsement.",
     "Open descriptive corpora, lexicons, morphology and parser output not equivalent to official rule facts. No automatic editing, correction or permission to change user text.",
     "Indirect queries remain imperfect; repeated diagnostics not independent statistical proof. No licensed source-data expansion.",
-    "Optional E5 executed Linux CPU; Windows hardware not verified. No installed High Council/runtime modification. Experimental contextual parser remains outside stable."
+    "Optional E5 executed Linux CPU; Windows hardware not verified. No installed High Council/runtime modification. Experimental contextual parser remains outside stable.",
+    "No new official export or license grant; primary factual scope verified, but no regulated language-certification, protected bulk source text, paid linguistic review, manuscript, external model or provider calls. Contextual parser not promoted."
   ]
 }

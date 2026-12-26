@@ -803,6 +803,57 @@
           "gaps": [
             "Личната способност и вероятността, действителният подлог и контекстът не се установяват автоматично; описаните случаи са подбрани."
           ]
+        },
+        {
+          "label": "Членуване, число, род и лексикални форми · 0.16",
+          "new_card_ids": [
+            "gram-v160-senior-article",
+            "gram-v160-implicit-number-gender",
+            "gram-v160-legal-entity-count",
+            "gram-v160-present-noun-adjective",
+            "gram-v160-euro-invariant",
+            "gram-v160-reception-definiteness",
+            "gram-v160-horn-plural",
+            "gram-v160-country-list-bare-name"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/2238",
+            "https://ibl.bas.bg/pishi_pravilno/ne-edna-i-dve-greshki/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/2186",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/2180",
+            "https://ibl.bas.bg/pishi_pravilno/5-evro-ili-5-evra/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/1509",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/2190",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/2029"
+          ],
+          "gaps": [
+            "Case-specific source-backed factual expansion with original examples. Referent, syntactic role, context and exceptional lexical behavior still need user/author verification; not complete normative coverage or an automatic corrector."
+          ]
+        },
+        {
+          "label": "Време, причастия, отрицание и дублети · 0.16",
+          "new_card_ids": [
+            "gram-v160-embedded-tense",
+            "gram-v160-participle-se",
+            "gram-v160-negative-perfect",
+            "gram-v160-definitional-oznachava",
+            "gram-v160-verb-variants",
+            "gram-v160-neuter-referent"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-glagolite-sm-bda-okazvam-se-izglezhda-stavam-i-pod-4/2098",
+            "https://ibl.bas.bg/pishi_pravilno/varti-li-stolat-a-vratata/",
+            "https://ibl.bas.bg/pishi_pravilno/za-formite-vne-sam-imalv-i-vnyamal-samv/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-glagolite-sm-bda-okazvam-se-izglezhda-stavam-i-pod-4/2553",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1478",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/615",
+            "https://ibl.bas.bg/pishi_pravilno/momitche-mnogo-si-krasivo/"
+          ],
+          "gaps": [
+            "Case-specific source-backed factual expansion with original examples. Referent, syntactic role, context and exceptional lexical behavior still need user/author verification; not complete normative coverage or an automatic corrector."
+          ]
         }
       ]
     },
@@ -1192,6 +1243,21 @@
           ],
           "gaps": [
             "Институционалните образци могат да задават собствено оформление; това е независимо уточнение от ИБЕ, не нова препратка към БЕРОН /3080."
+          ]
+        },
+        {
+          "label": "Граници при начални да-изречения · 0.16",
+          "new_card_ids": [
+            "punct-v160-takmo",
+            "punct-v160-initial-da-subject"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pred-syuza-i-7/1063",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/624"
+          ],
+          "gaps": [
+            "Case-specific source-backed factual expansion with original examples. Referent, syntactic role, context and exceptional lexical behavior still need user/author verification; not complete normative coverage or an automatic corrector."
           ]
         }
       ],
@@ -1912,6 +1978,19 @@
           "gaps": [
             "See FORMATTING-COVERAGE.json for 35 linked pages and granular scope; no original official text or full official subrule transcription."
           ]
+        },
+        {
+          "label": "Съгласуване около вграден цитат · 0.16",
+          "new_card_ids": [
+            "punct-v160-embedded-quote-agreement"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/podvodni-kamani-pri-tsitirane/"
+          ],
+          "gaps": [
+            "Case-specific source-backed factual expansion with original examples. Referent, syntactic role, context and exceptional lexical behavior still need user/author verification; not complete normative coverage or an automatic corrector."
+          ]
         }
       ]
     },
@@ -2018,6 +2097,19 @@
           ],
           "gaps": [
             "Не е изчерпателен лексикален справочник; провери конкретното значение."
+          ]
+        },
+        {
+          "label": "Припокриване и повторно покриване · 0.16",
+          "new_card_ids": [
+            "usage-v160-overlap-cover"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1077"
+          ],
+          "gaps": [
+            "Case-specific source-backed factual expansion with original examples. Referent, syntactic role, context and exceptional lexical behavior still need user/author verification; not complete normative coverage or an automatic corrector."
           ]
         }
       ]

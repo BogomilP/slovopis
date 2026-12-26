@@ -114,7 +114,7 @@ y=block(y,'Препратки ≠ извлечени правила',f"Към {r
 if report.get('incremental_delta'):
  delta=report['incremental_delta'];previous=report['previous_edition'];full=report.get('full_navigation_baseline_edition',previous);date=report['source_navigation_snapshot_checked_utc'][:10];promotions=len(delta.get('promoted_pointer_ids',[]));promotion_text='една съществуваща препратка, добавена и към карта' if promotions==1 else f'{promotions} съществуващи препратки, добавени и към карти'
  if delta.get('non_beron_append_unchanged') is True:
-  audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до архивираното v{previous} са пренесени без промяна. Шестте нови бележки са от ИБЕ, без нови препратки към БЕРОН или нова проверка на неговата навигация.'
+  audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до архивираното v{previous} са пренесени без промяна. {delta.get("appended_ibl_card_count", len(cards)-delta["previous_card_count"])} нови авторски бележки са от ИБЕ, без нови препратки към БЕРОН или нова проверка на неговата навигация.'
  elif delta.get('carry_forward_unchanged') is True:
   audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до архивираното v{previous} са пренесени без промяна във v{report["edition"]}. Няма нова проверка на източници, нови препратки или ново преброяване.'
  elif delta.get('previous_audit_was_carry_forward') is True:

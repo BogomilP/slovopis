@@ -1,0 +1,241 @@
+{
+  "edition": "0.16.0",
+  "checked_date": "2026-12-26",
+  "scope": "Eighteen distinct independently authored factual case notes; individually checked IBE–BAS consultation/explainer sources, original examples, overlap and primary evidence. No article bodies or source example lists retained; no new BERON topology examination.",
+  "reviewed_by": "Two independent source-gap audits and coordinator source review; not formal professional language certification.",
+  "notes": [
+    {
+      "id": "gram-v160-senior-article",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/2238",
+      "source_publication_date": "2020-11-19",
+      "additional_sources": [],
+      "fact": "In an established hierarchical rank phrase with starshi the following word carries definiteness.",
+      "overlap_candidates": [
+        "gram-article-adjective"
+      ],
+      "why_distinct": "Specific rank exception to the usual prenominal adjective article position.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-implicit-number-gender",
+      "url": "https://ibl.bas.bg/pishi_pravilno/ne-edna-i-dve-greshki/",
+      "source_publication_date": "2025-01-27",
+      "additional_sources": [],
+      "fact": "Final one/two agree even with the implied unit noun, especially in worded prices and times.",
+      "overlap_candidates": [
+        "gram-v050-thousand-gender",
+        "gram-v050-age-gender"
+      ],
+      "why_distinct": "Implicit unit noun in other time and money contexts; not the explicit thousand or age nouns.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-legal-entity-count",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/2186",
+      "source_publication_date": "2020-10-31",
+      "additional_sources": [],
+      "fact": "Contractor referring to a legal entity, rather than a human, takes the masculine count form in the cited context.",
+      "overlap_candidates": [
+        "gram-count-person-object"
+      ],
+      "why_distinct": "Explicit business/legal referent extension, not simply the object-person lexical sense.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-present-noun-adjective",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/2180",
+      "source_publication_date": "2020-10-28",
+      "additional_sources": [],
+      "fact": "The definite neuter adjective nastoyashto differs from the temporal noun nastoyashte.",
+      "overlap_candidates": [
+        "gram-v130-neuter-e-adjectives"
+      ],
+      "why_distinct": "A specific competing noun/adjective lexical pair, not a general -е adjective ending.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-euro-invariant",
+      "url": "https://ibl.bas.bg/pishi_pravilno/5-evro-ili-5-evra/",
+      "source_publication_date": "2026-02-05",
+      "additional_sources": [],
+      "fact": "Euro is neuter and its ordinary plural form is identical to the singular; evra is nonstandard.",
+      "overlap_candidates": [
+        "cap-measure-currency",
+        "usage-v050-cappuccino-plural"
+      ],
+      "why_distinct": "Specific current currency noun inflection, separate from capitalization or other noun plurals.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-reception-definiteness",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/1509",
+      "source_publication_date": "2019-11-16",
+      "additional_sources": [],
+      "fact": "The same preposition na permits a bare, nonspecific reception place or definite contextually identifiable reception.",
+      "overlap_candidates": [
+        "syntax-v060-location-activity"
+      ],
+      "why_distinct": "Same preposition and referent specificity instead of the earlier activity/location preposition contrast.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-horn-plural",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/2190",
+      "source_publication_date": "2020-11-02",
+      "additional_sources": [],
+      "fact": "Both ordinary plural shapes exist; for the musical instrument the plural is rogove.",
+      "overlap_candidates": [
+        "gram-v100-leaf-paper-plural"
+      ],
+      "why_distinct": "Different sense-specific lexical inflection; no claim that every sense allows both.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-country-list-bare-name",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/2029",
+      "source_publication_date": "2020-08-24",
+      "additional_sources": [],
+      "fact": "Vatican may appear without the article as a country name in an out-of-sentence enumeration.",
+      "overlap_candidates": [
+        "gram-v100-article-productive-name"
+      ],
+      "why_distinct": "Specific bare list context versus general heading/independent naming guidance.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-embedded-tense",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-glagolite-sm-bda-okazvam-se-izglezhda-stavam-i-pod-4/2098",
+      "source_publication_date": "2020-09-29",
+      "additional_sources": [],
+      "fact": "After imperfect main verbs of speaking, thinking, feeling, knowing, present and imperfect embedded forms can both be licensed depending on temporal perspective.",
+      "overlap_candidates": [
+        "syntax-v060-clausal-content",
+        "gram-v050-participles-imperfect-aorist"
+      ],
+      "why_distinct": "Temporal perspective in embedded clauses, not clausal object function or participle tense stem.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-participle-se",
+      "url": "https://ibl.bas.bg/pishi_pravilno/varti-li-stolat-a-vratata/",
+      "source_publication_date": "2018-03-13",
+      "additional_sources": [],
+      "fact": "The present active participle preserves se if the corresponding personal construction requires it; contrast transitive actor construction.",
+      "overlap_candidates": [
+        "gram-v050-se-functions",
+        "gram-v050-uchasht-participle",
+        "compound-participle"
+      ],
+      "why_distinct": "Specific participle transformation, not general reflexive functions or participle spelling.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-negative-perfect",
+      "url": "https://ibl.bas.bg/pishi_pravilno/za-formite-vne-sam-imalv-i-vnyamal-samv/",
+      "source_publication_date": "2016-04-10",
+      "additional_sources": [],
+      "fact": "The negated perfect of imam and affirmative perfect of negative lexeme nyamam may denote the same absence, with differing grammatical formation/emphasis.",
+      "overlap_candidates": [
+        "gram-v150-negative-future",
+        "gram-v050-clitic-position"
+      ],
+      "why_distinct": "Perfect tense and lexical negation rather than future or clitic ordering.",
+      "original_example": true
+    },
+    {
+      "id": "punct-v160-takmo",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pred-syuza-i-7/1063",
+      "source_publication_date": "2018-11-29",
+      "additional_sources": [],
+      "fact": "In the cited temporal/explanatory initial takmo da-clause followed by i + second event, a comma marks the clause boundary.",
+      "overlap_candidates": [
+        "punct-comma-preposed-condition",
+        "coord"
+      ],
+      "why_distinct": "Particular construction where i follows the preposed explanatory clause; explicit counterexample to a mechanical no-comma rule.",
+      "original_example": true
+    },
+    {
+      "id": "punct-v160-initial-da-subject",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/624",
+      "source_publication_date": "2018-02-28",
+      "additional_sources": [],
+      "fact": "The closing comma marks the boundary after a fully preposed da-clause in the cited means construction.",
+      "overlap_candidates": [
+        "punct-comma-da-in-middle",
+        "punct-comma-preposed-condition",
+        "da"
+      ],
+      "why_distinct": "Subject-like full initial subordinate clause, not noun-modifying or complement after an ordinary main verb.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-definitional-oznachava",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-glagolite-sm-bda-okazvam-se-izglezhda-stavam-i-pod-4/2553",
+      "source_publication_date": "2021-12-15",
+      "additional_sources": [],
+      "fact": "A term-definition with oznachava functioning as identity is treated as copular for the definite masculine form in the definition.",
+      "overlap_candidates": [
+        "gram-article-copula"
+      ],
+      "why_distinct": "Narrow explicit definitional verb sense, not a general article rule for transitive verbs.",
+      "original_example": true
+    },
+    {
+      "id": "usage-v160-overlap-cover",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1077",
+      "source_publication_date": "2018-12-11",
+      "additional_sources": [],
+      "fact": "Pripokrivam se for semantic/content overlap; prepokrivam for covering again.",
+      "overlap_candidates": [
+        "usage-v050-prefix-transfer"
+      ],
+      "why_distinct": "Distinct source-attested prefix contrast.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-verb-variants",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1478",
+      "source_publication_date": "2019-11-01",
+      "additional_sources": [
+        {
+          "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/615",
+          "source_publication_date": "2018-02-27"
+        }
+      ],
+      "fact": "Both znam/znaya are codified and both vzemam/vzimam are permissible, with vzemam recommended.",
+      "overlap_candidates": [
+        "gram-v050-future-copula",
+        "gram-v050-passive-doublet"
+      ],
+      "why_distinct": "Specific common lexical verb doublets and preference versus correctness.",
+      "original_example": true
+    },
+    {
+      "id": "gram-v160-neuter-referent",
+      "url": "https://ibl.bas.bg/pishi_pravilno/momitche-mnogo-si-krasivo/",
+      "source_publication_date": "2020-04-16",
+      "additional_sources": [],
+      "fact": "Pronouns and participles agree with grammatical neuter human nouns, not their referent's sex; a personal name or different antecedent must be identified separately.",
+      "overlap_candidates": [
+        "gram-agree-gender"
+      ],
+      "why_distinct": "Adds cross-sentence pronoun antecedent and participle contrast, rather than only local adjective agreement.",
+      "original_example": true
+    },
+    {
+      "id": "punct-v160-embedded-quote-agreement",
+      "url": "https://ibl.bas.bg/pishi_pravilno/podvodni-kamani-pri-tsitirane/",
+      "source_publication_date": "2023-06-30",
+      "additional_sources": [],
+      "fact": "An embedded exact quotation must be grammatically connected to its host text; shorten the exact quoted fragment or reframe rather than altering the quote.",
+      "overlap_candidates": [
+        "citation",
+        "format-quote-accuracy",
+        "format-quote-editor"
+      ],
+      "why_distinct": "Adds person/gender/number consistency between quotation and the host, beyond preserving the quoted wording.",
+      "original_example": true
+    }
+  ]
+}

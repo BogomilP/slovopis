@@ -1,4 +1,4 @@
-# Optional local multilingual semantic pack — 0.15.0
+# Optional local multilingual semantic pack — 0.16.0
 
 The default retrieval engine remains fully offline and dependency-free. The optional encoder is not a universal proof of Bulgarian correctness; it is a candidate-ranking aid for a local Python 3.10+ process. No model or wheel is committed to this source repository, no online inference or API is used, and the optional setup never runs automatically as part of a query.
 
@@ -223,7 +223,7 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v130-semanti
 Actual offline side-by-side upgrade passed, all nine before-pack files unchanged; tested Linux CPU startup 1.66s, rebuild 18.4s. In the 16-positive fresh independently authored sample, E5 top1/3/5 3/6/9, compared with classic 3/6/9 and fielded 8/10/12. All four new-specific questions top-five in all modes; 12 prior-fact positives equal actual v0.13 counts in every mode. All six unrelated controls rejected; no raw ambiguous abstention. Aggregate historical top-five delta zero across nine old fixtures for all modes. No fusion or rank tuning; do not infer correct edits. Cloud Linux CPU only, not Windows hardware. New pack directory only, retain old model vectors and client registration for rollback. See [current validation](VALIDATION.json) and [frozen report](../tests/V140-RETRIEVAL-RESULT.json).
 
 
-## v0.15.0 vector-only update (current)
+## v0.15.0 vector-only update (historical)
 
 Reuse the same pinned MIT E5 AVX2 model/tokenizer without new weights. Version 0.15.0 encodes 613 documents (582 notes +31 pointers) into 1226 views. Vector file: 1,883,264 bytes SHA-256 `877df72d2dd18c0e9b4fe3fd13bc4276d19331a2778261e7a0ff658190c81d4b`. Separate `Slovopis-v0.15.0-E5-vector-update.zip`: 1,738,683 bytes SHA-256 `3a95e1527edd8890c0783b8e1ca6aeae562989b6c215628364f0b4cf2dfbb43f`. The authority family is explanatory metadata, not a feature in the score or model.
 
@@ -232,3 +232,13 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v140-semanti
 ```
 
 Verified actual new side-by-side upgrade, exact vectors/manifest and all nine previous pack files unchanged; CPU Linux startup 1.011s and rebuild 17.765s. Tested actual new pack returns `gram-v150-moga-mozhe`, `source_family=ibe_explainer`, semantic status active. Fresh independent 20 positives: classic top-one/three/five 13/15/18, fielded 15/18/19, optional E5 13/16/16; twelve new-fact positives top-five 11/12, 12/12, 11/12 respectively. Earlier-fact fresh subset one top-five loss for E5; repeated historical net E5 top-five +1. Do not equate retrieval with grammatical correctness or universally better performance. No Windows hardware test, no new model weights. Prior pack/release stay intact for rollback. See [current validation](VALIDATION.json).
+
+## v0.16.0 vector-only update (current)
+
+Reuse the same pinned MIT E5 AVX2 model/tokenizer without new weights. Version 0.16.0 encodes 631 documents (600 notes +31 pointers) into 1262 views. Vector file: 1,938,560 bytes SHA-256 `cffaaf1cb7428fe51c3060dd118d1d29e367deec6e151cce174f03c554dfb0b2`. Separate `Slovopis-v0.16.0-E5-vector-update.zip`: 1,789,635 bytes SHA-256 `6a7a849a33613332660e91cb8630c4aa0a2e17d69fd6dd8c782ffb60e50c5690`.
+
+```sh
+python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v150-semantic-pack" --vector-update "/absolute/local/Slovopis-v0.16.0-E5-vector-update.zip" --to-pack "/absolute/local/v160-semantic-pack" --sha256 6a7a849a33613332660e91cb8630c4aa0a2e17d69fd6dd8c782ffb60e50c5690
+```
+
+Actual side-by-side upgrade verified; all nine prior pack files unchanged and new manifest/vectors byte-identical. Local Linux startup 1.882s and rebuild 19.031s. New 18-fact fresh prompts top1/3/5 13/17/17 for fused, 13/17/17 classic and 16/17/17 fielded; optional model is not universally better. All three raw-rejected 3/4 unrelated and 0/4 ambiguous prompts. No inference provider, no new model download, no automatic install, no hot-swap. Windows hardware execution has not been separately established by this release.

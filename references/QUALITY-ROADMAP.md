@@ -1,4 +1,4 @@
-# Quality and completeness roadmap — v0.15.0
+# Quality and completeness roadmap — v0.16.0
 
 Slovopis is an independent, offline Bulgarian language reference. It is not a copy of the complete official БЕРОН rulebook, a complete dictionary of Bulgarian, or an automatic proofreader. More source rows and overlapping notes are not evidence of normative correctness. v0.6.0 adds real descriptive valency frames with raw source provenance and bounded syntax guidance, not a grammar parser or automatic corrector. Independently validate any future correction/stress aid separately; it is deliberately not included in this stable release.
 
@@ -62,3 +62,9 @@ The next material gates are authoritative reusable access to the actual official
 ## 0.15.0 — authority-first case-specific guidance
 
 Six independently sourced IBE practical cases and URL-family provenance improve specific grammar and writing guidance. The BЕРОН source-link audit/crosswalk remain unchanged; exact official lexical/exception/inflection dataset permission is still separate. Open descriptive resources and context analysis cannot replace public normative evidence; retain ambiguity/clarification when subject, intended meaning or register genuinely matters. Use reliable additional scholarship and compare source editions/conditions, not a simple majority vote. No commercial service, model or autonomous checker is required.
+
+## 0.16.0 — distinct practical grammar cases, not general proofreader inference
+
+Eighteen original case notes individually reviewed against IBE primary consultations or explanations, now 600 total. High-value additions span actual clause/participle/antecedent reasoning, permitted grammatical variants, and precise conditions on definite article/count forms and quotations. The 20 bridge-only terminal references and exact БЕРОН metrics remain inherited, not newly checked; this expansion used a separate source family instead of mechanically raising the official citation percentage. Three fresh pre-output fixture changes improved independent novelty or ensured the intended gold rule was genuinely novel; no changes after results. All 18 new questions found in cross-mode top-five union, each mode 17/18; across 11 historical fixtures net losses of 4/2/3 are within preregistered guard but real. All modes returned candidates on all four ambiguous queries, so require explicit context confirmation and no automatic corrections.
+
+Remaining gaps: the actual complete official lexicon, paradigms, pronunciation and exceptions require authorized exact data access; conditional guidance needs stronger independent context/disposition validation. Open descriptive parsing and corpus sources can inform analysis but do not grant normative authority. There is no need to purchase linguist services to add individually verified public factual rules. Prioritize high-impact distinct cases and independent evidence; avoid release churn, isolated model experiments misrepresented as mature correction, or duplication of official editorial expression. New substantial source, context model or checker improvements need independent gates and safe separate adoption.

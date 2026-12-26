@@ -10,7 +10,7 @@ def cli(*args):return json.loads(subprocess.check_output([sys.executable,'-B',st
 class TestV100(unittest.TestCase):
  def test_new_card_count_and_prior_exact(self):
   cards=json.loads((ROOT/'references/editorial-cards.json').read_text())
-  self.assertEqual(len(cards),582);self.assertEqual(len({c['id'] for c in cards}),582)
+  self.assertEqual(len(cards),600);self.assertEqual(len({c['id'] for c in cards}),600)
   self.assertEqual(hashlib.sha256((json.dumps(cards[:456],ensure_ascii=False,indent=2)+'\n').encode()).hexdigest(),'b345662719552a154c83ed2f1532a294c44ffdc5d4886173b151de092de07f79')
   for prefix,count in [('orth',6),('gram',8),('comp',10),('punct',5),('cap',9)]:self.assertEqual(sum(c['id'].startswith(prefix+'-v100-') for c in cards[456:494]),count)
  def test_exact_card_retrieval_and_source_qualification(self):
@@ -63,12 +63,15 @@ class TestV100(unittest.TestCase):
   self.assertEqual(historical140['edition'],'0.14.0')
   self.assertEqual([x['id'] for x in historical140['incremental_delta']['new_reference_ids']],[1122,1133,1729])
   self.assertEqual(historical140['incremental_delta']['previous_audit_sha256'],hashlib.sha256(raw130).hexdigest())
-  self.assertEqual(p['metadata']['edition'],'0.15.0')
+  self.assertEqual(p['metadata']['edition'],'0.16.0')
   self.assertEqual(p['metadata']['metrics'],{'navigation_nodes':339,'cited_cards_ids':263,'cited_cards_or_topics_ids':266,'content_nodes':321,'cited_content_ids':262,'leaf_nodes':266,'cited_leaf_ids':246})
   self.assertEqual(p['metadata']['incremental_delta']['new_reference_ids'],[])
   self.assertTrue(p['metadata']['incremental_delta']['non_beron_append_unchanged'])
   self.assertEqual(p['metadata']['incremental_delta']['promoted_pointer_ids'],[])
-  self.assertEqual(p['metadata']['incremental_delta']['previous_audit_sha256'],hashlib.sha256(raw140).hexdigest())
+  raw150=(ROOT/'references/BERON-COVERAGE-v150.json').read_bytes()
+  self.assertEqual(hashlib.sha256(raw150).hexdigest(),'7c2bf793d2e5ad61fbc446198345681eacb50bcbe67fa85682526e3d78833353')
+  self.assertEqual(json.loads(raw150)['incremental_delta']['previous_audit_sha256'],hashlib.sha256(raw140).hexdigest())
+  self.assertEqual(p['metadata']['incremental_delta']['previous_audit_sha256'],hashlib.sha256(raw150).hexdigest())
   self.assertEqual(p['metadata']['separate_source_crosswalk']['bridge_only_ids'],20)
   self.assertFalse(p['metadata']['separate_source_crosswalk']['included_in_standard_audit'])
   self.assertFalse(any(p['metadata']['official_data_offline'].values()))

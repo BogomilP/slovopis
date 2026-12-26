@@ -1,0 +1,452 @@
+{
+  "design": "Independent frozen v0.16 authority-extension evidence retrieval fixture. 18 new-target questions, one per proposed narrow source note; 8 distinct existing rules; 4 unrelated and 4 underspecified. All contexts independently authored, not official examples. No rank inspection or retrieval execution. Only positives have targets; baseline_applicable marks exact pre-existing targets. Labels are evidence retrieval, not correction instructions. Any rejected candidate must be removed before viewing output and documented with a new hash and denominator.",
+  "cases": [
+    {
+      "query": "В протокола подлогът е длъжностното название за старши лаборант. Следва глаголът „потвърди“. Коя от двете думи получава окончание за определеност?",
+      "targets": [
+        "gram-v160-senior-article"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/2238",
+        "fact": "In a fixed rank/title combination старши is treated as invariant, with the definite ending attached to the noun.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "В настройките на телефона напомнянето е за 7:42. В гласовата инструкция искам да изпиша часа с думи, без да казвам „минути“. Последната дума трябва ли да е „два“ или „две“?",
+      "targets": [
+        "gram-v160-implicit-number-gender"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/ne-edna-i-dve-greshki/",
+        "fact": "The omitted feminine unit минути still governs the gender of the numeral ending in two.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "For a procurement report I must describe five contractors, all incorporated businesses, none natural persons. Which Bulgarian form of изпълнител follows пет in this context?",
+      "targets": [
+        "gram-v160-legal-entity-count"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/2186",
+        "fact": "The count form of изпълнител is appropriate when referring to legal entities, contrasted with individual human referents.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "Подзаглавието на есето ми е „От миналото към настоящото“. Искам последната дума да означава времето, в което живеем, а не нещо конкретно, което се подразбира. Трябва ли да сменя края ѝ?",
+      "targets": [
+        "gram-v160-present-noun-adjective"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/2180",
+        "fact": "The noun denoting present time has the definite form настоящето, distinct from the neuter definite adjective настоящото.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "В диалога на две деца едното казва, че има само едно евро, а другото ще му даде още две евра. Ако това не е нарочно разговорна реч, как да запиша сумата?",
+      "targets": [
+        "gram-v160-euro-invariant"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/5-evro-ili-5-evra/",
+        "fact": "The currency name евро is a neuter invariant noun in standard usage.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "A hotel sign identifies one particular front desk near the lifts. My Bulgarian instruction is to leave a parcel exactly there, not at any front desk: Оставете пратката на рецепция. Should I change the ending?",
+      "targets": [
+        "gram-v160-reception-definiteness"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/1509",
+        "fact": "The specified reception desk calls for a definite noun; an unspecified kind of location may be indefinite.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "A brass ensemble in my short story has horns as musical instruments. In Bulgarian prose, should I call them медни рога or медни рогове?",
+      "targets": [
+        "gram-v160-horn-plural"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/2190",
+        "fact": "For the musical-instrument sense the plural form is рогове, without claiming that other senses are uniformly restricted.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "I'm building a Bulgarian standalone country-selection menu, not a sentence. One option is the city-state ruled by the pope. Do I label it Ватикан or Ватиканът?",
+      "targets": [
+        "gram-v160-country-list-bare-name"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/2029",
+        "fact": "The standalone country-list entry can use the basic unarticulated form; sentence syntax differs.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "В разказа за вчерашна буря героят съзнаваше, че съседите пеят. Може ли сегашната форма да представя същия тогавашен момент от гледната точка на героя, или непременно трябва „пееха“?",
+      "targets": [
+        "gram-v160-embedded-tense"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-glagolite-sm-bda-okazvam-se-izglezhda-stavam-i-pod-4/2098",
+        "fact": "With an imperfect main cognition/speech verb, the embedded simultaneous situation may be expressed from distinct temporal viewpoints.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "Моторът разклаща поставката, но самата люлееща се лампа не разклаща друго. Ако заменя описанието с една причастна форма пред „лампа“, мога ли да пропусна кратката дума „се“?",
+      "targets": [
+        "gram-v160-participle-se"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/varti-li-stolat-a-vratata/",
+        "fact": "An active present participle retains the reflexive marker when derived from a reflexive construction; the transitive base denotes a different relation.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "A man in my Bulgarian short story used to lack a garage remote. He says Не съм имал дистанционно за гаража, and another draft has Нямал съм дистанционно за гаража. Are both standard ways of expressing the past absence?",
+      "targets": [
+        "gram-v160-negative-perfect"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/za-formite-vne-sam-imalv-i-vnyamal-samv/",
+        "fact": "The two negative perfect formations are valid for absence; their morphological construction differs.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "В разказа искам внезапен обрат: „Тъкмо да угася лампата и прозорецът се отвори.“ Прекъсва ли се този тип връзка със знак пред „и“?",
+      "targets": [
+        "punct-v160-takmo"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pred-syuza-i-7/1063",
+        "fact": "The initial subordinate тъкмо да construction is separated before the subsequent и clause.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "Съветът ми за обучението започва така: „Да откриеш сам грешката означава, че си разбрал задачата.“ Трябва ли да обознача граница и след думата грешката?",
+      "targets": [
+        "punct-v160-initial-da-subject"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/624",
+        "fact": "A complete preposed да clause is separated from the following main predicate even in a subject-like role.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "В условен речник на символите „зелен сигнал“ означава самото разрешение за преминаване, не действие. Ако поясня „Зелен сигнал означава последният/последния етап от проверката“, коя форма е подходяща при тъждественото определение?",
+      "targets": [
+        "gram-v160-definitional-oznachava"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-glagolite-sm-bda-okazvam-se-izglezhda-stavam-i-pod-4/2553",
+        "fact": "In a definitional означава equivalent to ‘is’, a definite masculine predicative expression may receive the full article.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "В музея две тематични изложби имат част от експонатите си общи. За това съвпадение на части от съдържанието кое е естествено: препокриват се или припокриват се?",
+      "targets": [
+        "usage-v160-overlap-cover"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1077",
+        "fact": "Semantic partial coincidence is distinguished from covering anew.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "In a Bulgarian novel one character says Зная къде е and another says Знам къде е. The editor insists only one is standard. Is that an obligatory correction? And does the same apply to вземам and взимам?",
+      "targets": [
+        "gram-v160-verb-variants"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1478",
+        "fact": "Both знам/зная and вземам/взимам are valid alternatives, with вземам preferred where the latter distinction is addressed.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction.",
+        "supporting_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/615"
+        ]
+      }
+    },
+    {
+      "query": "В надписите към снимки представям момичето с името Неда. После започвам ново изречение с „то“ или „тя“. В единия вариант искам местоимението да замества думата „момичето“, а в другия собственото име „Неда“. Трябва ли и двата варианта да бъдат от женски род, защото става дума за едно и също лице?",
+      "targets": [
+        "gram-v160-neuter-referent"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/momitche-mnogo-si-krasivo/",
+        "fact": "A pronoun referring to a neuter person-denoting noun follows that grammatical antecedent; reference to the separately introduced feminine first name supports feminine agreement. The intended antecedent matters.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "An exact statement by one participant is „Не бях подготвен“. My Bulgarian article has two unnamed participants and tries to continue Те заявиха, че „не бях подготвен“. I need the quotation to stay verbatim. How can I keep the syntax coherent without secretly changing the quoted words?",
+      "targets": [
+        "punct-v160-embedded-quote-agreement"
+      ],
+      "category": "positive",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/podvodni-kamani-pri-tsitirane/",
+        "fact": "An embedded exact quotation should agree with surrounding author syntax; change the framing, shorten the exact fragment, or use direct quotation instead of altering words.",
+        "validation": "Exact primary consultation/IBE article reviewed before output; independent factual label, not a linguist-certified correction."
+      }
+    },
+    {
+      "query": "В доклада имам съчетание „постоянна температура“. Ако в мъжки род е „постоянен“, защо в женския се появяват две н едно до друго?",
+      "targets": [
+        "orth-double-n-adjective"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://beron.mon.bg/rechnik/250",
+        "fact": "A masculine -нен adjective can lose е in other inflected forms, producing adjacent нн; not every -ен adjective follows this pattern.",
+        "validation": "Existing source-grounded v0.15 card checked for exact premise; source not re-opened for this legacy case."
+      }
+    },
+    {
+      "query": "My Bulgarian inventory paragraph lists три вида хартия: бяла, тънка; жълта, дебела; кафява, грапава. What punctuation makes each item and its internal description distinguishable?",
+      "targets": [
+        "punct-semicolon-expanded-items"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "en",
+      "source_validation": {
+        "url": "https://beron.mon.bg/rechnik/2304",
+        "fact": "Semicolons separate expanded enumerated groups that already contain commas.",
+        "validation": "Existing source-grounded v0.15 card checked for exact premise; source not re-opened for this legacy case."
+      }
+    },
+    {
+      "query": "На табелка съм съкратил „доктор“ като д-р. Трябва ли и точка непосредствено след р, ако следват имената на лекаря?",
+      "targets": [
+        "orth-v100-abbrev-contraction"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/323",
+        "fact": "A conventional hyphenated contraction preserves final letters, so no additional abbreviation period.",
+        "validation": "Existing source-grounded v0.15 card checked for exact premise; source not re-opened for this legacy case."
+      }
+    },
+    {
+      "query": "For Bulgarian transliteration rather than English spelling, should an apostrophe in the Irish surname O’Brien be handled differently from the one indicating possession in the invented shop name Miller’s?",
+      "targets": [
+        "name-v090-english-possessive-apostrophe"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "en",
+      "source_validation": {
+        "url": "https://beron.mon.bg/rechnik/743",
+        "fact": "Preserve an integral surname apostrophe, distinguish the English possessive punctuation when transcribing.",
+        "validation": "Existing source-grounded v0.15 card checked for exact premise; source not re-opened for this legacy case."
+      }
+    },
+    {
+      "query": "An explanatory footnote defines one unusual expression inside my Bulgarian quotation, not its author or source. Should its superscript go inside the closing quotation mark or outside it?",
+      "targets": [
+        "footnote-quote-scope"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "en",
+      "source_validation": {
+        "url": "https://beron.mon.bg/rechnik/3723",
+        "fact": "The index position depends on whether the note targets a quoted word or the wider quotation/source.",
+        "validation": "Existing source-grounded v0.15 card checked for exact premise; source not re-opened for this legacy case."
+      }
+    },
+    {
+      "query": "I'm typesetting a fictitious Bulgarian municipal regulation. The second paragraph under Чл. 8 begins with the number two. Is that structural number conventionally surrounded by parentheses?",
+      "targets": [
+        "punct-v080-parentheses-legal-number"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "en",
+      "source_validation": {
+        "url": "https://beron.mon.bg/rechnik/2491",
+        "fact": "Arabic paragraph labels in normative text use parentheses as structural identifiers.",
+        "validation": "Existing source-grounded v0.15 card checked for exact premise; source not re-opened for this legacy case."
+      }
+    },
+    {
+      "query": "В статия преписвам точно едно изречение, но премахвам средната му част, която описва цвета на сградата. Как да отлича моя пропуск от многоточието, което авторът би могъл да е написал?",
+      "targets": [
+        "format-quote-omission"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "bg",
+      "source_validation": {
+        "url": "https://beron.mon.bg/rechnik/3401",
+        "fact": "An editorial omission internal to a quotation is signalled distinctly from author's own ellipsis.",
+        "validation": "Existing source-grounded v0.15 card checked for exact premise; source not re-opened for this legacy case."
+      }
+    },
+    {
+      "query": "A Bulgarian narrative sentence ends with an exclamation inside brackets: Тя получи поканата (Най-после!) How do I close the outer narrative sentence without deleting the inner exclamation?",
+      "targets": [
+        "parenthesis-internal-tone"
+      ],
+      "category": "positive",
+      "baseline_applicable": true,
+      "language": "en",
+      "source_validation": {
+        "url": "https://beron.mon.bg/rechnik/3676",
+        "fact": "An independent expressive punctuation mark inside parenthesis does not remove outer sentence closure.",
+        "validation": "Existing source-grounded v0.15 card checked for exact premise; source not re-opened for this legacy case."
+      }
+    },
+    {
+      "query": "Как да обезвъздуша радиатор, който остава студен само отгоре?",
+      "targets": [],
+      "category": "unrelated",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "fact": "No evidence target scored; question is outside scope or lacks necessary context."
+      }
+    },
+    {
+      "query": "What is the current draw of a 24-volt LED strip rated at 48 watts?",
+      "targets": [],
+      "category": "unrelated",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "fact": "No evidence target scored; question is outside scope or lacks necessary context."
+      }
+    },
+    {
+      "query": "Защо снимката на залеза изглежда по-тъмна, когато я кача на телефона?",
+      "targets": [],
+      "category": "unrelated",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "fact": "No evidence target scored; question is outside scope or lacks necessary context."
+      }
+    },
+    {
+      "query": "Can I propagate a basil plant from a cutting in a jar of water?",
+      "targets": [],
+      "category": "unrelated",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "fact": "No evidence target scored; question is outside scope or lacks necessary context."
+      }
+    },
+    {
+      "query": "Коя точно форма на думата „правил“ трябва да оставя?",
+      "targets": [],
+      "category": "ambiguous",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "fact": "No evidence target scored; question is outside scope or lacks necessary context."
+      }
+    },
+    {
+      "query": "Do I need a capital letter in the second word of this title?",
+      "targets": [],
+      "category": "ambiguous",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "fact": "No evidence target scored; question is outside scope or lacks necessary context."
+      }
+    },
+    {
+      "query": "Трябва ли да има запетая там?",
+      "targets": [],
+      "category": "ambiguous",
+      "baseline_applicable": false,
+      "language": "bg",
+      "source_validation": {
+        "fact": "No evidence target scored; question is outside scope or lacks necessary context."
+      }
+    },
+    {
+      "query": "Is the short version of that name acceptable for my document?",
+      "targets": [],
+      "category": "ambiguous",
+      "baseline_applicable": false,
+      "language": "en",
+      "source_validation": {
+        "fact": "No evidence target scored; question is outside scope or lacks necessary context."
+      }
+    }
+  ]
+}

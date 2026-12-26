@@ -6934,5 +6934,206 @@
     "tags": "заключителна формула официално писмо кореспонденция подпис запетая двоеточие нов ред с уважение closing signoff salutation sign-off letter email signature punctuation",
     "url": "https://ibl.bas.bg/pishi_pravilno/pravila-pri-ofitsialna-korespondentsiya-ii-tchast/",
     "authority": "Independently authored practical note based on the exact IBE–BAS specialist article; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-senior-article",
+    "title": "Членът при йерархична длъжност със старши",
+    "en": "Article placement in rank constructions with starshi, senior",
+    "group": "Членуване",
+    "body": "В устойчиво название на ранг със старши членът се поставя на следващата дума, обикновено съществителното. Не членувай старши по общия модел за прилагателно пред съществително. Ако определеното название е в мъжки род, избери пълната или кратката форма според синтактичната му служба.",
+    "example": "Старши инспекторът подписа заповедта. / Дадох папката на старши инспектора.",
+    "tags": "старши йерархия длъжност ранг звание членуване прилагателно следваща дума пълен кратък член senior rank title article adjective",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/2238",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-implicit-number-gender",
+    "title": "Род на числителното при пропуснати мерни единици",
+    "en": "Gender of compound numerals with omitted time or money units",
+    "group": "Граматика / Числителни",
+    "body": "Когато записваш или изговаряш количество с думи, завършващото на един или два съставно числително запазва рода на мерната единица и когато съществителното е подразбиращо се. При час и цена провери отделно целите единици и частта от тях; минутите и стотинките са от женски род. Това не налага промяна на запис с цифри или на идентификатор.",
+    "example": "Срещата е в осем и четирийсет и една (минути). / Таксата е три (лева) и шейсет и две (стотинки).",
+    "tags": "числителни съгласуване един една едно два две род час минута стотинка пропуснато съществително елипса compound number time gender omitted unit price spoken",
+    "url": "https://ibl.bas.bg/pishi_pravilno/ne-edna-i-dve-greshki/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-legal-entity-count",
+    "title": "Бройна форма за изпълнител, когато е юридическо лице",
+    "en": "Count form for contractors that are legal rather than natural persons",
+    "group": "Бройна форма",
+    "body": "В договорите думата изпълнител може да назовава човек или юридическо лице. Когато означава дружества, ИБЕ посочва бройната форма след числително; когато назовава физически хора, употреби редовното множествено число. При неясен референт не прави автоматична замяна. Не пренасяй този извод механично върху всяко название на институция.",
+    "example": "По договора работят три изпълнителя – търговски дружества. / Трима изпълнители на сцената репетираха.",
+    "tags": "юридическо лице физическо лице изпълнител изпълнителя изпълнители фирма организация договор бройна форма person company legal entity contractor count",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/2186",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-present-noun-adjective",
+    "title": "Настоящото споразумение, но настоящето като период",
+    "en": "Present adjective nastoyashtoto versus noun nastoyashteto",
+    "group": "Граматика / Род и съкращения",
+    "body": "Настоящото е определената форма на прилагателното настоящо, което може да пояснява съществително от среден род. Настоящето идва от съществителното настояще и назовава сегашния период. Установи коя от двете думи е нужна, вместо да заменяш окончанието по аналогия.",
+    "example": "Настоящото споразумение приключва през март. / Промените в настоящето оформят утрешните решения.",
+    "tags": "настоящ настоящо настоящото настояще настоящето прилагателно съществително среден род сегашен период article current adjective present noun agreement spelling",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/2180",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-euro-invariant",
+    "title": "Едно евро, пет евро: формата не се променя",
+    "en": "Euro has the same singular and plural form in Bulgarian",
+    "group": "Граматика / Число на съществителните",
+    "body": "Названието евро е в среден род. И при число, по-голямо от едно, и след думи за неопределено количество запази съществителното евро. Формата евра съществува в разговорната употреба, но не е книжовна. При дословно възпроизвеждане на разговорна реплика не нормализирай без основание.",
+    "example": "Билетът струва седем евро. / В джоба остана едно евро. / Колко евро са нужни?",
+    "tags": "евро евра едно евро валута множествено число неизменна форма род книжовна разговорна euro euros currency plural invariant neuter",
+    "url": "https://ibl.bas.bg/pishi_pravilno/5-evro-ili-5-evra/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-reception-definiteness",
+    "title": "На рецепция или на рецепцията: конкретното място",
+    "en": "Indefinite or definite reception desk after the same preposition",
+    "group": "Членуване",
+    "body": "Ако говориш за конкретна разпознаваема рецепция, назови я с определителен член. Когато не посочваш коя рецепция е мястото на действието, може да употребиш нечленувана форма. И в двата случая предлогът може да е на. Изборът зависи от смисъла, а не само от предлога.",
+    "example": "Във филма героят чака на рецепция. / Върнах ключа на рецепцията в нашия хотел.",
+    "tags": "рецепция рецепцията членуване определеност конкретно неконкретно място хотел на предлог reception desk definiteness location context",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/1509",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-horn-plural",
+    "title": "Рога и рогове: множествено число според значението",
+    "en": "Sense-conditioned plural of rog: musical instrument rogove",
+    "group": "Граматика / Число на съществителните",
+    "body": "Рог има две книжовни форми за множествено число, рога и рогове, но значението ограничава избора. За музикалния инструмент употребявай рогове. За други значения провери речниковото описание, ако сметнеш, че формата е спорна; наличието на дублет не доказва свободна взаимозаменяемост.",
+    "example": "В музея показаха стари ловни рогове.",
+    "tags": "рог рога рогове музикален инструмент множествено число семантика словоформа дублет horn musical instrument plural sense",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislo-na-sshchestvitelnite-broyna-forma-laptopi-ili-laptopove-2/2190",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-country-list-bare-name",
+    "title": "Ватикан без член в списък от държави",
+    "en": "Bare country name Vatican in a standalone country list",
+    "group": "Членуване",
+    "body": "Когато Ватикан е елемент от самостоятелно изреждане на държави извън изречение, член не е необходим. Това не означава, че името остава без член във всяко свързано изречение. В контекст със сказуемо отчети граматичната позиция и утвърдената форма на името.",
+    "example": "Държави: Италия, Сан Марино, Ватикан.",
+    "tags": "Ватикан Ватиканът държава списък изреждане извън изречение членуване заглавен етикет Vatican country list standalone article proper noun",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/2029",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-embedded-tense",
+    "title": "Време на подчинен глагол след минало несвършено",
+    "en": "Present or past imperfect in an embedded clause after speech/thought in the imperfect",
+    "group": "Глаголни форми",
+    "body": "След главен глагол за мислене, възприятие или говорене в минало несвършено време събитието в подчиненото изречение може да се предаде със сегашно или минало несвършено време. Изборът отразява гледната точка и времевата ориентация в разказа. Не изравнявай механично времената под влияние на чужд език или редакторско предпочитание.",
+    "example": "Тя знаеше, че автобусът закъснява. / Тя знаеше, че автобусът закъсняваше.",
+    "tags": "подчинено изречение главно минало несвършено сегашно глаголно време непряка реч мислене говорене автор времева ориентация tense agreement reported speech imperfect present backshift",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-glagolite-sm-bda-okazvam-se-izglezhda-stavam-i-pod-4/2098",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-participle-se",
+    "title": "Сегашно деятелно причастие с частица се",
+    "en": "Retain se in present active participle if base construction has se",
+    "group": "Глаголни форми",
+    "body": "При избор на сегашно деятелно причастие провери как се изразява самото действие с лична глаголна форма. Ако за смисъла е нужно се, например при възвратно, непреходно или страдателно действие, запази частицата и след причастието. Ако предметът действително извършва преходното действие върху нещо друго, формата без се може да е правилна.",
+    "example": "Не се доближавай до люлеещата се платформа. / Уредът има люлеещ товара механизъм.",
+    "tags": "сегашно деятелно причастие частица се възвратен непреходен страдателен преходен действие извършител причастна форма present active participle reflexive se passive",
+    "url": "https://ibl.bas.bg/pishi_pravilno/varti-li-stolat-a-vratata/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-negative-perfect",
+    "title": "Не съм имал и нямал съм са възможни",
+    "en": "Two possible negative perfect constructions with imam and nyamam",
+    "group": "Глаголни форми",
+    "body": "При липса на нещо в миналото може да използваш минало неопределено време на имам с отрицание или на нямам без отделна частица не. Двете конструкции могат да изразят една и съща липса, но се образуват от различни глаголи. Запази избрания словоред и акцент, ако са подходящи; това не е общо разрешение за двойно отрицание.",
+    "example": "Не съм имал достъп до архива. / Нямал съм достъп до архива.",
+    "tags": "не съм имал съм нямал нямал съм имам нямам минало неопределено време отрицание сложна форма акцент negative perfect have possession",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-formite-vne-sam-imalv-i-vnyamal-samv/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "punct-v160-takmo",
+    "title": "Запетая при тъкмо да …, и внезапно събитие",
+    "en": "Comma before i in takmo da with a following sudden event",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Ако началната част с тъкмо да подготвя или времево пояснява събитието, което следва след и, постави запетая на границата между изреченията. Единичното и само по себе си не отменя знака тук. Разграничи този строеж от равноправно свързани действия.",
+    "example": "Тъкмо да затвори прозореца, и лампите угаснаха.",
+    "tags": "тъкмо да и запетая внезапно събитие граница предходно поясняващо изречение съюз temporal clause sudden event just about to and comma",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pred-syuza-i-7/1063",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "punct-v160-initial-da-subject",
+    "title": "Запетая след начално да-изречение, което изпълнява подложна функция",
+    "en": "Clause-boundary comma after a preposed subject-like da clause",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато цялото начално да-изречение е последвано от сказуемото на главното изречение, отбележи края на подчинената част със запетая. Подложната му функция не превръща цялата конструкция в просто изречение. Разграничи го от обикновена именна група и от да-изречение след глагол като искам.",
+    "example": "Да признаеш пропуска навреме, означава, че поемаш отговорност.",
+    "tags": "подложно подчинено да изречение начален израз след да запетая означава главно сказуемо subject clause initial preposed da comma",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/624",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-definitional-oznachava",
+    "title": "Пълен член в определение с означава в смисъл на е",
+    "en": "Full article in definitions with oznachava in identity sense",
+    "group": "Членуване",
+    "body": "При формално поясняване на термин означава може да служи като връзка за тъждество, близка по функция до е. В точно такава конструкция книжовната членна форма на определеното мъжкородово название в дефиницията е пълна. Ако глаголът има друго значение и въвежда обект, това частно решение не се прилага автоматично.",
+    "example": "„Приемник“ означава уредът, описан в приложение А.",
+    "tags": "означава значение дефиниция тъждество термин пълен член кратък член е съм именно правен технически definition means identity copula full article",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-glagolite-sm-bda-okazvam-se-izglezhda-stavam-i-pod-4/2553",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "usage-v160-overlap-cover",
+    "title": "Припокривам се по смисъл, препокривам при повторно покриване",
+    "en": "Semantic overlap with pripokrivam se versus covering again prepokrivam",
+    "group": "Лексика / Съчетаемост и значение",
+    "body": "Когато две гледища, документи или данни до голяма степен съвпадат по смисъл или съдържание, избери припокривам се. Препокривам означава повторно покриване на нещо. Не избирай представката само според сходното звучене: определи дали говориш за съвпадение или за повторно физическо действие.",
+    "example": "Двата доклада се припокриват по съдържание. / Майсторите препокриха склада.",
+    "tags": "припокривам препокривам припокриване препокриване представки съвпадение съдържание повторно покриване лексика paronym overlap coincide recover cover again semantic",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1077",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-v160-verb-variants",
+    "title": "Знам и зная; вземам и взимам: допустими дублети",
+    "en": "Accepted know and take verb variants znam znaya vzemam vzimam",
+    "group": "Глаголни форми",
+    "body": "Знам и зная са две книжовни форми. При другата двойка вземам и взимам също са допустими, като ИБЕ посочва вземам за предпочитаната форма. Разграничавай предпочитание от задължителна норма: не отбелязвай допустимия дублет като грешен само защото е по-рядък или не е личният ти избор.",
+    "example": "И без карта знам пътя. / Зная откъде да минем. / Вземам бележката. / Взимам бележката.",
+    "tags": "знам зная вземам взимам глаголни дублети допустима предпочитана форма книжовно вариант know take accepted spelling doublet variants",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1478",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/615"
+    ]
+  },
+  {
+    "id": "gram-v160-neuter-referent",
+    "title": "Местоимение и причастие при момиче, момче или дете",
+    "en": "Pronoun and participle agreement with neuter human nouns and a competing personal name",
+    "group": "Граматика / Съгласуване",
+    "body": "При съотнасяне към съществителното момиче, момче или дете употреби граматичния му среден род за местоимение и съгласувана причастна форма; полът на детето не променя рода на думата. Ако действителният подлог или предходното назоваване е личното име, съгласуването с него е отделен случай. При повече от един възможен референт уточни кой участник има предвид авторът.",
+    "example": "Момичето се препъна. Пазачът го придружи до пейката. / Детето се е прибрало навреме. / Мила се е прибрала навреме.",
+    "tags": "момиче момче дете среден род граматичен род пол местоимение то го причастие референт лично име съгласуване neuter human noun pronoun participle antecedent",
+    "url": "https://ibl.bas.bg/pishi_pravilno/momitche-mnogo-si-krasivo/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "punct-v160-embedded-quote-agreement",
+    "title": "Граматично съгласуване около вграден дословен цитат",
+    "en": "Grammatical agreement around an embedded exact quotation",
+    "group": "Оформяне на текст / Цитиране и източници",
+    "body": "Провери дали вградената чужда фраза граматично се свързва с твоя текст по лице, род и число. Не заменяй произволно форми вътре в дословния цитат, за да постигнеш съгласуване. Вместо това цитирай цялото изказване самостоятелно, избери точен по-кратък откъс и преформулирай околните думи или разкажи със собствени думи.",
+    "example": "Изходно изказване: „Върнах се в старата работилница.“ / Той разказа, че се е върнал „в старата работилница“.",
+    "tags": "вграден цитат дословен съгласуване авторов текст лице род число местоимение глагол смислова граматическа връзка цитиране quotation integrity agreement host sentence quotation verb person",
+    "url": "https://ibl.bas.bg/pishi_pravilno/podvodni-kamani-pri-tsitirane/",
+    "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
   }
 ]

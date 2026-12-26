@@ -55,8 +55,8 @@ class FieldIntentTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as d:
    out=Path(d)/'field-intent.js';build_field_intent.build(ROOT,out)
    self.assertEqual(out.read_bytes(),(ROOT/'data/field-intent.js').read_bytes())
-  data=field_intent.load_index();self.assertEqual(len(data['documents']),613)
-  self.assertEqual(data['input_sha256']['references/editorial-cards.json'],'cd4e1a605e44fdd0f498e069804b797f1d36e8752bb3d0fd6c9d7b1998f598e8')
+  data=field_intent.load_index();self.assertEqual(len(data['documents']),631)
+  self.assertEqual(data['input_sha256']['references/editorial-cards.json'],'337245af6173e44b29510dcd8f7d28f1f20c67389846c2639a719b4cadbae27f')
  @unittest.skipUnless(os.environ.get('SLOVOPIS_TEST_SEMANTIC_PACK'),'optional validated local model pack not supplied')
  def test_fused_and_supplement_retain_classic_and_explicit_fielded_bypasses_model(self):
   p=os.environ['SLOVOPIS_TEST_SEMANTIC_PACK'];raw=(ROOT/'tests/V110-HELDOUT-RESULT.json').read_bytes()

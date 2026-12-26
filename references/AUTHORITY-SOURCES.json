@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "edition": "0.15.0",
+  "edition": "0.16.0",
   "source_checks_date": "2026-12-26",
-  "corpus_sha256": "cd4e1a605e44fdd0f498e069804b797f1d36e8752bb3d0fd6c9d7b1998f598e8",
+  "corpus_sha256": "337245af6173e44b29510dcd8f7d28f1f20c67389846c2639a719b4cadbae27f",
   "counts": {
-    "cards": 582,
-    "structured_main_and_supporting_occurrences": 752,
-    "distinct_structured_urls": 510,
+    "cards": 600,
+    "structured_main_and_supporting_occurrences": 771,
+    "distinct_structured_urls": 529,
     "cards_marked_descriptive": 37
   },
   "families": {
@@ -46,17 +46,17 @@
       "label_bg": "ИБЕ–БАН — Езикови справки",
       "primary_landing_url": "https://ibl.bas.bg/ezikovispravki/",
       "evidential_role": "Specialist case consultation: compare the particular context and current codified rule; not every response generalizes to all contexts.",
-      "main_card_urls": 106,
-      "structured_citation_occurrences": 175,
-      "distinct_structured_urls": 149
+      "main_card_urls": 118,
+      "structured_citation_occurrences": 188,
+      "distinct_structured_urls": 162
     },
     "ibe_explainer": {
       "label_bg": "ИБЕ–БАН — Написаното остава. Пиши правилно!",
       "primary_landing_url": "https://ibl.bas.bg/pishi_pravilno/",
       "evidential_role": "Specialist explanatory article: practical context and distinctions; separate from formal rulebook text.",
-      "main_card_urls": 76,
-      "structured_citation_occurrences": 86,
-      "distinct_structured_urls": 72
+      "main_card_urls": 82,
+      "structured_citation_occurrences": 92,
+      "distinct_structured_urls": 78
     },
     "ibe_lexical_reference": {
       "label_bg": "ИБЕ–БАН — Речник на българския език",

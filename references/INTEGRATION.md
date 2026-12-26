@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.15.0
+# Versioned agent integration • v0.16.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -186,3 +186,7 @@ Equivalent CLI `python3 scripts/bgref.py section 2647` and `python3 scripts/bgre
 ### 0.15.0 — authority family, no extra tools or ranking changes
 
 Existing `bg_ask` advisory metadata now adds `assessment.evidence[].source_family` to describe the exact primary locator family; the old `source_kind`, scores, default/alternate/optional ranking contracts and no-edit flags remain. See [authority policy and inventory](AUTHORITY-SOURCES.md) for all families and their distinct evidential roles. No code connecting to online sources or contextual model is invoked. Six new original IBE case notes leave the exact БЕРОН audit/crosswalk unchanged; this is not a new official data export. Keep the v0.14 installation and pack for rollback.
+
+### 0.16.0 — more contextual factual evidence, identical tool contract
+
+Use the new version only in a distinct validated folder or explicit existing client upgrade at a safe point. All 22 read-only methods, `source_kind`, `source_family`, exact-source crosswalk and assessment schema remain compatible. The 600-card corpus now includes 18 exact IBE source cases and an optional matching vector-only pack; older packs fall back rather than being silently reused. Inspect exact IDs such as `gram-v160-participle-se`, `punct-v160-takmo`, `gram-v160-neuter-referent` or `punct-v160-embedded-quote-agreement` when needed. Use natural search or explicit alternate mode for less certain queries, then verify antecedents, intended tense, quotation integrity and grammatical roles. A retrieval cue is not a license to rewrite. Never route manuscript text or existing private files into an external model solely to use this toolkit. Keep prior executable, vectors and app configuration unchanged until independently confirmed; no hot-swap or automatic installation.

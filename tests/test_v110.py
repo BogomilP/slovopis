@@ -17,8 +17,8 @@ class TestV110(unittest.TestCase):
         archive=(ROOT/'references/VALIDATION-v110.json').read_bytes()
         self.assertEqual(hashlib.sha256(archive).hexdigest(),'b009cfe37ba5e84493763ff4e94a484087cf121d20a104e9ad88341d12df58ef')
         cards=json.loads(raw)
-        self.assertEqual(len(cards),582)
-        self.assertEqual(len({card['id'] for card in cards}),582)
+        self.assertEqual(len(cards),600)
+        self.assertEqual(len({card['id'] for card in cards}),600)
         prior=(json.dumps(cards[:494],ensure_ascii=False,indent=2)+'\n').encode()
         self.assertEqual(hashlib.sha256(prior).hexdigest(),'82c4d4d6e6bdab3cdb1ccda085c9103c9b0b6b8850898b105b096466acdcbb93')
         additions=cards[494:530]
