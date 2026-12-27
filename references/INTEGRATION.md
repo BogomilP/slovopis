@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.16.0
+# Versioned agent integration • v0.17.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -190,3 +190,6 @@ Existing `bg_ask` advisory metadata now adds `assessment.evidence[].source_famil
 ### 0.16.0 — more contextual factual evidence, identical tool contract
 
 Use the new version only in a distinct validated folder or explicit existing client upgrade at a safe point. All 22 read-only methods, `source_kind`, `source_family`, exact-source crosswalk and assessment schema remain compatible. The 600-card corpus now includes 18 exact IBE source cases and an optional matching vector-only pack; older packs fall back rather than being silently reused. Inspect exact IDs such as `gram-v160-participle-se`, `punct-v160-takmo`, `gram-v160-neuter-referent` or `punct-v160-embedded-quote-agreement` when needed. Use natural search or explicit alternate mode for less certain queries, then verify antecedents, intended tense, quotation integrity and grammatical roles. A retrieval cue is not a license to rewrite. Never route manuscript text or existing private files into an external model solely to use this toolkit. Keep prior executable, vectors and app configuration unchanged until independently confirmed; no hot-swap or automatic installation.
+
+### 0.17.0 — compatible corrected reference edition
+Use the pinned new release side-by-side, not a hot swap during active editing. All 22 read-only methods and scope/assessment contracts remain; no new model providers or parser. Important `tag` correction retains inherent name capitalization after a dialogue dash; direct-address note adds head-function clarification. The correction ledger is historical provenance, not another runtime source. `bg_section` at exact ID/source returns the current record. The optional pack must be rebuilt or updated with exact v0.17 vectors in a separate directory; keep the prior working release for rollback. See the changelog and validation before migration.

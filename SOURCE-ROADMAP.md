@@ -1,4 +1,4 @@
-# Source roadmap • 2026-12-26
+# Source roadmap • 2026-12-27
 
 Slovopis is a growing offline aid, not an exhaustive inventory of Bulgarian language or a complete authoritative mirror. A source may be public to read while its editorial presentation, database selection, audio, illustrations, annotated corpus or access interface still have distinct rights. Each candidate below has a separate acquisition and reuse gate before incorporation.
 
@@ -42,3 +42,6 @@ The [current aggregate snapshot](references/BERON-COVERAGE.json) gives 228/339 c
 **v0.9.0:** 34 new independently authored, source-checked cards on names, capitals, abbreviation and usage; 456 total and 238/339 citation IDs, not extraction. Independent licensed benchmark source coverage remains incomplete. No new corpus or official reuse grant was discovered through this milestone. Next acquisitions should address demonstrated authority and linguistic gaps, rather than duplicate data to grow counts.
 
 **v0.10.0:** 38 new independently authored orthography, grammar, compounds, capitalization and punctuation notes, 494 total. Same-day incremental citation audit 246/339 (+8), not extraction; exact current official database rights still unresolved. New advisory retrieval assessment clarifies provenance, abstention and context, with independent held-out and historical regression evidence. Seek a permitted authoritative export and a qualified language review, not merely more overlapping datasets.
+
+### v0.17 targeted source review
+The original public navigation denominator remains dated 26 December; the targeted 27 December observation adds `/840` only, a nonterminal content node. Citation breadth is 267/339 navigation, 263/321 content and unchanged 246/266 terminal. A separate BIPM SI Brochure reference supports scientific quantity formatting only; no source body or new official dictionary export included. The two amended cards are explicitly traceable to the original versions. The sought official export and applicable reusable rights are still unconfirmed.

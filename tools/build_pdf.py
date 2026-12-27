@@ -113,7 +113,9 @@ y=para(y,'БЕРОН: какво е проверено?','SerifBold',20,26)-10
 y=block(y,'Препратки ≠ извлечени правила',f"Към {report['checked_utc'][:10]} г. има {m['cited_cards_or_topics_ids']} от {m['navigation_nodes']} различни навигационни ID, цитирани в нашите карти и онлайн препратки. В предходното издание са {base['cited_cards_or_topics_ids']}. Това не е процент на извлечени правила, тяхната пълнота или точност.")
 if report.get('incremental_delta'):
  delta=report['incremental_delta'];previous=report['previous_edition'];full=report.get('full_navigation_baseline_edition',previous);date=report['source_navigation_snapshot_checked_utc'][:10];promotions=len(delta.get('promoted_pointer_ids',[]));promotion_text='една съществуваща препратка, добавена и към карта' if promotions==1 else f'{promotions} съществуващи препратки, добавени и към карти'
- if delta.get('non_beron_append_unchanged') is True:
+ if delta.get('corrected_corpus_epoch') is True:
+  audit_note=f'Пълният навигационен обзор е от v{full} ({date}). Във v{report["edition"]} е проверена една нова некрайна препратка (/840); няма ново пълно преброяване. Две уточнени карти са проследими до непроменения архив от v{previous}.'
+ elif delta.get('non_beron_append_unchanged') is True:
   audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до архивираното v{previous} са пренесени без промяна. {delta.get("appended_ibl_card_count", len(cards)-delta["previous_card_count"])} нови авторски бележки са от ИБЕ, без нови препратки към БЕРОН или нова проверка на неговата навигация.'
  elif delta.get('carry_forward_unchanged') is True:
   audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до архивираното v{previous} са пренесени без промяна във v{report["edition"]}. Няма нова проверка на източници, нови препратки или ново преброяване.'
@@ -211,7 +213,8 @@ for lab,txt,url in [
  ('БЕРОН · официален речник','За кодифицираните правила по правопис и пунктуация и конкретните речникови форми. Провери точната справка и контекста.','https://beron.mon.bg/rechnik/0'),
  ('ИБЕ–БАН · Езикови справки','Експертни отговори по конкретни граматични, правописни, лексикални и пунктуационни казуси.','https://ibl.bas.bg/ezikovispravki/'),
  ('ИБЕ–БАН · Пиши правилно!','Разяснява приложението, ограниченията и допустимите варианти; не замества точния кодифициран източник.','https://ibl.bas.bg/pishi_pravilno/'),
- ('ИБЕ–БАН · Речник на българския език','Значения, форми и регистри, включително историческа и диалектна лексика. Засвидетелстваната употреба не винаги е съвременна норма.','https://ibl.bas.bg/rbe/')]:
+ ('ИБЕ–БАН · Речник на българския език','Значения, форми и регистри, включително историческа и диалектна лексика. Засвидетелстваната употреба не винаги е съвременна норма.','https://ibl.bas.bg/rbe/'),
+ ('BIPM · Международна система единици (SI)','Техническа опора за записване на величини; не е източник на общата българска правописна норма.','https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf')]:
   y=para(y,lab,'Bold',10.7,14,clr=green)-2;y=para(y,txt,'Sans',9.3,13)-1;link(L,y,'Отвори първоизточника ↗',url);y-=20
 y=block(y,'Ако източниците се разминават','Сравни изданието, областта, точните условия и смисъла. Няма автоматична правописна присъда. Модели, корпуси и честоти са описателна помощ.');assert y>23,y;C.showPage()
 C.bookmarkPage('provenance');C.addOutlineEntry('Произход и лицензи','provenance',0,False)

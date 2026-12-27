@@ -1,4 +1,4 @@
-# Optional local multilingual semantic pack — 0.16.0
+# Optional local multilingual semantic pack — 0.17.0
 
 The default retrieval engine remains fully offline and dependency-free. The optional encoder is not a universal proof of Bulgarian correctness; it is a candidate-ranking aid for a local Python 3.10+ process. No model or wheel is committed to this source repository, no online inference or API is used, and the optional setup never runs automatically as part of a query.
 
@@ -233,7 +233,7 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v140-semanti
 
 Verified actual new side-by-side upgrade, exact vectors/manifest and all nine previous pack files unchanged; CPU Linux startup 1.011s and rebuild 17.765s. Tested actual new pack returns `gram-v150-moga-mozhe`, `source_family=ibe_explainer`, semantic status active. Fresh independent 20 positives: classic top-one/three/five 13/15/18, fielded 15/18/19, optional E5 13/16/16; twelve new-fact positives top-five 11/12, 12/12, 11/12 respectively. Earlier-fact fresh subset one top-five loss for E5; repeated historical net E5 top-five +1. Do not equate retrieval with grammatical correctness or universally better performance. No Windows hardware test, no new model weights. Prior pack/release stay intact for rollback. See [current validation](VALIDATION.json).
 
-## v0.16.0 vector-only update (current)
+## v0.16.0 vector-only update (historical)
 
 Reuse the same pinned MIT E5 AVX2 model/tokenizer without new weights. Version 0.16.0 encodes 631 documents (600 notes +31 pointers) into 1262 views. Vector file: 1,938,560 bytes SHA-256 `cffaaf1cb7428fe51c3060dd118d1d29e367deec6e151cce174f03c554dfb0b2`. Separate `Slovopis-v0.16.0-E5-vector-update.zip`: 1,789,635 bytes SHA-256 `6a7a849a33613332660e91cb8630c4aa0a2e17d69fd6dd8c782ffb60e50c5690`.
 
@@ -242,3 +242,13 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v150-semanti
 ```
 
 Actual side-by-side upgrade verified; all nine prior pack files unchanged and new manifest/vectors byte-identical. Local Linux startup 1.882s and rebuild 19.031s. New 18-fact fresh prompts top1/3/5 13/17/17 for fused, 13/17/17 classic and 16/17/17 fielded; optional model is not universally better. All three raw-rejected 3/4 unrelated and 0/4 ambiguous prompts. No inference provider, no new model download, no automatic install, no hot-swap. Windows hardware execution has not been separately established by this release.
+
+## v0.17.0 vector-only update (current)
+
+Reuse the same pinned MIT E5 AVX2 model/tokenizer. Version 0.17.0 encodes 645 documents (614 notes +31 pointers) into 1290 views. Vector file: 1,981,568 bytes, SHA-256 `f6426803c7beb7378cc1f4bee8b96251168ab3d04707539c72400fbce42c8abf`. Separate `Slovopis-v0.17.0-E5-vector-update.zip`: 1,829,421 bytes, SHA-256 `295d6ff4f2f46dadd457caa7d61534bde87705697963c732b4cf043d8a7e3597`.
+
+```bash
+python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v160-semantic-pack" --vector-update "/absolute/local/Slovopis-v0.17.0-E5-vector-update.zip" --to-pack "/absolute/local/v170-semantic-pack" --sha256 295d6ff4f2f46dadd457caa7d61534bde87705697963c732b4cf043d8a7e3597
+```
+
+Validation: old nine pack file checksums unchanged after the offline copy, vector and immutable model bytes match the built pack. No download or provider inference by updater. Use the new pack only with this exact corpus; Windows hardware performance is not claimed. Optional E5 is never needed for dependency-free classic/fielded MCP, CLI or browser operation.
