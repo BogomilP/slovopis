@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "edition": "0.18.0",
+  "edition": "0.19.0",
   "source_checks_date": "2026-12-27",
   "corpus_sha256": "4e9b7bfef2aa06ed0d6841d9a7095c5055e49c123eb3d07239eb4e682b16a807",
   "counts": {

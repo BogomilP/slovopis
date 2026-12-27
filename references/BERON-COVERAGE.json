@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition": "0.18.0",
+  "edition": "0.19.0",
   "checked_utc": "2026-12-27T01:37:31.209961+00:00",
   "source": "https://beron.mon.bg/rechnik/0",
   "source_response_sha256": "10f579db3c1058f6da82633a0c6b6480b0e872dffa191eca96f78084e85edce2",
-  "snapshot_note": "Rule-navigation audit unchanged from the targeted v0.17 /840 verification; twelve distinct source-reviewed case notes added. One separately verified official lexical example is outside numbered rule-navigation counts. No new rule-navigation reference, terminal citation, topology check, enumeration or source body retained.",
+  "snapshot_note": "Technical and independent finite review-checklist edition; exact v0.18 card and pointer corpus, citation counts and verified numbered source dates carried forward. No fresh numbered navigation review or reference addition.",
   "metrics": {
     "navigation_nodes": 339,
     "cited_cards_ids": 264,
@@ -58,7 +58,8 @@
     "v0.15 adds six IBL-only consultation notes, with no new БЕРОН source check, citation IDs, pointer promotions, or independent metadata count check. All recorded БЕРОН observations and the separate v0.14 crosswalk remain inherited.",
     "v0.16 adds eighteen IBL-only consultation/explainer notes, with no new БЕРОН source check, citation IDs, pointer promotions or independent metadata count check. All recorded БЕРОН observations and the separate v0.14 crosswalk remain inherited through v0.15.",
     "v0.17 corrected two original cards and added one individually checked nonterminal /840 reference; no new full independent navigation count.",
-    "v0.18 adds twelve original source-reviewed case notes, including one official lexical example outside numbered navigation. No new numbered reference or pointer promotion, no fresh rule-navigation check, and the historical separate v0.14 crosswalk remains inherited."
+    "v0.18 adds twelve original source-reviewed case notes, including one official lexical example outside numbered navigation. No new numbered reference or pointer promotion, no fresh rule-navigation check, and the historical separate v0.14 crosswalk remains inherited.",
+    "v0.19 introduces a separately scoped local fact-review checklist with byte-identical v0.18 card/pointer corpus. Its review questions and source candidates do not increment structured numbered references or constitute a complete official fact denominator."
   ],
   "items": [
     {
@@ -273,7 +274,7 @@
     "unresolved_parent_chains": 0,
     "root_groups": 12,
     "structured_reference_ids_all_matched": true,
-    "method": "case_append_rule_navigation_unchanged",
+    "method": "technical_review_carry_forward_unchanged",
     "inherited_full_navigation_snapshot": true,
     "newly_verified_exact_source_ids": 0,
     "source_response_sha256_is_baseline": true,
@@ -283,7 +284,7 @@
     "inherited_independent_metadata_count_check": true,
     "targeted_exact_reference_verification": false
   },
-  "previous_edition": "0.17.0",
+  "previous_edition": "0.18.0",
   "previous_metrics": {
     "navigation_nodes": 339,
     "cited_cards_ids": 264,
@@ -293,22 +294,19 @@
     "leaf_nodes": 266,
     "cited_leaf_ids": 246
   },
-  "previous_audit_file": "references/BERON-COVERAGE-v170.json",
+  "previous_audit_file": "references/BERON-COVERAGE-v180.json",
   "source_navigation_snapshot_checked_utc": "2026-12-26T18:19:43.882179+00:00",
   "incremental_delta": {
-    "previous_card_count": 614,
+    "previous_card_count": 626,
     "previous_audit_checked_utc": "2026-12-27T01:37:31.209961+00:00",
-    "previous_audit_sha256": "f3faf6c11dca29c7142384a441918f068b2e64792b912208c52101ae350430ab",
-    "method": "Exactly twelve source-reviewed original appended cards with unchanged numbered rule-navigation references; one official lexical example is separate from the navigation audit. No fresh rule-navigation index or full metadata count.",
+    "previous_audit_sha256": "daa569d0d5e483c724c18fdceac5e12f7ec13c4701cda88bb596e2c3c35ecd91",
+    "carry_forward_unchanged": true,
+    "technical_review_carry_unchanged": true,
+    "method": "Exact v0.18 corpus and authoritative dated navigation audit, with independently organized local review checklist. No fresh numbered source check.",
     "new_reference_ids": [],
     "promoted_pointer_ids": [],
-    "rule_navigation_append_unchanged": true,
-    "appended_case_count": 12,
-    "appended_beron_lexical_primary_count": 1,
-    "case_append_ledger_file": "references/CURATED-CASE-APPEND-v180.json",
-    "case_append_ledger_sha256": "f262f800917216aac7a0a15bcd637c4ec3f84cdfd93eb1c76847bda58d39d964",
     "previous_source_check_edition": "0.17.0",
-    "previous_audit_was_carry_forward": false
+    "previous_audit_was_carry_forward": true
   },
   "full_navigation_baseline_edition": "0.9.0",
   "separate_source_crosswalk": {

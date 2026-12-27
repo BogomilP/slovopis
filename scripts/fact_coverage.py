@@ -1,0 +1,75 @@
+"""Finite local evidence checklist, separate from publisher navigation or a complete rule ledger."""
+from pathlib import Path
+import hashlib,json,unicodedata
+from collections import Counter,defaultdict
+from functools import lru_cache
+from source_authority import source_family
+from beron_coverage import load_audit,reference_ids
+ROOT=Path(__file__).resolve().parents[1]
+CHECKS_SHA='361fbd90eaf9a44dd8b276d658e0bd99c94ac8625366cad607a21ef50ff1bab5'
+CARDS_SHA='4e9b7bfef2aa06ed0d6841d9a7095c5055e49c123eb3d07239eb4e682b16a807'
+STATES={'explicit_selected_fact':'A local original note explicitly addresses this selected scoped distinction; not every exception.',
+        'related_only':'Linked context or a related local distinction; exact question not independently resolved here.',
+        'source_checked_gap':'Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict.',
+        'uncertain':'Specific remaining question/exception needs source and context adjudication; no normative answer asserted.',
+        'external_dataset_missing':'Required official bulk resource is not bundled or established reusable; separate from individual rule coverage.'}
+FILES=('editorial-cards.json','TOPICS.json','LANGUAGE-COVERAGE.json','AUTHORITY-SOURCES.json','BERON-COVERAGE.json','BERON-SOURCE-CROSSWALK.json','FACT-REVIEW-CHECKS.json')
+def _sha(b):return hashlib.sha256(b).hexdigest()
+def make_matrix(root=ROOT):
+ root=Path(root);R=root/'references';raw={f:(R/f).read_bytes() for f in FILES};digest={f:_sha(b)for f,b in raw.items()};d={f:json.loads(b)for f,b in raw.items()};edition=(root/'VERSION').read_text(encoding='ascii').strip()
+ if edition!='0.19.0' or digest['FACT-REVIEW-CHECKS.json']!=CHECKS_SHA or digest['editorial-cards.json']!=CARDS_SHA:raise ValueError('Unreviewed fact-checklist edition or corpus; regenerate through a reviewed release.')
+ cards=d['editorial-cards.json'];byid={c['id']:c for c in cards};scope=d['LANGUAGE-COVERAGE.json'];authority=d['AUTHORITY-SOURCES.json'];audit=load_audit(root);cross=d['BERON-SOURCE-CROSSWALK.json'];checklist=d['FACT-REVIEW-CHECKS.json'];m=audit['metrics']
+ if len(cards)!=len(byid) or len(cards)!=626 or authority['corpus_sha256']!=CARDS_SHA or authority['counts']['cards']!=626 or scope['edition']!=edition or audit['edition']!=edition or checklist['baseline_edition']!='0.18.0':raise ValueError('Coverage inputs are stale')
+ sc=defaultdict(list)
+ for key,g in scope['groups'].items():
+  for ident in g['card_ids']:
+   if ident not in byid:raise ValueError('Invalid scope card ID')
+   sc[ident].append(key)
+ inventory=[{'kind':'original_note','id':c['id'],'title_bg':c['title'],'scopes':sc[c['id']],'source_family':source_family(c['url']),'primary_url':c['url'],'supporting_urls':c.get('supporting_urls',[]),'descriptive_scope':'descriptive' in c.get('authority','').lower(),'numbered_beron_reference_ids':sorted(reference_ids([c])),'evidence_depth':'independent_note_not_full_source'}for c in cards]
+ if {x['id']for x in inventory if not x['scopes']}!={'preface','citation','home'} or any(x['source_family']=='unclassified'for x in inventory):raise ValueError('Scope inventory differs')
+ roots={x['root_id']:x for x in audit['items']};bridge=[x for x in cross['rows']if x['status']!='new_note'];structured=reference_ids(cards)|reference_ids(d['TOPICS.json']);bridge_ids={x['source_id']for x in bridge}
+ if len(structured)!=m['cited_cards_or_topics_ids'] or len(bridge_ids)!=20 or bridge_ids&structured:raise ValueError('Bridge/citation inventory differs')
+ bridge_by=Counter(max(k for k in roots if k<=i)for i in bridge_ids);navigation=[]
+ for rid,x in roots.items():
+  missing_terminal=x['leaf_nodes']-x['cited_leaf_ids'];missing_nav=x['navigation_nodes']-x['cited_cards_or_topics_ids'];missing_content=x['content_nodes']-x['cited_content_ids']
+  if bridge_by[rid]!=missing_terminal:raise ValueError('Bridge counts do not account for terminal deficit in the inherited root intervals')
+  navigation.append({'root_id':rid,'source_url':x['source_url'],'label_bg':x['label_bg'],'label_en':x['label_en'],'observed_navigation':x['navigation_nodes'],'structured_navigation':x['cited_cards_or_topics_ids'],'observed_content':x['content_nodes'],'structured_content':x['cited_content_ids'],'observed_terminal':x['leaf_nodes'],'structured_terminal':x['cited_leaf_ids'],'bridge_only_terminal':bridge_by[rid],'uncited_navigation':missing_nav,'uncited_content':missing_content,'uncited_nonterminal_navigation':missing_nav-missing_terminal,'uncited_navigation_only':missing_nav-missing_content,'bridge_only_source_ids':sorted(i for i in bridge_ids if max(k for k in roots if k<=i)==rid)})
+ themes=[];seen=set();counts=Counter();themeids=set()
+ for theme in checklist['themes']:
+  if theme['id'] in themeids or theme['scope'] not in scope['groups']:raise ValueError('Duplicate or invalid review theme')
+  themeids.add(theme['id']);checks=[]
+  for c in theme['checks']:
+   state=c['status'];ids=c['card_ids'];additional=c['additional_source_urls'];i=c['id']
+   if i in seen or state not in STATES or not c['question_bg'].strip() or len(set(ids))!=len(ids) or not set(ids)<=byid.keys() or (state in ('explicit_selected_fact','related_only','source_checked_gap') and not ids) or (state=='source_checked_gap' and not additional) or any(source_family(u)=='unclassified'for u in additional):raise ValueError('Malformed or unsupported review check: '+i)
+   seen.add(i);counts[state]+=1
+   refs=list(dict.fromkeys(u for ident in ids for u in [byid[ident]['url'],*byid[ident].get('supporting_urls',[])]))
+   checks.append({'kind':'review_check','theme_id':theme['id'],'scope':theme['scope'],**c,'local_note_source_urls':refs,'depth_notice':STATES[state]})
+  themes.append({'kind':'review_theme','id':theme['id'],'scope':theme['scope'],'title_bg':theme['title_bg'],'checks':checks,'check_statuses':dict(Counter(c['status']for c in checks))})
+ expected={'explicit_selected_fact':65,'related_only':5,'source_checked_gap':10,'uncertain':19,'external_dataset_missing':3}
+ if len(themes)!=34 or dict(counts)!=expected or len(seen)!=102:raise ValueError('Unreviewed checklist state inventory')
+ return {'schema_version':1,'edition':edition,'baseline_edition':'0.18.0','reviewed_date':checklist['reviewed_date'],'status':checklist['status'],'method':checklist['method'],'official_factual_completeness_measured':False,'official_total_fact_denominator':None,'automatic_edit_authorized':False,'normative_correctness_assessed':False,'requires_context_verification':True,'new_numbered_navigation_source_check':False,'input_sha256':digest,'status_definitions':STATES,'counts':{'original_notes':len(cards),'scoped_notes':sum(bool(x['scopes'])for x in inventory),'orientation_notes':sum(not x['scopes']for x in inventory),'descriptive_notes':authority['counts']['cards_marked_descriptive'],'topics':len(d['TOPICS.json']),'themes':len(themes),'review_checks':len(seen),'check_statuses':expected,'structured_source_occurrences':authority['counts']['structured_main_and_supporting_occurrences'],'distinct_structured_source_urls':authority['counts']['distinct_structured_urls']},'navigation_summary':{'source':audit['source'],'full_navigation_baseline_utc':audit['source_navigation_snapshot_checked_utc'],'last_targeted_numbered_check_utc':audit['checked_utc'],'last_targeted_numbered_check_edition':'0.17.0','last_independent_metadata_count_edition':'0.14.0','observed_navigation':m['navigation_nodes'],'structured_navigation':m['cited_cards_or_topics_ids'],'observed_content':m['content_nodes'],'structured_content':m['cited_content_ids'],'observed_terminal':m['leaf_nodes'],'structured_terminal':m['cited_leaf_ids'],'bridge_only_terminal':len(bridge_ids),'uncited_navigation':m['navigation_nodes']-m['cited_cards_or_topics_ids'],'uncited_nonterminal_navigation':sum(x['uncited_nonterminal_navigation']for x in navigation),'uncited_content':m['content_nodes']-m['cited_content_ids'],'uncited_navigation_only':sum(x['uncited_navigation_only']for x in navigation),'terminal_structured_or_bridge':m['cited_leaf_ids']+len(bridge_ids),'interpretation':'Dated publisher navigation observations and existing locally reviewed bridges. All observed terminal destinations have a structured locator or selective bridge, but neither a locator nor a bridge establishes complete individual rule facts or exceptions.'},'official_data_offline':audit['official_data_offline'],'navigation_roots':navigation,'authority_families':authority['families'],'themes':themes,'inventory':inventory,'limitations':['The checklist counts named local review questions, not all official rule atoms or a percent of Bulgarian-language knowledge. A topic can contain multiple rules, exceptions, and productive lexical instances.','Source-checked gaps point to individually reviewed authoritative pages, not complete editorial text; they are not yet canonical independently authored notes.','Related and uncertain entries do not warrant corrections. The current reference cannot establish correctness from a match, source label, or absence.','No whole official dictionary, pronunciation archive, editorial body, official full rule inventory or unlicensed dataset is reconstructed. The actual complete authoritative fact denominator is unknown.']}
+def validate_matrix(matrix,root=ROOT):
+ if matrix!=make_matrix(root):raise ValueError('Fact-coverage matrix differs from the exact reviewed inputs')
+ return matrix
+@lru_cache(maxsize=1)
+def load_matrix():return validate_matrix(json.loads((ROOT/'references/FACT-COVERAGE.json').read_bytes()))
+def _norm(x):return unicodedata.normalize('NFC',x).casefold().strip().rstrip('/')
+def lookup(query=''):
+ if not isinstance(query,str) or len(query)>512 or '\x00' in query:raise ValueError('query must be UTF-8 of at most 512 characters')
+ try:query.encode('utf-8')
+ except UnicodeError:raise ValueError('query contains invalid Unicode')
+ x=load_matrix();q=_norm(query);themes=x['themes'];inventory=x['inventory'];checks=[c for t in themes for c in t['checks']]
+ meta={k:v for k,v in x.items()if k not in ('themes','inventory','navigation_roots','authority_families')}
+ if not q or q=='themes':items=themes;kind='themes'
+ elif q=='inventory':items=inventory;kind='inventory'
+ elif q=='navigation':items=x['navigation_roots'];kind='navigation'
+ elif q=='gaps':items=[c for c in checks if c['status']!='explicit_selected_fact'];kind='gaps'
+ elif q.startswith('status:'):items=[c for c in checks if c['status']==q[7:]];kind='status'
+ elif q.startswith('scope:'):items=[t for t in themes if t['scope']==q[6:]];kind='scope'
+ elif any(q==_norm(c['id']) for c in inventory):items=[c for c in inventory if q==_norm(c['id'])];kind='exact_card'
+ elif any(q==_norm(t['id']) for t in themes):items=[t for t in themes if q==_norm(t['id'])];kind='exact_theme'
+ elif any(q==_norm(c['id']) for c in checks):items=[c for c in checks if q==_norm(c['id'])];kind='exact_check'
+ elif q.startswith('https://'):
+  items=[c for c in checks if any(q==_norm(u)for u in c['local_note_source_urls']+c['additional_source_urls'])];items.extend(c for c in inventory if any(q==_norm(u)for u in [c['primary_url'],*c['supporting_urls']]));kind='exact_source'
+ else:items=[t for t in themes if q in _norm(t['title_bg']) or any(q in _norm(c['question_bg'])for c in t['checks'])];kind='literal_theme_or_question'
+ return {'query':query,'selection':kind,'results':items,'metadata_scope':'Finite local evidence/audit metadata; not proof of full rule coverage.',**meta}

@@ -14,9 +14,11 @@ class V180Audit(unittest.TestCase):
  def clone(self,d):
   b=Path(d);rr=b/'references';rr.mkdir();shutil.copyfile(ROOT/'VERSION',b/'VERSION')
   for p in [*R.glob('BERON-*.json'),R/'editorial-cards.json',R/'TOPICS.json',R/'CORRECTION-EPOCH-v170.json',R/LEDGER]:shutil.copyfile(p,rr/p.name)
+  (b/'VERSION').write_text('0.18.0\n',encoding='ascii');shutil.copyfile(rr/'BERON-COVERAGE-v180.json',rr/'BERON-COVERAGE.json')
   return b
  def test_latest_archive_lineage_unchanged_rule_navigation(self):
-  r=load_audit();self.assertEqual(r['edition'],'0.18.0');self.assertEqual(r['metrics'],METRICS);self.assertEqual(r['original_card_count'],626)
+  with tempfile.TemporaryDirectory() as d:r=load_audit(self.clone(d))
+  self.assertEqual(r['edition'],'0.18.0');self.assertEqual(r['metrics'],METRICS);self.assertEqual(r['original_card_count'],626)
   self.assertEqual(sha((R/'BERON-COVERAGE-v170.json').read_bytes()),OLD_AUDIT);old=load(R/'BERON-COVERAGE-v170.json');self.assertEqual(r['checked_utc'],old['checked_utc']);self.assertEqual(r['metrics'],old['metrics'])
   d=r['incremental_delta'];self.assertTrue(d['rule_navigation_append_unchanged']);self.assertEqual(d['appended_case_count'],12);self.assertEqual(d['appended_beron_lexical_primary_count'],1);self.assertEqual(d['new_reference_ids'],[]);self.assertEqual(d['promoted_pointer_ids'],[]);self.assertEqual(d['previous_source_check_edition'],'0.17.0');self.assertFalse(d['previous_audit_was_carry_forward'])
   v=r['navigation_snapshot_validation'];self.assertTrue(v['no_fresh_source_check']);self.assertFalse(v['targeted_exact_reference_verification']);self.assertFalse(v['independent_metadata_count_check']);self.assertTrue(v['inherited_independent_metadata_count_check']);self.assertEqual(r['separate_source_crosswalk'],old['separate_source_crosswalk'])
@@ -50,5 +52,5 @@ class V180Audit(unittest.TestCase):
     with self.assertRaises(ValueError):load_audit(b)
  def test_html_distinguishes_lexical_source_from_nav_check(self):
   with tempfile.TemporaryDirectory()as d:
-   b=self.clone(d);run(b);html=(b/'BERON-COVERAGE.html').read_text(encoding='utf-8');self.assertEqual(html,(ROOT/'BERON-COVERAGE.html').read_text(encoding='utf-8'));self.assertIn('267/339',html);self.assertIn('12 original source-reviewed case notes',html);self.assertIn('one verified official lexical example',html);self.assertIn('no new numbered rule-navigation reference',html);self.assertIn('The separate v0.14.0 crosswalk is inherited unchanged.',html);self.assertNotIn('independent metadata observation through v0.17.0',html);self.assertNotIn('<script',html)
+   b=self.clone(d);run(b);html=(b/'BERON-COVERAGE.html').read_text(encoding='utf-8');self.assertEqual(sha(html.encode()),'7eb156f44d5b0fabd8efbe865fe8734844b1f799d5d97bc2ad6c1f86416d4b18');self.assertIn('267/339',html);self.assertIn('12 original source-reviewed case notes',html);self.assertIn('one verified official lexical example',html);self.assertIn('no new numbered rule-navigation reference',html);self.assertIn('The separate v0.14.0 crosswalk is inherited unchanged.',html);self.assertNotIn('independent metadata observation through v0.17.0',html);self.assertNotIn('<script',html)
 if __name__=='__main__':unittest.main()

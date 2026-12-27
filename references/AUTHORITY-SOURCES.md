@@ -1,4 +1,4 @@
-# Authority-first evidence policy • Slovopis v0.18.0
+# Authority-first evidence policy • Slovopis v0.19.0
 
 Use the exact original source, not a host name, popularity, a rank or the mere presence of a word. All 626 local notes have a primary pointer to a БЕРОН, IBE–BAS or the specific State Gazette source. This inventory counts 824 main/support URLs (569 distinct); 38 notes explicitly label descriptive material. These are counts of local metadata, not the number of complete official rules or a linguistic accuracy score.
 

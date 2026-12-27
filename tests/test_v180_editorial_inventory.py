@@ -13,7 +13,7 @@ def canon(x):return (json.dumps(x,ensure_ascii=False,indent=2)+'\n').encode()
 def cli(*args):return json.loads(subprocess.check_output([sys.executable,'-B',str(ROOT/'scripts/bgref.py'),*args],encoding='utf-8'))
 class EditorialV180(unittest.TestCase):
  def test_exact_append_and_source_census(self):
-  old=historical_v170();cards=load(R/'editorial-cards.json');review=load(R/'V180-EDITORIAL-REVIEW.json');registry=load(R/'AUTHORITY-SOURCES.json');byid={c['id']:c for c in cards};ids={x['id'] for x in cards[614:]}
+  old=historical_v170();cards=load(R/'editorial-cards.json');review=load(R/'V180-EDITORIAL-REVIEW.json');registry=load(R/'AUTHORITY-SOURCES-v180.json');byid={c['id']:c for c in cards};ids={x['id'] for x in cards[614:]}
   self.assertEqual(len(cards),len(byid));self.assertEqual(len(cards),626);self.assertEqual(cards[:614],old)
   self.assertEqual(sha(canon(cards)),'4e9b7bfef2aa06ed0d6841d9a7095c5055e49c123eb3d07239eb4e682b16a807')
   self.assertEqual(registry['counts'],{'cards':626,'structured_main_and_supporting_occurrences':824,'distinct_structured_urls':569,'cards_marked_descriptive':38});self.assertEqual(sha((R/'AUTHORITY-SOURCES-v170.json').read_bytes()),'49fe2468b7a570b0cf376da48ee3e184d469a5e1f6e5b591dace615d2c0a13ea')

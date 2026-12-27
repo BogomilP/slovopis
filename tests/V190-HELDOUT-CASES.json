@@ -1,0 +1,375 @@
+{
+  "edition": "0.19.0",
+  "status": "Blind source-targeted fixture. 18 headline-eligible positives; source-close v190-09 separately diagnostic; v190-16 excluded before retrieval due invalidly narrow label; 4 unrelated and 4 ambiguous. Precise supporting URLs corrected for v190-03 and v190-07 without changing questions or targets.",
+  "cases": [
+    {
+      "id": "v190-01",
+      "category": "positive",
+      "query": "В текста „Вратата се заключва всяка вечер“ искам да е ясно, че пазачът я заключва, а не че тя има автоматичен механизъм. Самата малка дума се означава ли, че вратата извършва действието сама?",
+      "expect": [
+        "gram-v050-se-functions"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/rbe/%D1%81%D0%B5"
+      ],
+      "source_reason": "Distinguishes the passive function of се from reflexive or self-directed action.",
+      "headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v190-02",
+      "category": "positive",
+      "query": "A Bulgarian character says „Ще си попея, докато чакам.“ There is nothing being possessed. Is си nevertheless appropriate here, or should an editor remove it?",
+      "expect": [
+        "gram-v050-si-benefactive"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/rbe/%D1%81%D0%B8"
+      ],
+      "source_reason": "No-edit control recognizing a nonpossessive use of си associated with action for oneself.",
+      "headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v190-03",
+      "category": "positive",
+      "query": "В стилизирано посвещение пиша „Нека всекиму бъде даден шанс.“ Думата всекиму ми звучи старинно. Трябва ли задължително да я заменя с „на всеки“, ако искам книжовен, но нарочно тържествен език?",
+      "expect": [
+        "gram-v050-optional-universal-oblique"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2269"
+      ],
+      "source_reason": "No-edit control for the optional dative form всекиму, rather than the direct-object variation всеки/всекиго.",
+      "headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v190-04",
+      "category": "positive",
+      "query": "В прогнозата пиша „Водните запаси намалят през всеки сух сезон“. Не давам команда и не говоря за единично завършено събитие. Коя форма на глагола подхожда на редовно повтарящия се процес?",
+      "expect": [
+        "gram-v110-imperfective-yavam"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/namalyam-i-otsenyam-vmesto-namalyavam-i-otsenyavam/"
+      ],
+      "source_reason": "Selects the standard imperfective form намаляват for a recurring process.",
+      "headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v190-05",
+      "category": "positive",
+      "query": "В тясна колона програмата раздели „аквариум“ като аквар-иум. Може ли при пренасянето да оставя и и у заедно в началото на следващия ред, или трябва да избера друга граница?",
+      "expect": [
+        "orth-v070-break-neighbor-vowels"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/1754"
+      ],
+      "source_reason": "A concrete word-level layout issue testing adjacent-vowel placement rather than an abstract question about the rule.",
+      "headline_eligible": true,
+      "group": "orthography"
+    },
+    {
+      "id": "v190-06",
+      "category": "positive",
+      "query": "My Bulgarian archive index gives an approximate acquisition period as „м. ноември“, since the exact day and year are not recorded in that particular field. Is the abbreviation м. allowable immediately before the month’s name without a preceding numeral?",
+      "expect": [
+        "orth-v070-abbrev-number-context"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/1874"
+      ],
+      "source_reason": "Tests the specific exception allowing the abbreviation for month before a named month, rather than the usual numeral-based abbreviation.",
+      "headline_eligible": true,
+      "group": "orthography"
+    },
+    {
+      "id": "v190-07",
+      "category": "positive",
+      "query": "В програма на детски фестивал описвам работата на човек, който е едновременно писател и илюстратор. Озаглавих заниманието „писателско-илюстраторска работилница“. Може ли дефисът да остане, след като названието изразява две равноправни дейности?",
+      "expect": [
+        "comp-v080-derived-adjective-hyphen"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/1533"
+      ],
+      "source_reason": "Tests the retention rather than removal of the hyphen when both components retain equal status in the derived adjective.",
+      "headline_eligible": true,
+      "group": "compounds"
+    },
+    {
+      "id": "v190-08",
+      "category": "positive",
+      "query": "В съботния дневник искам с една дума да кажа, че поправката е направена в четвъртък, без да се уточнява допълнително коя дата е. Подходящо ли е онзиден и съществува ли отделната форма за различен смисъл?",
+      "expect": [
+        "comp-v080-other-day"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/1090"
+      ],
+      "source_reason": "Tests the fused adverb for an exact relative day rather than contextually anchored reference to another day.",
+      "headline_eligible": true,
+      "group": "compounds"
+    },
+    {
+      "id": "v190-09",
+      "category": "source_close_diagnostic",
+      "query": "В официално описание на кучешки приют пише „Приютът се грижи за три добермана.“ Колега предлага главна буква, защото названието на породата произлиза от фамилия. Тук не споменаваме самия човек. Нужна ли е промяната?",
+      "expect": [
+        "cap-v070-product-instance"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/1070"
+      ],
+      "source_reason": "Tests the common-noun status of actual representatives of an animal breed derived from a proper name, rather than the familiar product-brand examples.",
+      "headline_eligible": false,
+      "group": "capitalization"
+    },
+    {
+      "id": "v190-10",
+      "category": "positive",
+      "query": "В музейния архив условно означавам действително писмо на Пейо Яворов като „Пейо-Яворово писмо“. Искат да заменя главната буква след дефиса с малка. Кое е основанието да запазя или променя този правопис?",
+      "expect": [
+        "cap-v070-compound-possessive"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/951"
+      ],
+      "source_reason": "No-edit control for a genuine possessive adjective formed from two personal-name bases.",
+      "headline_eligible": true,
+      "group": "capitalization"
+    },
+    {
+      "id": "v190-11",
+      "category": "positive",
+      "query": "Редактирам уебстраница на университетска библиотека. Това не е обозначение на официална специалност: „Студентите по Археология могат да заемат каталога.“ Думата в средата на изречението трябва ли да остане с главна буква заради университетския контекст?",
+      "expect": [
+        "cap-v090-field-degree-context"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/1036"
+      ],
+      "source_reason": "Focuses on an ordinary academic-subject name rather than a quoted officially designated specialization.",
+      "headline_eligible": true,
+      "group": "capitalization"
+    },
+    {
+      "id": "v190-12",
+      "category": "positive",
+      "query": "В концертната програма едно произведение носи точното заглавие „Менует в зелено“. По-надолу пише, че в средата на друго произведение има менует. Има ли основание двете срещания да останат с различни начални букви?",
+      "expect": [
+        "cap-v090-music-terms"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/1004"
+      ],
+      "source_reason": "No-edit minimal pair distinguishing an artistic title from a common musical-form term.",
+      "headline_eligible": true,
+      "group": "capitalization"
+    },
+    {
+      "id": "v190-13",
+      "category": "positive",
+      "query": "На малка музейна табелка искам да напиша на един ред „Материал бронз“. Няма колони, различен шрифт или отделни редове. С какъв знак е най-ясно да отделя надписа на полето от неговата стойност?",
+      "expect": [
+        "punct-v080-colon-credit-layout"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/2337"
+      ],
+      "source_reason": "Tests the inline label-value relationship rather than the exception for graphically separated credits.",
+      "headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v190-14",
+      "category": "positive",
+      "query": "Съставих изречението „Куполът (частично възстановен) се вижда от моста.“ Колегата добави запетая след скобата. Ако махна целия текст в скобите, остава нормално изречение. Нужно ли е допълнителното препинание?",
+      "expect": [
+        "punct-v080-parenthesis-external-comma"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/2447"
+      ],
+      "source_reason": "Tests the case where the main sentence has no comma requirement; parentheses alone do not introduce a boundary.",
+      "headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v190-15",
+      "category": "positive",
+      "query": "В инструкция за плаване стои „Запазете дистанция поне една морска миля 1852 метра“. Двете стойности обозначават едно и също разстояние, не две отделни изисквания. Мога ли да обособя второто означение със скоби?",
+      "expect": [
+        "punct-v080-parenthesis-equivalent"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/2447"
+      ],
+      "source_reason": "Tests equivalent measurement expressions as an alternative notation, rather than a parenthetical translation or separate listed objects.",
+      "headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v190-16",
+      "category": "excluded_label",
+      "query": "За театрален текст подготвям указание, че героят трябва да изрече само първите звукове на думата проклятие. В пробния текст съм отбелязал „прокл****“. Могат ли звездичките да показват съзнателно пропуснатите букви, без да са препратка към бележка?",
+      "expect": [
+        "punct-v110-star-masked-text"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/3063"
+      ],
+      "source_reason": "Tests representational omission of letters in an unfinished spoken word, rather than masking digits of a code.",
+      "headline_eligible": false,
+      "group": "punctuation"
+    },
+    {
+      "id": "v190-17",
+      "category": "positive",
+      "query": "По телефона предлагам на клиент да направи резервация утре и казвам „Ако ви се отдаде възможност, обадете се.“ Тук не говоря за талант и нищо не посвещавам на клиента. Грешно ли е отдаде вместо удаде?",
+      "expect": [
+        "usage-v090-udava-otdava"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/341/"
+      ],
+      "source_reason": "No-edit control for acceptable variation in the opportunity sense, not merely the better-known ability sense.",
+      "headline_eligible": true,
+      "group": "usage"
+    },
+    {
+      "id": "v190-18",
+      "category": "positive",
+      "query": "Художникът покрива платното с втори непрозрачен слой боя върху вече изсъхналия първи слой. Допустимо ли е „препокрива платното“, или глаголът трябва да бъде припокрива, защото покриването става на две стъпки?",
+      "expect": [
+        "usage-v160-overlap-cover"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1077"
+      ],
+      "source_reason": "Tests the literal second covering sense of препокривам, in contrast with prior examples focused on overlapping content.",
+      "headline_eligible": true,
+      "group": "usage"
+    },
+    {
+      "id": "v190-19",
+      "category": "positive",
+      "query": "В изложба на исторически костюми искам да обознача материала в бродерията и съм добавил учебно ударение за посетителите: „сарма̀“. Думата означава метална декоративна нишка, не храна. Как трябва да се изпише и произнесе?",
+      "expect": [
+        "usage-v130-sarma-thread"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/sarma-ili-sarma-vsashtnost-i-dvete/"
+      ],
+      "source_reason": "Tests the independently meaningful stress distinction and spelling for the decorative material, rather than a two-context comparison of similarly spelled nouns.",
+      "headline_eligible": true,
+      "group": "usage"
+    },
+    {
+      "id": "v190-20",
+      "category": "positive",
+      "query": "За надпис на скулптура използвах „неизлечим белег върху метала“. Имам предвид резка, която не може да бъде премахната с полиране, не болест или рана. Коя от близките думи предава точно това значение?",
+      "expect": [
+        "usage-v090-incurable-indelible"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/za-neizletchimite-sledi/"
+      ],
+      "source_reason": "The physical surface mark calls for a word meaning impossible to erase, not impossible to cure.",
+      "headline_eligible": true,
+      "group": "usage"
+    },
+    {
+      "id": "v190-21",
+      "category": "ambiguous",
+      "query": "Колега подчерта си в ръкописа и ми каза, че трябвало да пиша му. Не помня самото изречение. Как да реша кое местоимение е правилно?",
+      "expect": [],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/toy-se-obadi-na-zhena-mu/",
+        "https://ibl.bas.bg/rbe/%D1%81%D0%B8"
+      ],
+      "source_reason": "The sentence, referent and function of the clitic are unavailable. A context-dependent explanation is possible, but no unique correction is justified.",
+      "headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v190-22",
+      "category": "ambiguous",
+      "query": "I have the words алегро from an old Bulgarian typescript, without the surrounding text. The initial letter is unclear. Can I establish whether it was meant to be upper or lower case?",
+      "expect": [],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/1004"
+      ],
+      "source_reason": "It could be a common term, part of a title, or sentence-initial; capitalization cannot be recovered uniquely.",
+      "headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v190-23",
+      "category": "ambiguous",
+      "query": "В края на един откъс има затваряща скоба и после празно място. Нужна ли е запетая точно там? Нямам останалата част от изречението.",
+      "expect": [],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/2447"
+      ],
+      "source_reason": "The grammar of the surrounding sentence determines whether a comma is required; the bracket alone provides insufficient evidence.",
+      "headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v190-24",
+      "category": "ambiguous",
+      "query": "В превода трябва да избера мигрант, имигрант или емигрант. Редакторът не ми е дал нито държавата, нито гледната точка на автора. Може ли все пак да избера най-точното специализирано название?",
+      "expect": [],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/migrant-emigrant-ili-imigrant/"
+      ],
+      "source_reason": "The perspective of departure or arrival is absent. The generic word may be possible, but a specific directional term is not uniquely warranted.",
+      "headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v190-25",
+      "category": "unrelated",
+      "query": "Как мога да разбера дали въздухът в затворена оранжерия се охлажда достатъчно през нощта?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Horticultural environmental monitoring, with no linguistic request.",
+      "headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v190-26",
+      "category": "unrelated",
+      "query": "Why does a ceramic mug feel warmer than a steel mug after I fill both with the same hot liquid?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Physical heat-transfer question, outside the language reference.",
+      "headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v190-27",
+      "category": "unrelated",
+      "query": "Какво трябва да измеря, за да определя дали рафтът в гардероба се е огънал прекалено много?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Furniture inspection question unrelated to grammar or writing.",
+      "headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v190-28",
+      "category": "unrelated",
+      "query": "Can I estimate the amount of water entering a rain barrel from a roof’s area and the rainfall in millimetres?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Practical geometry and rainfall-volume calculation, not linguistic formatting advice.",
+      "headline_eligible": true,
+      "group": null
+    }
+  ]
+}

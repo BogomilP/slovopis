@@ -111,8 +111,8 @@ def coverage(query=''):
 def main():
  if hasattr(sys.stdout,'reconfigure'):sys.stdout.reconfigure(encoding='utf-8')
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--semantic-pack',help='Optional explicit absolute local pack; only used for ask');p.add_argument('--semantic-strategy',choices=['supplement','fused'],default='fused');sub=p.add_subparsers(dest='cmd',required=True)
- for m in ['word','forms','rules','docs','section','topics','coverage','ask','meaning',*OPERATIONS]:
-  sp=sub.add_parser(m);sp.add_argument('query',nargs='?' if m in ('rules','docs','topics','coverage') else None,default='')
+ for m in ['word','forms','rules','docs','section','topics','coverage','fact-coverage','ask','meaning',*OPERATIONS]:
+  sp=sub.add_parser(m);sp.add_argument('query',nargs='?' if m in ('rules','docs','topics','coverage','fact-coverage') else None,default='')
   if m=='ask':
    sp.add_argument('--scope',choices=SCOPE_GROUPS,help='Optional explicit local card group; omit to search all cards and online topic pointers.')
    sp.add_argument('--ranking',choices=RANKING_MODES,help='Explicit alternate fielded deterministic lookup; classic/default keeps existing ranking and configured model.')
@@ -136,6 +136,9 @@ def main():
   from valency import lookup as valency_lookup
   ret=valency_lookup(a.query,preposition=a.preposition,definition_contains=a.definition_contains,offset=a.offset,limit=a.limit)
  elif a.cmd=='coverage':ret=coverage(a.query)
+ elif a.cmd=='fact-coverage':
+  from fact_coverage import lookup as fact_lookup
+  ret=fact_lookup(a.query)
  elif a.cmd=='beron-coverage':
   from beron_coverage import load_audit
   ret=load_audit()
