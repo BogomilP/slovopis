@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "edition": "0.17.0",
+  "checked_utc": "2026-12-27T01:37:31.209961+00:00",
+  "status": "targeted_new_reference_only",
+  "id": 840,
+  "root_id": 818,
+  "source_url": "https://beron.mon.bg/rechnik/840",
+  "source_heading": "Едносъставни собствени имена",
+  "reference_number": "38",
+  "content_node": true,
+  "leaf_node": false,
+  "verified_link_chain": [
+    "https://beron.mon.bg/rechnik/818",
+    "https://beron.mon.bg/rechnik/821",
+    "https://beron.mon.bg/rechnik/840"
+  ],
+  "verification": "Followed the ordinary official navigation links to the exact target; a numbered substantive section and subordinate linked topics establish content-bearing and nonleaf status. Source checked again after the prior v0.16 snapshot; no independent full-navigation counting or downloaded source bodies. The independently composed dialogue note uses this general proper-name rule with /3520."
+}

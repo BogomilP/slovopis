@@ -55,6 +55,9 @@ def run(root=ROOT):
             added=report['incremental_delta']['appended_ibl_card_count']
             actual_check=report["incremental_delta"]["previous_source_check_edition"]
             detail=f'Full v{full} navigation baseline from {base_date}; exact cumulative source checks and independent metadata observation through v{actual_check}, carried forward unchanged. v{report["edition"]} adds {added} IBL-only consultation cards; no new БЕРОН source check, metadata count check, citation IDs, pointer promotions or enumeration. The separate v{actual_check} crosswalk is inherited unchanged. This is citation breadth, not a live check or reproduction of БЕРОН.'
+        if report['incremental_delta'].get('corrected_corpus_epoch') is True:
+            html=html.replace('Проверено спрямо публичната навигация на официалния източник на','Последна целева проверка на новата официална препратка:')
+            detail=f'Full v{full} navigation baseline from {base_date}; v{previous} historical corpus is recovered byte-for-byte before validating its audit. v{report["edition"]} has two reviewed editorial corrections, fourteen original added notes and one newly cited exact nonterminal reference (/840), individually checked. There is no new independent full-navigation count, no new terminal citation or pointer promotion. The separate v0.14.0 crosswalk is inherited unchanged. This is citation breadth, not a live check or reproduction of БЕРОН.'
         html=html.replace(original,e(detail))
     (Path(root)/'BERON-COVERAGE.html').write_text(html,encoding='utf-8')
 

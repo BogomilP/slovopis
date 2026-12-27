@@ -37,11 +37,14 @@
     "title": "Реплика и глагол за говорене",
     "group": "Диалог / т. 131.3.1–2",
     "en": "A speech tag is not a new sentence",
-    "body": "Преди пояснение към реплика не слагай точка на мястото на паузата. Запази ?, ! или многоточие, ако репликата го изисква. Пояснението започва с малка буква след тирето.",
-    "example": "– Остър е – каза Лора.\n– Откъде знаеш? – попита Дани.",
+    "body": "Преди пояснение към реплика не слагай точка на мястото на паузата. Запази ?, ! или многоточие, ако репликата го изисква. Ако пояснението продължава синтаксиса на репликата, не добавяй главна буква само заради тирето: обикновеният глагол започва с малка буква. Запази обаче началната главна буква на собствено име, когато то е първата дума на пояснението. Отделно авторово изречение следва собственото си начално изписване.",
+    "example": "– Остър е – каза Лора.\n– Откъде знаеш? – попита Дани.\n– Кога ще тръгнем? – Мария попита.\n– Кога ще тръгнем? – попита Мария.",
     "url": "https://beron.mon.bg/rechnik/3520",
-    "tags": "dialog speech tag punctuation пряка реч авторови думи въпрос",
-    "authority": "original editorial note; cited reference is online, not copied"
+    "tags": "dialog speech tag punctuation пряка реч авторови думи въпрос главна малка буква собствено име proper name capitalization reporting phrase",
+    "authority": "Original reviewed correction; synthesis of official direct-speech §§131.3.2–4 and general proper-name orthography §38, not a separately codified exception or a sentence verdict.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/840"
+    ]
   },
   {
     "id": "interrupt",
@@ -5854,12 +5857,15 @@
     "title": "Кой член се пише при пряко обръщение?",
     "en": "Full definite article in masculine direct address",
     "group": "Членуване",
-    "body": "Ако прякото обръщение е членувана мъжкородова форма в единствено число, използвай пълен член. Това не е обикновено допълнение към глагола: обръщението назовава слушателя и се отделя пунктуационно. Различавай го от споменаване на човек в ролята на допълнение.",
-    "example": "Последният, затвори прозореца! / Изчаках последния пред вратата.",
-    "tags": "пълен член при обръщение пряко адресиране членувано прилагателно vocative definite article full",
+    "body": "Ако прякото обръщение е членувана мъжкородова форма в единствено число, използвай пълен член. Това не е обикновено допълнение към глагола: обръщението назовава слушателя и се отделя пунктуационно. Различавай го от споменаване на човек в ролята на допълнение. Членуваната форма може сама да назовава адресата, включително когато прилагателно, редно числително или причастие е употребено самостоятелно в ролята на съществително. Не изисквай непременно отделно съществително след нея.",
+    "example": "Последният, затвори прозореца! / Изчаках последния пред вратата. / Закъснелият, почакай на входа!",
+    "tags": "пълен член при обръщение пряко адресиране членувано прилагателно vocative definite article full субстантивирано прилагателно причастие редно номинална група substantivized adjective participle ordinal direct address",
     "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-ela-malkiyat-4/341",
     "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
-    "supporting_urls": []
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/331",
+      "https://beron.mon.bg/rechnik/300"
+    ]
   },
   {
     "id": "orth-v110-slash-abbrev",
@@ -7135,5 +7141,192 @@
     "tags": "вграден цитат дословен съгласуване авторов текст лице род число местоимение глагол смислова граматическа връзка цитиране quotation integrity agreement host sentence quotation verb person",
     "url": "https://ibl.bas.bg/pishi_pravilno/podvodni-kamani-pri-tsitirane/",
     "authority": "Independently authored practical note based on the exact IBE–BAS specialist source; original explanation and examples, not a quotation or autonomous correction."
+  },
+  {
+    "id": "gram-candidate-article-nominal-fragment",
+    "title": "Членуване в заглавие, подпис или самостоятелен именен откъс",
+    "en": "Definite article in standalone headings, signature labels and nominal fragments",
+    "group": "Членуване",
+    "body": "Главната именна група в самостоятелно заглавие или откъс може да няма свое глаголно сказуемо. Ако определеното название от мъжки род, единствено число, стои самостоятелно и не е управлявано от предлог, използвай пълен член. При предлог употреби кратък член. За означаване на подписващата група в отделен ред също е засвидетелстван пълният член; при вече установено заглавие или име с фиксирана членна форма запази точния запис; при продуктивно членувано собствено име следвай отделните правила.",
+    "example": "Денят, в който отворихме работилницата. / В деня, в който отворихме работилницата.\nЗаглавие: Градът под снега\nСамостоятелен подпис: Организационният комитет",
+    "tags": "членуване пълен кратък член откъс самостоятелна именна група заглавие лозунг подпис без сказуемо with no predicate heading nominal fragment signature title",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1978",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1041",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1280",
+      "https://beron.mon.bg/rechnik/380"
+    ]
+  },
+  {
+    "id": "gram-candidate-article-object-complement",
+    "title": "Постъпката те прави някого: членът при пояснение към допълнение",
+    "en": "Short article for object-oriented predicative complements, not subject identity",
+    "group": "Членуване",
+    "body": "След глагол като правя, който обозначава причиняване на промяна, провери към кого се отнася допълнителното название. Ако то характеризира прякото допълнение, а не подлога, при членувана мъжкородова група в единствено число е нужен кратък член. Различавай конструкция с пряко допълнение от съставно именно сказуемо с е, в което назоваването се отнася към подлога.",
+    "example": "Наградата направи Петър най-щастливия човек в залата. / Петър е най-щастливият човек в залата.",
+    "tags": "правя направи допълнение обект предикативно определение именна част съм членуване кратък пълен object complement predicative subject identity",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1961",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/331",
+      "https://beron.mon.bg/rechnik/363"
+    ]
+  },
+  {
+    "id": "gram-candidate-article-speech-writing",
+    "title": "Трябва ли пълният член да се чува при книжовен говор?",
+    "en": "Spoken variation in the full-article position differs from written spelling",
+    "group": "Членуване",
+    "body": "Правописното различие е задължително в писмената форма. При книжовно произношение там, където написаният текст изисква пълен член, може да се чуе пълна или кратка членна форма. В позиция, за която правописът изисква кратък член, книжовният изговор е с кратката форма. Не пренасяй допустимия говорен вариант в стандартен писмен текст.",
+    "example": "Писмено: Механикът пристигна. (В говор е допустимо и механика.) / Поздравих механика. (Тук книжовният изговор е само с кратък член.)",
+    "tags": "изговор произношение говор устен писмен книжовен пълен кратък член транскрипция speech spoken optional pronunciation writing definite article",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/2144",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/300"
+    ]
+  },
+  {
+    "id": "orth-candidate-preposition-before-list",
+    "title": "В или във непосредствено пред двоеточие и списък?",
+    "en": "Short or doubled preposition before a colon and vertical list",
+    "group": "Правопис",
+    "body": "Когато предлогът в или с стои пред двоеточие и след него започва списък на отделни редове, не приемай самото двоеточие за причина за удвояване. Ако началната рубрика не започва със съответния звук в/ф или с/з, използвай кратката форма при обикновено, неакцентирано изложение. При съответен начален звук прилагай общото правило; не избирай по началната буква на по-късна точка.",
+    "example": "Съхраняваме записите в:\n– архив;\n– външен диск.",
+    "tags": "двоеточие рубрики списък предлог в във с със удвояване първа точка list colon preposition doubling first item",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/udvoyavane-na-predlozite-v-i-s-4/625",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/231"
+    ]
+  },
+  {
+    "id": "orth-candidate-shared-complement-preps",
+    "title": "Във или извън, със/без: предлози с общо допълнение",
+    "en": "Doubled prepositions in coordinated alternatives sharing a complement",
+    "group": "Правопис",
+    "body": "При ред от еднородни предлози с обща следваща дума отделните предлози се открояват логически. За в и с е приложима удължената форма и в тази конструкция независимо от началния звук на общата дума, включително ако алтернативите са записани с наклонена черта. Това не означава, че всяко в или с пред съюз или знак се удвоява.",
+    "example": "Проверете дали скобата е във или под кутията. / Със/без каска (две алтернативи с общата дума каска).",
+    "tags": "удвояване логическо ударение еднородни предлози изпусната дума общо допълнение наклонена черта в със във coordinated prepositions shared complement slash ellipsis",
+    "url": "https://ibl.bas.bg/pishi_pravilno/oshte-za-vazmozhnostite-i-kolebaniyata-pri-udvoyavaneto-na-predlozite-v-i-s/",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/231"
+    ]
+  },
+  {
+    "id": "punct-candidate-percent-notation",
+    "title": "Процент: интервал в научен запис или в обикновен текст?",
+    "en": "Percent spacing in general Bulgarian prose versus SI quantity notation",
+    "group": "Типография",
+    "body": "За обичайния български текст езиковата справка на ИБЕ посочва запис на процента без интервал. В документация, която следва Международната система единици и нейния стандарт за запис на величини, разделяй числото и знака % с интервал. Двата източника имат различен обхват: провери вида на документа и приложимия стандарт, вместо механично да уеднаквяваш чужди цитати, научни данни или обща проза.",
+    "example": "Отстъпка: 18% (общ текст). / Масова част w = 18 % (запис по SI).",
+    "tags": "процент знак % интервал шпация технически научен стандарт SI BIPM общ български текст typography percent measurement notation space",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-znatsite-za-protsent-gradus-nomer-paragraf-i-dr-2/626",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification.",
+    "supporting_urls": [
+      "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf"
+    ]
+  },
+  {
+    "id": "punct-candidate-taka-che-boundary",
+    "title": "Така че или така, че: къде е границата?",
+    "en": "Comma before consequence connector versus manner adverb plus clause",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Ако така че свързва две части и обозначава последица, запетаята стои пред целия свързващ израз. Ако така назовава начина на извършване в първата част, а че въвежда следващото пояснение, границата е след така. Сравни смисъла на конструкцията, а не изписването на двете съседни думи.",
+    "example": "Подреди кабелите така, че да не пречат на прохода. / Асансьорът е спрян, така че ще използваме стълбите.",
+    "tags": "така че така, че запетая последица начин следствие сложен съюз наречие comma so that consequence manner",
+    "url": "https://ibl.bas.bg/pishi_pravilno/slutchayat-taka-tche/",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2100"
+    ]
+  },
+  {
+    "id": "punct-candidate-relative-extended-opening",
+    "title": "Къде се поставя запетаята пред разширено относително начало?",
+    "en": "Comma before the entire extended opening of a relative clause",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато действителната граница към подчиненото изречение се въвежда от съюзна дума с предлог или от по-голям израз, в който участва относително местоимение, постави запетаята пред цялата начална група. Не я мести непосредствено пред местоимението само защото то сигнализира връзката. Провери отделно изключенията с уточняваща или отрицателна дума.",
+    "example": "Видях фотографа, с когото ще работим. / Избрахме хижата, до чиято тераса води каменната пътека.",
+    "tags": "предлог относително местоимение с когото чиято до чиято начална фраза подчинено изречение запетая relative clause extended opening preposition whose",
+    "url": "https://ibl.bas.bg/pishi_pravilno/sayuzi-s-osobeni-iziskvaniya/",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/2122"
+    ]
+  },
+  {
+    "id": "comp-candidate-nevinagi-contrast",
+    "title": "Невинаги и не винаги: противопоставяне или едно наречие?",
+    "en": "Joined spelling for ordinary negative adverb, separate ne in explicit contrast",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Когато изразяваш, че нещо не се случва при всички случаи, обикновено използвай наречието невинаги като една дума. При изрично противопоставяне на винаги на друга времева рамка пиши отрицателната частица „не“ отделно. Не превръщай всички срещания в един и същ вариант без оглед на смисъла.",
+    "example": "Принтерът невинаги разпознава хартията. / Залата е отворена не винаги, а само през фестивала.",
+    "tags": "невинаги не винаги отрицание наречие слято разделно противопоставяне не а negative adverb joined separate contrast not always",
+    "url": "https://ibl.bas.bg/pishi_pravilno/nevinagi-ne-se-pishe-vinagi-slyato/",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/475"
+    ]
+  },
+  {
+    "id": "cap-candidate-initialism-block-program",
+    "title": "Кавички около съкращение на програма в блокшрифт",
+    "en": "Initialism in ordinary program name versus complete all-caps heading",
+    "group": "Главни букви и имена / Capitalization",
+    "body": "Когато съкратеното название на програма е действително инициална абревиатура, в обичаен текст остави я с главни букви без кавички, включително когато прилича на реална дума. При изцяло главнобуквено изписване на цялото название на програмата огради абревиатурата в кавички, за да остане видима границата с останалите думи, според конкретната езикова препоръка. Не преименувай нерегистрирано название и не приемай всяка дума с главни букви за абревиатура.",
+    "example": "Измислено име с инициално съкращение: Програма ОРБИТА / ПРОГРАМА „ОРБИТА“.",
+    "tags": "абревиатура програма инициално съкращение кавички блокшрифт главни букви графично program title initialism all caps quotation marks",
+    "url": "https://ibl.bas.bg/pishi_pravilno/vvihrenv-ili-vihren-v-kak-da-napishem-pravilno-imeto-na-programata/",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification.",
+    "supporting_urls": [
+      "https://beron.mon.bg/rechnik/1910"
+    ]
+  },
+  {
+    "id": "orth-candidate-imenik-imennik",
+    "title": "Именик, именник и рожденик: една или две букви н?",
+    "en": "Distinguish nameday celebrant, name register and birthday celebrant",
+    "group": "Правопис / Двойни съгласни",
+    "body": "Именик е човекът с имен ден; именник означава текст, списък или документ, в който са записани имена. Смисълът определя избора: двете думи не са правописни варианти на едно и също название. Рожденик също е с единично н.",
+    "example": "Купихме цветя на именика. / Архиварят прегледа именника преди сверяването. / Рожденикът пожела торта с ябълки.",
+    "tags": "именик именник рожденик имен ден рожден ден списък имена двойно н единично н semantic spelling name day register birthday",
+    "url": "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification."
+  },
+  {
+    "id": "gram-candidate-stareyshina-gender",
+    "title": "Старейшина и старшина: родът не е като завършека",
+    "en": "Masculine agreement and -та article for stareyshina and starshina",
+    "group": "Граматика / Род и съкращения",
+    "body": "Старейшина и старшина са съществителни от мъжки род въпреки края -а. Членувай ги със -та, а съгласуваните прилагателни и подходящите числителни за лица избирай по мъжки род. Не създавай измислени основни форми чрез премахване на финалното а.",
+    "example": "Младият старейшина посрещна гостите. / Двама старейшини поискаха думата. / Старшината подаде рапорт.",
+    "tags": "старейшина старшина мъжки род а членуване та съгласуване един двама лица historical elder masculine noun indefinite agreement article",
+    "url": "https://ibl.bas.bg/pishi_pravilno/edin-stareyshina/",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification."
+  },
+  {
+    "id": "gram-candidate-onion-article-position",
+    "title": "Кромид лук и праз лук: на коя дума стои членът?",
+    "en": "Definite article position in the fixed terms kromid luk and praz luk",
+    "group": "Членуване",
+    "body": "В устойчивите съставни названия кромид лук и праз лук постави члена на втората дума лук. Не превръщай първата съставка в членувано прилагателно; двете названия са лексикално установени. Изборът на пълен или кратък член върху лук следва синтактичната роля на съчетанието.",
+    "example": "Праз лукът омекна в тигана. / Нарежи кромид лука на ситно.",
+    "tags": "кромид лук праз лук членуване устойчиво название съставна лексикална единица втора дума лукът лука lexicalized compounds article head position",
+    "url": "https://ibl.bas.bg/pishi_pravilno/kromid-lukat-ili-kromidiyat-luk/",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification."
+  },
+  {
+    "id": "gram-candidate-razseya-otchaya",
+    "title": "Разсея и отчая: кое е правилното спрежение?",
+    "en": "First conjugation of perfective razseya and otchaya",
+    "group": "Глаголни форми",
+    "body": "Глаголите от свършен вид разсея (се) и отчая (се) следват първо спрежение: разсееш, разсеем, разсеете; отчаеш, отчаем, отчаете. Не добавяй м към основните форми, за да ги причислиш към трето спрежение. Различавай отделните несвършени глаголи разсейвам (се) и отчайвам (се), които имат собствени форми.",
+    "example": "Да се разсеем с една разходка. / Страхувам се, че ще се отчаете преди финала. / Не се отчайвайте.",
+    "tags": "разсея отчая разсеем отчаем отчаете разсееш спрежение първо свършен вид разсейвам отчайвам conjugation perfective verb endings",
+    "url": "https://ibl.bas.bg/pishi_pravilno/da-se-razseyame-za-da-ne-se-ottchayame/",
+    "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification."
   }
 ]

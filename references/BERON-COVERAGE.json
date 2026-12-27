@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "edition": "0.16.0",
-  "checked_utc": "2026-12-26T20:31:18.201497+00:00",
+  "edition": "0.17.0",
+  "checked_utc": "2026-12-27T01:37:31.209961+00:00",
   "source": "https://beron.mon.bg/rechnik/0",
   "source_response_sha256": "10f579db3c1058f6da82633a0c6b6480b0e872dffa191eca96f78084e85edce2",
-  "snapshot_note": "Exact v0.14 БЕРОН citation audit carried through unchanged v0.15 and v0.16: eighteen additional independent v0.16 cards cite only IBL language consultations/explainers. No new БЕРОН reference, enumeration, source check or metadata count check occurred; the original observation and separately validated crosswalk are inherited unchanged.",
+  "snapshot_note": "Targeted official source verification for one newly cited nonterminal /840 reference. Source navigation denominators and separate v0.14 crosswalk remain the historical audited snapshot; no new full site enumeration or complete rule extraction. Correction ledger reverses two reviewed current-note edits to verify exact prior bytes.",
   "metrics": {
     "navigation_nodes": 339,
-    "cited_cards_ids": 263,
-    "cited_cards_or_topics_ids": 266,
+    "cited_cards_ids": 264,
+    "cited_cards_or_topics_ids": 267,
     "content_nodes": 321,
-    "cited_content_ids": 262,
+    "cited_content_ids": 263,
     "leaf_nodes": 266,
     "cited_leaf_ids": 246
   },
@@ -24,12 +24,12 @@
     "cited_leaf_ids": 162
   },
   "baseline_audit_file": "references/BERON-COVERAGE-v060.json",
-  "original_card_count": 600,
+  "original_card_count": 614,
   "online_pointer_count": 31,
   "cards_with_direct_beron_main_url": 383,
   "cited_cards_and_topic_ids_unmatched": 0,
   "input_sha256": {
-    "editorial-cards.json": "337245af6173e44b29510dcd8f7d28f1f20c67389846c2639a719b4cadbae27f",
+    "editorial-cards.json": "48614ed11835f14fa7d323abbdde1da7845a54b3a17ff209c4de158d5c741883",
     "TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e"
   },
   "official_data_offline": {
@@ -164,10 +164,10 @@
     {
       "root_id": 818,
       "navigation_nodes": 62,
-      "cited_cards_ids": 48,
-      "cited_cards_or_topics_ids": 49,
+      "cited_cards_ids": 49,
+      "cited_cards_or_topics_ids": 50,
       "content_nodes": 61,
-      "cited_content_ids": 49,
+      "cited_content_ids": 50,
       "leaf_nodes": 52,
       "cited_leaf_ids": 47,
       "label_bg": "Главни и малки букви",
@@ -176,7 +176,7 @@
       "baseline_v060_cited_ids": 24,
       "cited_id_change": 25,
       "previous_cited_ids": 49,
-      "previous_delta": 0
+      "previous_delta": 1
     },
     {
       "root_id": 1213,
@@ -271,16 +271,17 @@
     "unresolved_parent_chains": 0,
     "root_groups": 12,
     "structured_reference_ids_all_matched": true,
-    "method": "non_beron_append_unchanged",
+    "method": "correction_epoch_targeted_reference",
     "inherited_full_navigation_snapshot": true,
-    "newly_verified_exact_source_ids": 0,
+    "newly_verified_exact_source_ids": 1,
     "source_response_sha256_is_baseline": true,
     "promoted_pointer_ids": 0,
-    "no_fresh_source_check": true,
+    "no_fresh_source_check": false,
     "independent_metadata_count_check": false,
-    "inherited_independent_metadata_count_check": true
+    "inherited_independent_metadata_count_check": true,
+    "targeted_exact_reference_verification": true
   },
-  "previous_edition": "0.15.0",
+  "previous_edition": "0.16.0",
   "previous_metrics": {
     "navigation_nodes": 339,
     "cited_cards_ids": 263,
@@ -290,17 +291,28 @@
     "leaf_nodes": 266,
     "cited_leaf_ids": 246
   },
-  "previous_audit_file": "references/BERON-COVERAGE-v150.json",
+  "previous_audit_file": "references/BERON-COVERAGE-v160.json",
   "source_navigation_snapshot_checked_utc": "2026-12-26T18:19:43.882179+00:00",
   "incremental_delta": {
-    "previous_card_count": 582,
+    "previous_card_count": 600,
     "previous_audit_checked_utc": "2026-12-26T20:31:18.201497+00:00",
-    "previous_audit_sha256": "7c2bf793d2e5ad61fbc446198345681eacb50bcbe67fa85682526e3d78833353",
-    "method": "Non-БЕРОН append; eighteen IBL-only consultation/explainer cards. Exact v0.15 inherited audit, original v0.14 source observation and separate crosswalk preserved; no fresh БЕРОН source check.",
-    "new_reference_ids": [],
+    "previous_audit_sha256": "feef56ccdeb335d8747751d1cbe0c38695ea6ec257ebbec6fc2392440810f8d4",
+    "method": "Exactly two reviewed historical-card corrections and fourteen source-linked appended notes; exact prior corpus reconstruction and targeted /840 source verification. No independent new topology count.",
+    "new_reference_ids": [
+      {
+        "id": 840,
+        "root_id": 818,
+        "source_url": "https://beron.mon.bg/rechnik/840",
+        "content_node": true,
+        "leaf_node": false
+      }
+    ],
     "promoted_pointer_ids": [],
-    "non_beron_append_unchanged": true,
-    "appended_ibl_card_count": 18,
+    "corrected_corpus_epoch": true,
+    "correction_ledger_file": "references/CORRECTION-EPOCH-v170.json",
+    "correction_ledger_sha256": "0b2f4c21bcd4db8fe1754643e267101577e478fb5c0167253e9b3ebb96141bf7",
+    "targeted_source_observation_file": "references/BERON-TARGETED-OBSERVATION-v170.json",
+    "targeted_source_observation_sha256": "0673aae11330deab8e0462fbb3c19c1f2bfd5fc81d5a7affbacbf826df8d0239",
     "previous_source_check_edition": "0.14.0",
     "previous_audit_was_carry_forward": true
   },

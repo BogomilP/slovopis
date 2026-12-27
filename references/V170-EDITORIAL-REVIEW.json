@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "base_edition": "0.16.0",
+  "source_review_checked": "2026-12-26",
+  "source_hierarchy": [
+    "БЕРОН official rule sections and exact IBL consultations which cite codification",
+    "IBL specialist explanations, with scope stated",
+    "BIPM SI Brochure only for technical quantity formatting; not Bulgarian normative orthography"
+  ],
+  "authority_boundary": "Independent original explanations and examples, no source text or mirror. Separate source-level context qualification; not professional language review or a proofreading verdict.",
+  "corrections": [
+    {
+      "id": "tag",
+      "why": "The old unconditional lowercase instruction could incorrectly invite changing proper names. Preserve independent capitalization and existing dialogue punctuation. Historical record remains verifiable, not rewritten.",
+      "reviewed_sources": [
+        "https://beron.mon.bg/rechnik/3520",
+        "https://beron.mon.bg/rechnik/840",
+        "https://beron.mon.bg/rechnik/2647"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "gram-v110-article-direct-address",
+      "why": "Existing factual rule already correct and includes a standalone ordinal. Clarify noun-like function explicitly, addressing research schema ambiguity without duplicating a card.",
+      "reviewed_sources": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-ela-malkiyat-4/341",
+        "https://beron.mon.bg/rechnik/331",
+        "https://beron.mon.bg/rechnik/300"
+      ],
+      "checked": "2026-12-26"
+    }
+  ],
+  "additions": [
+    {
+      "id": "gram-candidate-article-nominal-fragment",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1978",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1041",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1280",
+        "https://beron.mon.bg/rechnik/380"
+      ],
+      "nearest_stable_cards": [
+        "gram-article-proper",
+        "gram-article-nested",
+        "gram-article-short-prep"
+      ],
+      "why_new": "Existing cards address named works, actual subordinate subjects or governed/temporal groups, not this independently standing nominal phrase plus its relative modifiers and signature.",
+      "scope_caution": "Do not generalize from isolated headings to a noun governed by the preceding verb or preposition in complete prose. The standalone signature example is a narrow analogy to the exact consultation; not a new rule for all letter endings.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "gram-candidate-article-object-complement",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1961",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/331",
+        "https://beron.mon.bg/rechnik/363"
+      ],
+      "nearest_stable_cards": [
+        "article",
+        "predicate",
+        "gram-article-apposition",
+        "gram-article-copula"
+      ],
+      "why_new": "Directly handles the non-prepositional object-oriented predicative in a previously implicit general rule.",
+      "scope_caution": "Only when the construction truly describes the object; a separate predicate or differently governed construction needs its own analysis.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "gram-candidate-article-speech-writing",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/2144",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/300"
+      ],
+      "nearest_stable_cards": [
+        "article",
+        "gram-article-hard",
+        "gram-article-soft"
+      ],
+      "why_new": "Existing article notes are written grammar; the asymmetry in standard spoken realization was unrepresented.",
+      "scope_caution": "Do not standardize an intentional phonetic transcription, quotation, dialect or literary speech rendering solely from this rule. The tool does not recognize audio or analyze recordings.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "orth-candidate-preposition-before-list",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/udvoyavane-na-predlozite-v-i-s-4/625",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/231"
+      ],
+      "nearest_stable_cards": [
+        "prep",
+        "orth-preposition-enlarged",
+        "layout-list-grammar"
+      ],
+      "why_new": "Exact IBL application resolves a list-level ambiguity not covered by the consecutive-token sound examples.",
+      "scope_caution": "The cited consultation expressly settles the negative first-item condition. The matching-sound and special-emphasis cases are governed by the general rule; do not infer a new exhaustive list style.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "orth-candidate-shared-complement-preps",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/oshte-za-vazmozhnostite-i-kolebaniyata-pri-udvoyavaneto-na-predlozite-v-i-s/",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/231"
+      ],
+      "nearest_stable_cards": [
+        "prep",
+        "orth-preposition-enlarged"
+      ],
+      "why_new": "The stable broad emphasis note has a shared-complement example, but does not state why the shared complement and slash notation trigger this pattern.",
+      "scope_caution": "Only parallel syntactic alternatives sharing a complement, not all adjacency or arbitrary slash use.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "punct-candidate-percent-notation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-znatsite-za-protsent-gradus-nomer-paragraf-i-dr-2/626",
+      "supporting_urls": [
+        "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf"
+      ],
+      "nearest_stable_cards": [
+        "orth-abbrev-units",
+        "punct-numeric-unit",
+        "punct-v110-number-thousands-spacing"
+      ],
+      "why_new": "The two source families explicitly prescribe different spacing in their domains. The existing measure/abbreviation notes do not resolve % in context.",
+      "scope_caution": "Do not present SI as Bulgarian grammatical authority or IBE as overriding SI publications. BIPM SI Brochure 9th ed. v4.01 June 2026 §5.4.7, PDF page index147; BIPM CC BY4.0, factual summary and original examples only.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "punct-candidate-taka-che-boundary",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/slutchayat-taka-tche/",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/2100"
+      ],
+      "nearest_stable_cards": [
+        "punct-comma-complex-conjunction"
+      ],
+      "why_new": "The general composite-conjunction note acknowledges alternative roles but lacks this common two-way semantic example.",
+      "scope_caution": "The examples deliberately differ in meaning. Ambiguous context needs explanation, not a blanket punctuation replacement.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "punct-candidate-relative-extended-opening",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/sayuzi-s-osobeni-iziskvaniya/",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/2122"
+      ],
+      "nearest_stable_cards": [
+        "punct-comma-relative-clause",
+        "gram-v050-whose-agreement"
+      ],
+      "why_new": "Existing notes identify relative clauses and agreement but do not explicitly locate comma before an extended introducing constituent.",
+      "scope_caution": "Apply only where the actual clause boundary needs separation. Not a command to insert a comma before every preposition or every relative pronoun.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "comp-candidate-nevinagi-contrast",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/nevinagi-ne-se-pishe-vinagi-slyato/",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/475"
+      ],
+      "nearest_stable_cards": [
+        "negative",
+        "comp-v130-ne-mnogo-scope"
+      ],
+      "why_new": "General negative-particle and a different lexical-adverb scope note do not cover the specific frequent spelling contrast.",
+      "scope_caution": "The separate contrast case is rare, not a universally interchangeable spelling alternative.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "cap-candidate-initialism-block-program",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/vvihrenv-ili-vihren-v-kak-da-napishem-pravilno-imeto-na-programata/",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/1910"
+      ],
+      "nearest_stable_cards": [
+        "usage-v050-initial-quotes",
+        "cap-writing-emphasis"
+      ],
+      "why_new": "An explicit 21 Dec 2026 specialist explanation of the all-caps program-label condition, not present in the generic no-quotes note.",
+      "scope_caution": "This explanation concerns program names with true initialisms; do not extend to every all-caps sign, acronym or legal naming convention.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "orth-candidate-imenik-imennik",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/",
+      "supporting_urls": [],
+      "nearest_stable_cards": [
+        "orth-double-n-adjective",
+        "orth-double-n-derived",
+        "orth-double-n-nik"
+      ],
+      "why_new": "Existing morphological notes are generic; this is a lexical contrast whose correct n count changes meaning.",
+      "scope_caution": "Use the named lexical forms; do not generalize to any similar word without checking its structure and meaning.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "gram-candidate-stareyshina-gender",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/edin-stareyshina/",
+      "supporting_urls": [],
+      "nearest_stable_cards": [
+        "gram-count-person-object",
+        "gram-agree-title"
+      ],
+      "why_new": "The named lexical exceptions are useful in historical/fantasy text and are absent from generic gender/number guidance.",
+      "scope_caution": "The rule is supported specifically for these two nouns, not for all masculine nouns ending in -а or all personal roles.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "gram-candidate-onion-article-position",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/kromid-lukat-ili-kromidiyat-luk/",
+      "supporting_urls": [],
+      "nearest_stable_cards": [
+        "gram-article-adjective",
+        "gram-v050-classifier-compound"
+      ],
+      "why_new": "Specific fixed-term inflection not captured by the normal modifier or general head agreement notes.",
+      "scope_caution": "Do not apply this fixed-pattern inflection universally to all two-component food terms or noun phrases.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    },
+    {
+      "id": "gram-candidate-razseya-otchaya",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/da-se-razseyame-za-da-ne-se-ottchayame/",
+      "supporting_urls": [],
+      "nearest_stable_cards": [
+        "gram-v130-conjugation-diagnostic",
+        "gram-verb-me"
+      ],
+      "why_new": "The existing conjugation test is generic; the exact perfective lexemes and misleading analogy are missing.",
+      "scope_caution": "Standard written forms of these named perfective verbs only. Preserve intentional dialect speech or quotations; do not extrapolate to unverified lexemes or turn legitimate imperfectives into perfectives.",
+      "review": "Original factual paraphrase and original fictional examples; exact primary URLs checked 2026-12-26."
+    }
+  ]
+}

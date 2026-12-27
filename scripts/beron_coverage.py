@@ -83,6 +83,104 @@ def load_audit(root=ROOT):
     return report
 
 
+# The v0.17 correction epoch is deliberately narrow. It anchors the exact
+# reviewed corpus and ledger; it is not a switch allowing historical edits.
+_V170_LEDGER = 'CORRECTION-EPOCH-v170.json'
+_V170_LEDGER_SHA = '0b2f4c21bcd4db8fe1754643e267101577e478fb5c0167253e9b3ebb96141bf7'
+_V170_OBSERVATION = 'BERON-TARGETED-OBSERVATION-v170.json'
+_V170_OBSERVATION_SHA = '0673aae11330deab8e0462fbb3c19c1f2bfd5fc81d5a7affbacbf826df8d0239'
+_V170_CORPUS_SHA = '48614ed11835f14fa7d323abbdde1da7845a54b3a17ff209c4de158d5c741883'
+_V160_CORPUS_SHA = '337245af6173e44b29510dcd8f7d28f1f20c67389846c2639a719b4cadbae27f'
+_V160_AUDIT_SHA = 'feef56ccdeb335d8747751d1cbe0c38695ea6ec257ebbec6fc2392440810f8d4'
+_CROSSWALK_SHA = '31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05'
+_TOPICS_SHA = '377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e'
+
+
+def _canonical(rows):
+    return (json.dumps(rows,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
+
+
+def _sha(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+
+def _pinned_json(directory, name, digest):
+    raw=(Path(directory)/name).read_bytes()
+    if _sha(raw)!=digest:
+        raise ValueError('incremental correction epoch pinned evidence checksum differs')
+    return json.loads(raw)
+
+
+def reconstruct_v160_corpus(cards, directory=ROOT/'references'):
+    """Reverse only v0.17's two exact reviewed records to recover v0.16 bytes.
+
+    This is also used during recursion when a subsequent append release
+    presents its exact 614-record v0.17 prefix. No arbitrary edits or reorder
+    operation is permitted; both input and recovered canonical are pinned.
+    """
+    try:
+        if not isinstance(cards,list) or len(cards)!=614 or _sha(_canonical(cards))!=_V170_CORPUS_SHA:
+            raise ValueError('incremental correction epoch current corpus checksum differs')
+        ledger=_pinned_json(directory,_V170_LEDGER,_V170_LEDGER_SHA)
+        if (ledger['schema_version']!=1 or ledger['edition']!='0.17.0' or ledger['previous_edition']!='0.16.0'
+                or ledger['previous_card_count']!=600 or ledger['current_card_count']!=614
+                or ledger['previous_canonical_sha256']!=_V160_CORPUS_SHA or ledger['current_canonical_sha256']!=_V170_CORPUS_SHA
+                or ledger['previous_audit_sha256']!=_V160_AUDIT_SHA or ledger['target_observation_sha256']!=_V170_OBSERVATION_SHA
+                or ledger['topics_sha256']!=_TOPICS_SHA or ledger['crosswalk_sha256']!=_CROSSWALK_SHA
+                or ledger['appended_ids']!=[c['id'] for c in cards[600:]]):
+            raise ValueError('incremental correction epoch exact ledger differs')
+        ids=[c['id'] for c in cards]
+        if len(set(ids))!=len(ids) or {c['id'] for c in ledger['corrections']}!={'tag','gram-v110-article-direct-address'} or len(ledger['corrections'])!=2:
+            raise ValueError('incremental correction epoch reviewed IDs differ')
+        previous=list(cards[:600]);indices=set()
+        for entry in ledger['corrections']:
+            i=entry['original_index'];old=entry['previous_record'];new=entry['corrected_record']
+            if (type(i) is not int or not 0<=i<600 or i in indices or cards[i]!=new
+                    or old['id']!=entry['id'] or new['id']!=entry['id']
+                    or old['url']!=new['url'] or old['group']!=new['group']):
+                raise ValueError('incremental correction epoch exact old/new record differs')
+            indices.add(i);previous[i]=old
+        if _sha(_canonical(previous))!=_V160_CORPUS_SHA:
+            raise ValueError('incremental correction epoch reconstructed prior corpus differs')
+        return previous
+    except (KeyError,TypeError,OSError) as exc:
+        raise ValueError('invalid incremental correction epoch evidence') from exc
+
+
+def _validate_v170_epoch(report, old, cards, directory):
+    """Validate the single targeted metadata observation and unchanged crosswalk."""
+    delta=report['incremental_delta']
+    observation=_pinned_json(directory,_V170_OBSERVATION,_V170_OBSERVATION_SHA)
+    expected_new=[{'id':840,'root_id':818,'source_url':'https://beron.mon.bg/rechnik/840','content_node':True,'leaf_node':False}]
+    expected_verification=dict(old['navigation_snapshot_validation'],method='correction_epoch_targeted_reference',
+        newly_verified_exact_source_ids=1,promoted_pointer_ids=0,no_fresh_source_check=False,
+        independent_metadata_count_check=False,inherited_independent_metadata_count_check=True,targeted_exact_reference_verification=True)
+    crosswalk=report.get('separate_source_crosswalk')
+    if (report['previous_edition']!='0.16.0' or report['previous_audit_file']!='references/BERON-COVERAGE-v160.json'
+            or delta['previous_audit_sha256']!=_V160_AUDIT_SHA or delta['previous_card_count']!=600
+            or delta['correction_ledger_file']!='references/'+_V170_LEDGER or delta['correction_ledger_sha256']!=_V170_LEDGER_SHA
+            or delta['targeted_source_observation_file']!='references/'+_V170_OBSERVATION or delta['targeted_source_observation_sha256']!=_V170_OBSERVATION_SHA
+            or observation['schema_version']!=1 or observation['edition']!='0.17.0'
+            or observation['status']!='targeted_new_reference_only' or observation['checked_utc']!=report['checked_utc']
+            or any(observation[k]!=expected_new[0][k] for k in ('id','root_id','source_url','content_node','leaf_node'))
+            or observation['verified_link_chain']!=['https://beron.mon.bg/rechnik/818','https://beron.mon.bg/rechnik/821','https://beron.mon.bg/rechnik/840']
+            or delta['new_reference_ids']!=expected_new or delta['promoted_pointer_ids']!=[]
+            or report['navigation_snapshot_validation']!=expected_verification
+            or report['input_sha256']['editorial-cards.json']!=_V170_CORPUS_SHA or report['input_sha256']['TOPICS.json']!=_TOPICS_SHA
+            or not isinstance(crosswalk,dict) or crosswalk!=old['separate_source_crosswalk'] or crosswalk['sha256']!=_CROSSWALK_SHA
+            or _sha((directory/'BERON-SOURCE-CROSSWALK.json').read_bytes())!=_CROSSWALK_SHA
+            or any(report[k]!=old[k] for k in ('source_navigation_snapshot_checked_utc','full_navigation_baseline_edition',
+                'official_data_offline','official_publisher_reported_scale','source','baseline_0_6_0_metrics','baseline_audit_file',
+                'cards_with_direct_beron_main_url','online_pointer_count','cited_cards_and_topic_ids_unmatched'))):
+        raise ValueError('incremental correction epoch targeted evidence or lineage differs')
+    # The historical v0.14 bridge remains separately validated by recursion.
+    # The new nonterminal /840 must not inflate or promote any bridge-only ID.
+    crosswalk_record=json.loads((directory/'BERON-SOURCE-CROSSWALK.json').read_bytes())
+    if 840 in {x['source_id'] for x in crosswalk_record['rows']}:
+        raise ValueError('incremental correction epoch changed historical bridge membership')
+    return reconstruct_v160_corpus(cards,directory)
+
+
 def _validate_incremental(report, cards, topics, directory):
     """Verify exact cumulative increments and return the full baseline edition/date."""
     try:
@@ -113,6 +211,11 @@ def _validate_incremental(report, cards, topics, directory):
         carry_forward = delta.get('carry_forward_unchanged') is True
         external_append = delta.get('non_beron_append_unchanged') is True
         unchanged_check = carry_forward or external_append
+        correction_epoch = delta.get('corrected_corpus_epoch') is True
+        if (correction_epoch != (report['edition']=='0.17.0')
+                or 'corrected_corpus_epoch' in delta and not correction_epoch
+                or correction_epoch and (carry_forward or external_append)):
+            raise ValueError('invalid incremental correction epoch marker')
         append_editions = {
             '0.15.0': ('0.14.0','references/BERON-COVERAGE-v140.json',6,
                        '4f0be6c02ace83709055335a5c9a67dfc095b6c4d554fa19c48b32e5b890a5d7'),
@@ -197,11 +300,12 @@ def _validate_incremental(report, cards, topics, directory):
                        != {k:v for k,v in before.items() if k not in ('previous_delta','previous_cited_ids')}
                        for row,before in zip(groups,old['items']))):
                 raise ValueError('incremental IBL-only carry-forward metadata differs')
-        old_prefix = (json.dumps(cards[:n],ensure_ascii=False,indent=2)+'\n').encode('utf-8')
-        if (hashlib.sha256(old_prefix).hexdigest() != old['input_sha256']['editorial-cards.json']
+        previous_cards = _validate_v170_epoch(report,old,cards,directory) if correction_epoch else cards[:n]
+        old_prefix = _canonical(previous_cards)
+        if (_sha(old_prefix) != old['input_sha256']['editorial-cards.json']
             or old['input_sha256']['TOPICS.json'] != report['input_sha256']['TOPICS.json']):
             raise ValueError('incremental previous corpus checksum differs')
-        oldcards = reference_ids(cards[:n])
+        oldcards = reference_ids(previous_cards)
         oldcombined = oldcards | reference_ids(topics)
         if len(oldcombined) != old['metrics']['cited_cards_or_topics_ids'] or len(oldcards) != old['metrics']['cited_cards_ids']:
             raise ValueError('incremental baseline structured citations differ')
@@ -253,11 +357,11 @@ def _validate_incremental(report, cards, topics, directory):
         if not unchanged_check and report['checked_utc'] <= old['checked_utc']:
             raise ValueError('incremental source check date did not advance')
         crosswalk = report.get('separate_source_crosswalk')
-        if not external_append and (report['edition'] == '0.14.0' or crosswalk is not None):
+        if not external_append and not correction_epoch and (report['edition'] == '0.14.0' or crosswalk is not None):
             if verification.get('independent_metadata_count_check') is not True:
                 raise ValueError('incremental independent metadata count check missing')
             _validate_separate_crosswalk(crosswalk,report,old,ids,oldcombined,combined_ids,cards,directory)
-        baseline_edition,baseline_date = _validate_incremental(old,cards[:n],topics,directory)
+        baseline_edition,baseline_date = _validate_incremental(old,previous_cards,topics,directory)
         if (report.get('source_navigation_snapshot_checked_utc') != baseline_date
             or (old.get('incremental_delta') is not None and report.get('full_navigation_baseline_edition') != baseline_edition)
             or report.get('full_navigation_baseline_edition',baseline_edition) != baseline_edition):

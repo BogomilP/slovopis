@@ -7,6 +7,7 @@ from source_authority import source_family
 from beron_coverage import reference_ids,load_audit
 from intent import ask
 from test_mcp import Client
+from historical_corpus import canonical_v160
 R=ROOT/'references'
 IDS={
 'gram-v160-senior-article','gram-v160-implicit-number-gender','gram-v160-legal-entity-count',
@@ -18,16 +19,16 @@ def sha(data):return hashlib.sha256(data).hexdigest()
 def canon(x):return (json.dumps(x,ensure_ascii=False,indent=2)+'\n').encode()
 class V160(unittest.TestCase):
  def setUp(self):
-  self.raw=(R/'editorial-cards.json').read_bytes();self.cards=json.loads(self.raw);self.new=self.cards[582:]
+  self.raw=canonical_v160();self.cards=json.loads(self.raw);self.new=self.cards[582:]
  def test_preserve_exact_cards_and_alias_prefix(self):
   self.assertEqual(len(self.cards),600);self.assertEqual(len({c['id'] for c in self.cards}),600)
   self.assertEqual(sha(canon(self.cards[:582])),'cd4e1a605e44fdd0f498e069804b797f1d36e8752bb3d0fd6c9d7b1998f598e8')
   self.assertEqual(sha(self.raw),'337245af6173e44b29510dcd8f7d28f1f20c67389846c2639a719b4cadbae27f')
   self.assertEqual(IDS,{c['id'] for c in self.new})
   a=json.loads((R/'intent-aliases.json').read_bytes());self.assertEqual(IDS,IDS & a.keys())
-  self.assertEqual(sha(canon({k:v for k,v in a.items() if k not in IDS})),'d20cd8c1acc46a77d4664e2728b1874b24a88340264a8ea6bd88277f685c985d')
+  self.assertEqual(sha(canon({k:v for k,v in a.items() if k not in IDS and k not in {c['id']for c in json.loads((R/'editorial-cards.json').read_bytes())[600:]}})),'d20cd8c1acc46a77d4664e2728b1874b24a88340264a8ea6bd88277f685c985d')
  def test_source_inventory_and_source_dates(self):
-  audit=json.loads((R/'AUTHORITY-SOURCES.json').read_bytes())
+  audit=json.loads((R/'AUTHORITY-SOURCES-v160.json').read_bytes())
   self.assertEqual(audit['edition'],'0.16.0');self.assertEqual(audit['corpus_sha256'],sha(self.raw))
   self.assertEqual(audit['counts'],{'cards':600,'structured_main_and_supporting_occurrences':771,'distinct_structured_urls':529,'cards_marked_descriptive':37})
   rv=json.loads((R/'V160-EDITORIAL-REVIEW.json').read_bytes());index={n['id']:n for n in rv['notes']};self.assertEqual(set(index),IDS)
@@ -39,7 +40,7 @@ class V160(unittest.TestCase):
    family_counts[source_family(c['url'])]+=1
    self.assertEqual([x['url']for x in r['additional_sources']],c.get('supporting_urls',[]))
   self.assertEqual(family_counts,{'ibe_consultation':12,'ibe_explainer':6})
-  self.assertEqual(reference_ids(self.cards),reference_ids(self.cards[:582]));self.assertTrue(load_audit()['incremental_delta']['non_beron_append_unchanged'])
+  self.assertEqual(reference_ids(self.cards),reference_ids(self.cards[:582]));self.assertTrue(load_audit()['incremental_delta']['corrected_corpus_epoch']);self.assertTrue(json.loads((R/'BERON-COVERAGE-v160.json').read_bytes())['incremental_delta']['non_beron_append_unchanged'])
  def test_exact_candidates_scopes_and_mcp_source_non_verdict(self):
   c=Client();self.addCleanup(c.close);c.initialize()
   for card in self.new:

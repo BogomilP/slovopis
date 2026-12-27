@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "edition": "0.17.0",
+  "previous_edition": "0.16.0",
+  "previous_card_count": 600,
+  "current_card_count": 614,
+  "previous_canonical_sha256": "337245af6173e44b29510dcd8f7d28f1f20c67389846c2639a719b4cadbae27f",
+  "current_canonical_sha256": "48614ed11835f14fa7d323abbdde1da7845a54b3a17ff209c4de158d5c741883",
+  "previous_audit_sha256": "feef56ccdeb335d8747751d1cbe0c38695ea6ec257ebbec6fc2392440810f8d4",
+  "topics_sha256": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+  "crosswalk_sha256": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
+  "target_observation_sha256": "0673aae11330deab8e0462fbb3c19c1f2bfd5fc81d5a7affbacbf826df8d0239",
+  "candidate_ledger_sha256": "fb9fe61d090b490d590e1c0a778e5fc5cb2a0a6ccb681afed02732e8acf13180",
+  "corrections": [
+    {
+      "id": "tag",
+      "original_index": 3,
+      "previous_record": {
+        "id": "tag",
+        "title": "Реплика и глагол за говорене",
+        "group": "Диалог / т. 131.3.1–2",
+        "en": "A speech tag is not a new sentence",
+        "body": "Преди пояснение към реплика не слагай точка на мястото на паузата. Запази ?, ! или многоточие, ако репликата го изисква. Пояснението започва с малка буква след тирето.",
+        "example": "– Остър е – каза Лора.\n– Откъде знаеш? – попита Дани.",
+        "url": "https://beron.mon.bg/rechnik/3520",
+        "tags": "dialog speech tag punctuation пряка реч авторови думи въпрос",
+        "authority": "original editorial note; cited reference is online, not copied"
+      },
+      "corrected_record": {
+        "id": "tag",
+        "title": "Реплика и глагол за говорене",
+        "group": "Диалог / т. 131.3.1–2",
+        "en": "A speech tag is not a new sentence",
+        "body": "Преди пояснение към реплика не слагай точка на мястото на паузата. Запази ?, ! или многоточие, ако репликата го изисква. Ако пояснението продължава синтаксиса на репликата, не добавяй главна буква само заради тирето: обикновеният глагол започва с малка буква. Запази обаче началната главна буква на собствено име, когато то е първата дума на пояснението. Отделно авторово изречение следва собственото си начално изписване.",
+        "example": "– Остър е – каза Лора.\n– Откъде знаеш? – попита Дани.\n– Кога ще тръгнем? – Мария попита.\n– Кога ще тръгнем? – попита Мария.",
+        "url": "https://beron.mon.bg/rechnik/3520",
+        "tags": "dialog speech tag punctuation пряка реч авторови думи въпрос главна малка буква собствено име proper name capitalization reporting phrase",
+        "authority": "Original reviewed correction; synthesis of official direct-speech §§131.3.2–4 and general proper-name orthography §38, not a separately codified exception or a sentence verdict.",
+        "supporting_urls": [
+          "https://beron.mon.bg/rechnik/840"
+        ]
+      },
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/3520",
+        "https://beron.mon.bg/rechnik/840",
+        "https://beron.mon.bg/rechnik/2647"
+      ],
+      "reason": "The old unconditional lowercase instruction could incorrectly invite changing proper names. Preserve independent capitalization and existing dialogue punctuation. Historical record remains verifiable, not rewritten."
+    },
+    {
+      "id": "gram-v110-article-direct-address",
+      "original_index": 499,
+      "previous_record": {
+        "id": "gram-v110-article-direct-address",
+        "title": "Кой член се пише при пряко обръщение?",
+        "en": "Full definite article in masculine direct address",
+        "group": "Членуване",
+        "body": "Ако прякото обръщение е членувана мъжкородова форма в единствено число, използвай пълен член. Това не е обикновено допълнение към глагола: обръщението назовава слушателя и се отделя пунктуационно. Различавай го от споменаване на човек в ролята на допълнение.",
+        "example": "Последният, затвори прозореца! / Изчаках последния пред вратата.",
+        "tags": "пълен член при обръщение пряко адресиране членувано прилагателно vocative definite article full",
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-ela-malkiyat-4/341",
+        "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+        "supporting_urls": []
+      },
+      "corrected_record": {
+        "id": "gram-v110-article-direct-address",
+        "title": "Кой член се пише при пряко обръщение?",
+        "en": "Full definite article in masculine direct address",
+        "group": "Членуване",
+        "body": "Ако прякото обръщение е членувана мъжкородова форма в единствено число, използвай пълен член. Това не е обикновено допълнение към глагола: обръщението назовава слушателя и се отделя пунктуационно. Различавай го от споменаване на човек в ролята на допълнение. Членуваната форма може сама да назовава адресата, включително когато прилагателно, редно числително или причастие е употребено самостоятелно в ролята на съществително. Не изисквай непременно отделно съществително след нея.",
+        "example": "Последният, затвори прозореца! / Изчаках последния пред вратата. / Закъснелият, почакай на входа!",
+        "tags": "пълен член при обръщение пряко адресиране членувано прилагателно vocative definite article full субстантивирано прилагателно причастие редно номинална група substantivized adjective participle ordinal direct address",
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-ela-malkiyat-4/341",
+        "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
+        "supporting_urls": [
+          "https://beron.mon.bg/rechnik/331",
+          "https://beron.mon.bg/rechnik/300"
+        ]
+      },
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-ela-malkiyat-4/341",
+        "https://beron.mon.bg/rechnik/331",
+        "https://beron.mon.bg/rechnik/300"
+      ],
+      "reason": "Existing factual rule already correct and includes a standalone ordinal. Clarify noun-like function explicitly, addressing research schema ambiguity without duplicating a card."
+    }
+  ],
+  "appended_ids": [
+    "gram-candidate-article-nominal-fragment",
+    "gram-candidate-article-object-complement",
+    "gram-candidate-article-speech-writing",
+    "orth-candidate-preposition-before-list",
+    "orth-candidate-shared-complement-preps",
+    "punct-candidate-percent-notation",
+    "punct-candidate-taka-che-boundary",
+    "punct-candidate-relative-extended-opening",
+    "comp-candidate-nevinagi-contrast",
+    "cap-candidate-initialism-block-program",
+    "orth-candidate-imenik-imennik",
+    "gram-candidate-stareyshina-gender",
+    "gram-candidate-onion-article-position",
+    "gram-candidate-razseya-otchaya"
+  ],
+  "scope": "Exactly two reviewed corrections retained as original-old and corrected-current records, with one new structured source citation; the original previous canonical bytes are reconstructed before validating the prior audit. No historical release or previous audit is rewritten."
+}

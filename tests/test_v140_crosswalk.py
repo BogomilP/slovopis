@@ -2,6 +2,7 @@
 import hashlib,json,subprocess,sys,unittest
 from pathlib import Path
 from test_mcp import Client
+from historical_corpus import historical_v160
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 IDS={93,479,549,982,996,1017,1122,1126,1133,1137,1549,1574,1619,1623,1635,1729,2398,2404,2647,2823,2830,2846,2957}
@@ -20,11 +21,11 @@ class CrosswalkTests(unittest.TestCase):
   self.assertEqual(len(self.rows),23)
   self.assertEqual({r['source_id'] for r in self.rows},IDS)
   self.assertEqual(Counter(x['status'] for x in self.rows),{'related':18,'partial':2,'new_note':3})
-  self.assertEqual(len(self.cards),600)
-  self.assertEqual(hashlib.sha256((json.dumps(self.cards[:576],ensure_ascii=False,indent=2)+'\n').encode()).hexdigest(),'7ce4a6148203ab9e73d272fa81477d1d816dfff018dcdde069cfd0a3e23c66fb')
+  self.assertEqual(len(self.cards),614);old=historical_v160()
+  self.assertEqual(hashlib.sha256((json.dumps(old[:576],ensure_ascii=False,indent=2)+'\n').encode()).hexdigest(),'7ce4a6148203ab9e73d272fa81477d1d816dfff018dcdde069cfd0a3e23c66fb')
   self.assertEqual(hashlib.sha256((ROOT/'references/BERON-SOURCE-CROSSWALK.json').read_bytes()).hexdigest(),'31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05')
-  self.assertEqual(hashlib.sha256((json.dumps(self.cards[:574],ensure_ascii=False,indent=2)+'\n').encode()).hexdigest(),'a795e3aebbf2fa462ccbe115c4b020c0fc64fa176bd6f7a9ad1da6b187d125cc')
-  self.assertEqual({x['id'] for x in self.cards[574:576]},{'cap-v140-standalone-heading-table','comp-v140-ni-predicate'})
+  self.assertEqual(hashlib.sha256((json.dumps(old[:574],ensure_ascii=False,indent=2)+'\n').encode()).hexdigest(),'a795e3aebbf2fa462ccbe115c4b020c0fc64fa176bd6f7a9ad1da6b187d125cc')
+  self.assertEqual({x['id'] for x in old[574:576]},{'cap-v140-standalone-heading-table','comp-v140-ni-predicate'})
   for r in self.rows:
    self.assertEqual(r['source_url'],f'https://beron.mon.bg/rechnik/{r["source_id"]}')
    self.assertTrue(set(r['card_ids'])<=self.by_id.keys())

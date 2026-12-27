@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "edition": "0.16.0",
+  "source_checks_date": "2026-12-26",
+  "corpus_sha256": "337245af6173e44b29510dcd8f7d28f1f20c67389846c2639a719b4cadbae27f",
+  "counts": {
+    "cards": 600,
+    "structured_main_and_supporting_occurrences": 771,
+    "distinct_structured_urls": 529,
+    "cards_marked_descriptive": 37
+  },
+  "families": {
+    "beron_codified_reference": {
+      "label_bg": "БЕРОН — кодифицирана справка",
+      "primary_landing_url": "https://beron.mon.bg/rechnik/0",
+      "evidential_role": "Consult the exact codified spelling/punctuation page and its conditions; a local pointer is not the official source text or applicability determination.",
+      "main_card_urls": 382,
+      "structured_citation_occurrences": 459,
+      "distinct_structured_urls": 262
+    },
+    "beron_preface": {
+      "label_bg": "БЕРОН — предговор и обхват",
+      "primary_landing_url": "https://beron.mon.bg/rechnik/0",
+      "evidential_role": "Publication and scope context, not a particular mandatory rule.",
+      "main_card_urls": 1,
+      "structured_citation_occurrences": 1,
+      "distinct_structured_urls": 1
+    },
+    "beron_lexical_reference": {
+      "label_bg": "БЕРОН — официална словникова справка",
+      "primary_landing_url": "https://beron.mon.bg/",
+      "evidential_role": "Verify the particular spelling/inflection in the official lexical entry, not through community morphology.",
+      "main_card_urls": 0,
+      "structured_citation_occurrences": 2,
+      "distinct_structured_urls": 2
+    },
+    "beron_project_reference": {
+      "label_bg": "БЕРОН — информация за проекта",
+      "primary_landing_url": "https://beron.mon.bg/beron",
+      "evidential_role": "Project provenance and official scale, not a particular grammar rule.",
+      "main_card_urls": 1,
+      "structured_citation_occurrences": 1,
+      "distinct_structured_urls": 1
+    },
+    "ibe_consultation": {
+      "label_bg": "ИБЕ–БАН — Езикови справки",
+      "primary_landing_url": "https://ibl.bas.bg/ezikovispravki/",
+      "evidential_role": "Specialist case consultation: compare the particular context and current codified rule; not every response generalizes to all contexts.",
+      "main_card_urls": 118,
+      "structured_citation_occurrences": 188,
+      "distinct_structured_urls": 162
+    },
+    "ibe_explainer": {
+      "label_bg": "ИБЕ–БАН — Написаното остава. Пиши правилно!",
+      "primary_landing_url": "https://ibl.bas.bg/pishi_pravilno/",
+      "evidential_role": "Specialist explanatory article: practical context and distinctions; separate from formal rulebook text.",
+      "main_card_urls": 82,
+      "structured_citation_occurrences": 92,
+      "distinct_structured_urls": 78
+    },
+    "ibe_lexical_reference": {
+      "label_bg": "ИБЕ–БАН — Речник на българския език",
+      "primary_landing_url": "https://ibl.bas.bg/rbe/",
+      "evidential_role": "Academic lexicography for meaning, inflection evidence and register. Its historical, dialectal and colloquial entries are not automatically contemporary norms.",
+      "main_card_urls": 5,
+      "structured_citation_occurrences": 13,
+      "distinct_structured_urls": 8
+    },
+    "ibe_research_or_other": {
+      "label_bg": "ИБЕ–БАН — научни публикации, наблюдения или други материали",
+      "primary_landing_url": "https://ibl.bas.bg/",
+      "evidential_role": "Check exact paper/edition and whether observation is descriptive; not a mandatory rule just because of institutional affiliation.",
+      "main_card_urls": 10,
+      "structured_citation_occurrences": 14,
+      "distinct_structured_urls": 14
+    },
+    "state_transliteration_act": {
+      "label_bg": "Държавен вестник — Закон за транслитерацията",
+      "primary_landing_url": "https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16943",
+      "evidential_role": "Specific statutory mapping (articles 4–6), not general grammar or individual document/name certification.",
+      "main_card_urls": 1,
+      "structured_citation_occurrences": 1,
+      "distinct_structured_urls": 1
+    }
+  },
+  "policy": [
+    "For codified spelling/punctuation and official lexical forms, prefer current exact БЕРОН page or official dictionary; consider IBE consultations and explanatory articles for applicable contexts and variants.",
+    "For a case about meaning, distinguish the current standard, lexical register and historical/descriptive evidence; other primary scholarship and verified secondary sources may help compare uses.",
+    "For a narrow legal standard, use the relevant statutory text and actual jurisdiction/effective version.",
+    "If sources differ, compare edition, exact facts and conditions. Do not invent a resolution, automatically rewrite, or treat a ranking score or URL family as proof of correctness. Ask for context when needed.",
+    "Open corpora, lexicons, model outputs and frequency are independently licensed descriptive resources, never a normative authority by themselves.",
+    "This is a count of existing local citations, not a full list of official pages, not an extract, authority score, or current comprehensive coverage. The v0.14 BERON citation snapshot and crosswalk are inherited unchanged."
+  ]
+}

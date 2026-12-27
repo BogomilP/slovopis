@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-26",
-  "scope": "Independent practical thematic groups with primary source pointers. No assertion of official rulebook completeness or identical organization.",
+  "edition": "0.17.0",
+  "scope": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. Includes reviewed factual case additions; context and editorial judgment remain necessary.",
   "groups": {
     "orthography": {
       "label": "Правопис · Orthography",
@@ -300,6 +300,24 @@
           "verified_reference_urls": [],
           "gaps": [
             "Selected technical notation and two case-specific spellings; not a complete symbols standard or authoritative inflection list."
+          ]
+        },
+        {
+          "label": "Предлози и лексикален правопис · 0.17",
+          "new_card_ids": [
+            "orth-candidate-preposition-before-list",
+            "orth-candidate-shared-complement-preps",
+            "orth-candidate-imenik-imennik"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/udvoyavane-na-predlozite-v-i-s-4/625",
+            "https://beron.mon.bg/rechnik/231",
+            "https://ibl.bas.bg/pishi_pravilno/oshte-za-vazmozhnostite-i-kolebaniyata-pri-udvoyavaneto-na-predlozite-v-i-s/",
+            "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
           ]
         }
       ]
@@ -854,6 +872,35 @@
           "gaps": [
             "Case-specific source-backed factual expansion with original examples. Referent, syntactic role, context and exceptional lexical behavior still need user/author verification; not complete normative coverage or an automatic corrector."
           ]
+        },
+        {
+          "label": "Членуване, речева форма, род и глаголи · 0.17",
+          "new_card_ids": [
+            "gram-candidate-article-nominal-fragment",
+            "gram-candidate-article-object-complement",
+            "gram-candidate-article-speech-writing",
+            "gram-candidate-stareyshina-gender",
+            "gram-candidate-onion-article-position",
+            "gram-candidate-razseya-otchaya"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1978",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1041",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1280",
+            "https://beron.mon.bg/rechnik/380",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1961",
+            "https://beron.mon.bg/rechnik/331",
+            "https://beron.mon.bg/rechnik/363",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/2144",
+            "https://beron.mon.bg/rechnik/300",
+            "https://ibl.bas.bg/pishi_pravilno/edin-stareyshina/",
+            "https://ibl.bas.bg/pishi_pravilno/kromid-lukat-ili-kromidiyat-luk/",
+            "https://ibl.bas.bg/pishi_pravilno/da-se-razseyame-za-da-ne-se-ottchayame/"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ]
         }
       ]
     },
@@ -1259,6 +1306,26 @@
           "gaps": [
             "Case-specific source-backed factual expansion with original examples. Referent, syntactic role, context and exceptional lexical behavior still need user/author verification; not complete normative coverage or an automatic corrector."
           ]
+        },
+        {
+          "label": "Граници на изречението и технически запис · 0.17",
+          "new_card_ids": [
+            "punct-candidate-percent-notation",
+            "punct-candidate-taka-che-boundary",
+            "punct-candidate-relative-extended-opening"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-znatsite-za-protsent-gradus-nomer-paragraf-i-dr-2/626",
+            "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf",
+            "https://ibl.bas.bg/pishi_pravilno/slutchayat-taka-tche/",
+            "https://beron.mon.bg/rechnik/2100",
+            "https://ibl.bas.bg/pishi_pravilno/sayuzi-s-osobeni-iziskvaniya/",
+            "https://beron.mon.bg/rechnik/2122"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ]
         }
       ],
       "aggregate_section_ids": [
@@ -1532,6 +1599,20 @@
           "gaps": [
             "A narrow text-formatting clarification; the 73-note base formatting desk remains unchanged. Preserve literal codes and exact data."
           ]
+        },
+        {
+          "label": "Инициално съкращение в графично оформено име · 0.17",
+          "new_card_ids": [
+            "cap-candidate-initialism-block-program"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/vvihrenv-ili-vihren-v-kak-da-napishem-pravilno-imeto-na-programata/",
+            "https://beron.mon.bg/rechnik/1910"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ]
         }
       ]
     },
@@ -1801,6 +1882,20 @@
           "gaps": [
             "Selected expansion of separate ni before predicates, participles and gerunds; verify particular negative pronoun/adverb forms."
           ]
+        },
+        {
+          "label": "Изрично противопоставяне при отрицателно наречие · 0.17",
+          "new_card_ids": [
+            "comp-candidate-nevinagi-contrast"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/nevinagi-ne-se-pishe-vinagi-slyato/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/475"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ]
         }
       ]
     },
@@ -1991,6 +2086,23 @@
           "gaps": [
             "Case-specific source-backed factual expansion with original examples. Referent, syntactic role, context and exceptional lexical behavior still need user/author verification; not complete normative coverage or an automatic corrector."
           ]
+        },
+        {
+          "label": "Контекст на типографския и графичния запис · 0.17",
+          "new_card_ids": [
+            "punct-candidate-percent-notation",
+            "orth-candidate-preposition-before-list"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-znatsite-za-protsent-gradus-nomer-paragraf-i-dr-2/626",
+            "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/udvoyavane-na-predlozite-v-i-s-4/625",
+            "https://beron.mon.bg/rechnik/231"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ]
         }
       ]
     },
@@ -2110,6 +2222,19 @@
           ],
           "gaps": [
             "Case-specific source-backed factual expansion with original examples. Referent, syntactic role, context and exceptional lexical behavior still need user/author verification; not complete normative coverage or an automatic corrector."
+          ]
+        },
+        {
+          "label": "Различни лексикални значения на близки форми · 0.17",
+          "new_card_ids": [
+            "orth-candidate-imenik-imennik"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
           ]
         }
       ]

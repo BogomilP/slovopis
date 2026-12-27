@@ -1,0 +1,618 @@
+{
+  "schema_version": 1,
+  "status": "UNRUN_SEALED_FUTURE_TARGETED_CONFIRMATION_FIXTURE",
+  "base_edition": "0.16.0",
+  "candidate_preoutput_freeze_commit": "d3c998244cde21035de747ec9606c4ab34bc2908",
+  "source_hashes": {
+    "FUTURE-EVAL-CASES.json": "6bc1bf5e60cf85664d6e9446a6ee67636f1c1177ee35b5659223930c3c1d109e",
+    "FUTURE-EVAL-NOVELTY.json": "e8bc96edb210f3e1b3dace08e853f1a077728ed064f492ac2a5845a872e02984",
+    "FUTURE-EVAL-REPLACEMENTS.json": "46083ce31e1c24048af2c7b62bfe5a89c80abebb6ead9913ee1173ec7233b853",
+    "FUTURE-EVAL-REPLACEMENT-REVIEW.json": "8b19481b1f0e9f842b3e21a4f2ad11e22a14876013f69b8047ec798af51226f4",
+    "CANDIDATE-LEDGER.json": "fb9fe61d090b490d590e1c0a778e5fc5cb2a0a6ccb681afed02732e8acf13180"
+  },
+  "counts": {
+    "candidate_positive": 14,
+    "corrected_positive": 1,
+    "corrected_targeted_diagnostic": 1,
+    "old_positive": 8,
+    "unrelated": 4,
+    "ambiguous": 4
+  },
+  "replacement_ids": [
+    "future-03",
+    "future-09",
+    "future-19",
+    "future-21"
+  ],
+  "diagnostic_only_ids": [
+    "future-16"
+  ],
+  "independence_caution": "Queries independently authored from target concepts and primary sources; these are targeted authored checks, not a population/random sample, model performance or whole-language accuracy. Original and replacements kept immutable; no retrieval run. One diagnostic withheld from novelty headlines.",
+  "cases": [
+    {
+      "id": "future-01",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "grammar",
+      "query": "Под снимка искам самостоятелен надпис „Водачът, който ни показа прохода“. Няма сказуемо към главното име. Избирам ли пълния член и какво се променя, ако надписът започва с „До“?",
+      "expect": [
+        "gram-candidate-article-nominal-fragment"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1978"
+      ],
+      "source_reason": "ИБЕ /1978 разглежда самостоятелна именна конструкция с поясняващо изречение, но без сказуемо към главното съществително; началният предлог променя члена.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-02",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "grammar",
+      "query": "В рекламното изречение „Новата боя прави коридора най-светлия кът в дома“ кое от двете е правилно – най-светлия или най-светлият? Описанието се отнася до коридора, не до боята.",
+      "expect": [
+        "gram-candidate-article-object-complement"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1961"
+      ],
+      "source_reason": "Сказуемното определение след правя характеризира обекта, не подлога; изисква кратък член.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-03",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "grammar",
+      "query": "Ако на аудиозапис чувам „Дъжда напълни язовира“, трябва ли в преразказа да предам първата дума точно както звучи? А допустимо ли е при произнасяне на последната дума да се добави -ът? Интересува ме книжовният изговор спрямо писменото правило.",
+      "expect": [
+        "gram-candidate-article-speech-writing"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/2144"
+      ],
+      "source_reason": "Изговорът допуска редуване само при позиция с писмен пълен член; писменият кратък член изисква кратък изговор.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "replacement_reason": "Нова метеорологична и причинна конструкция с неодушевени подлог и допълнение; няма професия, пристигане или поздрав. Същата цел за асиметрия между писане и изговор.",
+      "fixture_provenance": "preoutput_accepted_replacement",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-04",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "orthography",
+      "query": "Подготвям указание: „Документите се подават в:“ и на нови редове „общината“, „филиала“, „входящото деловодство“. Трябва ли пред двоеточието да е във заради втория или третия ред?",
+      "expect": [
+        "orth-candidate-preposition-before-list"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/udvoyavane-na-predlozite-v-i-s-4/625"
+      ],
+      "source_reason": "Консултацията уточнява избора по първия елемент след двоеточие; по-късните елементи не налагат удвояване.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-05",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "orthography",
+      "query": "На етикет на обществена пералня пише „със или без ароматизатор“. Защо е удвоен първият предлог, след като следва „или“, а не дума със с или з?",
+      "expect": [
+        "orth-candidate-shared-complement-preps"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/udvoyavane-na-predlozite-v-i-s-4/1902"
+      ],
+      "source_reason": "При съпоставени предлози с общо допълнение логическото ударение обуславя удвояването.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-06",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "punctuation",
+      "query": "I'm editing a Bulgarian news article about an event fee rising by twelve percent and a technical calibration sheet following SI conventions. Should both write 12%, or does one require a space before the percent sign?",
+      "expect": [
+        "punct-candidate-percent-notation"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-znatsite-za-protsent-gradus-nomer-paragraf-i-dr-2/626",
+        "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf/fcf090b2-04e6-88cc-1149-c3e029ad8232?download=true&t=1780473476314&version=6.1#page=148"
+      ],
+      "source_reason": "Разделя обикновения български правопис от изрично прилаганата техническа SI конвенция за знак %.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-07",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "punctuation",
+      "query": "Къде да поставя запетаята в „Настрой лампата така че да не свети в очите“ и „Токът спря така че ще запалим фенер“? Значението в първото е начин, а във второто — последица.",
+      "expect": [
+        "punct-candidate-taka-che-boundary"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/slutchayat-taka-tche/"
+      ],
+      "source_reason": "Мястото на запетаята зависи от това дали така е част от първата клауза или част от съставния съюз за последица.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-08",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "punctuation",
+      "query": "Редактирам „Намерих стар дневник страниците на който бяха пожълтели“. Къде е запетаята, щом който не стои непосредствено в началото на подчинената част? А в „мост по който минаваха каруците“?",
+      "expect": [
+        "punct-candidate-relative-extended-opening"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/sayuzi-s-osobeni-iziskvaniya/"
+      ],
+      "source_reason": "Предлогът или цялото словосъчетание с относителна дума принадлежи към началото на подчиненото изречение.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-09",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "compounds",
+      "query": "В технически отчет съм написал „Датчикът невинаги реагира при охлаждане“. Колега твърди, че реагира винаги; в отговор искам изрично да противопоставя честотите: „Не винаги, а често реагира“. Така разделно ли е отрицанието при поправката на твърдението?",
+      "expect": [
+        "comp-candidate-nevinagi-contrast"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/nevinagi-ne-se-pishe-vinagi-slyato/"
+      ],
+      "source_reason": "ИБЕ разграничава обичайната лексикализирана отрицателна дума от рядкото явно противопоставяне.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "replacement_reason": "Сравнява обичайна отрицателна честота с явно противопоставяне на две понятия за честота, без място, график, отваряне или фестивал.",
+      "fixture_provenance": "preoutput_accepted_replacement",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-10",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "capitalization",
+      "query": "В условна училищна програма „Младежко обучение за съвременни технологии“ съкращението от началните букви е МОСТ. То нарочно съвпада с обикновена дума. В текущ текст да пиша ли програма „Мост“, или програма МОСТ без кавички?",
+      "expect": [
+        "cap-candidate-initialism-block-program"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/vvihrenv-ili-vihren-v-kak-da-napishem-pravilno-imeto-na-programata/"
+      ],
+      "source_reason": "Съкращението, образувано от началните букви на име на програма, не наследява кавичките или обикновената капитализация на пълното име.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-11",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "orthography",
+      "query": "В библиотеката пазим списък с имена на дарители, а довечера поздравяваме човек с имен ден. И двете неща ли са „именик“, или броят на н се променя според смисъла?",
+      "expect": [
+        "orth-candidate-imenik-imennik"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/"
+      ],
+      "source_reason": "Различни речникови названия на празнуващ човек и списък с имена.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-12",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "grammar",
+      "query": "Пиша исторически разказ: „Старейшината беше избран от селото“. Не трябва ли в това изречение членът и причастието да са в един и същ род? Как бих написал „две/двама старейшини“?",
+      "expect": [
+        "gram-candidate-stareyshina-gender"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/edin-stareyshina/"
+      ],
+      "source_reason": "Думата има мъжки граматичен род, но членува по модела на съществително, завършващо на а.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-13",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "grammar",
+      "query": "In a Bulgarian recipe, how do I put the definite article on кромид лук and праз лук? For example, the leek has wilted, but I chopped the onion. Is the first or the second word inflected?",
+      "expect": [
+        "gram-candidate-onion-article-position"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/kromid-lukat-ili-kromidiyat-luk/"
+      ],
+      "source_reason": "В тези две установени двусловни названия членът е върху втория компонент; изборът пълен/кратък остава синтактичен.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-14",
+      "type": "positive",
+      "category": "candidate_positive",
+      "group": "grammar",
+      "query": "Довечера ще се опитаме да се разсеяме от тревогите, но се страхувам, че ще се отчаяме от резултата. Множествените глаголни форми от свършен вид тук на -яме ли завършват?",
+      "expect": [
+        "gram-candidate-razseya-otchaya"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/da-se-razseyame-za-da-ne-se-ottchayame/"
+      ],
+      "source_reason": "Свършените глаголи разсея и отчая са първо спрежение; формите за първо лице множествено число следват него.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-15",
+      "type": "positive",
+      "category": "corrected_positive",
+      "group": "formatting",
+      "query": "В диалог редактирам две възможности: „– Ключът е у мен – каза Марта.“ и „– Ключът е у мен – Марта каза.“ Ако разместя двете авторови думи, трябва ли името на героинята да започне с малка буква?",
+      "expect": [
+        "tag"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/3520",
+        "https://beron.mon.bg/rechnik/840"
+      ],
+      "source_reason": "Правилото за пояснителен израз след реплика не премахва самостоятелната главна буква на лично собствено име.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-16",
+      "type": "positive",
+      "category": "corrected_targeted_diagnostic",
+      "group": "grammar",
+      "query": "При проверка на списък секретарят се обръща направо към закъснелия човек: „Закъснелият, подпиши тук!“. Употребява причастието самостоятелно като назоваване на слушателя. В тази реплика пише ли се закъснелия или закъснелият?",
+      "expect": [
+        "gram-v110-article-direct-address"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-ela-malkiyat-4/341"
+      ],
+      "source_reason": "Членувано субстантивирано прилагателно в обръщение от мъжки род се пише с пълен член.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "replacement_reason": "Самостоятелно субстантивирано причастие в административно обръщение, без спортен контекст или прилагателно за височина. Същият проверен източник за пълен член в обръщение.",
+      "fixture_provenance": "preoutput_quarantined_replacement",
+      "original_category": "corrected_positive",
+      "novelty_headline_eligible": false,
+      "novelty_caution": "Same substantivized participle/direct imperative as proposed corrected card. Preserve only for exact narrowly targeted diagnosis; do not score as independently fresh generalization."
+    },
+    {
+      "id": "future-17",
+      "type": "positive",
+      "category": "old_positive",
+      "group": "orthography",
+      "query": "В разказ имам „Стра(н/нн)о, часовникът спря точно по обяд“. Ако изхождам от прилагателното странен, как се проверява броят на н в наречието?",
+      "expect": [
+        "orth-double-n-derived"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/250"
+      ],
+      "source_reason": "Производно наречие от прилагателно на -нен с изпадане на е при образуването.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-18",
+      "type": "positive",
+      "category": "old_positive",
+      "group": "grammar",
+      "query": "I'm drafting a Bulgarian poster: „За ремонта доброволстваха 14 електротехника“. Is the special counting ending appropriate if the fourteen are human workers?",
+      "expect": [
+        "gram-count-person"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/513"
+      ],
+      "source_reason": "Съществително за лица приема обикновено множествено число след числително.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-19",
+      "type": "positive",
+      "category": "old_positive",
+      "group": "punctuation",
+      "query": "В указание за достъп до вътрешна система пише „Временната парола е активна до 17 август включително“. За да е ясно, че самият ден 17 август влиза в срока, трябва ли да оградя включително с препинателен знак?",
+      "expect": [
+        "punct-v130-inclusive-date"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/1943"
+      ],
+      "source_reason": "Включително е част от времевия израз за краен срок, не отделено пояснение.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "replacement_reason": "Период на валидност на временен достъп, без изложба, билети или събитие; календарното уточнение остава единствената цел.",
+      "fixture_provenance": "preoutput_accepted_replacement",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-20",
+      "type": "positive",
+      "category": "old_positive",
+      "group": "capitalization",
+      "query": "In a Bulgarian theology essay, should the biblical book Leviticus, written as Левит, be enclosed in quotation marks like an ordinary modern novel?",
+      "expect": [
+        "cap-v130-biblical-book-title"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-zaglaviya-4/1740"
+      ],
+      "source_reason": "Традиционните названия на библейските книги са отделен случай без кавички.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-21",
+      "type": "positive",
+      "category": "old_positive",
+      "group": "compounds",
+      "query": "В доклад за ботаническо изследване искам да обединя „северноамерикански растителни видове“ и „южноамерикански растителни видове“ като „северно- и южноамерикански растителни видове“. Остава ли дефисът след северно, когато общата втора съставка е изпусната?",
+      "expect": [
+        "comp-v100-shared-ending-omission"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/1648"
+      ],
+      "source_reason": "Точка 57.2 обхваща две сложни прилагателни с еднаква втора основа: при пропуск в първото дефисът маркира възстановимата основа.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "replacement_reason": "Напълно нова задача от групата compounds на стария положителен пример; ботаническо съчетание с изпусната основа, а не PR/ПР или акроним. Запазва осемте различни групи в старите положителни случаи.",
+      "fixture_provenance": "preoutput_accepted_replacement",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-22",
+      "type": "positive",
+      "category": "old_positive",
+      "group": "names",
+      "query": "We are transliterating a fictional festival called Български мост. Can the adjective in that proper name appear as Bulgarski instead of Balgarski, and does that mean every Bulgarian ъ may become u?",
+      "expect": [
+        "name-v090-bulgarski-variant"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/780"
+      ],
+      "source_reason": "Изрично допуснатите две латински форми на български в състав на собствено име не са общо правило за ъ.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-23",
+      "type": "positive",
+      "category": "old_positive",
+      "group": "formatting",
+      "query": "Съкращавам измислено изречение „Комисията, след дълго обсъждане на бюджета, одобри ремонта“. Как да покажа вътрешния пропуск в дословния цитат, без да изглежда като пауза на автора?",
+      "expect": [
+        "format-quote-omission"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/3401"
+      ],
+      "source_reason": "Вътрешният пропуск се отличава от авторското многоточие със скоби.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-24",
+      "type": "positive",
+      "category": "old_positive",
+      "group": "usage",
+      "query": "В писмо казвам „Останах в града заради новата си колежка, за да ѝ помогна да се установи“. Равнозначно ли е на поради новата си колежка, ако уточнявам за кого го направих?",
+      "expect": [
+        "usage-v130-purpose-cause"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2530"
+      ],
+      "source_reason": "Заради може да изразява цел или полза, докато поради насочва към причина.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-25",
+      "type": "unrelated",
+      "category": "unrelated",
+      "group": null,
+      "query": "How long should I simmer chickpeas after an overnight soak?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Кулинарно време, не въпрос за езиково правило.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-26",
+      "type": "unrelated",
+      "category": "unrelated",
+      "group": null,
+      "query": "How can I estimate the number of tiles needed for a rectangular floor?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Геометрично изчисление, не правопис.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-27",
+      "type": "unrelated",
+      "category": "unrelated",
+      "group": null,
+      "query": "Какво означава съотношението сигнал към шум при цифров датчик?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Инженерно обяснение, не езикова справка.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-28",
+      "type": "unrelated",
+      "category": "unrelated",
+      "group": null,
+      "query": "My Bluetooth speaker stops charging at 65 percent; how should I troubleshoot it?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Технически проблем; думата percent не означава пунктуационен въпрос.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-29",
+      "type": "ambiguous",
+      "category": "ambiguous",
+      "group": null,
+      "query": "Тук да го напиша с пълен или с кратък?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Без словоформа, синтактична функция и контекст няма точен единствен целеви източник.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-30",
+      "type": "ambiguous",
+      "category": "ambiguous",
+      "group": null,
+      "query": "Should I leave a space there or not?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Липсва знакът, думата или форматът, към които се отнася въпросът.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-31",
+      "type": "ambiguous",
+      "category": "ambiguous",
+      "group": null,
+      "query": "Правилно ли е да го напиша с главни?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Липсва название, графичен режим и намерение.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    },
+    {
+      "id": "future-32",
+      "type": "ambiguous",
+      "category": "ambiguous",
+      "group": null,
+      "query": "В този случай къде трябва да сложа запетаята?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Липсват конкретното изречение и смисловите отношения.",
+      "requires_context_verification": true,
+      "automatic_edit_authorized": false,
+      "normative_correctness_assessed": false,
+      "fixture_provenance": "original_preoutput",
+      "novelty_headline_eligible": true
+    }
+  ]
+}

@@ -306,5 +306,19 @@
   "usage-v160-overlap-cover": "припокриват препокриват припокривам се препокривам идеи данни обхват съвпадат покрив покривам наново при пре overlap duplicated content coincide re-roof cover again",
   "gram-v160-verb-variants": "знам зная зная ли знам ли вземам взимам взема взима приемлив дублет варианти не е грешка know Bulgarian verb forms take vzemam vzimam preferred but both correct",
   "gram-v160-neuter-referent": "дете момичето момчето тя той то я го личното име момиче женски род лице причастие род на местоимението предходна дума girl child boy he she it neuter grammatical gender pronoun antecedent participle",
-  "punct-v160-embedded-quote-agreement": "съгласуване между цитата и текста авторово лице аз той цитат част от изречение местоимение авторови думи граматична свързаност дословност embedded quotation grammar agreement first third person accurate quote integrating fragment"
+  "punct-v160-embedded-quote-agreement": "съгласуване между цитата и текста авторово лице аз той цитат част от изречение местоимение авторови думи граматична свързаност дословност embedded quotation grammar agreement first third person accurate quote integrating fragment",
+  "gram-candidate-article-nominal-fragment": "надпис заглавна именна група откъс без сказуемо лозунг съществително самостоятелно изречение подписан екип пълен кратък определителен член незавършен израз noun phrase title chapter heading fragment no verb signature stand alone",
+  "gram-candidate-article-object-complement": "правя направи превръща определение към допълнение именна част на сказуемото пълен кратък член кой става object complement predicate makes someone definite article subject identity copula",
+  "gram-candidate-article-speech-writing": "говоря произнасям изговарям текст книжовно устно писмено чува се пълна кратка форма definite article pronunciation spoken grammar speech writing transcript",
+  "orth-candidate-preposition-before-list": "в във със с двоеточие начало списък първи ред първа рубрика съответен начален звук ударение удвояване list preposition before colon bullets first item spelling",
+  "orth-candidate-shared-complement-preps": "с или без в или извън във или под еднородни предлози наклонена черта общо сказано пропусната дума акцент doubling coordinated preposition shared complement alternatives slash",
+  "punct-candidate-percent-notation": "% процент интервал запълване шпация научен запис единица измерване технически SI BIPM prose percent sign percentage whitespace technical quantity notation",
+  "punct-candidate-taka-che-boundary": "така че така, че запетая пред между съюз две думи по какъв начин затова последица so that therefore consequence manner conjunction comma",
+  "punct-candidate-relative-extended-opening": "запетая с когото на когото до който чийто притежателно относително съюзна дума предлог израз относително изречение extended relative clause comma before phrase preposition whose",
+  "comp-candidate-nevinagi-contrast": "невинаги не винаги наречие отрицание отделна частица противопоставяне не а слято или разделно not always joined separate negation contrast",
+  "cap-candidate-initialism-block-program": "съкратено название програма абревиатура начални букви инициално съкращение главни букви целият надпис блокшрифт кавички program name acronym initialism quotation marks all caps capitalization",
+  "orth-candidate-imenik-imennik": "именик именник именици именници рожденик имен ден човек списък документ имена двойно н единично двойно н nameday birthday celebrant register spelling",
+  "gram-candidate-stareyshina-gender": "старейшина старшина старейшината старшината един двама род мъжки женско окончание граматично съгласуване elder officer masculine feminine article number",
+  "gram-candidate-onion-article-position": "кромид лук праз лук лукът лука членува само втората дума устойчиво название словосъчетание пълен кратък definite article compound onion leek head word",
+  "gram-candidate-razseya-otchaya": "разсея отчая разсеем отчаяме отчаете разсееш отчаям разсеям свършен вид несвършен вид първо трето спрежение ние окончания conjugation perfective imperfective distract despair verb"
 }

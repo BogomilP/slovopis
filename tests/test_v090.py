@@ -23,10 +23,10 @@ class TestV090(unittest.TestCase):
             hit=ask(id)['results'][0];self.assertEqual(hit['id'],id);self.assertIn('descriptive',hit['authority'].lower());self.assertIn('not a normative',hit['caveat'])
         hit=ask('usage-v090-month-abbreviation')['results'][0];self.assertEqual(hit['id'],'usage-v090-month-abbreviation');self.assertIn('not a separate mandatory',hit['authority'].lower())
         hit=ask('usage-v090-udava-otdava')['results'][0];self.assertEqual(hit['id'],'usage-v090-udava-otdava');self.assertIn('both alternatives',hit['authority']);self.assertIn('удава / отдава',hit['example'])
-        rows=cli('coverage','usage');self.assertEqual(len(rows),6);self.assertEqual(sum(x['card_count'] for x in rows),28)
+        rows=cli('coverage','usage');self.assertEqual(len(rows),7);self.assertEqual(sum(x['card_count'] for x in rows),29)
     def test_mcp_exact_audit_version_and_source_details(self):
         c=Client();self.addCleanup(c.close);c.initialize()
-        p=c.call('bg_beron_coverage',limit=12)['result']['structuredContent'];self.assertEqual(p['metadata']['edition'],'0.16.0');self.assertEqual(p['metadata']['metrics']['cited_cards_or_topics_ids'],266)
+        p=c.call('bg_beron_coverage',limit=12)['result']['structuredContent'];self.assertEqual(p['metadata']['edition'],'0.17.0');self.assertEqual(p['metadata']['metrics']['cited_cards_or_topics_ids'],267)
         p=c.call('bg_section',query='780',limit=12)['result']['structuredContent'];self.assertEqual(p['total'],4);self.assertTrue(all(x['url']=='https://beron.mon.bg/rechnik/780' for x in p['items']))
         self.assertEqual(len(c.request('tools/list')['result']['tools']),22)
 

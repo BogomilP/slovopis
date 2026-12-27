@@ -14,6 +14,9 @@ def source_family(url):
     """Classify an exact HTTPS host/path; never infer authority from host."""
     if not isinstance(url,str) or not url or re.search(r'[\x00-\x20\x7f\\]',url):
         return 'unclassified'
+    # Only the reviewed technical standard, not a general trusted hostname.
+    if url=='https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf':
+        return 'bipm_si_quantity_standard'
     m=_LOCATOR.fullmatch(url)
     if not m:return 'unclassified'
     host,path=m.group(1),m.group(2) or '/'

@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-26",
-  "status": "Independent practical thematic groups with primary source pointers. No assertion of official rulebook completeness or identical organization.",
+  "edition": "0.17.0",
+  "status": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. Includes reviewed factual case additions; context and editorial judgment remain necessary.",
   "groups": {
     "orthography": {
       "label": "Правопис · Orthography",
@@ -80,10 +80,13 @@
         "orth-v100-yuriskonsult-morpheme",
         "orth-v110-nein-neyn",
         "orth-v110-slash-abbrev",
-        "orth-v110-nonpunct-technical-symbol"
+        "orth-v110-nonpunct-technical-symbol",
+        "orth-candidate-preposition-before-list",
+        "orth-candidate-shared-complement-preps",
+        "orth-candidate-imenik-imennik"
       ],
-      "count": 76,
-      "new_card_count": 24,
+      "count": 79,
+      "new_card_count": 27,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/15",
         "https://beron.mon.bg/rechnik/22",
@@ -147,7 +150,10 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/426",
         "https://ibl.bas.bg/pishi_pravilno/nein-a-ne-neyn/",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/195",
-        "https://beron.mon.bg/rechnik/96"
+        "https://beron.mon.bg/rechnik/96",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/udvoyavane-na-predlozite-v-i-s-4/625",
+        "https://ibl.bas.bg/pishi_pravilno/oshte-za-vazmozhnostite-i-kolebaniyata-pri-udvoyavaneto-na-predlozite-v-i-s/",
+        "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/"
       ],
       "areas": [
         {
@@ -572,6 +578,30 @@
             "orth-v110-nonpunct-technical-symbol"
           ],
           "count": 3
+        },
+        {
+          "label": "Предлози и лексикален правопис · 0.17",
+          "new_card_ids": [
+            "orth-candidate-preposition-before-list",
+            "orth-candidate-shared-complement-preps",
+            "orth-candidate-imenik-imennik"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/udvoyavane-na-predlozite-v-i-s-4/625",
+            "https://beron.mon.bg/rechnik/231",
+            "https://ibl.bas.bg/pishi_pravilno/oshte-za-vazmozhnostite-i-kolebaniyata-pri-udvoyavaneto-na-predlozite-v-i-s/",
+            "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ],
+          "card_ids": [
+            "orth-candidate-preposition-before-list",
+            "orth-candidate-shared-complement-preps",
+            "orth-candidate-imenik-imennik"
+          ],
+          "count": 3
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -735,10 +765,16 @@
         "gram-v160-negative-perfect",
         "gram-v160-definitional-oznachava",
         "gram-v160-verb-variants",
-        "gram-v160-neuter-referent"
+        "gram-v160-neuter-referent",
+        "gram-candidate-article-nominal-fragment",
+        "gram-candidate-article-object-complement",
+        "gram-candidate-article-speech-writing",
+        "gram-candidate-stareyshina-gender",
+        "gram-candidate-onion-article-position",
+        "gram-candidate-razseya-otchaya"
       ],
-      "count": 157,
-      "new_card_count": 107,
+      "count": 163,
+      "new_card_count": 113,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/288",
         "https://beron.mon.bg/rechnik/300",
@@ -896,7 +932,15 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-glagolite-sm-bda-okazvam-se-izglezhda-stavam-i-pod-4/2553",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/glagolni-formi-8/1478",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/615",
-        "https://ibl.bas.bg/pishi_pravilno/momitche-mnogo-si-krasivo/"
+        "https://ibl.bas.bg/pishi_pravilno/momitche-mnogo-si-krasivo/",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1978",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1041",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1280",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1961",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/2144",
+        "https://ibl.bas.bg/pishi_pravilno/edin-stareyshina/",
+        "https://ibl.bas.bg/pishi_pravilno/kromid-lukat-ili-kromidiyat-luk/",
+        "https://ibl.bas.bg/pishi_pravilno/da-se-razseyame-za-da-ne-se-ottchayame/"
       ],
       "areas": [
         {
@@ -1552,7 +1596,9 @@
             "https://ibl.bas.bg/pishi_pravilno/tchiy-interes-i-tchii-interesi/",
             "https://ibl.bas.bg/pishi_pravilno/namalyam-i-otsenyam-vmesto-namalyavam-i-otsenyavam/",
             "https://ibl.bas.bg/pishi_pravilno/kratka-istoriya-na-ela-elate/",
-            "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940"
+            "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940",
+            "https://beron.mon.bg/rechnik/331",
+            "https://beron.mon.bg/rechnik/300"
           ],
           "gaps": [
             "Selected compositional and lexical distinctions; not automatic syntactic parsing or comprehensive morphology."
@@ -1719,6 +1765,44 @@
             "gram-v160-neuter-referent"
           ],
           "count": 6
+        },
+        {
+          "label": "Членуване, речева форма, род и глаголи · 0.17",
+          "new_card_ids": [
+            "gram-candidate-article-nominal-fragment",
+            "gram-candidate-article-object-complement",
+            "gram-candidate-article-speech-writing",
+            "gram-candidate-stareyshina-gender",
+            "gram-candidate-onion-article-position",
+            "gram-candidate-razseya-otchaya"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1978",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1041",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1280",
+            "https://beron.mon.bg/rechnik/380",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1961",
+            "https://beron.mon.bg/rechnik/331",
+            "https://beron.mon.bg/rechnik/363",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/2144",
+            "https://beron.mon.bg/rechnik/300",
+            "https://ibl.bas.bg/pishi_pravilno/edin-stareyshina/",
+            "https://ibl.bas.bg/pishi_pravilno/kromid-lukat-ili-kromidiyat-luk/",
+            "https://ibl.bas.bg/pishi_pravilno/da-se-razseyame-za-da-ne-se-ottchayame/"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ],
+          "card_ids": [
+            "gram-candidate-article-nominal-fragment",
+            "gram-candidate-article-object-complement",
+            "gram-candidate-article-speech-writing",
+            "gram-candidate-stareyshina-gender",
+            "gram-candidate-onion-article-position",
+            "gram-candidate-razseya-otchaya"
+          ],
+          "count": 6
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -1850,10 +1934,13 @@
         "punct-v130-hyphen-analytical-segments",
         "punct-v150-letter-signature",
         "punct-v160-takmo",
-        "punct-v160-initial-da-subject"
+        "punct-v160-initial-da-subject",
+        "punct-candidate-percent-notation",
+        "punct-candidate-taka-che-boundary",
+        "punct-candidate-relative-extended-opening"
       ],
-      "count": 125,
-      "new_card_count": 43,
+      "count": 128,
+      "new_card_count": 46,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/1944",
         "https://beron.mon.bg/rechnik/1947",
@@ -1895,6 +1982,7 @@
         "https://beron.mon.bg/rechnik/2614",
         "https://beron.mon.bg/rechnik/2662",
         "https://beron.mon.bg/rechnik/3520",
+        "https://beron.mon.bg/rechnik/840",
         "https://beron.mon.bg/rechnik/2705",
         "https://beron.mon.bg/rechnik/2719",
         "https://beron.mon.bg/rechnik/2741",
@@ -1960,7 +2048,11 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2477",
         "https://ibl.bas.bg/pishi_pravilno/pravila-pri-ofitsialna-korespondentsiya-ii-tchast/",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/pred-syuza-i-7/1063",
-        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/624"
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/624",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-znatsite-za-protsent-gradus-nomer-paragraf-i-dr-2/626",
+        "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf",
+        "https://ibl.bas.bg/pishi_pravilno/slutchayat-taka-tche/",
+        "https://ibl.bas.bg/pishi_pravilno/sayuzi-s-osobeni-iziskvaniya/"
       ],
       "areas": [
         {
@@ -2153,7 +2245,8 @@
             "https://beron.mon.bg/rechnik/2662",
             "https://beron.mon.bg/rechnik/3520",
             "https://beron.mon.bg/rechnik/3175",
-            "https://beron.mon.bg/rechnik/1947"
+            "https://beron.mon.bg/rechnik/1947",
+            "https://beron.mon.bg/rechnik/840"
           ],
           "gaps": [
             "Now includes selected asymmetric dash/comma, demonstrative да and inserted quotation distinctions. Other compositional and rhetorical choices remain open; the presence of a dash is not proof of error."
@@ -2598,6 +2691,32 @@
             "punct-v160-initial-da-subject"
           ],
           "count": 2
+        },
+        {
+          "label": "Граници на изречението и технически запис · 0.17",
+          "new_card_ids": [
+            "punct-candidate-percent-notation",
+            "punct-candidate-taka-che-boundary",
+            "punct-candidate-relative-extended-opening"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-znatsite-za-protsent-gradus-nomer-paragraf-i-dr-2/626",
+            "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf",
+            "https://ibl.bas.bg/pishi_pravilno/slutchayat-taka-tche/",
+            "https://beron.mon.bg/rechnik/2100",
+            "https://ibl.bas.bg/pishi_pravilno/sayuzi-s-osobeni-iziskvaniya/",
+            "https://beron.mon.bg/rechnik/2122"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ],
+          "card_ids": [
+            "punct-candidate-percent-notation",
+            "punct-candidate-taka-che-boundary",
+            "punct-candidate-relative-extended-opening"
+          ],
+          "count": 3
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -2672,10 +2791,11 @@
         "cap-v130-resort-settlement-name",
         "cap-v130-title-possessive-component",
         "cap-v130-two-author-adjective",
-        "cap-v140-standalone-heading-table"
+        "cap-v140-standalone-heading-table",
+        "cap-candidate-initialism-block-program"
       ],
-      "count": 68,
-      "new_card_count": 44,
+      "count": 69,
+      "new_card_count": 45,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/821",
         "https://beron.mon.bg/rechnik/901",
@@ -2764,7 +2884,9 @@
         "https://beron.mon.bg/rechnik/1133",
         "https://beron.mon.bg/rechnik/3083",
         "https://beron.mon.bg/rechnik/3109",
-        "https://beron.mon.bg/rechnik/3277"
+        "https://beron.mon.bg/rechnik/3277",
+        "https://ibl.bas.bg/pishi_pravilno/vvihrenv-ili-vihren-v-kak-da-napishem-pravilno-imeto-na-programata/",
+        "https://beron.mon.bg/rechnik/1910"
       ],
       "areas": [
         {
@@ -3166,6 +3288,24 @@
             "cap-v140-standalone-heading-table"
           ],
           "count": 1
+        },
+        {
+          "label": "Инициално съкращение в графично оформено име · 0.17",
+          "new_card_ids": [
+            "cap-candidate-initialism-block-program"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/vvihrenv-ili-vihren-v-kak-da-napishem-pravilno-imeto-na-programata/",
+            "https://beron.mon.bg/rechnik/1910"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ],
+          "card_ids": [
+            "cap-candidate-initialism-block-program"
+          ],
+          "count": 1
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -3243,10 +3383,11 @@
         "comp-v130-language-speaking-participle",
         "comp-v130-omega-numeric-label",
         "comp-v130-member-state-apposition",
-        "comp-v140-ni-predicate"
+        "comp-v140-ni-predicate",
+        "comp-candidate-nevinagi-contrast"
       ],
-      "count": 71,
-      "new_card_count": 44,
+      "count": 72,
+      "new_card_count": 45,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/1213",
         "https://beron.mon.bg/rechnik/1227",
@@ -3324,7 +3465,9 @@
         "https://beron.mon.bg/rechnik/1300",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/315",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/termini-ot-razlichni-oblasti-na-znanieto-pitagorova-teorema-bazedova-bolest-poroda-kuche-dakel-1/888",
-        "https://beron.mon.bg/rechnik/1729"
+        "https://beron.mon.bg/rechnik/1729",
+        "https://ibl.bas.bg/pishi_pravilno/nevinagi-ne-se-pishe-vinagi-slyato/",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/475"
       ],
       "areas": [
         {
@@ -3734,6 +3877,24 @@
             "comp-v140-ni-predicate"
           ],
           "count": 1
+        },
+        {
+          "label": "Изрично противопоставяне при отрицателно наречие · 0.17",
+          "new_card_ids": [
+            "comp-candidate-nevinagi-contrast"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/nevinagi-ne-se-pishe-vinagi-slyato/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/475"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ],
+          "card_ids": [
+            "comp-candidate-nevinagi-contrast"
+          ],
+          "count": 1
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -3976,10 +4137,12 @@
         "question-exclaim",
         "editorial-question-mark",
         "terminal-ellipsis-combined",
-        "punct-v160-embedded-quote-agreement"
+        "punct-v160-embedded-quote-agreement",
+        "punct-candidate-percent-notation",
+        "orth-candidate-preposition-before-list"
       ],
-      "count": 74,
-      "new_card_count": 1,
+      "count": 76,
+      "new_card_count": 3,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/3080",
         "https://beron.mon.bg/rechnik/3083",
@@ -4013,7 +4176,12 @@
         "https://beron.mon.bg/rechnik/3502",
         "https://beron.mon.bg/rechnik/3748",
         "https://beron.mon.bg/rechnik/3759",
-        "https://ibl.bas.bg/pishi_pravilno/podvodni-kamani-pri-tsitirane/"
+        "https://beron.mon.bg/rechnik/840",
+        "https://ibl.bas.bg/pishi_pravilno/podvodni-kamani-pri-tsitirane/",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-znatsite-za-protsent-gradus-nomer-paragraf-i-dr-2/626",
+        "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/udvoyavane-na-predlozite-v-i-s-4/625",
+        "https://beron.mon.bg/rechnik/231"
       ],
       "areas": [
         {
@@ -4126,7 +4294,8 @@
             "https://beron.mon.bg/rechnik/3496",
             "https://beron.mon.bg/rechnik/3502",
             "https://beron.mon.bg/rechnik/3748",
-            "https://beron.mon.bg/rechnik/3759"
+            "https://beron.mon.bg/rechnik/3759",
+            "https://beron.mon.bg/rechnik/840"
           ],
           "gaps": [
             "See FORMATTING-COVERAGE.json for 35 linked pages and granular scope; no original official text or full official subrule transcription."
@@ -4224,6 +4393,28 @@
             "punct-v160-embedded-quote-agreement"
           ],
           "count": 1
+        },
+        {
+          "label": "Контекст на типографския и графичния запис · 0.17",
+          "new_card_ids": [
+            "punct-candidate-percent-notation",
+            "orth-candidate-preposition-before-list"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-znatsite-za-protsent-gradus-nomer-paragraf-i-dr-2/626",
+            "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/udvoyavane-na-predlozite-v-i-s-4/625",
+            "https://beron.mon.bg/rechnik/231"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ],
+          "card_ids": [
+            "punct-candidate-percent-notation",
+            "orth-candidate-preposition-before-list"
+          ],
+          "count": 2
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -4258,10 +4449,11 @@
         "usage-v130-year-preposition",
         "usage-v130-industrial-revolution",
         "usage-v150-zaimstvam",
-        "usage-v160-overlap-cover"
+        "usage-v160-overlap-cover",
+        "orth-candidate-imenik-imennik"
       ],
-      "count": 28,
-      "new_card_count": 28,
+      "count": 29,
+      "new_card_count": 29,
       "verified_reference_urls": [
         "https://ibl.bas.bg/rbe/%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0%D1%82",
         "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
@@ -4294,7 +4486,8 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1024",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/441",
         "https://ibl.bas.bg/pishi_pravilno/zaimstvame-vzaimno/",
-        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1077"
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1077",
+        "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/"
       ],
       "areas": [
         {
@@ -4471,6 +4664,23 @@
             "usage-v160-overlap-cover"
           ],
           "count": 1
+        },
+        {
+          "label": "Различни лексикални значения на близки форми · 0.17",
+          "new_card_ids": [
+            "orth-candidate-imenik-imennik"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/"
+          ],
+          "gaps": [
+            "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ],
+          "card_ids": [
+            "orth-candidate-imenik-imennik"
+          ],
+          "count": 1
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -4555,9 +4765,12 @@
         "orth-v100-yuriskonsult-morpheme",
         "orth-v110-nein-neyn",
         "orth-v110-slash-abbrev",
-        "orth-v110-nonpunct-technical-symbol"
+        "orth-v110-nonpunct-technical-symbol",
+        "orth-candidate-preposition-before-list",
+        "orth-candidate-shared-complement-preps",
+        "orth-candidate-imenik-imennik"
       ],
-      "count": 76,
+      "count": 79,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "grammar": {
@@ -4719,9 +4932,15 @@
         "gram-v160-negative-perfect",
         "gram-v160-definitional-oznachava",
         "gram-v160-verb-variants",
-        "gram-v160-neuter-referent"
+        "gram-v160-neuter-referent",
+        "gram-candidate-article-nominal-fragment",
+        "gram-candidate-article-object-complement",
+        "gram-candidate-article-speech-writing",
+        "gram-candidate-stareyshina-gender",
+        "gram-candidate-onion-article-position",
+        "gram-candidate-razseya-otchaya"
       ],
-      "count": 157,
+      "count": 163,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "punctuation": {
@@ -4851,9 +5070,12 @@
         "punct-v130-hyphen-analytical-segments",
         "punct-v150-letter-signature",
         "punct-v160-takmo",
-        "punct-v160-initial-da-subject"
+        "punct-v160-initial-da-subject",
+        "punct-candidate-percent-notation",
+        "punct-candidate-taka-che-boundary",
+        "punct-candidate-relative-extended-opening"
       ],
-      "count": 125,
+      "count": 128,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "1936": {
@@ -4983,9 +5205,12 @@
         "punct-v130-hyphen-analytical-segments",
         "punct-v150-letter-signature",
         "punct-v160-takmo",
-        "punct-v160-initial-da-subject"
+        "punct-v160-initial-da-subject",
+        "punct-candidate-percent-notation",
+        "punct-candidate-taka-che-boundary",
+        "punct-candidate-relative-extended-opening"
       ],
-      "count": 125,
+      "count": 128,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "capitalization": {
@@ -5058,9 +5283,10 @@
         "cap-v130-resort-settlement-name",
         "cap-v130-title-possessive-component",
         "cap-v130-two-author-adjective",
-        "cap-v140-standalone-heading-table"
+        "cap-v140-standalone-heading-table",
+        "cap-candidate-initialism-block-program"
       ],
-      "count": 68,
+      "count": 69,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "818": {
@@ -5133,9 +5359,10 @@
         "cap-v130-resort-settlement-name",
         "cap-v130-title-possessive-component",
         "cap-v130-two-author-adjective",
-        "cap-v140-standalone-heading-table"
+        "cap-v140-standalone-heading-table",
+        "cap-candidate-initialism-block-program"
       ],
-      "count": 68,
+      "count": 69,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "compounds": {
@@ -5211,9 +5438,10 @@
         "comp-v130-language-speaking-participle",
         "comp-v130-omega-numeric-label",
         "comp-v130-member-state-apposition",
-        "comp-v140-ni-predicate"
+        "comp-v140-ni-predicate",
+        "comp-candidate-nevinagi-contrast"
       ],
-      "count": 71,
+      "count": 72,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "1213": {
@@ -5289,9 +5517,10 @@
         "comp-v130-language-speaking-participle",
         "comp-v130-omega-numeric-label",
         "comp-v130-member-state-apposition",
-        "comp-v140-ni-predicate"
+        "comp-v140-ni-predicate",
+        "comp-candidate-nevinagi-contrast"
       ],
-      "count": 71,
+      "count": 72,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "names": {
@@ -5401,9 +5630,11 @@
         "question-exclaim",
         "editorial-question-mark",
         "terminal-ellipsis-combined",
-        "punct-v160-embedded-quote-agreement"
+        "punct-v160-embedded-quote-agreement",
+        "punct-candidate-percent-notation",
+        "orth-candidate-preposition-before-list"
       ],
-      "count": 74,
+      "count": 76,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "3080": {
@@ -5482,9 +5713,11 @@
         "question-exclaim",
         "editorial-question-mark",
         "terminal-ellipsis-combined",
-        "punct-v160-embedded-quote-agreement"
+        "punct-v160-embedded-quote-agreement",
+        "punct-candidate-percent-notation",
+        "orth-candidate-preposition-before-list"
       ],
-      "count": 74,
+      "count": 76,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "usage": {
@@ -5517,13 +5750,14 @@
         "usage-v130-year-preposition",
         "usage-v130-industrial-revolution",
         "usage-v150-zaimstvam",
-        "usage-v160-overlap-cover"
+        "usage-v160-overlap-cover",
+        "orth-candidate-imenik-imennik"
       ],
-      "count": 28,
+      "count": 29,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     }
   },
-  "unique_new_card_count": 302,
+  "unique_new_card_count": 316,
   "source_crosswalk": {
     "93": {
       "source_id": 93,

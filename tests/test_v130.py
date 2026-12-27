@@ -4,13 +4,14 @@ import hashlib,json,subprocess,sys,unittest
 from pathlib import Path
 from urllib.parse import urlparse
 from test_mcp import Client
+from historical_corpus import historical_v160
 ROOT=Path(__file__).resolve().parents[1]
 def cli(*args):
     return json.loads(subprocess.check_output([sys.executable,'-B',str(ROOT/'scripts/bgref.py'),*args],encoding='utf-8'))
 
 class TestV130(unittest.TestCase):
     def test_exact_v120_prefix_and_new_groups(self):
-        cards=json.loads((ROOT/'references/editorial-cards.json').read_text(encoding='utf8'))
+        cards=historical_v160()
         prior=(json.dumps(cards[:530],ensure_ascii=False,indent=2)+'\n').encode()
         self.assertEqual(hashlib.sha256(prior).hexdigest(),'a9ddcbe027c2ffa7c1a8a91e1867c8dbc32043fb49aa864e83bc410337750caa')
         self.assertEqual(len(cards),600);self.assertEqual(len({x['id'] for x in cards}),600)
