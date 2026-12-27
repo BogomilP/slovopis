@@ -1,0 +1,384 @@
+{
+  "edition": "0.18.0",
+  "status": "Independent source-targeted fixture, authored without candidate wording or rankings; separate novelty review; 19 headline-eligible positives; source-close v180-10 diagnostic only.",
+  "cases": [
+    {
+      "id": "v180-01",
+      "category": "candidate_positive",
+      "query": "Редактирам диалог между двама приятели: „Ами няма да рискувам.“ и „Подай ми ключа де!“ Трябва ли да отделя ами и де със запетаи, защото внасят емоция?",
+      "expect": [
+        "punct-v180-dialogue-emphasis-particles"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/2037",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/372"
+      ],
+      "source_reason": "Ordinary dialogue particles used for strengthening rather than as automatically isolated constituents.",
+      "novelty_headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v180-02",
+      "category": "candidate_positive",
+      "query": "Защо във фразата „По всяка вероятност утре ще вали“ редакторът махна запетаята, а в „За беда утре ще вали“ настоя да сложа една? И двете ми звучат като лично мнение.",
+      "expect": [
+        "punct-v180-lexical-parenthetical-contrast"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2134",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2268",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2229",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2248",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1576"
+      ],
+      "source_reason": "Contrasts conventional expressions whose punctuation depends on their specific linguistic status, not merely the speaker's apparent attitude.",
+      "novelty_headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v180-03",
+      "category": "candidate_positive",
+      "query": "In a Bulgarian report I start my reasoning with „На първо място трябва да отчетем разходите.“ Later I write „На първо място в класацията е Русе.“ Why might the same opening have different punctuation?",
+      "expect": [
+        "punct-v180-sequence-place-contrast"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1647"
+      ],
+      "source_reason": "Distinguishes discourse sequencing from a literal position in a ranking.",
+      "novelty_headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v180-04",
+      "category": "candidate_positive",
+      "query": "В инструкцията ми има „При необходимост сменете батерията посредством приложения инструмент.“ и „Според производителя корпусът е водоустойчив.“ Началните уточнения и изразът за начина на действие искат ли запетаи?",
+      "expect": [
+        "punct-v180-prepositional-boundaries"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2237",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2241",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2717"
+      ],
+      "source_reason": "Tests nominal prepositional groups used as ordinary constituents, not automatic comma boundaries.",
+      "novelty_headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v180-05",
+      "category": "candidate_positive",
+      "query": "Двете стаи струват съответно 45 и 60 лева. Едната е същевременно и кабинет. Не трябва ли да заградя с по две запетаи думите, които свързват информацията?",
+      "expect": [
+        "punct-v180-connector-adverbs"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2024",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2218",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2133"
+      ],
+      "source_reason": "Integrated adverbs that establish correspondence or simultaneity are not necessarily parenthetical.",
+      "novelty_headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v180-06",
+      "category": "candidate_positive",
+      "query": "When pointing at an object in a picture, should I write „Ето го балона“ or „Ето го балонът“? I know that in „Балонът се спука“ the long form is correct.",
+      "expect": [
+        "gram-v180-eto-object-article"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/"
+      ],
+      "source_reason": "The demonstrative construction containing an object clitic contrasts with an ordinary masculine definite subject.",
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v180-07",
+      "category": "candidate_positive",
+      "query": "Two female witnesses are speaking. One says „Аз бих разпознала гласа му“ and then asks the other, speaking for both, „Ние бихме разпознали гласа му, нали?“ Is there any grammatical change because both witnesses are women? What if a journalist asks them directly using вие?",
+      "expect": [
+        "gram-v180-conditional-person-agreement"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940",
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=11"
+      ],
+      "source_reason": "Conditional auxiliary selection changes with grammatical person and number, while the singular participle shows gender and its plural has a common form.",
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v180-08",
+      "category": "candidate_positive",
+      "query": "В пиеса самозван крал казва на съветника си „Присвой си заслугите на победителя!“, а после се обръща към двама приближени със същата заповед. Как трябва да изпиша глагола в единствено и множествено число?",
+      "expect": [
+        "gram-v180-prisvoya-imperative"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1629"
+      ],
+      "source_reason": "The fictional dialogue tests the same imperative independently of administrative, code or record assignment contexts.",
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v180-09",
+      "category": "candidate_positive",
+      "query": "How do I spell the expression in these two directions in Bulgarian: „Има аптека на близо“ and „Хотелът е наблизо 600 метра от пристанището“? One means nearby; the other is an approximate number.",
+      "expect": [
+        "comp-v180-nearby-distance"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2673"
+      ],
+      "source_reason": "Distinguishes a spatial adverb from the preposition followed by a word indicating approximate numerical quantity.",
+      "novelty_headline_eligible": true,
+      "group": "compounds"
+    },
+    {
+      "id": "v180-10",
+      "category": "candidate_targeted_diagnostic",
+      "query": "Редактирам текст за музикален спектакъл: „Барабаните тътнеха без край, докато танцьорите разказваха история безкрай.“ Първият израз означава продължително действие, а вторият — история, която няма завършек. Правилно ли съм ги написал?",
+      "expect": [
+        "comp-v180-endless-contrast"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/chastitsi-po-i-nay-5/1990"
+      ],
+      "source_reason": "Directly distinguishes duration of a musical action from a nominal construction expressing absence of an ending.",
+      "novelty_headline_eligible": false,
+      "group": "compounds"
+    },
+    {
+      "id": "v180-11",
+      "category": "candidate_positive",
+      "query": "I am editing the municipality's announcement: „На площада ще се проведе традиционният сбор на селото.“ Is сбор the appropriate word for a folk celebration in a formal notice, or should I choose a different form?",
+      "expect": [
+        "usage-v180-festival-register"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/stilistichna-kharakteristika-na-dumi-i-izrazi-5/1020"
+      ],
+      "source_reason": "The intended settlement festival is clear; the question concerns the neutral standard register versus the colloquial variant.",
+      "novelty_headline_eligible": true,
+      "group": "usage"
+    },
+    {
+      "id": "v180-12",
+      "category": "candidate_positive",
+      "query": "В ученическа изложба надписите са „Керамика от 14. век“ и „Монети от XV век“. Нямаме задължителен стилов наръчник. И двата начина ли са правилни, или единият е само по-предпочитан?",
+      "expect": [
+        "punct-v180-century-numerals"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/371"
+      ],
+      "source_reason": "Contrasts the preferred Roman century notation with a valid Arabic ordinal numeral followed by a period.",
+      "novelty_headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v180-13",
+      "category": "old_positive",
+      "query": "Каса на музей: „Вход 12 евра“. Подготвяме книжовен надпис. Как трябва да изглежда паричната единица при тази цена?",
+      "expect": [
+        "gram-v160-euro-invariant"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/5-evro-ili-5-evra/"
+      ],
+      "source_reason": "Stable v0.17 control for invariant currency noun евро.",
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v180-14",
+      "category": "old_positive",
+      "query": "За астрономически лагер обещават „Половина нощ ще наблюдаваме небето“, а след това пишат „Другата половина ще почиваме“. Трябва ли думата за половината да изглежда еднакво и в двете изречения?",
+      "expect": [
+        "gram-v130-half-numeral"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/polovin-polovina-polovino/"
+      ],
+      "source_reason": "Stable control contrasting invariant половин before a named quantity with standalone noun половина. Both setting and grammatical contrast differ from the prior recipe example.",
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v180-15",
+      "category": "old_positive",
+      "query": "The only person mentioned is a girl, but she is introduced as „момичето“. In „Момичето се усмихна. Лекарката я извика обратно.“ should I keep я because the child is female?",
+      "expect": [
+        "gram-v160-neuter-referent"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/momitche-mnogo-si-krasivo/"
+      ],
+      "source_reason": "Stable control targeting grammatical gender of the antecedent rather than biological sex.",
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v180-16",
+      "category": "old_positive",
+      "query": "An archivist examining an unsigned manuscript wants to ask who owns the copyright, not identify which manuscript it is. How should the question word before the neuter noun авторско право differ from кое?",
+      "expect": [
+        "gram-v110-interrogative-whose"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/tchiy-interes-i-tchii-interesi/"
+      ],
+      "source_reason": "Stable control for neuter singular possessive interrogative and its semantic distinction from a question of identity. The previous fixture focused on a plural possessed object.",
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v180-17",
+      "category": "old_positive",
+      "query": "В текста за електронен архив пише „Настоящето съобщение се съхранява автоматично“. Съобщението е конкретният документ пред читателя, а не времето, в което живее. Кое окончание трябва да избера?",
+      "expect": [
+        "gram-v160-present-noun-adjective"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/2180"
+      ],
+      "source_reason": "Stable control addressing the adjectival side of the contrast, reversing the earlier held-out question about a noun denoting the present.",
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v180-18",
+      "category": "old_positive",
+      "query": "Искам да кажа, че дарявам всяка седмица, за да помогна на бездомните животни. Ако напиша „Дарявам поради животните“ вместо „Дарявам заради животните“, остава ли същият смисъл?",
+      "expect": [
+        "usage-v130-purpose-cause"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2530"
+      ],
+      "source_reason": "Stable control for the distinction between cause and intended beneficiary or purpose.",
+      "novelty_headline_eligible": true,
+      "group": "usage"
+    },
+    {
+      "id": "v180-19",
+      "category": "old_positive",
+      "query": "A Bulgarian museum is cataloguing a painting whose exact original title consists only of the artist's chosen numeral, 2048. In the sentence „Посетителите видяха картината 2048“ should the numeral-title be enclosed in quotation marks just because it is a title?",
+      "expect": [
+        "punct-v100-no-quotes-numeric-name"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/2760"
+      ],
+      "source_reason": "Stable control isolating a solely numeric artistic name rather than the earlier examples of a numbered commercial object and Latin-script brand.",
+      "novelty_headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v180-20",
+      "category": "old_positive",
+      "query": "Разказвачът описва какво е мислел директорът преди месец: „Той предполагаше, че ремонтът трае шест седмици.“ Ако запазя трае, това непременно ли означава, че ремонтът продължава и в момента на писането?",
+      "expect": [
+        "gram-v160-embedded-tense"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-glagolite-sm-bda-okazvam-se-izglezhda-stavam-i-pod-4/2098"
+      ],
+      "source_reason": "Stable control of embedded present tense after an imperfective past thought verb, focusing on the possible erroneous inference about current-day truth rather than simply asking whether past-tense alignment is obligatory.",
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v180-21",
+      "category": "unrelated",
+      "query": "Why would a USB-C hub give my external monitor a black screen when its power cable is unplugged?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Computer-hardware diagnostics, unrelated to Bulgarian language reference.",
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v180-22",
+      "category": "unrelated",
+      "query": "Колко километра издържа велосипедна верига при всекидневно каране по прашен път?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Bicycle maintenance, unrelated to spelling, usage or writing conventions.",
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v180-23",
+      "category": "unrelated",
+      "query": "What causes the Moon to look reddish during a total lunar eclipse?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Physical astronomy question, not a writing or naming question.",
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v180-24",
+      "category": "unrelated",
+      "query": "Какова температура на въздуха е най-подходяща за отглеждане на босилек на тераса?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Gardening question with no request for linguistic advice.",
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v180-25",
+      "category": "ambiguous",
+      "query": "На първо място — трябва ли запетая, ако започна така?",
+      "expect": [],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1647"
+      ],
+      "source_reason": "Without the remainder of the sentence or intended meaning, discourse sequencing and literal position cannot be distinguished. A relevant reference may be retrieved, but unconditional editorial action is not warranted.",
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v180-26",
+      "category": "ambiguous",
+      "query": "Кое е вярно, на близо или наблизо? Нямам изречението пред себе си.",
+      "expect": [],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2673"
+      ],
+      "source_reason": "Both spellings can be appropriate depending on whether the intended meaning is proximity or an approximate amount. There is no uniquely justified spelling.",
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v180-27",
+      "category": "ambiguous",
+      "query": "Is сбор the wrong word when people meet in a Bulgarian village?",
+      "expect": [],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/stilistichna-kharakteristika-na-dumi-i-izrazi-5/1020"
+      ],
+      "source_reason": "A village meeting might be an ordinary gathering or a traditional festival, and the intended register is unspecified. The festival-specific guidance must not be mechanically applied.",
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v180-28",
+      "category": "ambiguous",
+      "query": "Трябва ли да напиша пълния член в думата „учител“? Тя е някъде в заглавието, но не помня останалите думи.",
+      "expect": [],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-pri-chlenuvane-6/1978"
+      ],
+      "source_reason": "The missing title and syntactic structure prevent establishing whether the noun is definite, a subject, another constituent or a standalone nominal heading.",
+      "novelty_headline_eligible": true,
+      "group": null
+    }
+  ]
+}

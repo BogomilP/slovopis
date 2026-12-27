@@ -58,6 +58,9 @@ def run(root=ROOT):
         if report['incremental_delta'].get('corrected_corpus_epoch') is True:
             html=html.replace('Проверено спрямо публичната навигация на официалния източник на','Последна целева проверка на новата официална препратка:')
             detail=f'Full v{full} navigation baseline from {base_date}; v{previous} historical corpus is recovered byte-for-byte before validating its audit. v{report["edition"]} has two reviewed editorial corrections, fourteen original added notes and one newly cited exact nonterminal reference (/840), individually checked. There is no new independent full-navigation count, no new terminal citation or pointer promotion. The separate v0.14.0 crosswalk is inherited unchanged. This is citation breadth, not a live check or reproduction of БЕРОН.'
+        if report['incremental_delta'].get('rule_navigation_append_unchanged') is True:
+            html=html.replace('Проверено спрямо публичната навигация на официалния източник на','Последна действителна целева проверка на препратка:')
+            detail=f'Full v{full} navigation baseline from {base_date}; independent metadata count observation through v0.14.0 and targeted nonterminal /840 verification in archived v0.17.0 are unchanged. v{report["edition"]} adds 12 original source-reviewed case notes, including one verified official lexical example outside this audit; no new numbered rule-navigation reference, terminal citation, pointer promotion or full metadata count. The separate v0.14.0 crosswalk is inherited unchanged. This is citation breadth, not a live check or reproduction of БЕРОН.'
         html=html.replace(original,e(detail))
     (Path(root)/'BERON-COVERAGE.html').write_text(html,encoding='utf-8')
 

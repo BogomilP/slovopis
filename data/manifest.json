@@ -9,13 +9,13 @@
     "wiktionary_ipa_records": 52130,
     "wiktionary_headword_strings": 56049,
     "reverse_surface_keys": 220214,
-    "original_cards": 614,
+    "original_cards": 626,
     "topic_map_entries": 31,
     "formatting_scope_cards": 73,
     "formatting_new_cards": 64,
     "formatting_direct_link_pages": 30,
     "formatting_additional_child_pages": 5,
-    "general_new_cards": 316,
+    "general_new_cards": 328,
     "language_scope_groups": 8
   },
   "official_beron_full_pages_offline": 0,
@@ -23,7 +23,7 @@
   "unimorph_raw_sha256": "bccdd8b4e279e1aa75c8c4667711270289fe15cf6b3c7ecde244a04eca126727",
   "unimorph_commit": "b60b78dbf1d65867419a260e91ca213dc355c2f3",
   "authority": "Open third-party lexical evidence + original usage notes. Not an official БЕРОН mirror.",
-  "version": "0.17.0",
+  "version": "0.18.0",
   "supplements_manifest": "data/supplements/manifest.json",
   "supplements": {
     "libreoffice-bg": {
@@ -139,14 +139,14 @@
       "reference_urls": 66
     },
     "grammar": {
-      "cards": 163,
-      "new_cards": 113,
-      "reference_urls": 165
+      "cards": 166,
+      "new_cards": 116,
+      "reference_urls": 168
     },
     "punctuation": {
-      "cards": 128,
-      "new_cards": 46,
-      "reference_urls": 111
+      "cards": 134,
+      "new_cards": 52,
+      "reference_urls": 126
     },
     "capitalization": {
       "cards": 69,
@@ -154,9 +154,9 @@
       "reference_urls": 90
     },
     "compounds": {
-      "cards": 72,
-      "new_cards": 45,
-      "reference_urls": 79
+      "cards": 74,
+      "new_cards": 47,
+      "reference_urls": 81
     },
     "names": {
       "cards": 24,
@@ -169,9 +169,9 @@
       "reference_urls": 38
     },
     "usage": {
-      "cards": 29,
-      "new_cards": 29,
-      "reference_urls": 33
+      "cards": 30,
+      "new_cards": 30,
+      "reference_urls": 34
     }
   }
 }

@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "edition": "0.18.0",
+  "old_edition": "0.17.0",
+  "previous_card_count": 614,
+  "current_card_count": 626,
+  "previous_canonical_sha256": "48614ed11835f14fa7d323abbdde1da7845a54b3a17ff209c4de158d5c741883",
+  "current_canonical_sha256": "4e9b7bfef2aa06ed0d6841d9a7095c5055e49c123eb3d07239eb4e682b16a807",
+  "previous_audit_sha256": "f3faf6c11dca29c7142384a441918f068b2e64792b912208c52101ae350430ab",
+  "previous_alias_sha256": "89c2dea115cf76b35338b8203a48be55b44daf100537eb89706aa8a5163e4688",
+  "current_alias_sha256": "3cc897d56c4838506f055b9f502338afc808f885e36c5f41208b60c92df79e59",
+  "topic_sha256": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+  "crosswalk_sha256": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
+  "reviewed_candidate_sha256": "631b59a71e72125c83c05d207fe68855d244e2377e233950a54b53209b1b2be0",
+  "date_checked": "2026-12-27",
+  "review_summary": "All 12 independently source-reviewed. Eight initially accepted; four specific wording/example/alias revisions accepted at second review. All 23 distinct exact URLs verified. No wholesale source text or table retained.",
+  "scope": "Twelve original append-only factual case notes; 11 IBE consultation/explainer primary notes and one БЕРОН lexical-entry primary reference with IBE academic and polite-form supplement. Numbered rule-navigation ID coverage unchanged. The lexical example is not an official dictionary export or new numbered rule reference.",
+  "appended_ids": [
+    "punct-v180-dialogue-emphasis-particles",
+    "punct-v180-lexical-parenthetical-contrast",
+    "punct-v180-sequence-place-contrast",
+    "punct-v180-prepositional-boundaries",
+    "punct-v180-connector-adverbs",
+    "gram-v180-eto-object-article",
+    "gram-v180-conditional-person-agreement",
+    "gram-v180-prisvoya-imperative",
+    "comp-v180-nearby-distance",
+    "comp-v180-endless-contrast",
+    "usage-v180-festival-register",
+    "punct-v180-century-numerals"
+  ],
+  "appended_records_sha256": "f11ea0a30ad83a62a3de6a22c854727f61c71303127cb3c2eaa4e99c788e6775",
+  "appended_source_refs": [
+    {
+      "id": "punct-v180-dialogue-emphasis-particles",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/2037",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/372"
+      ],
+      "main_family": "ibe_consultation"
+    },
+    {
+      "id": "punct-v180-lexical-parenthetical-contrast",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2134",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2268",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2229",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2248",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1576"
+      ],
+      "main_family": "ibe_consultation"
+    },
+    {
+      "id": "punct-v180-sequence-place-contrast",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1647",
+      "supporting_urls": [],
+      "main_family": "ibe_consultation"
+    },
+    {
+      "id": "punct-v180-prepositional-boundaries",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2237",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2241",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2717"
+      ],
+      "main_family": "ibe_consultation"
+    },
+    {
+      "id": "punct-v180-connector-adverbs",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2024",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2218",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2133"
+      ],
+      "main_family": "ibe_consultation"
+    },
+    {
+      "id": "gram-v180-eto-object-article",
+      "url": "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/",
+      "supporting_urls": [],
+      "main_family": "ibe_explainer"
+    },
+    {
+      "id": "gram-v180-conditional-person-agreement",
+      "url": "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940",
+      "supporting_urls": [
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=11",
+        "https://ibl.bas.bg/pishi_pravilno/kolko-lesno-e-da-sme-utchtivi/"
+      ],
+      "main_family": "beron_lexical_reference"
+    },
+    {
+      "id": "gram-v180-prisvoya-imperative",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1629",
+      "supporting_urls": [],
+      "main_family": "ibe_consultation"
+    },
+    {
+      "id": "comp-v180-nearby-distance",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2673",
+      "supporting_urls": [],
+      "main_family": "ibe_consultation"
+    },
+    {
+      "id": "comp-v180-endless-contrast",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chastitsi-po-i-nay-5/1990",
+      "supporting_urls": [],
+      "main_family": "ibe_consultation"
+    },
+    {
+      "id": "usage-v180-festival-register",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/stilistichna-kharakteristika-na-dumi-i-izrazi-5/1020",
+      "supporting_urls": [],
+      "main_family": "ibe_consultation"
+    },
+    {
+      "id": "punct-v180-century-numerals",
+      "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/371",
+      "supporting_urls": [],
+      "main_family": "ibe_consultation"
+    }
+  ]
+}

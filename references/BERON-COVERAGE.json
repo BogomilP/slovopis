@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition": "0.17.0",
+  "edition": "0.18.0",
   "checked_utc": "2026-12-27T01:37:31.209961+00:00",
   "source": "https://beron.mon.bg/rechnik/0",
   "source_response_sha256": "10f579db3c1058f6da82633a0c6b6480b0e872dffa191eca96f78084e85edce2",
-  "snapshot_note": "Targeted official source verification for one newly cited nonterminal /840 reference. Source navigation denominators and separate v0.14 crosswalk remain the historical audited snapshot; no new full site enumeration or complete rule extraction. Correction ledger reverses two reviewed current-note edits to verify exact prior bytes.",
+  "snapshot_note": "Rule-navigation audit unchanged from the targeted v0.17 /840 verification; twelve distinct source-reviewed case notes added. One separately verified official lexical example is outside numbered rule-navigation counts. No new rule-navigation reference, terminal citation, topology check, enumeration or source body retained.",
   "metrics": {
     "navigation_nodes": 339,
     "cited_cards_ids": 264,
@@ -24,12 +24,12 @@
     "cited_leaf_ids": 162
   },
   "baseline_audit_file": "references/BERON-COVERAGE-v060.json",
-  "original_card_count": 614,
+  "original_card_count": 626,
   "online_pointer_count": 31,
   "cards_with_direct_beron_main_url": 383,
   "cited_cards_and_topic_ids_unmatched": 0,
   "input_sha256": {
-    "editorial-cards.json": "48614ed11835f14fa7d323abbdde1da7845a54b3a17ff209c4de158d5c741883",
+    "editorial-cards.json": "4e9b7bfef2aa06ed0d6841d9a7095c5055e49c123eb3d07239eb4e682b16a807",
     "TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e"
   },
   "official_data_offline": {
@@ -56,7 +56,9 @@
     "v0.14 cumulatively retains the complete navigation baseline from v0.9 and validated archives through v0.13; three additional terminal references were individually checked. A fresh metadata-only count consistency check confirms the inherited denominators, not complete factual coverage.",
     "The separate source crosswalk reviews 23 previously uncited terminal references (3 now structured card citations and 20 bridge-only evidence mappings). Bridge-only links do not count as card or topic citations and are not assertions of complete rule coverage.",
     "v0.15 adds six IBL-only consultation notes, with no new БЕРОН source check, citation IDs, pointer promotions, or independent metadata count check. All recorded БЕРОН observations and the separate v0.14 crosswalk remain inherited.",
-    "v0.16 adds eighteen IBL-only consultation/explainer notes, with no new БЕРОН source check, citation IDs, pointer promotions or independent metadata count check. All recorded БЕРОН observations and the separate v0.14 crosswalk remain inherited through v0.15."
+    "v0.16 adds eighteen IBL-only consultation/explainer notes, with no new БЕРОН source check, citation IDs, pointer promotions or independent metadata count check. All recorded БЕРОН observations and the separate v0.14 crosswalk remain inherited through v0.15.",
+    "v0.17 corrected two original cards and added one individually checked nonterminal /840 reference; no new full independent navigation count.",
+    "v0.18 adds twelve original source-reviewed case notes, including one official lexical example outside numbered navigation. No new numbered reference or pointer promotion, no fresh rule-navigation check, and the historical separate v0.14 crosswalk remains inherited."
   ],
   "items": [
     {
@@ -175,8 +177,8 @@
       "source_url": "https://beron.mon.bg/rechnik/818",
       "baseline_v060_cited_ids": 24,
       "cited_id_change": 25,
-      "previous_cited_ids": 49,
-      "previous_delta": 1
+      "previous_cited_ids": 50,
+      "previous_delta": 0
     },
     {
       "root_id": 1213,
@@ -271,50 +273,42 @@
     "unresolved_parent_chains": 0,
     "root_groups": 12,
     "structured_reference_ids_all_matched": true,
-    "method": "correction_epoch_targeted_reference",
+    "method": "case_append_rule_navigation_unchanged",
     "inherited_full_navigation_snapshot": true,
-    "newly_verified_exact_source_ids": 1,
+    "newly_verified_exact_source_ids": 0,
     "source_response_sha256_is_baseline": true,
     "promoted_pointer_ids": 0,
-    "no_fresh_source_check": false,
+    "no_fresh_source_check": true,
     "independent_metadata_count_check": false,
     "inherited_independent_metadata_count_check": true,
-    "targeted_exact_reference_verification": true
+    "targeted_exact_reference_verification": false
   },
-  "previous_edition": "0.16.0",
+  "previous_edition": "0.17.0",
   "previous_metrics": {
     "navigation_nodes": 339,
-    "cited_cards_ids": 263,
-    "cited_cards_or_topics_ids": 266,
+    "cited_cards_ids": 264,
+    "cited_cards_or_topics_ids": 267,
     "content_nodes": 321,
-    "cited_content_ids": 262,
+    "cited_content_ids": 263,
     "leaf_nodes": 266,
     "cited_leaf_ids": 246
   },
-  "previous_audit_file": "references/BERON-COVERAGE-v160.json",
+  "previous_audit_file": "references/BERON-COVERAGE-v170.json",
   "source_navigation_snapshot_checked_utc": "2026-12-26T18:19:43.882179+00:00",
   "incremental_delta": {
-    "previous_card_count": 600,
-    "previous_audit_checked_utc": "2026-12-26T20:31:18.201497+00:00",
-    "previous_audit_sha256": "feef56ccdeb335d8747751d1cbe0c38695ea6ec257ebbec6fc2392440810f8d4",
-    "method": "Exactly two reviewed historical-card corrections and fourteen source-linked appended notes; exact prior corpus reconstruction and targeted /840 source verification. No independent new topology count.",
-    "new_reference_ids": [
-      {
-        "id": 840,
-        "root_id": 818,
-        "source_url": "https://beron.mon.bg/rechnik/840",
-        "content_node": true,
-        "leaf_node": false
-      }
-    ],
+    "previous_card_count": 614,
+    "previous_audit_checked_utc": "2026-12-27T01:37:31.209961+00:00",
+    "previous_audit_sha256": "f3faf6c11dca29c7142384a441918f068b2e64792b912208c52101ae350430ab",
+    "method": "Exactly twelve source-reviewed original appended cards with unchanged numbered rule-navigation references; one official lexical example is separate from the navigation audit. No fresh rule-navigation index or full metadata count.",
+    "new_reference_ids": [],
     "promoted_pointer_ids": [],
-    "corrected_corpus_epoch": true,
-    "correction_ledger_file": "references/CORRECTION-EPOCH-v170.json",
-    "correction_ledger_sha256": "0b2f4c21bcd4db8fe1754643e267101577e478fb5c0167253e9b3ebb96141bf7",
-    "targeted_source_observation_file": "references/BERON-TARGETED-OBSERVATION-v170.json",
-    "targeted_source_observation_sha256": "0673aae11330deab8e0462fbb3c19c1f2bfd5fc81d5a7affbacbf826df8d0239",
-    "previous_source_check_edition": "0.14.0",
-    "previous_audit_was_carry_forward": true
+    "rule_navigation_append_unchanged": true,
+    "appended_case_count": 12,
+    "appended_beron_lexical_primary_count": 1,
+    "case_append_ledger_file": "references/CURATED-CASE-APPEND-v180.json",
+    "case_append_ledger_sha256": "f262f800917216aac7a0a15bcd637c4ec3f84cdfd93eb1c76847bda58d39d964",
+    "previous_source_check_edition": "0.17.0",
+    "previous_audit_was_carry_forward": false
   },
   "full_navigation_baseline_edition": "0.9.0",
   "separate_source_crosswalk": {

@@ -181,6 +181,49 @@ def _validate_v170_epoch(report, old, cards, directory):
     return reconstruct_v160_corpus(cards,directory)
 
 
+# v0.18 adds case-specific consultation and lexical evidence, not numbered
+# rule-navigation coverage. The restricted marker never authorizes other edits.
+_V180_LEDGER = 'CURATED-CASE-APPEND-v180.json'
+_V180_LEDGER_SHA = 'f262f800917216aac7a0a15bcd637c4ec3f84cdfd93eb1c76847bda58d39d964'
+_V180_CORPUS_SHA = '4e9b7bfef2aa06ed0d6841d9a7095c5055e49c123eb3d07239eb4e682b16a807'
+_V170_AUDIT_SHA = 'f3faf6c11dca29c7142384a441918f068b2e64792b912208c52101ae350430ab'
+
+def _validate_v180_case_append(report, old, cards, directory, oldraw):
+    from source_authority import source_family
+    d=report['incremental_delta'];v=report['navigation_snapshot_validation'];ov=old['navigation_snapshot_validation']
+    ledger=_pinned_json(directory,_V180_LEDGER,_V180_LEDGER_SHA)
+    added=cards[614:]
+    actual_refs=[{'id':c['id'],'url':c['url'],'supporting_urls':c.get('supporting_urls',[]),'main_family':source_family(c['url'])}for c in added]
+    expected_v=dict(ov,method='case_append_rule_navigation_unchanged',newly_verified_exact_source_ids=0,promoted_pointer_ids=0,
+        no_fresh_source_check=True,independent_metadata_count_check=False,inherited_independent_metadata_count_check=True,targeted_exact_reference_verification=False)
+    if (report['edition']!='0.18.0' or report['previous_edition']!='0.17.0' or report['previous_audit_file']!='references/BERON-COVERAGE-v170.json'
+        or _sha(oldraw)!=_V170_AUDIT_SHA or old['edition']!='0.17.0' or d['previous_audit_sha256']!=_V170_AUDIT_SHA
+        or d['previous_card_count']!=614 or d['previous_source_check_edition']!='0.17.0' or d['previous_audit_was_carry_forward'] is not False
+        or d['case_append_ledger_file']!='references/'+_V180_LEDGER or d['case_append_ledger_sha256']!=_V180_LEDGER_SHA
+        or d['appended_case_count']!=12 or d['appended_beron_lexical_primary_count']!=1
+        or d['new_reference_ids']!=[] or d['promoted_pointer_ids']!=[] or len(cards)!=626 or len({c['id']for c in cards})!=626
+        or _sha(_canonical(cards))!=_V180_CORPUS_SHA or _sha(_canonical(cards[:614]))!=_V170_CORPUS_SHA
+        or ledger['schema_version']!=1 or ledger['edition']!='0.18.0' or ledger['old_edition']!='0.17.0'
+        or ledger['previous_card_count']!=614 or ledger['current_card_count']!=626 or ledger['previous_canonical_sha256']!=_V170_CORPUS_SHA
+        or ledger['current_canonical_sha256']!=_V180_CORPUS_SHA or ledger['previous_audit_sha256']!=_V170_AUDIT_SHA
+        or ledger['topic_sha256']!=_TOPICS_SHA or ledger['crosswalk_sha256']!=_CROSSWALK_SHA
+        or ledger['appended_ids']!=[c['id']for c in added] or ledger['appended_records_sha256']!=_sha(_canonical(added))
+        or ledger['appended_source_refs']!=actual_refs or reference_ids(added)
+        or [c['id']for c in added if source_family(c['url'])=='beron_lexical_reference']!=['gram-v180-conditional-person-agreement']
+        or any(source_family(u) not in ('ibe_consultation','ibe_explainer','ibe_research_or_other','beron_lexical_reference') for c in added for u in [c['url'],*c.get('supporting_urls',[])])
+        or old['incremental_delta']['corrected_corpus_epoch'] is not True or ov['targeted_exact_reference_verification'] is not True
+        or ov['independent_metadata_count_check'] is not False or ov['no_fresh_source_check'] is not False
+        or ov['inherited_independent_metadata_count_check'] is not True or v!=expected_v
+        or report['checked_utc']!=old['checked_utc'] or report['metrics']!=old['metrics']
+        or report['separate_source_crosswalk']!=old['separate_source_crosswalk']
+        or _sha((directory/'BERON-SOURCE-CROSSWALK.json').read_bytes())!=_CROSSWALK_SHA
+        or any(report[k]!=old[k] for k in ('source_navigation_snapshot_checked_utc','full_navigation_baseline_edition',
+            'official_data_offline','official_publisher_reported_scale','source','baseline_0_6_0_metrics','baseline_audit_file',
+            'cards_with_direct_beron_main_url','online_pointer_count','cited_cards_and_topic_ids_unmatched'))
+        or any({k:v for k,v in row.items()if k not in ('previous_delta','previous_cited_ids')}!={k:v for k,v in prior.items()if k not in ('previous_delta','previous_cited_ids')}for row,prior in zip(report['items'],old['items']))):
+        raise ValueError('incremental v0.18 exact case append or inherited navigation metadata differs')
+
+
 def _validate_incremental(report, cards, topics, directory):
     """Verify exact cumulative increments and return the full baseline edition/date."""
     try:
@@ -210,11 +253,16 @@ def _validate_incremental(report, cards, topics, directory):
         prevpath = report['previous_audit_file']
         carry_forward = delta.get('carry_forward_unchanged') is True
         external_append = delta.get('non_beron_append_unchanged') is True
-        unchanged_check = carry_forward or external_append
+        case_append = delta.get('rule_navigation_append_unchanged') is True
+        unchanged_check = carry_forward or external_append or case_append
+        if (case_append != (report['edition']=='0.18.0')
+            or 'rule_navigation_append_unchanged' in delta and not case_append
+            or case_append and (carry_forward or external_append)):
+            raise ValueError('invalid incremental restricted case append marker')
         correction_epoch = delta.get('corrected_corpus_epoch') is True
         if (correction_epoch != (report['edition']=='0.17.0')
                 or 'corrected_corpus_epoch' in delta and not correction_epoch
-                or correction_epoch and (carry_forward or external_append)):
+                or correction_epoch and (carry_forward or external_append or case_append)):
             raise ValueError('invalid incremental correction epoch marker')
         append_editions = {
             '0.15.0': ('0.14.0','references/BERON-COVERAGE-v140.json',6,
@@ -242,7 +290,7 @@ def _validate_incremental(report, cards, topics, directory):
             or tuple(map(int,old['edition'].split('.'))) >= tuple(map(int,report['edition'].split('.')))):
             raise ValueError('incremental baseline metadata differs')
         previous_delta = old.get('incremental_delta') or {}
-        previous_was_carry = (previous_delta.get('carry_forward_unchanged') is True or previous_delta.get('non_beron_append_unchanged') is True)
+        previous_was_carry = (previous_delta.get('carry_forward_unchanged') is True or previous_delta.get('non_beron_append_unchanged') is True or previous_delta.get('rule_navigation_append_unchanged') is True)
         if previous_was_carry and not unchanged_check:
             previous_check_edition = previous_delta.get('previous_source_check_edition',old['previous_edition'])
             if (delta.get('previous_audit_was_carry_forward') is not True
@@ -300,6 +348,8 @@ def _validate_incremental(report, cards, topics, directory):
                        != {k:v for k,v in before.items() if k not in ('previous_delta','previous_cited_ids')}
                        for row,before in zip(groups,old['items']))):
                 raise ValueError('incremental IBL-only carry-forward metadata differs')
+        if case_append:
+            _validate_v180_case_append(report,old,cards,directory,oldraw)
         previous_cards = _validate_v170_epoch(report,old,cards,directory) if correction_epoch else cards[:n]
         old_prefix = _canonical(previous_cards)
         if (_sha(old_prefix) != old['input_sha256']['editorial-cards.json']
@@ -357,7 +407,7 @@ def _validate_incremental(report, cards, topics, directory):
         if not unchanged_check and report['checked_utc'] <= old['checked_utc']:
             raise ValueError('incremental source check date did not advance')
         crosswalk = report.get('separate_source_crosswalk')
-        if not external_append and not correction_epoch and (report['edition'] == '0.14.0' or crosswalk is not None):
+        if not external_append and not correction_epoch and not case_append and (report['edition'] == '0.14.0' or crosswalk is not None):
             if verification.get('independent_metadata_count_check') is not True:
                 raise ValueError('incremental independent metadata count check missing')
             _validate_separate_crosswalk(crosswalk,report,old,ids,oldcombined,combined_ids,cards,directory)

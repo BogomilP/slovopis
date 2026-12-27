@@ -7328,5 +7328,158 @@
     "tags": "разсея отчая разсеем отчаем отчаете разсееш спрежение първо свършен вид разсейвам отчайвам conjugation perfective verb endings",
     "url": "https://ibl.bas.bg/pishi_pravilno/da-se-razseyame-za-da-ne-se-ottchayame/",
     "authority": "Original independently authored practical factual guidance, source checked; not official text, automatic correction or grammatical certification."
+  },
+  {
+    "id": "punct-v180-dialogue-emphasis-particles",
+    "title": "Ами в началото и де в края на реплика: има ли запетая?",
+    "en": "Emphatic particles ами and де in dialogue",
+    "group": "Основна пунктуация",
+    "body": "В непрекъсната реплика усилващата частица ами може да стои пред съобщението, а де да подсили подканата или възражението в края. Не отделяй такава частица механично със запетая. Провери дали ами действително е частица. Ако ами свързва противопоставени части в смисъл на но, пред него се поставя запетая. Обръщенията и самостоятелните изказвания имат свои граници.",
+    "example": "– Ами знаеш пътя!\n– Опитай де!\nНе се оплакваше, ами се смееше.",
+    "tags": "диалог реплика ами де частица усилване възражение подканване запетая interjection particle emphatic speech",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/2037",
+    "authority": "Independently authored source-led editorial note; listed consultation or specialist article is an online source pointer, not copied text or a sentence verdict.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/372"
+    ]
+  },
+  {
+    "id": "punct-v180-lexical-parenthetical-contrast",
+    "title": "Вметнато, но без запетая? По всяка вероятност и за беда",
+    "en": "Lexical contrast in parenthetical punctuation",
+    "group": "Основна пунктуация",
+    "body": "Самият коментарен смисъл не е достатъчен за запетая. По всяка вероятност, в края на краищата и кажи-речи принадлежат към вметнатите изрази, които не се отделят само заради тази си функция. За беда се отделя, когато е оценка на автора, но не когато е обикновена част на изречението. Общо взето в ролята на вметнато обобщение се отделя със запетая. Провери ролята на конкретния израз.",
+    "example": "По всяка вероятност влакът закъснява. / В края на краищата изборът си е твой. / Залата беше кажи-речи празна.\nЗа беда, ключът се счупи. / Не смяташе случилото се за беда.\nОбщо взето, задачата приключи успешно.",
+    "tags": "вметнати изрази по всяка вероятност в края на краищата кажи-речи за беда общо взето запетая punctuation parenthetical fixed phrase",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2134",
+    "authority": "Independently authored source-led editorial note; listed consultation or specialist article is an online source pointer, not copied text or a sentence verdict.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2268",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2229",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2248",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1576"
+    ]
+  },
+  {
+    "id": "punct-v180-sequence-place-contrast",
+    "title": "На първо място: ред на доводи или място в списъка?",
+    "en": "Punctuation for enumerating arguments versus actual position",
+    "group": "Основна пунктуация",
+    "body": "Ако израз като на първо място или на второ място въвежда следващ довод като отделен организатор на мисълта, отдели го със запетая. Когато назовава действително класиране, позиция или място и участва в самото съобщение, не го обособявай само заради думите място и първо.",
+    "example": "На първо място, трябва да намерим свидетел. На второ място, липсва ни карта. / Тя завърши на първо място в състезанието.",
+    "tags": "на първо място на второ място на трето място запетая вметнато довод класиране enumeration argument ranking position",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1647",
+    "authority": "Independently authored source-led editorial note; listed consultation or specialist article is an online source pointer, not copied text or a sentence verdict."
+  },
+  {
+    "id": "punct-v180-prepositional-boundaries",
+    "title": "Предложни изрази в началото или средата: според, посредством, при необходимост",
+    "en": "Integrated prepositional phrases do not take automatic commas",
+    "group": "Основна пунктуация",
+    "body": "Ако при необходимост въвежда обикновено условно обстоятелствено пояснение без собствен предикат, не слагай запетая на края му само защото е в началото. Също така според и посредством могат да свързват пояснение за критерий или средство с основния изказ; не ги ограждай автоматично. Постави знака, ако друга граматична граница или действително обособяване го изисква.",
+    "example": "При необходимост от нов ключ се обърнете към портиера. / Сумата е определена според броя на часовете. / Сигналът се предава посредством оптичен кабел.",
+    "tags": "предлог предложен израз според посредством при необходимост запетая обстоятелствено пояснение в началото критерий средство prepositional phrase initial comma",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2237",
+    "authority": "Independently authored source-led editorial note; listed consultation or specialist article is an online source pointer, not copied text or a sentence verdict.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2241",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2717"
+    ]
+  },
+  {
+    "id": "punct-v180-connector-adverbs",
+    "title": "Съответно, респективно и същевременно: отделят ли се?",
+    "en": "Commas around integrated connective adverbs",
+    "group": "Основна пунктуация",
+    "body": "Не използвай запетая само защото съответно разпределя по ред, респективно показва последица или същевременно изразява едновременност. В тези употреби думите участват в самата конструкция, а не са самостоятелни обособени или вметнати части. Пунктуацията около тях трябва да следва действителните граници в изречението.",
+    "example": "Двете папки имат съответно червена и зелена корица. / Той ръководеше склада и респективно носеше отговорност за запасите. / Същевременно комисията подготвяше отчета.",
+    "tags": "съответно респективно същевременно запетая наречие дискурсивна връзка адверби respectively meanwhile accordingly punctuation",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2024",
+    "authority": "Independently authored source-led editorial note; listed consultation or specialist article is an online source pointer, not copied text or a sentence verdict.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2218",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2133"
+    ]
+  },
+  {
+    "id": "gram-v180-eto-object-article",
+    "title": "Ето го пред мъжкородово име: пълен или кратък член?",
+    "en": "Definite article after ето plus a matching object clitic",
+    "group": "Членуване",
+    "body": "При показване с ето го провери каква роля има назованото след краткото местоимение го. Ако то назовава същия обект, формите дублират допълнението, а не създават подлог. За членувано нарицателно от мъжки род в тази конструкция се избира краткият член. При изречение, в което името е подлог, проверката е различна.",
+    "example": "– Търсихме фенера. Ето го фенера!\nФенерът свети на прозореца.",
+    "tags": "ето го дублиране допълнение кратък пълен член object clitic demonstrative article граматична функция",
+    "url": "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/",
+    "authority": "Independently authored source-led editorial note; listed consultation or specialist article is an online source pointer, not copied text or a sentence verdict."
+  },
+  {
+    "id": "gram-v180-conditional-person-agreement",
+    "title": "Бих, би, бихме, бихте и биха: кое съвпада с лицето?",
+    "en": "Conditional auxiliary and past participle agreement",
+    "group": "Глаголни форми",
+    "body": "При стандартната двусъставна форма на условното наклонение избери отделната форма бих за първо лице ед.ч., би за второ и трето ед.ч., а за мн.ч. — бихме, бихте или биха съответно за първо, второ и трето лице. Съчетай спомагателния глагол с минало свършено деятелно причастие, което се съгласува по род и число. При учтиво Вие се използват бихте и множествената форма на причастието, дори към един човек. Не превръщай би в неизменяема частица. Тук не се решава дали условната форма е смислово най-подходяща в конкретното изречение.",
+    "example": "Аз бих отговорила по-късно. / Ти би разбрала причината. / Ние бихме изчакали. / Вие бихте изчакали. / Те биха се върнали. / То би се счупило.",
+    "tags": "условно наклонение бих би бихме бихте биха лице число причастие conditional auxiliary agreement mood would",
+    "url": "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940",
+    "authority": "Independent original morphological explanation; official lexical entry provides a single verified paradigm example, supplemented by an IBE scholarly analysis of compound verb forms; no official source body or table reproduced.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=11",
+      "https://ibl.bas.bg/pishi_pravilno/kolko-lesno-e-da-sme-utchtivi/"
+    ]
+  },
+  {
+    "id": "gram-v180-prisvoya-imperative",
+    "title": "Присвоя: присвои или присвой?",
+    "en": "Imperative forms of the verb присвоя",
+    "group": "Глаголни форми",
+    "body": "Когато командата или инструкцията е с глагола присвоя, употреби присвои към един адресат и присвоете към повече от един адресат или в учтива форма. Не образувай тези конкретни форми като присвой или присвойте по аналогия с глаголи от друг модел.",
+    "example": "Присвои нов номер на всеки запис. / Присвоете временни имена на файловете.",
+    "tags": "присвоя присвои присвоете присвой присвойте повелително наклонение imperative verb command spelling",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1629",
+    "authority": "Independently authored source-led editorial note; listed consultation or specialist article is an online source pointer, not copied text or a sentence verdict."
+  },
+  {
+    "id": "comp-v180-nearby-distance",
+    "title": "Наблизо или на близо: място или приблизително разстояние?",
+    "en": "Nearby versus an approximate distance phrase",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Ако само посочваш, че някой или нещо е на малко разстояние, напиши наречието наблизо като една дума. В съчетанието с количествено описание думата близо може да означава приблизително; тогава предлогът на остава отделен. Избери смисъла, а не само звученето.",
+    "example": "Оставих раницата наблизо. / Фермата е на близо три километра от гарата.",
+    "tags": "наблизо на близо приблизително разстояние предлог наречие слято разделно near nearby approximate distance",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2673",
+    "authority": "Independently authored source-led editorial note; listed consultation or specialist article is an online source pointer, not copied text or a sentence verdict."
+  },
+  {
+    "id": "comp-v180-endless-contrast",
+    "title": "Безкрай или без край: продължителност или липса на край?",
+    "en": "Adverb безкрай versus a preposition and noun",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "За наречно значение много дълго или безкрайно употреби слятата форма безкрай. Когато край е самостоятелно съществително и изразът означава липса на завършек или край, предлогът без остава отделно. Провери дали в контекста назоваваш край на нещо или определяш продължителността на действието.",
+    "example": "Не можем безкрай да отлагаме решението. / Пред тях се простираше равнина без край.",
+    "tags": "безкрай без край продължително край наречие предлог слято разделно endlessly never ending noun phrase",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chastitsi-po-i-nay-5/1990",
+    "authority": "Independently authored source-led editorial note; listed consultation or specialist article is an online source pointer, not copied text or a sentence verdict."
+  },
+  {
+    "id": "usage-v180-festival-register",
+    "title": "Събор или сбор при селищен народен празник?",
+    "en": "Neutral versus colloquial wording for a traditional village festival",
+    "group": "Лексика / Пароними",
+    "body": "За традиционно местно тържество с народни веселия избери събор в неутрален книжовен текст. В разговорна реч сбор може да назовава същото. Не поправяй непременно тази употреба в реплика, ако авторът целенасочено предава разговорния регистър; сбор има и други значения, които трябва да се разграничат.",
+    "example": "Общината обяви програмата на събора. / – Утре пак ще ходим на сбора – каза дядото.",
+    "tags": "събор сбор празник селище народни веселия разговорно регистър лексика traditional village festival colloquial neutral register",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/stilistichna-kharakteristika-na-dumi-i-izrazi-5/1020",
+    "authority": "Independent original source-led register note; descriptive stylistic reference, not a normative spelling verdict for other senses or invented dialogue."
+  },
+  {
+    "id": "punct-v180-century-numerals",
+    "title": "XVIII век или 18. век: кое означение е допустимо?",
+    "en": "Roman and Arabic numerals for centuries",
+    "group": "Непунктуационни знаци и цифри",
+    "body": "В текст можеш да означиш век с римски цифри без точка или с арабски цифри и точка за редно числително. За вековете традиционният римски запис е препоръчителен, но арабският вариант с точка също е допустим. Ако документът следва собствена редакционна система, избери един начин последователно.",
+    "example": "Сградата е от XVIII век. / Сградата е от 18. век.",
+    "tags": "век римски арабски цифри точка редно числително 18 век XVIII century Roman Arabic ordinal typography",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/371",
+    "authority": "Independently authored source-led editorial note; listed consultation or specialist article is an online source pointer, not copied text or a sentence verdict."
   }
 ]

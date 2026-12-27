@@ -87,7 +87,7 @@ def card_at(y,c):
  for line in lines:tx(L+7,y,line,'Mono',8.4);y-=12
  y-=5
  rule=c['url'].split('rechnik/')[-1].strip('/') if 'rechnik/' in c['url'] else None
- label='БЕРОН онлайн: /rechnik/'+rule if rule else ('Научен/описателен източник ↗' if 'descriptive' in c.get('authority','').lower() or not c['url'].startswith('https://ibl.bas.bg/') else 'Официална езикова справка ↗')
+ label='БЕРОН онлайн: /rechnik/'+rule if rule else ('БЕРОН — словникова справка ↗' if c['url'].startswith('https://beron.mon.bg/leksema/') else ('Научен/описателен източник ↗' if 'descriptive' in c.get('authority','').lower() or not c['url'].startswith('https://ibl.bas.bg/') else 'Официална езикова справка ↗'))
  link(L,y,label,c['url'])
  if c.get('supporting_urls'):
   y-=15;x=L
@@ -115,6 +115,8 @@ if report.get('incremental_delta'):
  delta=report['incremental_delta'];previous=report['previous_edition'];full=report.get('full_navigation_baseline_edition',previous);date=report['source_navigation_snapshot_checked_utc'][:10];promotions=len(delta.get('promoted_pointer_ids',[]));promotion_text='една съществуваща препратка, добавена и към карта' if promotions==1 else f'{promotions} съществуващи препратки, добавени и към карти'
  if delta.get('corrected_corpus_epoch') is True:
   audit_note=f'Пълният навигационен обзор е от v{full} ({date}). Във v{report["edition"]} е проверена една нова некрайна препратка (/840); няма ново пълно преброяване. Две уточнени карти са проследими до непроменения архив от v{previous}.'
+ elif delta.get('rule_navigation_append_unchanged') is True:
+  audit_note=f'Навигационната основа е от v{full} ({date}), с независима проверка на броя във v0.14.0 и последна проверена препратка във v{delta["previous_source_check_edition"]}. Във v{report["edition"]} има 12 нови авторски бележки, включително отделна словникова справка. Няма нова номерирана препратка, проверка на навигацията или преброяване.'
  elif delta.get('non_beron_append_unchanged') is True:
   audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до архивираното v{previous} са пренесени без промяна. {delta.get("appended_ibl_card_count", len(cards)-delta["previous_card_count"])} нови авторски бележки са от ИБЕ, без нови препратки към БЕРОН или нова проверка на неговата навигация.'
  elif delta.get('carry_forward_unchanged') is True:

@@ -1,17 +1,17 @@
-# Authority-first evidence policy • Slovopis v0.17.0
+# Authority-first evidence policy • Slovopis v0.18.0
 
-Use the exact original source, not a host name, popularity, a rank or the mere presence of a word. All 614 local notes have a primary pointer to a БЕРОН, IBE–BAS or the specific State Gazette source. This inventory counts 801 main/support URLs (548 distinct); 37 notes explicitly label descriptive material. These are counts of local metadata, not the number of complete official rules or a linguistic accuracy score.
+Use the exact original source, not a host name, popularity, a rank or the mere presence of a word. All 626 local notes have a primary pointer to a БЕРОН, IBE–BAS or the specific State Gazette source. This inventory counts 824 main/support URLs (569 distinct); 38 notes explicitly label descriptive material. These are counts of local metadata, not the number of complete official rules or a linguistic accuracy score.
 
 | Source family | Main links | All occurrences | Distinct URLs | Role |
 | --- | ---: | ---: | ---: | --- |
 | [БЕРОН — кодифицирана справка](https://beron.mon.bg/rechnik/0) · `beron_codified_reference` | 382 | 471 | 263 | Consult the exact codified spelling/punctuation page and its conditions; a local pointer is not the official source text or applicability determination. |
 | [БЕРОН — предговор и обхват](https://beron.mon.bg/rechnik/0) · `beron_preface` | 1 | 1 | 1 | Publication and scope context, not a particular mandatory rule. |
-| [БЕРОН — официална словникова справка](https://beron.mon.bg/) · `beron_lexical_reference` | 0 | 2 | 2 | Verify the particular spelling/inflection in the official lexical entry, not through community morphology. |
+| [БЕРОН — официална словникова справка](https://beron.mon.bg/) · `beron_lexical_reference` | 1 | 3 | 2 | Verify the particular spelling/inflection in the official lexical entry, not through community morphology. |
 | [БЕРОН — информация за проекта](https://beron.mon.bg/beron) · `beron_project_reference` | 1 | 1 | 1 | Project provenance and official scale, not a particular grammar rule. |
-| [ИБЕ–БАН — Езикови справки](https://ibl.bas.bg/ezikovispravki/) · `ibe_consultation` | 123 | 196 | 170 | Specialist case consultation: compare the particular context and current codified rule; not every response generalizes to all contexts. |
-| [ИБЕ–БАН — Написаното остава. Пиши правилно!](https://ibl.bas.bg/pishi_pravilno/) · `ibe_explainer` | 91 | 101 | 87 | Specialist explanatory article: practical context and distinctions; separate from formal rulebook text. |
+| [ИБЕ–БАН — Езикови справки](https://ibl.bas.bg/ezikovispravki/) · `ibe_consultation` | 133 | 215 | 189 | Specialist case consultation: compare the particular context and current codified rule; not every response generalizes to all contexts. |
+| [ИБЕ–БАН — Написаното остава. Пиши правилно!](https://ibl.bas.bg/pishi_pravilno/) · `ibe_explainer` | 92 | 103 | 88 | Specialist explanatory article: practical context and distinctions; separate from formal rulebook text. |
 | [ИБЕ–БАН — Речник на българския език](https://ibl.bas.bg/rbe/) · `ibe_lexical_reference` | 5 | 13 | 8 | Academic lexicography for meaning, inflection evidence and register. Its historical, dialectal and colloquial entries are not automatically contemporary norms. |
-| [ИБЕ–БАН — научни публикации, наблюдения или други материали](https://ibl.bas.bg/) · `ibe_research_or_other` | 10 | 14 | 14 | Check exact paper/edition and whether observation is descriptive; not a mandatory rule just because of institutional affiliation. |
+| [ИБЕ–БАН — научни публикации, наблюдения или други материали](https://ibl.bas.bg/) · `ibe_research_or_other` | 10 | 15 | 15 | Check exact paper/edition and whether observation is descriptive; not a mandatory rule just because of institutional affiliation. |
 | [Държавен вестник — Закон за транслитерацията](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16943) · `state_transliteration_act` | 1 | 1 | 1 | Specific statutory mapping (articles 4–6), not general grammar or individual document/name certification. |
 | [BIPM — Международна система единици (SI)](https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf) · `bipm_si_quantity_standard` | 0 | 1 | 1 | Exact SI Brochure 9th edition, v4.01 June 2026 §5.4.7: technical quantity notation only, not Bulgarian normative orthography or an instruction to rewrite ordinary prose. CC BY 4.0; only independently summarized factual condition is retained. |
 

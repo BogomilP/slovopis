@@ -4,6 +4,7 @@ import hashlib,json,shutil,sys,tempfile,unittest,copy
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from beron_coverage import load_audit,reference_ids
+from historical_corpus import historical_v170
 R=ROOT/'references'
 CARD_SHA='48614ed11835f14fa7d323abbdde1da7845a54b3a17ff209c4de158d5c741883'
 OLD_SHA='337245af6173e44b29510dcd8f7d28f1f20c67389846c2639a719b4cadbae27f'
@@ -17,15 +18,17 @@ class EpochTests(unittest.TestCase):
  def clone(self,d):
   b=Path(d);rr=b/'references';rr.mkdir();shutil.copyfile(ROOT/'VERSION',b/'VERSION')
   for p in list(R.glob('BERON-*.json'))+[R/'editorial-cards.json',R/'TOPICS.json',R/LEDGER]:shutil.copyfile(p,rr/p.name)
+  (b/'VERSION').write_text('0.17.0\n',encoding='ascii');(rr/'editorial-cards.json').write_bytes(canon(historical_v170()));shutil.copyfile(rr/'BERON-COVERAGE-v170.json',rr/'BERON-COVERAGE.json')
   return b
  def test_latest_validates_exact_new_source_and_historical_ledger(self):
-  r=load_audit();self.assertEqual(r['edition'],'0.17.0');self.assertEqual(r['metrics'],METRICS)
+  with tempfile.TemporaryDirectory() as d:r=load_audit(self.clone(d))
+  self.assertEqual(r['edition'],'0.17.0');self.assertEqual(r['metrics'],METRICS)
   self.assertTrue(r['incremental_delta']['corrected_corpus_epoch']);self.assertEqual(r['incremental_delta']['new_reference_ids'],[{'id':840,'root_id':818,'source_url':'https://beron.mon.bg/rechnik/840','content_node':True,'leaf_node':False}]);self.assertEqual(r['incremental_delta']['promoted_pointer_ids'],[])
   self.assertEqual(digest((R/'BERON-COVERAGE-v160.json').read_bytes()),OLD_AUDIT_SHA);self.assertEqual(r['previous_edition'],'0.16.0');self.assertEqual(r['input_sha256']['editorial-cards.json'],CARD_SHA)
   v=r['navigation_snapshot_validation'];self.assertFalse(v['independent_metadata_count_check']);self.assertFalse(v['no_fresh_source_check']);self.assertTrue(v['targeted_exact_reference_verification']);self.assertTrue(v['inherited_independent_metadata_count_check'])
  def test_reconstruct_previous_bytes_for_all_existing_historical_checks(self):
   from beron_coverage import reconstruct_v160_corpus
-  current=json.loads((R/'editorial-cards.json').read_bytes());old=reconstruct_v160_corpus(current,R)
+  current=historical_v170();old=reconstruct_v160_corpus(current,R)
   self.assertEqual(digest(canon(old)),OLD_SHA);self.assertEqual(len(old),600);self.assertEqual(len(current),614)
   self.assertEqual([x['id']for x in old],[x['id']for x in current[:600]])
   self.assertEqual({a['id']for a,b in zip(old,current)if a!=b},{'tag','gram-v110-article-direct-address'})
@@ -36,7 +39,7 @@ class EpochTests(unittest.TestCase):
   sys.path.insert(0,str(ROOT/'tools'));from build_beron_coverage import run
   with tempfile.TemporaryDirectory()as d:
    b=self.clone(d);run(b);html=(b/'BERON-COVERAGE.html').read_text(encoding='utf-8')
-   self.assertEqual(html,(ROOT/'BERON-COVERAGE.html').read_text(encoding='utf-8'))
+   self.assertEqual(digest(html.encode()),'42b847f328c4ebc8a5ef8a7a6c55d790aa792071ffccea1ccbc45af2ec39a93a')
    self.assertIn('267/339',html);self.assertIn('263/321',html);self.assertIn('246/266',html)
    self.assertIn('one newly cited exact nonterminal reference',html);self.assertIn('no new independent full-navigation count',html)
    self.assertIn('v0.14.0 crosswalk is inherited unchanged',html)

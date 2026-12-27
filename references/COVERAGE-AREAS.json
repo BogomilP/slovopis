@@ -1,5 +1,5 @@
 {
-  "edition": "0.17.0",
+  "edition": "0.18.0",
   "scope": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. Includes reviewed factual case additions; context and editorial judgment remain necessary.",
   "groups": {
     "orthography": {
@@ -901,6 +901,25 @@
           "gaps": [
             "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
           ]
+        },
+        {
+          "label": "Членуване при ето, условно и повелително наклонение · 0.18",
+          "new_card_ids": [
+            "gram-v180-eto-object-article",
+            "gram-v180-conditional-person-agreement",
+            "gram-v180-prisvoya-imperative"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/",
+            "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940",
+            "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=11",
+            "https://ibl.bas.bg/pishi_pravilno/kolko-lesno-e-da-sme-utchtivi/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1629"
+          ],
+          "gaps": [
+            "Distinct source-led cases; verify actual syntactic role, intended meaning and register. No automatic correctness verdict or exhaustive coverage."
+          ]
         }
       ]
     },
@@ -1325,6 +1344,38 @@
           ],
           "gaps": [
             "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ]
+        },
+        {
+          "label": "Частици, вметнати и предложни изрази; запис на векове · 0.18",
+          "new_card_ids": [
+            "punct-v180-dialogue-emphasis-particles",
+            "punct-v180-lexical-parenthetical-contrast",
+            "punct-v180-sequence-place-contrast",
+            "punct-v180-prepositional-boundaries",
+            "punct-v180-connector-adverbs",
+            "punct-v180-century-numerals"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/2037",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/372",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2134",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2268",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2229",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2248",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1576",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1647",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2237",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2241",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2717",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2024",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2218",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2133",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/371"
+          ],
+          "gaps": [
+            "Distinct source-led cases; verify actual syntactic role, intended meaning and register. No automatic correctness verdict or exhaustive coverage."
           ]
         }
       ],
@@ -1896,6 +1947,21 @@
           "gaps": [
             "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
           ]
+        },
+        {
+          "label": "Наречни съчетания за място и продължителност · 0.18",
+          "new_card_ids": [
+            "comp-v180-nearby-distance",
+            "comp-v180-endless-contrast"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2673",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chastitsi-po-i-nay-5/1990"
+          ],
+          "gaps": [
+            "Distinct source-led cases; verify actual syntactic role, intended meaning and register. No automatic correctness verdict or exhaustive coverage."
+          ]
         }
       ]
     },
@@ -2235,6 +2301,19 @@
           ],
           "gaps": [
             "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ]
+        },
+        {
+          "label": "Народен празник и регистър · 0.18",
+          "new_card_ids": [
+            "usage-v180-festival-register"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/stilistichna-kharakteristika-na-dumi-i-izrazi-5/1020"
+          ],
+          "gaps": [
+            "Distinct source-led cases; verify actual syntactic role, intended meaning and register. No automatic correctness verdict or exhaustive coverage."
           ]
         }
       ]

@@ -1,0 +1,197 @@
+{
+  "edition": "0.18.0",
+  "reviewed_candidate_sha256": "631b59a71e72125c83c05d207fe68855d244e2377e233950a54b53209b1b2be0",
+  "review_summary": "All 12 independently source-reviewed. Eight initially accepted; four specific wording/example/alias revisions accepted at second review. All 23 distinct exact URLs verified. No wholesale source text or table retained.",
+  "notes": [
+    {
+      "id": "punct-v180-dialogue-emphasis-particles",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/2037",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/372"
+      ],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "punct-comma-adversative",
+        "punct-comma-address-particle",
+        "punct-comma-yes-no"
+      ],
+      "why_new": "Exact emphatic particle behavior is absent from the existing conjunction, address-particle and yes/no notes.",
+      "scope_caution": "Do not remove punctuation from a different syntactic use of ами or independent inserted speech. No automatic decision from token alone.",
+      "review_status": "REVISE accepted with specified pre-output source review",
+      "review_revision": "Narrow alias to ами, explicitly state adversative conjunction comma."
+    },
+    {
+      "id": "punct-v180-lexical-parenthetical-contrast",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2134",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2268",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2229",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2248",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1576"
+      ],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "punct-comma-parenthetical-function",
+        "punct-v110-maybe-because-scope",
+        "usage-v130-principle-adverb"
+      ],
+      "why_new": "Existing card explains function but lacks these fixed exceptions and the contrast with a lexical phrase usable as sentence constituent.",
+      "scope_caution": "Other clause boundaries remain; only the listed uses supported. Do not equate any adverbial comment with the fixed class.",
+      "review_status": "REVISE accepted with specified pre-output source review",
+      "review_revision": "Explicit operational comma wording and new independently suggested literal example."
+    },
+    {
+      "id": "punct-v180-sequence-place-contrast",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1647",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "punct-comma-parenthetical-function",
+        "layout-list-intro"
+      ],
+      "why_new": "The existing general rule and list layout do not distinguish this exact dual-function sequencing expression.",
+      "scope_caution": "Do not mechanically punctuate a numbered heading or literal rank as an inserted phrase.",
+      "review_status": "ACCEPT by independent source reviewer",
+      "review_revision": null
+    },
+    {
+      "id": "punct-v180-prepositional-boundaries",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2237",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2241",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2717"
+      ],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "punct-v110-purpose-intro-noun-clause",
+        "punct-comma-parenthetical-function",
+        "punct-comma-adverbial-clarification"
+      ],
+      "why_new": "Adds directly attested nominal prepositional cases beyond previous purpose-phrase example, important to prevent false comma insertion in formal and ordinary prose.",
+      "scope_caution": "No blanket instruction to delete commas: the same words can be within a separately bounded clause or inset.",
+      "review_status": "ACCEPT by independent source reviewer",
+      "review_revision": null
+    },
+    {
+      "id": "punct-v180-connector-adverbs",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2024",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2218",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2133"
+      ],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "punct-comma-parenthetical-function",
+        "punct-comma-adverbial-clarification"
+      ],
+      "why_new": "Three exact common integrated adverbs currently lack a dedicated non-insertion note.",
+      "scope_caution": "The cited cases support ordinary integrated uses, not every possible sentence containing these words. A comma may be required by another boundary.",
+      "review_status": "REVISE accepted with specified pre-output source review",
+      "review_revision": "Two natural independently suggested examples to establish correspondence/consequence."
+    },
+    {
+      "id": "gram-v180-eto-object-article",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "article",
+        "gram-candidate-article-object-complement",
+        "syntax-v060-experiencer-not-subject"
+      ],
+      "why_new": "Previous cards cover actual subject/object and experiencer diagnostics, but not the demonstrative ето + a duplicated object clitic as a distinct high-frequency literary case.",
+      "scope_caution": "Do not generalize to every ето construction, e.g. ето че or a different syntactic pattern.",
+      "review_status": "ACCEPT by independent source reviewer",
+      "review_revision": null
+    },
+    {
+      "id": "gram-v180-conditional-person-agreement",
+      "primary_url": "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940",
+      "supporting_urls": [
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=11",
+        "https://ibl.bas.bg/pishi_pravilno/kolko-lesno-e-da-sme-utchtivi/"
+      ],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "gram-polite-one-many",
+        "gram-v160-embedded-tense",
+        "gram-verb-aspect"
+      ],
+      "why_new": "The local notes on tense, politeness and aspect do not describe the distinct conditional auxiliary person/number paradigm. Exact public official lexical example and academic analysis support original general factual explanation, no copied tables.",
+      "scope_caution": "This is a fact-specific reference to the standard conditional formation, not a normative judgment of every passive, compound or colloquial construction. The БЕРОН lexical entry is not a new numbered navigation rule.",
+      "review_status": "REVISE accepted with specified pre-output source review",
+      "review_revision": "Specify analytical form and aorist participle, explicit person mapping, remove unrelated reportative tag, add neuter example and check exact polite-form source."
+    },
+    {
+      "id": "gram-v180-prisvoya-imperative",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1629",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "gram-v110-come-imperative",
+        "gram-v130-conjugation-diagnostic"
+      ],
+      "why_new": "A distinct fact about the spelling of a common imperative form resembling another type, not resolved directly by prior general conjugation or come-imperative notes.",
+      "scope_caution": "Restricted to this verb and exact cited forms; check dictionary for other similarly spelled verbs.",
+      "review_status": "ACCEPT by independent source reviewer",
+      "review_revision": null
+    },
+    {
+      "id": "comp-v180-nearby-distance",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2673",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "comp-v130-nared-turn",
+        "compound-common-phrase"
+      ],
+      "why_new": "Specific near/approximately semantic contrast absent from previous compound-adverb notes.",
+      "scope_caution": "Not a mechanical rule about every word after близо. Use the measure/approximation meaning.",
+      "review_status": "ACCEPT by independent source reviewer",
+      "review_revision": null
+    },
+    {
+      "id": "comp-v180-endless-contrast",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chastitsi-po-i-nay-5/1990",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "comp-v130-nared-turn",
+        "compound-common-phrase"
+      ],
+      "why_new": "Exact semantic distinction useful in literary writing is missing, beyond general separate/fused guidance.",
+      "scope_caution": "Not a general rule for every без+ noun compound; preserve expressive meaning.",
+      "review_status": "ACCEPT by independent source reviewer",
+      "review_revision": null
+    },
+    {
+      "id": "usage-v180-festival-register",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/stilistichna-kharakteristika-na-dumi-i-izrazi-5/1020",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "usage-v130-sarma-thread",
+        "usage-v090-opponent-contest"
+      ],
+      "why_new": "Adds a direct source-based register distinction, especially useful to avoid flattening character speech.",
+      "scope_caution": "The recommendation applies only to this folk-festival sense, not mathematical or other senses of сбор. Descriptive register guidance, not an automatic correction.",
+      "review_status": "ACCEPT by independent source reviewer",
+      "review_revision": null
+    },
+    {
+      "id": "punct-v180-century-numerals",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/371",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "punct-numeric-ordinal",
+        "layout-numbered-section",
+        "punct-v080-date-partial-range"
+      ],
+      "why_new": "Prior reference notes discuss ordinal values or date/section numbering but not the century-specific traditional preference and permitted Arabic ordinal form.",
+      "scope_caution": "Preference is not a mandatory ban on Arabic numerals; do not extend to other numeric conventions.",
+      "review_status": "ACCEPT by independent source reviewer",
+      "review_revision": null
+    }
+  ]
+}

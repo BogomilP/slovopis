@@ -320,5 +320,17 @@
   "orth-candidate-imenik-imennik": "именик именник именици именници рожденик имен ден човек списък документ имена двойно н единично двойно н nameday birthday celebrant register spelling",
   "gram-candidate-stareyshina-gender": "старейшина старшина старейшината старшината един двама род мъжки женско окончание граматично съгласуване elder officer masculine feminine article number",
   "gram-candidate-onion-article-position": "кромид лук праз лук лукът лука членува само втората дума устойчиво название словосъчетание пълен кратък definite article compound onion leek head word",
-  "gram-candidate-razseya-otchaya": "разсея отчая разсеем отчаяме отчаете разсееш отчаям разсеям свършен вид несвършен вид първо трето спрежение ние окончания conjugation perfective imperfective distract despair verb"
+  "gram-candidate-razseya-otchaya": "разсея отчая разсеем отчаяме отчаете разсееш отчаям разсеям свършен вид несвършен вид първо трето спрежение ние окончания conjugation perfective imperfective distract despair verb",
+  "punct-v180-dialogue-emphasis-particles": "ами де запетая ами начална частица emphatic spoken particle comma dialogue particle at beginning or end разговорна частица преди или след реплика",
+  "punct-v180-lexical-parenthetical-contrast": "по всяка вероятност запетая в края на краищата кажи речи без запетая общо взето за беда punctuation parenthetical exception punctuation Bulgarian sentence opening evaluation certainty phrase",
+  "punct-v180-sequence-place-contrast": "на първо място запетая на второ трето място вметнат израз firstly secondly discourse marker comma ranking in a contest vs listing reasons",
+  "punct-v180-prepositional-boundaries": "при необходимост от запетая според посредством запетая initial prepositional phrase comma formal request if needed without verb according to by means of commas",
+  "punct-v180-connector-adverbs": "съответно запетая респективно същевременно отделяне respectively meanwhile comma accordingly adverb punctuation Bulgarian",
+  "gram-v180-eto-object-article": "ето го кратък член ето го предмета пълен член object doubling demonstrative definite article here it is masculine noun Bulgarian definite article",
+  "gram-v180-conditional-person-agreement": "условно наклонение бих би бихме бихте биха лице conditional mood Bulgarian would conditional auxiliary agrees in person number past participle conditional agreement",
+  "gram-v180-prisvoya-imperative": "присвои присвой повелително присвоете присвойте imperative присвоя correct spelling command assign a value Bulgarian",
+  "comp-v180-nearby-distance": "наблизо на близо правопис на близо километра nearby versus approximately distance spacing write near distance in Bulgarian",
+  "comp-v180-endless-contrast": "безкрай без край endlessly compared with without end слято наречие без край write forever or without an end Bulgarian",
+  "usage-v180-festival-register": "събор сбор народен празник селски празник разговорен регистър village festival word Bulgarian colloquial versus formal preserve dialogue register local festival",
+  "punct-v180-century-numerals": "римски арабски цифри век цифра точка век century Roman or Arabic numeral dot how to write 18th century Bulgarian"
 }
