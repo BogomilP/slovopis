@@ -38,9 +38,9 @@ def block(y,title,body):
 C.bookmarkPage('guide');C.addOutlineEntry('Ръководство','guide',0,False);y=pg('РЪКОВОДСТВО   /   GUIDE');y=para(y-8,'Словопис.\nПреди да пишеш.','SerifBold',29,35)-9
 y=para(y,'Справочник за човек и локален агент','Bold',13,17,clr=green)-12
 y=para(y,'Кой е правилният член? Слято ли се пише думата? Къде се поставя запетаята? Как се оформя репликата? Избери подходящата справка: правило, словоформа или официален източник.')-17
-y=block(y,'01  /  Чети тук',f'{len(cards)} авторски бележки с примери: правопис, граматика, пунктуация, главни букви, сложни думи, имена, употреба на думи и оформяне на текст. Запазен е отделният обхват от 73 бележки по раздел 3080. Това не е препечатка на БЕРОН.')
+y=block(y,'01  /  Чети тук',f'{len(cards)} авторски бележки с примери: правопис, граматика, пунктуация, главни букви, сложни думи, имена, употреба на думи и оформяне на текст. Запазен е отделният обхват от 73 бележки по раздел 3080. Това не е препечатка на БЕРОН.{" Правилата са от v0.20.0." if VERSION=="0.21.0" else ""}')
 y=block(y,'02  /  Търси офлайн','Разархивирай целия ZIP и отвори START.html. Опиши въпроса в „Попитай“. В Lexicon.html потърси значение, синоним, словоформа, пренасяне, честота, засвидетелствано значение, термин или глаголна конструкция. За оформянето потърси 3080 в „Правила“.')
-y=block(y,'03  /  За агент','Посочи папката и SKILL.md. Интерфейси: 23 стандартни MCP инструмента през stdio или Python с JSON. Примери за настройка има в configs/. При известна тема избери scope. При труден казус пробвай и ranking=fielded; стандартното търсене се запазва. Провери обхвата чрез fact-coverage и датата на препратките чрез beron-coverage. Локалните справки не изпращат текст към външен модел. Провери смисъла и източника: търсенето не дава автоматична присъда.')
+y=block(y,'03  /  За агент',f'Посочи папката и SKILL.md. Интерфейси: {24 if VERSION=="0.21.0" else 23} стандартни MCP инструмента само за четене през stdio или Python с JSON. Примери за настройка има в configs/. При известна тема избери scope. При труден казус пробвай и ranking=fielded; стандартното търсене се запазва. Провери обхвата чрез fact-coverage и датата на препратките чрез beron-coverage. Локалните справки не изпращат текст към външен модел. Провери смисъла и източника: търсенето не дава автоматична присъда.')
 assert y>22,y;C.showPage()
 C.bookmarkPage('areas');C.addOutlineEntry('Области на помагалото','areas',0,False);y=pg('КАКВО ДА ТЪРСИШ   /   TOPIC OVERVIEW');y=para(y,'От въпроса към правилото','SerifBold',20,26)-10
 for lab,txt,url in [
@@ -110,6 +110,8 @@ C.showPage()
 C.bookmarkPage('beron-audit');C.addOutlineEntry('БЕРОН: проверка на препратките','beron-audit',0,False)
 report=json.loads((P/'references/BERON-COVERAGE.json').read_text(encoding='utf-8'));m=report['metrics'];base=report.get('previous_metrics',report['baseline_0_6_0_metrics']);y=pg('ПРОВЕРКА НА ПРЕПРАТКИТЕ  /  CITATION AUDIT')
 y=para(y,'БЕРОН: какво е проверено?','SerifBold',20,26)-10
+if VERSION=='0.21.0':
+ y=para(y,'Непроменен обхват на правилата: v0.20.0.','Bold',9.2,12,clr=green)-5
 y=block(y,'Препратки ≠ извлечени правила',f"Към {report['checked_utc'][:10]} г. има {m['cited_cards_or_topics_ids']} от {m['navigation_nodes']} различни навигационни ID, цитирани в нашите карти и онлайн препратки. В предходното издание са {base['cited_cards_or_topics_ids']}. Това не е процент на извлечени правила, тяхната пълнота или точност.")
 if report.get('incremental_delta'):
  delta=report['incremental_delta'];previous=report['previous_edition'];full=report.get('full_navigation_baseline_edition',previous);date=report['source_navigation_snapshot_checked_utc'][:10];promotions=len(delta.get('promoted_pointer_ids',[]));promotion_text='една съществуваща препратка, добавена и към карта' if promotions==1 else f'{promotions} съществуващи препратки, добавени и към карти'
@@ -140,13 +142,15 @@ y=block(y,'Локален отчет','BERON-COVERAGE.html и командата
 assert y>28,y;C.showPage()
 C.bookmarkPage('fact-review');C.addOutlineEntry('Проверени въпроси и оставащи пропуски','fact-review',0,False);y=pg('ЛОКАЛЕН ПРЕГЛЕД  /  FACT REVIEW');y=para(y,'Какво знаем, какво още проверяваме','SerifBold',20,26)-10
 facts=json.loads((P/'references/FACT-COVERAGE.json').read_text(encoding='utf-8'));fc=facts['counts'];st=fc['check_statuses']
+if VERSION=='0.21.0':
+ y=para(y,'Непроменен обхват на правилата: v0.20.0.','Bold',9.2,12,clr=green)-5
 y=block(y,'Отделен краен списък на проверките',f"{fc['themes']} тематични области и {fc['review_checks']} избрани конкретни въпроса. {st['explicit_selected_fact']} разгледани в локални бележки, {st['source_checked_gap']} проверени пропуска, {st['related_only']} свързани, {st['uncertain']} нуждаещи се от проверка и {st['external_dataset_missing']} липсващи официални ресурса. Това НЕ е общият брой на правилата и изключенията на българския език.")
-if VERSION=='0.20.0':
+if VERSION in ('0.20.0','0.21.0'):
  y=block(y,'Резултат от избрания преглед',f"10 предишни пропуска са разгледани в 11 нови бележки от ИБЕ. Остават {fc['review_checks']-st['explicit_selected_fact']} въпроса извън изрично разгледаните факти. Общо {fc['original_notes']} бележки, {fc['scoped_notes']} по области и {fc['descriptive_notes']} описателни; {fc['structured_source_occurrences']} позовавания към {fc['distinct_structured_source_urls']} различни адреса.")
 y=block(y,'Официалната навигация е различна','Отделните 20 мостови препратки дават свързани или частични бележки. 52 вътрешни навигационни ID нямат структурирана препратка. Нито една препратка не удостоверява изчерпателна фактическа опора. Не е извършено ново преброяване.')
 y=block(y,'За човек и агент','Отвори FACT-COVERAGE.html или използвай fact-coverage gaps. При неясна роля или значение поискай контекст. Не се извежда оценка за правилност или автоматична редакция и не се използва външен модел.')
 assert y>28,y;C.showPage()
-if VERSION=='0.20.0':
+if VERSION in ('0.20.0','0.21.0'):
  morph=json.loads((P/'references/MORPHOSYNTAX-AUTHORITY-AUDIT.json').read_text(encoding='utf-8'));dom={d['id']:d for d in morph['domains']};official=dom['official-inflection-types'];book=dom['grammatical-dictionary-2025'];study=dom['verb-types-study-2024'];syn=dom['syntax-and-valency']
  C.bookmarkPage('morph-audit');C.addOutlineEntry('Морфология: отделни мерки','morph-audit',0,False);y=pg('МОРФОЛОГИЯ  /  MORPHOSYNTAX AUDIT');y=para(y,'Различни мерки, различни източници','SerifBold',20,26)-10
  y=block(y,'БЕРОН: обявен от издателя мащаб',f"{official['website_reported_type_count']} формоизменителни типа и около {official['website_reported_approximate_word_form_count']:,} словоформи. Това не е независимо преброяване. Пълните официални типове, членство, парадигми и изключения не са включени.");link(L,y,'БЕРОН: описание на ресурсите ↗',official['publisher_source']);y-=19
@@ -157,6 +161,12 @@ if VERSION=='0.20.0':
  y=block(y,'Синтаксисът е самостоятелна област','Проектът на ИБЕ за нормативна граматика разглежда синтактичните групи и изречението. Отчетът за 2025 г. описва завършен етап на изследване. Не е установен пълен публикуван брой на синтактични правила или изключения.');link(L,y,'Проект на ИБЕ ↗',syn['project_source']);y-=17;link(L,y,'Отчет на ИБЕ за 2025 г. ↗',syn['project_stage_report_source']);y-=19
  y=block(y,'Глаголна съчетаемост',f"Локалният ресурс BVFL има {syn['local_independent_bvfl_frame_description_rows']:,} описателни рамки за {syn['local_independent_bvfl_source_lemma_strings']:,} леми. Това не е брой нормативни правила. Изследването от 2021 г. е ограничено до конкретни синтактични групи.");link(L,y,'Изследване на синтактични групи ↗',syn['example_research_source']);y-=15
  y=para(y,'Нито една от тези мерки не е процент на граматична пълнота. Подробности: MORPHOSYNTAX-AUTHORITY-AUDIT.json.',size=9.0,leading=12,clr=muted);assert y>28,y;C.showPage()
+if VERSION=='0.21.0':
+ verb=json.loads((P/'references/VERB-THEMATIC-CLASSES-2024.json').read_text(encoding='utf-8'));vs=verb['source'];vc=verb['historical_reported_counts']
+ C.bookmarkPage('verb-patterns-2024');C.addOutlineEntry('Глаголни модели: исторически източник, 2024','verb-patterns-2024',0,False);y=pg('ГЛАГОЛНИ МОДЕЛИ  /  HISTORICAL VERB PATTERNS');y=para(y,'Глаголна тематична рамка','SerifBold',20,26)-10
+ y=block(y,'Изследване от 2024 г.',f"Руска Станчева, Известия на ИБЕ, XXXVII, с. 7–56, DOI {vs['doi']}. Авторската публикация е CC BY 4.0; тук има нормализирана фактологична адаптация, а не препечатан текст или речникови таблици.");link(L,y,'Публикация, таблица 19 ↗',vs['table_locators'][0]);y-=17;link(L,y,'Допълнение към таблицата ↗',vs['table_locators'][1]);y-=17;link(L,y,'Лиценз CC BY 4.0 ↗',vs['license_url']);y-=19
+ y=block(y,'10 класа × 4 профила = 40 комбинации',f"Тематичните стойности за сегашно време, аорист и имперфект, видът и преходността образуват концептуална рамка. Това не са проверени членове на всеки клас. {vc['reported_total_verb_types']} е обявеният брой уточнени глаголни типове в изследването; няма пълен списък на тези типове или официално членство на лемите. ")
+ y=block(y,'Само справка, не автоматично определяне','VERB-PATTERNS.html, командата verb-pattern и инструментът bg_verb_pattern работят с вече анализирани признаци. Не отгатват тематична гласна от произволна форма, не разрешават вариантни парадигми, не генерират форми и не присъждат норма. Историческата рамка не е пълният речник от 2025 г. или текущите официални типове на БЕРОН.');assert y>28,y;C.showPage()
 crosspath=P/'references/BERON-SOURCE-CROSSWALK.json'
 if crosspath.is_file():
  cross=json.loads(crosspath.read_text(encoding='utf-8'));rows=cross['rows'];C.bookmarkPage('source-bridge');C.addOutlineEntry('Проверени навигационни мостове','source-bridge',0,False)

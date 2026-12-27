@@ -12,7 +12,7 @@ def sha(x):return hashlib.sha256(x).hexdigest()
 def canon(x):return (json.dumps(x,ensure_ascii=False,indent=2)+'\n').encode()
 class V200Audit(unittest.TestCase):
  def clone(self,d):
-  b=Path(d);rr=b/'references';rr.mkdir();shutil.copyfile(ROOT/'VERSION',b/'VERSION')
+  b=Path(d);rr=b/'references';rr.mkdir();(b/'VERSION').write_text('0.20.0\n',encoding='ascii')
   for p in [*R.glob('BERON-*.json'),R/'editorial-cards.json',R/'TOPICS.json',R/'CORRECTION-EPOCH-v170.json',R/'CURATED-CASE-APPEND-v180.json',R/LEDGER]:shutil.copyfile(p,rr/p.name)
   return b
  def test_exact_append_and_inherited_claim(self):

@@ -37,7 +37,7 @@ class FieldIntentTests(unittest.TestCase):
   c=Client();self.addCleanup(c.close);c.initialize()
   r=c.call('bg_ask',query=q,scope='compounds',ranking='fielded')['result']['structuredContent']
   self.assertEqual(r['items'],x['results']);self.assertEqual(r['metadata']['assessment'],x['assessment']);self.assertEqual(r['metadata']['scope'],x['scope']);self.assertEqual(r['metadata']['ranking'],x['ranking'])
-  tools=c.request('tools/list')['result']['tools'];self.assertEqual(len(tools),23)
+  tools=c.request('tools/list')['result']['tools'];self.assertEqual(len(tools),24)
   schema=next(t for t in tools if t['name']=='bg_ask')['inputSchema'];self.assertEqual(schema['properties']['ranking']['enum'],['classic','fielded']);self.assertNotIn('ranking',schema['required'])
   for value in ('unknown','',False,42):self.assertEqual(c.request('tools/call',{'name':'bg_ask','arguments':{'query':q,'ranking':value}})['error']['code'],-32602)
   self.assertEqual(c.request('tools/call',{'name':'bg_word','arguments':{'query':'дума','ranking':'fielded'}})['error']['code'],-32602)

@@ -4,7 +4,7 @@ import hashlib,json,unicodedata
 from collections import Counter,defaultdict
 from functools import lru_cache
 from source_authority import source_family
-from beron_coverage import load_audit,reference_ids
+from beron_coverage import load_audit,reference_ids,knowledge_edition
 ROOT=Path(__file__).resolve().parents[1]
 CHECKS_SHA='62fe9cf4ae82093919496d81431e47fc046283535b28306d8c1bbb4ea1d7b8df'
 CARDS_SHA='c2657809d9dd0094ced11a956a252d87fb835506c7e9f4a2ef544d45e1d6f760'
@@ -54,7 +54,7 @@ def _validate_closure(R,d,digest,cards,checklist):
  if actual!=counts or sy['local_independent_bvfl_frame_description_rows']!=su['bvfl']['frame_description_rows'] or sy['local_independent_bvfl_source_lemma_strings']!=su['bvfl']['distinct_source_lemma_strings'] or a['complete_official_type_assignments_bundled'] or a['complete_official_paradigm_export_bundled'] or b['rights_basis']['redistributed'] or b['rights_basis']['reuse_license_verified'] or b['final_edition_inflection_type_total_verified'] is not None or c['final_2025_verb_type_total_verified'] is not None or sy['published_complete_syntax_denominator_verified'] is not None or facts['official_total_fact_denominator'] is not None or facts['official_factual_completeness_measured']:raise ValueError('Independent morphology/authority provenance differs')
  return rows,domains['domains']
 def make_matrix(root=ROOT):
- root=Path(root);R=root/'references';raw={f:(R/f).read_bytes() for f in FILES};digest={f:_sha(b)for f,b in raw.items()};d={f:json.loads(b)for f,b in raw.items()};edition=(root/'VERSION').read_text(encoding='ascii').strip()
+ root=Path(root);edition=knowledge_edition(root);R=root/'references';raw={f:(R/f).read_bytes() for f in FILES};digest={f:_sha(b)for f,b in raw.items()};d={f:json.loads(b)for f,b in raw.items()}
  if edition!='0.20.0' or digest['FACT-REVIEW-CHECKS.json']!=CHECKS_SHA or digest['editorial-cards.json']!=CARDS_SHA:raise ValueError('Unreviewed fact-checklist edition or corpus; regenerate through a reviewed release.')
  cards=d['editorial-cards.json'];byid={c['id']:c for c in cards};scope=d['LANGUAGE-COVERAGE.json'];authority=d['AUTHORITY-SOURCES.json'];audit=load_audit(root);cross=d['BERON-SOURCE-CROSSWALK.json'];checklist=d['FACT-REVIEW-CHECKS.json'];m=audit['metrics']
  if len(cards)!=len(byid) or len(cards)!=637 or authority['corpus_sha256']!=CARDS_SHA or authority['counts']['cards']!=637 or scope['edition']!=edition or audit['edition']!=edition or checklist['baseline_edition']!='0.19.0':raise ValueError('Coverage inputs are stale')
@@ -91,7 +91,12 @@ def validate_matrix(matrix,root=ROOT):
  if matrix!=make_matrix(root):raise ValueError('Fact-coverage matrix differs from the exact reviewed inputs')
  return matrix
 @lru_cache(maxsize=1)
-def load_matrix():return validate_matrix(json.loads((ROOT/'references/FACT-COVERAGE.json').read_bytes()))
+def _load_matrix_cached():return validate_matrix(json.loads((ROOT/'references/FACT-COVERAGE.json').read_bytes()))
+def load_matrix():
+ # Keep the prior cached behavior, but never let a warm feature-only process
+ # bypass the exact release-scope pins if any inherited input changes.
+ knowledge_edition(ROOT)
+ return _load_matrix_cached()
 def _norm(x):return unicodedata.normalize('NFC',x).casefold().strip().rstrip('/')
 def lookup(query=''):
  if not isinstance(query,str) or len(query)>512 or '\x00' in query:raise ValueError('query must be UTF-8 of at most 512 characters')

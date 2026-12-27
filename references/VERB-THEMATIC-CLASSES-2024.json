@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "edition_scope": "2024 published scholarly classification, not the current БЕРОН lexical type assignments or complete 2025 dictionary",
+  "source": {
+    "author": "Руска Станчева / Ruska Stancheva",
+    "title": "Класът глаголи в нормативната граматика (обща характеристика с описание на категориите спрежение, лице, число, време и обособяване на глаголни флективни типове)",
+    "publication": "Известия на Института за български език, XXXVII (2024), pp. 7–56",
+    "doi": "10.47810/PIBL.XXXVII.24.01",
+    "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "First PDF page, author copyright and journal CC BY 4.0 notice. This is a normalized factual adaptation of the article classification; article prose and full official data are not bundled.",
+    "table_locators": [
+      "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=41",
+      "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=42"
+    ],
+    "method_locators": [
+      "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=40",
+      "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=43",
+      "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=44"
+    ],
+    "independently_reviewed_date": "2026-12-27"
+  },
+  "representative_slots": {
+    "present": "third-person singular, present tense",
+    "aorist": "first-person singular, aorist",
+    "imperfect": "first-person singular, imperfect"
+  },
+  "classes": [
+    {
+      "class_id": 1,
+      "thematic_values": {
+        "present": "е",
+        "aorist": "а",
+        "imperfect": "е"
+      },
+      "explicit_graphic_variants": {},
+      "printed_page": 47,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=41"
+    },
+    {
+      "class_id": 2,
+      "thematic_values": {
+        "present": "е",
+        "aorist": "а",
+        "imperfect": "а"
+      },
+      "explicit_graphic_variants": {
+        "imperfect": [
+          "я"
+        ]
+      },
+      "printed_page": 47,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=41"
+    },
+    {
+      "class_id": 3,
+      "thematic_values": {
+        "present": "е",
+        "aorist": "о",
+        "imperfect": "а"
+      },
+      "explicit_graphic_variants": {
+        "imperfect": [
+          "а",
+          "я"
+        ]
+      },
+      "printed_page": 47,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=41"
+    },
+    {
+      "class_id": 4,
+      "thematic_values": {
+        "present": "е",
+        "aorist": "о",
+        "imperfect": "е"
+      },
+      "explicit_graphic_variants": {},
+      "printed_page": 47,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=41"
+    },
+    {
+      "class_id": 5,
+      "thematic_values": {
+        "present": "е",
+        "aorist": "Ø",
+        "imperfect": "е"
+      },
+      "explicit_graphic_variants": {},
+      "printed_page": 48,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=42"
+    },
+    {
+      "class_id": 6,
+      "thematic_values": {
+        "present": "и",
+        "aorist": "и",
+        "imperfect": "а"
+      },
+      "explicit_graphic_variants": {
+        "imperfect": [
+          "а",
+          "я"
+        ]
+      },
+      "printed_page": 48,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=42"
+    },
+    {
+      "class_id": 7,
+      "thematic_values": {
+        "present": "и",
+        "aorist": "и",
+        "imperfect": "е"
+      },
+      "explicit_graphic_variants": {},
+      "printed_page": 48,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=42"
+    },
+    {
+      "class_id": 8,
+      "thematic_values": {
+        "present": "и",
+        "aorist": "а",
+        "imperfect": "а"
+      },
+      "explicit_graphic_variants": {
+        "aorist": [
+          "а",
+          "я"
+        ],
+        "imperfect": [
+          "а",
+          "я"
+        ]
+      },
+      "printed_page": 48,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=42"
+    },
+    {
+      "class_id": 9,
+      "thematic_values": {
+        "present": "и",
+        "aorist": "а",
+        "imperfect": "е"
+      },
+      "explicit_graphic_variants": {
+        "aorist": [
+          "а",
+          "я"
+        ]
+      },
+      "printed_page": 48,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=42"
+    },
+    {
+      "class_id": 10,
+      "thematic_values": {
+        "present": "а",
+        "aorist": "а",
+        "imperfect": "а"
+      },
+      "explicit_graphic_variants": {
+        "aorist": [
+          "а",
+          "я"
+        ],
+        "imperfect": [
+          "а",
+          "я"
+        ]
+      },
+      "printed_page": 48,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=42"
+    }
+  ],
+  "profiles": [
+    {
+      "profile_id": "transitive-imperfective",
+      "transitivity": "transitive",
+      "aspect": "imperfective",
+      "passive_formant_nt_in_model": true,
+      "gerund_formant_yki_in_model": true,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=42",
+      "printed_page": 48
+    },
+    {
+      "profile_id": "transitive-perfective",
+      "transitivity": "transitive",
+      "aspect": "perfective",
+      "passive_formant_nt_in_model": true,
+      "gerund_formant_yki_in_model": false,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=42",
+      "printed_page": 48
+    },
+    {
+      "profile_id": "intransitive-imperfective",
+      "transitivity": "intransitive",
+      "aspect": "imperfective",
+      "passive_formant_nt_in_model": false,
+      "gerund_formant_yki_in_model": true,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=42",
+      "printed_page": 48
+    },
+    {
+      "profile_id": "intransitive-perfective",
+      "transitivity": "intransitive",
+      "aspect": "perfective",
+      "passive_formant_nt_in_model": false,
+      "gerund_formant_yki_in_model": false,
+      "source_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=42",
+      "printed_page": 48
+    }
+  ],
+  "historical_reported_counts": {
+    "thematic_classes": 10,
+    "macrotype_combinations": 40,
+    "morphonological_refinement_types": 198,
+    "additional_normative_refinements": 84,
+    "reported_total_verb_types": 282,
+    "approximate_verb_lemmas": 21000,
+    "reported_singleton_types": 72,
+    "singleton_by_conjugation": {
+      "first": 35,
+      "second": 29,
+      "third": 8
+    }
+  },
+  "historical_membership_examples": [
+    {
+      "representative": "абонирам",
+      "reported_members": 6507
+    },
+    {
+      "representative": "абдикирам",
+      "reported_members": 2342
+    },
+    {
+      "representative": "вкуся",
+      "reported_members": 1207
+    },
+    {
+      "representative": "вградя",
+      "reported_members": 1056
+    },
+    {
+      "representative": "бодна",
+      "reported_members": 527
+    }
+  ],
+  "scope_limits": [
+    "The article gives the ten Table 19 classes and four feature profiles from §3.6.5 (40 combinations); the complete 282 refined subtype list or lexeme-to-type assignment was not found. The product of classes and profiles is a conceptual source-specified grid, not verified per-cell membership.",
+    "Table 19 presents class 10 with present value а; one printed illustration is a first-person present form although the stated slot is third person, and a class 9 illustration uses imperfect third person rather than the stated first person. Neither surface illustration is used by this tool.",
+    "The prose groups possible aorist values е/о, but Table 19 lists о in classes 3 and 4; do not map caller raw е to о without independent analysis. Explicit graphic я variants do not change the normalized thematic value а; no raw surface-to-theme normalization is made. Ø is the actual zero thematic value, not missing information.",
+    "Aspect and transitivity depend on lexical sense and must already be determined by the caller. The two formant flags are classification features of this historical model, not mandatory advice for every lexical form. Defective/variant paradigms and stress/morphonological refinements require additional evidence.",
+    "Do not treat the article’s 282 reported refined types as the 2025 final book inventory or current platform data. No automatic morphology classification from raw text, generation, official-type assignment, grammar verdict or editing."
+  ]
+}

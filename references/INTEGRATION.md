@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.20.0
+# Versioned agent integration • v0.21.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -39,9 +39,11 @@ On Windows use the actual Python executable path; e.g., JSON `"C:\\Users\\me\\Ap
 | `bg_coverage` | Explicit thematic coverage areas, card IDs, source links and known gaps | `query` optional |
 | `bg_iate_terms` | Historical 2019 IATE literal specialist terms with source concept and flags | `query` |
 | `bg_valency` | Exact BVFL 2020 lemma or WordNet sense-key frames, optional literal preposition and gloss filters; descriptive source only | `query`, `preposition` optional, `definition_contains` optional |
+| `bg_fact_coverage` | Finite local evidence inventory; exact selected checklist and authority queries | `query` optional |
+| `bg_verb_pattern` | Historical 2024 grid matching independently analyzed features only | `present`, `aorist`, `imperfect`, `aspect`, `transitivity` optional |
 | `bg_docs` | Locally imported documents, **only with explicit opt-in via server argument `--include-private`** | `query` |
 
-`section 3080` maps the entire text-formatting topic to 73 local cards across its mapped pages; follow `next_offset` for all. Aggregate section aliases: `orthography`, `grammar`, `punctuation`, `capitalization`, `compounds`, `names`, `usage`, `formatting`. There are 22 default tools and an explicit private-docs opt-in. The new tools are additive and source-labeled. They do not change the existing protocol or expose owner imports. Preserve version pinning until a consuming application elects a safe upgrade.
+`section 3080` maps the entire text-formatting topic to 73 local cards across its mapped pages; follow `next_offset` for all. Aggregate section aliases: `orthography`, `grammar`, `punctuation`, `capitalization`, `compounds`, `names`, `usage`, `formatting`. There are 24 default tools and an explicit private-docs opt-in. The new tools are additive and source-labeled. They do not change the existing protocol or expose owner imports. Preserve version pinning until a consuming application elects a safe upgrade.
 
 Every tool also accepts optional `offset` (0..1,000,000) and `limit` (1..25, default 10). Repeat the same query with `offset=next_offset` until `next_offset` is null. Offsets refer to response items in the backend’s returned candidate set, not source pages; conceptual search may return only the top ranked candidates. morphology separates headword metadata and individual form rows to make even long paradigms accessible. In rare cases very large records are split into numbered `serialized_record_fragment` pieces (reassemble consecutively to recover the original record JSON); the result page aims for a ~56 KiB payload. An MCP response also contains the JSON text representation, so the wire message may be roughly twice that size. Private document text, when enabled, is split into local character ranges with source metadata. A missing result is not proof of incorrect writing; semantic ranking is heuristic. The new valency tool returns source rows as response items (not a grammar verdict). Its optional filters have maximum 256 code points, use normalized exact/slash-delimited preposition labels in the main frame and literal gloss substrings, and retain mixed embedded-definition markup separately. Follow server `next_offset` for all rows. Exact lemma headings precede explicitly marked optional-reflexive aliases; a PWN sense key is case-sensitive. A missing or filtered-out frame does not prove an error or obligatoriness. Source URL and evidence tier are more important than relevance score.
 
@@ -215,3 +217,15 @@ The established 23 methods, stdio transport, pagination and caller scope/advisor
 | `status:source_checked_gap` | 0 | All ten previously checked selected cases have explicit original notes, not an official completion claim |
 
 The `FACT-CLOSURE-v200.json` ledger and prior exact corpus/checklist hashes prevent silent retrospective closure and preserve each previous check. Do not equate morphology paradigms, word forms, types, official rule facts and a syntax inventory. Never authorize editing from metadata. [Authority scope and rights](MORPHOSYNTAX-AUTHORITY.md).
+
+### 0.21.0 — explicit historical verb grid (feature-only)
+
+All previously discoverable read-only methods retain their contracts; the 24th is `bg_verb_pattern`. Call with explicitly analyzed features, for example:
+
+```json
+{"present":"е","aorist":"о","imperfect":"е","aspect":"imperfective","transitivity":"transitive"}
+```
+
+The same names are CLI options: `python -B scripts/bgref.py verb-pattern --present е --aorist о --imperfect е --aspect imperfective --transitivity transitive`. Each field is optional. Present values е/и/а, aorist а/о/и/Ø, imperfect а/е, aspect imperfective/perfective and transitivity transitive/intransitive refer to the caller's prior analysis of the historical representative slots and intended lexical sense. Omit or mark unknown values to inspect partial combinations; explicitly ambiguous, graphic я or aorist е produce clarification, not silent normalization. Ø means actual zero. Results distinguish exact macrotype reference, partial candidates, no table match and clarification. The response requires context verification, explicitly sets normative correctness/edit authority/official type assignment/surface analysis to false, and does not infer a lemma, membership of the reported 282 types or generate word forms. Use the same offline human view [VERB-PATTERNS.html](../VERB-PATTERNS.html).
+
+The current rule/fact corpus remains the exact v0.20 corpus: 637 notes, 31 pointers; 102 selected checks (75 explicit, 27 unresolved) and ten cumulative local closures, with the v0.20 numbered citation audit unchanged. All established 23 tool contracts and retrieval rankings stay unchanged. The verified matching v0.20 optional E5 vectors are compatible as-is; the historical grid/fact metadata are excluded from encoder input. Do not treat the feature query as an automatic analysis or correction. Adopt side-by-side, not during active editing.

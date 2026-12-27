@@ -24,7 +24,7 @@ class TestV060(unittest.TestCase):
         self.assertTrue(b['url'].endswith('#page=21'));self.assertTrue(any(x['id']==desc for x in cli('section',b['url'])))
         c=ask('syntax-v060-share-recipient')['results'][0];self.assertIn('consultation',c['authority']);self.assertNotIn('descriptive',c['authority'].lower())
         m=Client();self.addCleanup(m.close);m.initialize();r=m.call('bg_ask',query=desc,limit=1)['result']['structuredContent'];self.assertIn('descriptive',r['items'][0]['authority'].lower())
-        self.assertEqual(len(m.request('tools/list')['result']['tools']),23)
+        self.assertEqual(len(m.request('tools/list')['result']['tools']),24)
 
     def test_bvfl_exact_wrapper_and_source_scope(self):
         p=ROOT/'data/supplements/bvfl';raw=gzip.open(p/'frames.json.gz','rb').read();j=json.loads(raw);w=(p/'browser.js').read_text(encoding='utf8');self.assertEqual(json.loads(w[len('SUPLOAD("bvfl",'):-3]),j)

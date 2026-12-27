@@ -1,4 +1,4 @@
-# Quality and completeness roadmap — v0.20.0
+# Quality and completeness roadmap — v0.21.0
 
 Slovopis is an independent, offline Bulgarian language reference. It is not a copy of the complete official БЕРОН rulebook, a complete dictionary of Bulgarian, or an automatic proofreader. More source rows and overlapping notes are not evidence of normative correctness. v0.6.0 adds real descriptive valency frames with raw source provenance and bounded syntax guidance, not a grammar parser or automatic corrector. Independently validate any future correction/stress aid separately; it is deliberately not included in this stable release.
 
@@ -85,3 +85,9 @@ An isolated comparison experiment did not pass the prespecified equal-budget ret
 ## 0.20.0 — selected fact closures and separate measurable inventories
 
 The ten v0.19 source-checked local questions now have explicit original notes (11 cards). Exact provenance and previous statuses are archived. The next 27 selected checks are not assumed erroneous or missing: 19 need precise context/source adjudication, 5 have related-only evidence and 3 require unavailable official resources. Further work needs independent source verification with disciplined edition/branch scoping rather than adding citation counts. The official atomized rule denominator remains unknown; the publisher's 746 type groups, approximate 2.4m forms and 2025 dictionary of over 90,000 lexemes are distinct quantities. The 2024 CC BY 4.0 study is an edition-specific inventory; the separate normative syntax project does not yield a verified complete enumerated syntax corpus. See [authority audit](MORPHOSYNTAX-AUTHORITY.md). Preserve this distinction in retrieval, answering, and further coverage measurements.
+
+## 0.21.0 — historical feature reference only
+
+The exact v0.20 corpus and finite review remain unchanged: 637 notes, 634 thematic and three orientation, 75 explicitly treated of 102 selected checks, and 27 unresolved parent questions (19 uncertain, five related-only and three missing official resources). Ten previous local closures and the dated v0.20 numbered citation audit are retained. The new historical grid is separate evidence, not a newly closed normative rule or official completeness denominator.
+
+The CC BY 4.0 historical Stancheva (2024) class table supports a narrowly checkable selector over caller-supplied features (ten thematic classes, four profiles, 40 conceptual combinations). It does not derive morphology from arbitrary text, establish lexeme membership, complete the reported 282 refined types or confer normative authority. Unknown inputs remain unresolved; explicit ambiguity, graphic я and aorist е request clarification; Ø means actual zero. Separate evaluation must test a future analyzer or correction aid independently; the present tool has no such capability. Exact source and scope verification and actual offline grid/browser parity are distinct from retrieval evaluation; no new ranking improvement is claimed. Never use result counts as general grammar accuracy.

@@ -1,0 +1,151 @@
+{
+  "version": "0.21.0",
+  "knowledge_edition": "0.20.0",
+  "scope": "Historical verb-pattern feature only; independently reviewed source classification, no new normative rule cards or retrieval/ranker modifications.",
+  "base_commit": "8c2a291a04136586d6525e871515695a96e4eee1",
+  "knowledge_scope_sha256": "e35ecf5ffe8d907ab37f3c1d662c9a47d51a3cbe090105abd14482b25d80a2bf",
+  "historical_v200_validation_sha256": "b70c3f5272e8db495b9c98a58e1b9d8cf7c5c5be8518bfade79ad7df4f99fb4f",
+  "knowledge_counts": {
+    "original_notes": 637,
+    "scoped_notes": 634,
+    "orientation_notes": 3,
+    "descriptive_notes": 39,
+    "topics": 31,
+    "themes": 34,
+    "review_checks": 102,
+    "check_statuses": {
+      "explicit_selected_fact": 75,
+      "related_only": 5,
+      "source_checked_gap": 0,
+      "uncertain": 19,
+      "external_dataset_missing": 3
+    },
+    "structured_source_occurrences": 839,
+    "distinct_structured_source_urls": 584
+  },
+  "knowledge_closure_summary": {
+    "prior_source_checked_gap_count": 10,
+    "closed_selected_checks": 10,
+    "new_original_notes": 11,
+    "unresolved_related_or_external_checks": 27,
+    "interpretation": "All ten previously recorded source-checked local questions now have explicit scoped notes. Remaining 27 are uncertain, related-only or missing an official external dataset. Not a complete official fact census."
+  },
+  "navigation_summary": {
+    "source": "https://beron.mon.bg/rechnik/0",
+    "full_navigation_baseline_utc": "2026-12-26T18:19:43.882179+00:00",
+    "last_targeted_numbered_check_utc": "2026-12-27T01:37:31.209961+00:00",
+    "last_targeted_numbered_check_edition": "0.17.0",
+    "last_independent_metadata_count_edition": "0.14.0",
+    "observed_navigation": 339,
+    "structured_navigation": 267,
+    "observed_content": 321,
+    "structured_content": 263,
+    "observed_terminal": 266,
+    "structured_terminal": 246,
+    "bridge_only_terminal": 20,
+    "uncited_navigation": 72,
+    "uncited_nonterminal_navigation": 52,
+    "uncited_content": 58,
+    "uncited_navigation_only": 14,
+    "terminal_structured_or_bridge": 266,
+    "interpretation": "Dated publisher navigation observations and existing locally reviewed bridges. All observed terminal destinations have a structured locator or selective bridge, but neither a locator nor a bridge establishes complete individual rule facts or exceptions."
+  },
+  "new_normative_notes": 0,
+  "new_local_parent_closures": 0,
+  "new_numbered_navigation_source_check": false,
+  "historical_reference": {
+    "data_sha256": "f0343ba299794ca269708455310f362f71df25b1f564bdef67a55f4229e424d3",
+    "license": "CC BY 4.0",
+    "author": "Руска Станчева / Ruska Stancheva",
+    "doi": "10.47810/PIBL.XXXVII.24.01",
+    "class_count": 10,
+    "profile_count": 4,
+    "conceptual_combinations": 40,
+    "verified_populated_cells": null,
+    "complete_282_subtype_inventory_bundled": false,
+    "current_official_lemma_assignments_bundled": false,
+    "explicit_caller_features_only": true,
+    "automatic_edit_authorized": false
+  },
+  "stable_parity": {
+    "historical_query_scope_pairs": 652,
+    "full_complete_response_equality": 1956,
+    "per_mode": {
+      "classic": 652,
+      "fielded": 652,
+      "fused": 652
+    },
+    "exact_inherited_input_files": 420,
+    "prior_mcp_schema_count": 23,
+    "all_prior_schemas_exact": true,
+    "new_read_only_tool": "bg_verb_pattern",
+    "old_knowledge_guard_pin_count": 41,
+    "prior_coverage_cli_exact": 35,
+    "prior_coverage_mcp_complete_exact": 70,
+    "independent_new_accuracy_claim": false,
+    "ranker_or_corpus_change": false
+  },
+  "offline_browser": {
+    "new_pattern_grid_checks": 121,
+    "old_browser_python_rank_assessment_scope_parity": 1304,
+    "old_functional_checks": 22,
+    "no_remote_requests": true
+  },
+  "pdf": {
+    "pages": 318,
+    "exact_old_card_ids_sources": 637,
+    "link_annotations": 941,
+    "distinct_uris": 641,
+    "sha256": "3de86979d79353ff894c1affa06e7a35d38ddc345b4ba59ffdcabd3aeb65ec9f"
+  },
+  "full_unit_suite": {
+    "total": 184,
+    "passed": 184,
+    "optional_pinned_inputs_included": true,
+    "sha256": "9f619adb56c8c735b1af887f867ec4ed6956378aa047a6dfa57b294da8738c18"
+  },
+  "matching_optional_pack": {
+    "pack_edition": "0.20.0",
+    "documents": 668,
+    "views": 1336,
+    "vectors_bytes": 2052224,
+    "vectors_sha256": "491b40028d6d52d8b0a9237fb12c346c304535a9368552e9626c0ffd8a217f22",
+    "pack_files_sha256": {
+      "MODEL-CARD-converter.md": "48ed0a387f5b07de5736c9d0afe2a4ea475eda4cc9aef3dd19c07ab1dfd10d65",
+      "MODEL-CARD-original.md": "0038de97aee16258cecbad7ffda4b4febd6953e747a00e0ddbc8e6ed241e9c1c",
+      "NOTICE-MODEL.txt": "7b300fbdc893efc6e8e3aaf144bb9a45750d3345879c55d3f8236085805ab6a2",
+      "converter-config.json": "631b8b809d98dd53a39cd203e16dd58e9eba06c78f625995fe3a8f74da35afdb",
+      "model_quint8_avx2.onnx": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610",
+      "official-config.json": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+      "pack.json": "5b4bf8c8ced8fad70bdf5a84485fb35e058a0f7d063ad02c0a6c3ee6572ac690",
+      "passages.npy": "491b40028d6d52d8b0a9237fb12c346c304535a9368552e9626c0ffd8a217f22",
+      "tokenizer.json": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932"
+    },
+    "new_vectors_required": false
+  },
+  "evidence_reports_sha256": {
+    "V210-PATTERNS-PDF.json": "d526f79e2a357f1d9b8e996cdab8b9106a9a019b96143e53f4330035ae3d8371",
+    "V210-PATTERNS-STABLE-PARITY.json": "6553ac635ac1b06a6fc9886d661343aa71f0c9c28ff9ca403313f4432c15c5c3",
+    "V210-PATTERNS-KNOWLEDGE-PARITY.json": "23ccdbe67298018d2fde41b735ea72737573a13f845678675eb16c444b5f218e",
+    "V210-PATTERNS-BROWSER.json": "6824bdaa6fa310a4c4422eba84ea48516dad50e5a359c1f7fd4bc2ea2ac3cdb4",
+    "V210-PATTERNS-LEGACY-BROWSER.json": "d961e83030170044349d814e47964b7c87011555c832312e4ee1cac53e9f7d91",
+    "V210-PATTERNS-STABLE-PARITY-FREEZE.json": "3435475c9ecb97c9efb98231e941eef2941e56bbc9c1865c7f7593e5df47dd07"
+  },
+  "separate_expansion_research": {
+    "promoted": false,
+    "new_target_union_top5": 7,
+    "required": 9,
+    "proposed_notes": 10,
+    "none_included_in_current_release": true,
+    "post_result_tuning": false
+  },
+  "fresh_archive_suite": {
+    "status": "Passed all applicable standalone clean-extraction unit tests",
+    "total": 184,
+    "applicable_passed": 176,
+    "optional_tests_skipped": 8,
+    "log_sha256": "ce705c95e43506c155fab41d4d5caf46c59fa5137cc1f791e8c02949f208da34",
+    "pretest_zip_sha256": "b8eb573de39c8ff652573ae80a3be11f08d114cf42fdfc5fd5085ddf950f5bdf",
+    "final_package_diff_from_tested_archive": "Only current feature validation report and integrity manifest; final ZIP byte-verified against final Git tree."
+  }
+}

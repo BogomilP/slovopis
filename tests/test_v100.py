@@ -79,5 +79,5 @@ class TestV100(unittest.TestCase):
   self.assertEqual(p['metadata']['separate_source_crosswalk']['bridge_only_ids'],20)
   self.assertFalse(p['metadata']['separate_source_crosswalk']['included_in_standard_audit'])
   self.assertFalse(any(p['metadata']['official_data_offline'].values()))
-  self.assertEqual(len(c.request('tools/list')['result']['tools']),23)
+  self.assertEqual(len(c.request('tools/list')['result']['tools']),24)
 if __name__=='__main__':unittest.main()

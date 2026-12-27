@@ -1,0 +1,592 @@
+{
+  "version": "0.20.0",
+  "checked_date": "2026-12-27",
+  "corpus": {
+    "original_cards": 637,
+    "prior_exact_records": 626,
+    "new_canonical_cards": 11,
+    "new_selected_facts_closed": 10,
+    "online_topic_pointers": 31,
+    "read_only_mcp_tools": 23,
+    "nine_licensed_supplements_unchanged": true,
+    "exact_rank_formulas_and_routes_unchanged": true,
+    "new_indices_rebuilt": true,
+    "prior_corpus_sha256": "4e9b7bfef2aa06ed0d6841d9a7095c5055e49c123eb3d07239eb4e682b16a807",
+    "current_corpus_sha256": "c2657809d9dd0094ced11a956a252d87fb835506c7e9f4a2ef544d45e1d6f760",
+    "structured_source_occurrences": 839,
+    "distinct_structured_source_urls": 584,
+    "numbered_audit_unchanged": true,
+    "new_numbered_verification": false
+  },
+  "fact_review": {
+    "counts": {
+      "original_notes": 637,
+      "scoped_notes": 634,
+      "orientation_notes": 3,
+      "descriptive_notes": 39,
+      "topics": 31,
+      "themes": 34,
+      "review_checks": 102,
+      "check_statuses": {
+        "explicit_selected_fact": 75,
+        "related_only": 5,
+        "source_checked_gap": 0,
+        "uncertain": 19,
+        "external_dataset_missing": 3
+      },
+      "structured_source_occurrences": 839,
+      "distinct_structured_source_urls": 584
+    },
+    "navigation_summary": {
+      "source": "https://beron.mon.bg/rechnik/0",
+      "full_navigation_baseline_utc": "2026-12-26T18:19:43.882179+00:00",
+      "last_targeted_numbered_check_utc": "2026-12-27T01:37:31.209961+00:00",
+      "last_targeted_numbered_check_edition": "0.17.0",
+      "last_independent_metadata_count_edition": "0.14.0",
+      "observed_navigation": 339,
+      "structured_navigation": 267,
+      "observed_content": 321,
+      "structured_content": 263,
+      "observed_terminal": 266,
+      "structured_terminal": 246,
+      "bridge_only_terminal": 20,
+      "uncited_navigation": 72,
+      "uncited_nonterminal_navigation": 52,
+      "uncited_content": 58,
+      "uncited_navigation_only": 14,
+      "terminal_structured_or_bridge": 266,
+      "interpretation": "Dated publisher navigation observations and existing locally reviewed bridges. All observed terminal destinations have a structured locator or selective bridge, but neither a locator nor a bridge establishes complete individual rule facts or exceptions."
+    },
+    "official_factual_completeness_measured": false,
+    "official_total_fact_denominator": null,
+    "closure_summary": {
+      "prior_source_checked_gap_count": 10,
+      "closed_selected_checks": 10,
+      "new_original_notes": 11,
+      "unresolved_related_or_external_checks": 27,
+      "interpretation": "All ten previously recorded source-checked local questions now have explicit scoped notes. Remaining 27 are uncertain, related-only or missing an official external dataset. Not a complete official fact census."
+    },
+    "closed_check_ids": [
+      "morpheme-spelling.03",
+      "abbreviations.02",
+      "abbreviations.03",
+      "prefix-and-acronym.03",
+      "foreign-name-sounds.03",
+      "relative-oblique.02",
+      "valency-context.03",
+      "simple-and-embedded-punctuation.02",
+      "simple-and-embedded-punctuation.03",
+      "meaning-variants.03"
+    ],
+    "closure_sha256": "0a2bd38f21428814963f3887daff40b68422942ed6d169c5e3a517c10a47e8f4",
+    "authority_source_domains": [
+      {
+        "id": "official-inflection-types",
+        "kind": "publisher-reported website quantities, not independent enumeration"
+      },
+      {
+        "id": "grammatical-dictionary-2025",
+        "kind": "specific published scholarly edition and publisher-reported lexical scope"
+      },
+      {
+        "id": "verb-types-study-2024",
+        "kind": "historical article-specific type count, not final 2025 edition"
+      },
+      {
+        "id": "independent-local-morphology",
+        "kind": "exact bundled descriptive record counts, not official assignments"
+      },
+      {
+        "id": "syntax-and-valency",
+        "kind": "separate normative research domain and descriptive local evidence"
+      },
+      {
+        "id": "normative-rule-fact-inventory",
+        "kind": "separate evidence review and dated source navigation counts"
+      }
+    ],
+    "morphosyntax_audit_sha256": "577396212e96e23169c91680f3edbca5285c0480fdac41a499cf481627697d5d"
+  },
+  "unit_and_protocol_tests": {
+    "full_with_optional_inputs": {
+      "passed": 178,
+      "total": 178,
+      "optional_skips": 0,
+      "elapsed_seconds": 122.368,
+      "status": "passed"
+    },
+    "fresh_extracted_base": {
+      "passed": 170,
+      "total": 178,
+      "optional_skips": 8,
+      "elapsed_seconds": 77.048,
+      "status": "passed"
+    }
+  },
+  "retrieval": {
+    "independent_frozen_new_positive_targets": 10,
+    "independent_prior_positive_targets": 7,
+    "quarantined_close_diagnostic": 1,
+    "ambiguous": 4,
+    "unrelated": 4,
+    "additional_branch_probes_not_headline": 4,
+    "new_target_union_top5": 10,
+    "fresh_mode_metrics": {
+      "classic": {
+        "new_positive": {
+          "positive": 10,
+          "top1": 8,
+          "top3": 9,
+          "top5": 9,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "old_positive": {
+          "positive": 7,
+          "top1": 5,
+          "top3": 5,
+          "top5": 6,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "unrelated": {
+          "positive": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated": 4,
+          "unrelated_rejected": 2,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 2,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "ambiguous": {
+          "positive": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v190_fresh_prior_metrics": {
+          "old_positive": {
+            "positive": 7,
+            "top1": 5,
+            "top3": 5,
+            "top5": 6,
+            "unrelated": 0,
+            "unrelated_rejected": 0,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 0,
+            "ambiguous_clarify_or_abstain": 0
+          },
+          "unrelated": {
+            "positive": 0,
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated": 4,
+            "unrelated_rejected": 2,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 2,
+            "ambiguous_clarify_or_abstain": 0
+          },
+          "ambiguous": {
+            "positive": 0,
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated": 0,
+            "unrelated_rejected": 0,
+            "ambiguous": 4,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 0,
+            "ambiguous_clarify_or_abstain": 0
+          }
+        }
+      },
+      "fielded": {
+        "new_positive": {
+          "positive": 10,
+          "top1": 9,
+          "top3": 9,
+          "top5": 9,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "old_positive": {
+          "positive": 7,
+          "top1": 5,
+          "top3": 5,
+          "top5": 5,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "unrelated": {
+          "positive": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated": 4,
+          "unrelated_rejected": 2,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "ambiguous": {
+          "positive": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v190_fresh_prior_metrics": {
+          "old_positive": {
+            "positive": 7,
+            "top1": 5,
+            "top3": 5,
+            "top5": 5,
+            "unrelated": 0,
+            "unrelated_rejected": 0,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 0,
+            "ambiguous_clarify_or_abstain": 0
+          },
+          "unrelated": {
+            "positive": 0,
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated": 4,
+            "unrelated_rejected": 2,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 4,
+            "ambiguous_clarify_or_abstain": 0
+          },
+          "ambiguous": {
+            "positive": 0,
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated": 0,
+            "unrelated_rejected": 0,
+            "ambiguous": 4,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 0,
+            "ambiguous_clarify_or_abstain": 4
+          }
+        }
+      },
+      "fused": {
+        "new_positive": {
+          "positive": 10,
+          "top1": 8,
+          "top3": 10,
+          "top5": 10,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "old_positive": {
+          "positive": 7,
+          "top1": 4,
+          "top3": 5,
+          "top5": 6,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "unrelated": {
+          "positive": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated": 4,
+          "unrelated_rejected": 2,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "ambiguous": {
+          "positive": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated": 0,
+          "unrelated_rejected": 0,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 0,
+          "ambiguous_clarify_or_abstain": 2
+        },
+        "v190_fresh_prior_metrics": {
+          "old_positive": {
+            "positive": 7,
+            "top1": 4,
+            "top3": 5,
+            "top5": 6,
+            "unrelated": 0,
+            "unrelated_rejected": 0,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 0,
+            "ambiguous_clarify_or_abstain": 0
+          },
+          "unrelated": {
+            "positive": 0,
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated": 4,
+            "unrelated_rejected": 1,
+            "ambiguous": 0,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 4,
+            "ambiguous_clarify_or_abstain": 0
+          },
+          "ambiguous": {
+            "positive": 0,
+            "top1": 0,
+            "top3": 0,
+            "top5": 0,
+            "unrelated": 0,
+            "unrelated_rejected": 0,
+            "ambiguous": 4,
+            "ambiguous_rejected": 0,
+            "unrelated_clarify_or_abstain": 0,
+            "ambiguous_clarify_or_abstain": 4
+          }
+        }
+      }
+    },
+    "historical_gates": {
+      "classic": {
+        "criteria": {
+          "unrelated_floor_and_prior": true,
+          "ambiguous_within_one": true,
+          "old_top3_within_two": true,
+          "old_top5_within_two": true,
+          "historical_net_top5_within_three": true,
+          "each_historical_top5_within_two": true,
+          "historical_negative_within_one": true,
+          "v190_top3_top5_within_two": true
+        },
+        "passed": true,
+        "historical_net_top5_delta": -1
+      },
+      "fielded": {
+        "criteria": {
+          "unrelated_floor_and_prior": true,
+          "ambiguous_within_one": true,
+          "old_top3_within_two": true,
+          "old_top5_within_two": true,
+          "historical_net_top5_within_three": true,
+          "each_historical_top5_within_two": true,
+          "historical_negative_within_one": true,
+          "v190_top3_top5_within_two": true
+        },
+        "passed": true,
+        "historical_net_top5_delta": 2
+      },
+      "fused": {
+        "criteria": {
+          "unrelated_floor_and_prior": true,
+          "ambiguous_within_one": true,
+          "old_top3_within_two": true,
+          "old_top5_within_two": true,
+          "historical_net_top5_within_three": true,
+          "each_historical_top5_within_two": true,
+          "historical_negative_within_one": true,
+          "v190_top3_top5_within_two": true
+        },
+        "passed": true,
+        "historical_net_top5_delta": -1
+      }
+    },
+    "historical_fixture_count": 15,
+    "all_context_gates_preserved": true,
+    "all_retrieval_gates_passed": true,
+    "exact_source_checks": 52,
+    "cold_cli_checks": 48,
+    "status": "Frozen target note visibility, not correction accuracy; no post-output tuning. Earlier unit count fixtures updated to newly reviewed counts only."
+  },
+  "browser": {
+    "reports": {
+      "V200-AUDIT-BROWSER-ACCEPTANCE.json": {
+        "passed": 28,
+        "total": 28,
+        "sha256": "9f10e398d975e91a247627a03806c9def21e70eff6af6f84f7ff39e071e0b1d2"
+      },
+      "V200-BROWSER-RANKING-ACCEPTANCE.json": {
+        "passed": 22,
+        "total": 22,
+        "sha256": "a9acd735fbc31217b53f6cf3c0f46b53c2b7e72246235d6fa36f8e38835e5c04"
+      },
+      "V200-CROSSWALK-BROWSER-ACCEPTANCE.json": {
+        "passed": 21,
+        "total": 21,
+        "sha256": "4f7d942f9978bf72faf65289cc8b14c3142c83f3af10721e20688d6bf034a732"
+      },
+      "V200-FACT-BROWSER-ACCEPTANCE.json": {
+        "passed": 236,
+        "total": 236,
+        "sha256": "60438762e4e1845d11fca4338df7b677b9509c1c1e196d00acf833545e92f893"
+      },
+      "V200-LEXICON-BROWSER-ACCEPTANCE.json": {
+        "passed": 32,
+        "total": 32,
+        "sha256": "bbf474844b5641a9d21a2d9e3465ad38a5793d597130b99c87a47ecb3eabe163"
+      }
+    },
+    "functional_passed": 339,
+    "functional_total": 339,
+    "rank_parity_rows": 1304,
+    "exact_crosswalk_parity": 92,
+    "zero_network_and_errors": true
+  },
+  "pdf": {
+    "pages": 317,
+    "link_annotations": 938,
+    "distinct_uris": 638,
+    "all_card_ids_and_same_page_main_and_supporting_urls_verified": 637,
+    "authority_page": [
+      316
+    ],
+    "audit_page": [
+      301
+    ],
+    "finite_review_page": [
+      302
+    ],
+    "morphosyntax_audit_pages": [
+      303,
+      304
+    ],
+    "v200_new_note_pages": [
+      290,
+      291,
+      292,
+      293,
+      294,
+      295
+    ],
+    "v180_retained_note_pages": [
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290
+    ],
+    "corrected_note_pages": {
+      "tag": 5,
+      "gram-v110-article-direct-address": 227
+    },
+    "source_crosswalk_exact_urls_verified": 23,
+    "out_of_bounds_spans_or_links": 0,
+    "embedded_notices": [
+      "DejaVu-notice.txt",
+      "Project-notices.txt",
+      "BVFL-source-notice.md"
+    ],
+    "bytes": 1249812,
+    "sha256": "ea98fc93285225841fd92e33d9540cea803c02f8f319f0ec5e3fb13136ed6dd6",
+    "rendered_visual_sample": [
+      1,
+      5,
+      227,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      301,
+      302,
+      303,
+      304,
+      316,
+      317
+    ]
+  },
+  "pdf_visual_inspection": "Rendered contact-sheet including all new note pages and new authority/fact pages inspected; no clipping or overlap.",
+  "optional_e5_pack": {
+    "documents": 668,
+    "passage_views": 1336,
+    "vector_bytes": 2052224,
+    "vector_sha256": "491b40028d6d52d8b0a9237fb12c346c304535a9368552e9626c0ffd8a217f22",
+    "update_zip_bytes": 1894549,
+    "update_zip_sha256": "bdee2f06ef13bab3af486c82432e9bdd0a304df02ec8497773fd4b9c4b45adc6",
+    "actual_side_by_side_upgrade": true,
+    "all_old_and_new_nine_file_hashes_verified": true,
+    "windows_hardware_execution_verified": false
+  },
+  "prior_validation_sha256": "4cf5f142d55a0da36c6def314419ee007c86e6168f063acc72e447c5b80b0d99",
+  "reports_sha256": {
+    "tests/V200-AUDIT-BROWSER-ACCEPTANCE.json": "9f10e398d975e91a247627a03806c9def21e70eff6af6f84f7ff39e071e0b1d2",
+    "tests/V200-BRANCH-PROBES.json": "76d7d129bb570218c0b3ae7fbedcd94c96b1376d6eb3f86620284869d47a0135",
+    "tests/V200-BROWSER-BACKEND-CASES.json": "67bc173f9cecf44fcf15cfce68729c7f85445a75d8555258e4b0b790909dad65",
+    "tests/V200-BROWSER-RANKING-ACCEPTANCE.json": "a9acd735fbc31217b53f6cf3c0f46b53c2b7e72246235d6fa36f8e38835e5c04",
+    "tests/V200-CROSSWALK-BROWSER-ACCEPTANCE.json": "4f7d942f9978bf72faf65289cc8b14c3142c83f3af10721e20688d6bf034a732",
+    "tests/V200-EVAL-FREEZE.json": "5b0d14783f29fee1357c2d8eb87cf245f1d18f51f66bb211a0c4049af171e598",
+    "tests/V200-EVAL-PROTOCOL.md": "7aaae86fbf510bdb6431c89a959e5d166afbd43165ce463f268253c27501513e",
+    "tests/V200-FACT-BROWSER-ACCEPTANCE.json": "60438762e4e1845d11fca4338df7b677b9509c1c1e196d00acf833545e92f893",
+    "tests/V200-FRESH-AUTHOR.json": "8133c3c0ef3bdd2d2d3f0fe3e12758f69f8e399acd0ebe0a73b4c6e767351ed8",
+    "tests/V200-HELDOUT-CASES.json": "486c12530fab8f9e4075e354450c60ed50bac70cb3f727783c7a109ab92fd276",
+    "tests/V200-LEXICON-BROWSER-ACCEPTANCE.json": "bbf474844b5641a9d21a2d9e3465ad38a5793d597130b99c87a47ecb3eabe163",
+    "tests/V200-PDF.json": "c516b3e172a774eda0848f2aeb0b05cc740f604e34945acd6795ffdd99c652cb",
+    "tests/V200-REPLACEMENT-BATCH.json": "57046161e85275d311f97a372857ae488847a255ad6de28015896e6411445824",
+    "tests/V200-RETRIEVAL-RESULT.json": "34fa08be8b6b42b7c986a20e5549b378605dee7836a744489125a36ea4a85a81"
+  },
+  "scope_limits": [
+    "Local finite review closure is not complete official rules, official lexical/paradigm assignments, or syntax coverage.",
+    "Publisher morphology quantities and historical research counts are distinct record units; final 2025 type total and complete normative syntax denominator unverified.",
+    "No complete protected source/database reproduced. No automatically authorized edits, provider inference, paid download or runtime integration changes.",
+    "Ambiguous raw rank retrieval is not abstention or a correctness verdict; all results require verified context."
+  ]
+}

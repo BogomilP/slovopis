@@ -32,10 +32,41 @@ def _counts(row):
         raise ValueError('Inconsistent source audit counts.')
 
 
+# Only this exact feature-only release may retain the prior knowledge edition.
+_KNOWLEDGE_SCOPE = 'references/KNOWLEDGE-EDITION.json'
+_KNOWLEDGE_SCOPE_SHA = 'e35ecf5ffe8d907ab37f3c1d662c9a47d51a3cbe090105abd14482b25d80a2bf'
+
+
+def knowledge_edition(root=ROOT):
+    """Validate the immutable v0.21 release scope; older releases keep their edition."""
+    root = Path(root)
+    edition = (root / 'VERSION').read_text(encoding='ascii').strip()
+    path = root / _KNOWLEDGE_SCOPE
+    if edition != '0.21.0':
+        if path.exists():
+            raise ValueError('Feature-only knowledge scope is not valid for this release edition.')
+        return edition
+    try:
+        raw = path.read_bytes()
+        if hashlib.sha256(raw).hexdigest() != _KNOWLEDGE_SCOPE_SHA:
+            raise ValueError('Feature-only knowledge scope differs from the reviewed release.')
+        scope = json.loads(raw)
+        if (scope.get('schema_version') != 1 or scope.get('release_edition') != edition
+                or scope.get('knowledge_edition') != '0.20.0' or scope.get('new_fact_count') != 0
+                or scope.get('new_source_check') is not False):
+            raise ValueError('Invalid feature-only knowledge scope.')
+        for name, digest in scope['pinned_sha256'].items():
+            if hashlib.sha256((root / name).read_bytes()).hexdigest() != digest:
+                raise ValueError('Feature-only inherited knowledge differs: ' + name)
+    except OSError as exc:
+        raise ValueError('Required feature-only knowledge scope or pinned file is missing.') from exc
+    return scope['knowledge_edition']
+
+
 def load_audit(root=ROOT):
     directory = Path(root) / 'references'
+    edition = knowledge_edition(root)
     report = json.loads((directory / 'BERON-COVERAGE.json').read_text(encoding='utf-8'))
-    edition = (Path(root) / 'VERSION').read_text(encoding='ascii').strip()
     if report.get('schema_version') != 1 or report.get('edition') != edition:
         raise ValueError('Audit does not match the local edition.')
     records = {}

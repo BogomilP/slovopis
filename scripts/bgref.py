@@ -117,6 +117,9 @@ def main():
    sp.add_argument('--scope',choices=SCOPE_GROUPS,help='Optional explicit local card group; omit to search all cards and online topic pointers.')
    sp.add_argument('--ranking',choices=RANKING_MODES,help='Explicit alternate fielded deterministic lookup; classic/default keeps existing ranking and configured model.')
  sp=sub.add_parser('valency');sp.add_argument('query');sp.add_argument('--preposition');sp.add_argument('--definition-contains');sp.add_argument('--offset',type=int,default=0);sp.add_argument('--limit',type=int,default=12)
+ from verb_pattern import TYPED_VALUES,DESCRIPTIONS
+ sp=sub.add_parser('verb-pattern',help='Source-scoped historical thematic-class combinations from explicit analyzed features, not a morphology parser.')
+ for f,values in TYPED_VALUES.items():sp.add_argument('--'+f,choices=values,help=DESCRIPTIONS[f])
  sp=sub.add_parser('dump');sp.add_argument('kind',choices=['words','rules','docs','topics'])
  sub.add_parser('stats')
  sub.add_parser('beron-coverage', help='Read the dated citation audit, not the official source content')
@@ -135,6 +138,9 @@ def main():
  elif a.cmd=='valency':
   from valency import lookup as valency_lookup
   ret=valency_lookup(a.query,preposition=a.preposition,definition_contains=a.definition_contains,offset=a.offset,limit=a.limit)
+ elif a.cmd=='verb-pattern':
+  from verb_pattern import lookup as verb_pattern_lookup,FIELDS as verb_fields
+  ret=verb_pattern_lookup(**{f:getattr(a,f) for f in verb_fields})
  elif a.cmd=='coverage':ret=coverage(a.query)
  elif a.cmd=='fact-coverage':
   from fact_coverage import lookup as fact_lookup

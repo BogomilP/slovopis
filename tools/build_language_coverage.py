@@ -5,6 +5,9 @@ P=Path(__file__).resolve().parents[1];R=P/'references';D=P/'data'
 def load(n):return json.loads((R/n).read_text(encoding='utf-8'))
 sys.path.insert(0,str(P/'scripts'))
 from source_crosswalk import compile_crosswalk
+from beron_coverage import knowledge_edition
+release=(P/'VERSION').read_text(encoding='ascii').strip()
+knowledge=knowledge_edition(P)
 source=load('COVERAGE-AREAS.json')
 cards={x['id']:x for x in load('editorial-cards.json')}
 groups={}; sections={}
@@ -27,8 +30,16 @@ result={'edition':source['edition'],'status':source['scope'],'groups':groups,'se
 crosswalk_path=R/'BERON-SOURCE-CROSSWALK.json'
 if crosswalk_path.is_file():
     result['source_crosswalk']=compile_crosswalk(load('BERON-SOURCE-CROSSWALK.json'),cards,groups)
-(R/'LANGUAGE-COVERAGE.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-(D/'language-scope.js').write_text('BGLOAD("language-scope",'+json.dumps(result,ensure_ascii=False,separators=(',',':'))+');\n',encoding='utf-8')
+registry=json.dumps(result,ensure_ascii=False,indent=2)+'\n'
+wrapper='BGLOAD("language-scope",'+json.dumps(result,ensure_ascii=False,separators=(',',':'))+');\n'
+if release!=knowledge:
+    if source['edition']!=knowledge or (R/'LANGUAGE-COVERAGE.json').read_bytes()!=registry.encode('utf-8') or (D/'language-scope.js').read_bytes()!=wrapper.encode('utf-8'):
+        raise ValueError('Inherited knowledge scope does not rebuild byte-for-byte.')
+    # The feature release owns its manifest/stats separately; no rewrite here.
+    print('Inherited knowledge scope reproducible:',knowledge)
+    sys.exit(0)
+(R/'LANGUAGE-COVERAGE.json').write_text(registry,encoding='utf-8')
+(D/'language-scope.js').write_text(wrapper,encoding='utf-8')
 # Keep the release and browser stats in sync as editorial or supplemental inputs evolve.
 manifest=json.loads((D/'manifest.json').read_text(encoding='utf-8'))
 manifest['version']=(P/'VERSION').read_text(encoding='utf-8').strip()

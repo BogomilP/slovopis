@@ -49,4 +49,44 @@ class FactCoverage(unittest.TestCase):
   x=fact_coverage.load_matrix();a=json.loads((ROOT/'references/MORPHOSYNTAX-AUTHORITY-AUDIT.json').read_bytes());self.assertEqual(x['authority_domains'],a['domains']);self.assertEqual(fact_coverage.lookup('authority')['results'],a['domains']);self.assertEqual(fact_coverage.lookup('morphology')['results'],a['domains'][:4]);self.assertEqual(fact_coverage.lookup('syntax')['results'],[a['domains'][4]])
   for q in ['', 'authority','morphology','syntax','closure']:
    r=fact_coverage.lookup(q);self.assertNotIn('authority_domains',r);self.assertNotIn('closure',r);self.assertIsNone(r['official_total_fact_denominator']);self.assertFalse(r['official_factual_completeness_measured'])
+class FeatureOnlyKnowledge(unittest.TestCase):
+ PIN='e35ecf5ffe8d907ab37f3c1d662c9a47d51a3cbe090105abd14482b25d80a2bf'
+ MARKER='references/KNOWLEDGE-EDITION.json'
+ def test_exact_feature_release_and_tamper_fails_closed(self):
+  from beron_coverage import knowledge_edition,load_audit
+  marker=(ROOT/self.MARKER).read_bytes();self.assertEqual(hashlib.sha256(marker).hexdigest(),self.PIN)
+  scope=json.loads(marker);self.assertEqual(scope['release_edition'],'0.21.0');self.assertEqual(scope['knowledge_edition'],'0.20.0');self.assertEqual(scope['new_fact_count'],0);self.assertIs(scope['new_source_check'],False);self.assertEqual(len(scope['pinned_sha256']),41)
+  with tempfile.TemporaryDirectory() as d:
+   b=Path(d);(b/'VERSION').write_text('0.21.0\n',encoding='ascii')
+   for name,h in scope['pinned_sha256'].items():
+    raw=(ROOT/name).read_bytes();self.assertEqual(hashlib.sha256(raw).hexdigest(),h,name);q=b/name;q.parent.mkdir(parents=True,exist_ok=True);q.write_bytes(raw)
+   # The runtime manifest is release-versioned (not a knowledge pin), but
+   # the unchanged closure validator also reads its descriptive counts.
+   shutil.copyfile(ROOT/'data/manifest.json',b/'data/manifest.json')
+   m=b/self.MARKER;m.write_bytes(marker)
+   expected=json.loads((ROOT/'references/FACT-COVERAGE.json').read_bytes());expected_audit=json.loads((ROOT/'references/BERON-COVERAGE.json').read_bytes())
+   self.assertEqual(knowledge_edition(b),'0.20.0');self.assertEqual(fact_coverage.make_matrix(b),expected);self.assertEqual(load_audit(b),expected_audit)
+   # Every pin is a release invariant, including generated indexes and ledgers.
+   for name in scope['pinned_sha256']:
+    with self.subTest(file=name):
+     q=b/name;raw=q.read_bytes()
+     try:
+      q.write_bytes(raw+b' ')
+      with self.assertRaises(ValueError):knowledge_edition(b)
+      with self.assertRaises(ValueError):load_audit(b)
+      with self.assertRaises(ValueError):fact_coverage.make_matrix(b)
+      replacement=json.loads(marker);replacement['pinned_sha256'][name]=hashlib.sha256(q.read_bytes()).hexdigest();m.write_text(json.dumps(replacement),encoding='utf-8')
+      with self.assertRaises(ValueError):knowledge_edition(b)
+     finally:
+      q.write_bytes(raw);m.write_bytes(marker)
+   m.unlink()
+   for loader in (knowledge_edition,load_audit,fact_coverage.make_matrix):
+    with self.assertRaises(ValueError):loader(b)
+   m.write_bytes(marker);(b/'VERSION').write_text('0.20.0\n',encoding='ascii')
+   with self.assertRaises(ValueError):knowledge_edition(b)
+   # The historic v0.20 behavior remains exact when no feature scope is present.
+   m.unlink();self.assertEqual(knowledge_edition(b),'0.20.0');self.assertEqual(load_audit(b),expected_audit);self.assertEqual(fact_coverage.make_matrix(b),expected)
+   (b/'VERSION').write_text('0.22.0\n',encoding='ascii')
+   with self.assertRaises(ValueError):load_audit(b)
+   with self.assertRaises(ValueError):fact_coverage.make_matrix(b)
 if __name__=='__main__':unittest.main()

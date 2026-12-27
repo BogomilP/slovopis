@@ -35,6 +35,7 @@ CAPABILITIES = {
     'bg_hyphenate': ('hyphenate', 'Find candidate Bulgarian line-break points from open hyphenation patterns. Not a phonetic syllabifier or official ruling.', 'required'),
     'bg_frequency': ('frequency', 'Find exact word rank/count in the historical 2018 Bulgarian subtitle top-50k, not balanced literary frequency or normative correctness.', 'required'),
     'bg_morphology': ('morphology', 'Exact form and lemma lookup across independent MULTEXT-East and finite Apertium morphology, raw and selected decoded tags, directional evidence. Not an official spelling or grammar judgment.', 'required'),
+    'bg_verb_pattern': ('verb-pattern','Look up 10 thematic-vowel classes and 40 conceptual class/profile combinations in Stancheva’s 2024 CC BY 4.0 published grammatical classification, using ONLY caller-analyzed explicit features. No surface or lemma classification, no 282 refined subtype reconstruction, no prediction/generation, no normative correction. Omit unknown features or select unknown; ambiguous features, graphic я and source-prose aorist е ask clarification. Ø is actual zero. Results are source-scoped historical candidates; verify lexical sense and applicability.', 'verb_pattern'),
     'bg_transliterate': ('transliterate', 'Apply Bulgarian streamlined letter correspondence under arts. 4–6 of the Transliteration Act, including final -ия and Bulgaria. Does not verify passport spelling, translate names or certify legal usage.', 'required'),
     'bg_sense_context': ('sense-context', 'Lookup aggregate Bulgarian Sense-Annotated Corpus attestations by exact surface, lemma, raw source sense ID or MWE component; returns filtered counts without passages, no definition or official normative claim.', 'required'),
     'bg_terminology': ('terminology', 'Lookup Bulgarian or English EuroVoc controlled vocabulary labels or exact concept URI, preserving preferred/alternative labels, concept links and distinct source/license. Not a universal synonym or legal translation judgment; query at most 300 characters.', 'required'),
@@ -119,13 +120,17 @@ def classify(value, mode):
     return safe_pieces(value), {}
 
 
-def read_backend(command, query, semantic_pack=None, semantic_strategy='fused', *, valency_filters=None, ask_scope=None, ask_ranking=None):
+def read_backend(command, query, semantic_pack=None, semantic_strategy='fused', *, valency_filters=None, ask_scope=None, ask_ranking=None, verb_features=None):
     args = [sys.executable, '-B', str(CLI)]
     if command=='ask' and semantic_pack:
         args += ['--semantic-pack',semantic_pack,'--semantic-strategy',semantic_strategy]
     args += [command]
     if command=='ask' and ask_scope is not None:args.append('--scope='+ask_scope)
     if command=='ask' and ask_ranking is not None:args.append('--ranking='+ask_ranking)
+    if command == 'verb-pattern':
+        from verb_pattern import FIELDS
+        for field in FIELDS:
+            if verb_features and field in verb_features:args.append('--'+field+'='+verb_features[field])
     if command == 'valency':
         args += ['--limit', '100']
         for field in ('preposition', 'definition_contains'):
@@ -147,7 +152,10 @@ def schema(qkind):
     props = {'offset': {'type': 'integer', 'minimum': 0, 'maximum': 1000000, 'default': 0},
              'limit': {'type': 'integer', 'minimum': 1, 'maximum': MAX_LIMIT, 'default': 10}}
     out = {'type':'object', 'properties':props, 'additionalProperties':False}
-    if qkind != 'none':
+    if qkind=='verb_pattern':
+        from verb_pattern import TYPED_VALUES,DESCRIPTIONS
+        for field,values in TYPED_VALUES.items():props[field]={'type':'string','enum':list(values),'description':DESCRIPTIONS[field]}
+    if qkind not in ('none','verb_pattern'):
         props['query'] = {'type':'string', 'maxLength':512}
         if qkind == 'valency':
             props['query']['maxLength'] = 256
@@ -165,7 +173,14 @@ def schema(qkind):
 def parse_args(arguments, qkind):
     if not isinstance(arguments, dict):
         raise RPCError(-32602, 'arguments must be a JSON object')
-    allowed = {'offset','limit'} if qkind == 'none' else {'offset','limit','query'}
+    allowed = {'offset','limit'} if qkind in ('none','verb_pattern') else {'offset','limit','query'}
+    if qkind=='verb_pattern':
+        from verb_pattern import FIELDS,validate_field
+        allowed.update(FIELDS)
+        try:
+            for field in FIELDS:
+                if field in arguments:validate_field(field,arguments[field])
+        except ValueError as exc:raise RPCError(-32602,str(exc))
     if qkind == 'valency': allowed.update(('preposition','definition_contains'))
     if qkind == 'ask':allowed.update(('scope','ranking'))
     if qkind=='ask' and 'scope' in arguments and (not isinstance(arguments['scope'],str) or arguments['scope'] not in SCOPE_GROUPS):
@@ -178,8 +193,8 @@ def parse_args(arguments, qkind):
     limit = arguments.get('limit',10)
     if type(offset) is not int or not 0 <= offset <= 1000000 or type(limit) is not int or not 1 <= limit <= MAX_LIMIT:
         raise RPCError(-32602, 'offset must be 0..1000000 and limit must be 1..25')
-    query = None if qkind == 'none' else arguments.get('query','')
-    if qkind != 'none' and (not isinstance(query,str) or len(query)>512 or '\x00' in query or (qkind in ('required','ask') and not query.strip())):
+    query = None if qkind in ('none','verb_pattern') else arguments.get('query','')
+    if qkind not in ('none','verb_pattern') and (not isinstance(query,str) or len(query)>512 or '\x00' in query or (qkind in ('required','ask') and not query.strip())):
         raise RPCError(-32602, 'query must be a UTF-8 string of at most 512 characters (nonblank for this tool)')
     if isinstance(query,str):
         try: query.encode('utf-8')
@@ -219,6 +234,9 @@ class Server:
                 args = params.get('arguments',{})
                 filters = {k:args[k] for k in ('preposition','definition_contains') if k in args}
                 value = read_backend(mode,query,self.semantic_pack,self.semantic_strategy,valency_filters=filters)
+            elif mode == 'verb-pattern':
+                args=params.get('arguments',{});from verb_pattern import FIELDS
+                value=read_backend(mode,query,self.semantic_pack,self.semantic_strategy,verb_features={k:args[k] for k in FIELDS if k in args})
             elif mode == 'ask':
                 value = read_backend(mode,query,self.semantic_pack,self.semantic_strategy,ask_scope=params.get('arguments',{}).get('scope'),ask_ranking=params.get('arguments',{}).get('ranking'))
             else:

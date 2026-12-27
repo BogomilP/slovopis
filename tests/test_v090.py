@@ -28,6 +28,6 @@ class TestV090(unittest.TestCase):
         c=Client();self.addCleanup(c.close);c.initialize()
         p=c.call('bg_beron_coverage',limit=12)['result']['structuredContent'];self.assertEqual(p['metadata']['edition'],'0.20.0');self.assertEqual(p['metadata']['metrics']['cited_cards_or_topics_ids'],267)
         p=c.call('bg_section',query='780',limit=12)['result']['structuredContent'];self.assertEqual(p['total'],4);self.assertTrue(all(x['url']=='https://beron.mon.bg/rechnik/780' for x in p['items']))
-        self.assertEqual(len(c.request('tools/list')['result']['tools']),23)
+        self.assertEqual(len(c.request('tools/list')['result']['tools']),24)
 
 if __name__=='__main__':unittest.main()
