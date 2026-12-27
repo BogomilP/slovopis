@@ -1880,11 +1880,14 @@
     "title": "Защо шест от коридорите, а не бройната форма?",
     "en": "Count construction interrupted by preposition or predicate",
     "group": "Бройна форма",
-    "body": "Ако думата за брой вече не стои в пряка определителна връзка със съществителното, защото между тях има предлог или сказуемо, не прилагай механично бройната форма.",
-    "example": "Преброих шест коридора. Шест от коридорите са проходими. Шест са коридорите, които ще ремонтираме.",
+    "body": "Т. 19.2.3.2–3 от БЕРОН различава съгласувано определение, което запазва бройната форма, от предлог или глагол, които прекъсват пряката връзка между числителното и броеното съществително. Ако самото броено множество е отделна предложна група (например шест от коридорите), нужна е обикновената форма за мн.ч. И. Кунева (2019) уточнява вложения случай: предлогът вътре в разширено определение не прекъсва непременно количествената група. Установи синтактичната връзка, а не само наличие на дума между числителното и съществителното. Това не решава всички дробни количества или лексикални изключения.",
+    "example": "Преброих шест коридора. Шест от коридорите са проходими. Шест са коридорите, които ще ремонтираме. Петте изработени от майстора шкафа са монтирани. / Пет от шкафовете са монтирани.",
     "tags": "предлог глагол между числително брой думи six of the count form broken phrase",
     "url": "https://beron.mon.bg/rechnik/491",
-    "authority": "original editorial note; cited reference is online, not copied"
+    "authority": "Original guidance based on official Ministry/БЕРОН §19.2.3.2–3; the nested modifier distinction is explicitly clarified in linked IBE scholarly language-culture article (2019, p. 170), not an independent replacement of the codified rule.",
+    "supporting_urls": [
+      "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2"
+    ]
   },
   {
     "id": "gram-count-quantity",
@@ -5884,12 +5887,14 @@
     "title": "Моята или своята книга, но книгата ми или си?",
     "en": "Short reflexive possessive for speaker and addressee",
     "group": "Граматика / Местоимения",
-    "body": "Когато подлогът е говорещият или слушателят и притежанието към допълнението е негово, при пълната форма има избор между свой и съответното мое, твое и т.н. При кратката форма в същата връзка книжовната употреба е възвратното си. Ако притежанието е на друг човек, не заменяй неговата кратка форма със си.",
-    "example": "Приготвих своето яке. / Приготвих моето яке. / Приготвих якето си. / Приготвих якето ти, за да не го забравиш.",
+    "body": "Когато притежанието е на подлога, т. 21.2 от БЕРОН изисква свой или си, ако подлогът не е говорещият или слушащият. При притежание на самия подлог в първо и второ лице, ед. и мн. ч., пряката справка на ИБЕ уточнява, че са допустими както кратките обикновени притежателни форми ми, ти, ни, ви, така и си; при пълните форми също има избор. По-ограничителният съвет в публикация от 2017 г. не отменя тази граница и прякото уточнение от 2018 г. Не подменяй форма, която назовава друг притежател; при сложна конструкция установи действителния подлог и притежателя.",
+    "example": "Аз прибрах ключовете ми / си. Ти прибра ключовете ти / си. Той прибра ключовете си (своите); Той прибра ключовете му (на друг мъж, ако контекстът го установява).",
     "tags": "свой мой твой си ми ти притежание говорещ слушател първо второ лице кратко местоимение reflexive possessive first second person",
-    "url": "https://ibl.bas.bg/pishi_pravilno/toy-se-obadi-na-zhena-mu/",
-    "authority": "Original independently phrased editorial guidance based on the cited official IBE or BERON source; not copied source text or an official rule identifier.",
-    "supporting_urls": []
+    "url": "https://beron.mon.bg/rechnik/540",
+    "authority": "Original independently phrased editorial guidance: normative scope from the cited official Ministry/БЕРОН rule, explicit short-form alternatives from the 2018 IBE consultation. Earlier 2017 explainer conflicts on this precise issue; see correction ledger. No automatic judgment.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926"
+    ]
   },
   {
     "id": "gram-v110-interrogative-whose",

@@ -16,7 +16,7 @@ class TestV040(unittest.TestCase):
         manifest=json.loads((data/'manifest.json').read_text(encoding='utf-8'))
         b=(data/'stats.js').read_text(encoding='utf-8').strip()
         self.assertEqual(json.loads(b[len('BGLOAD("stats",'):-2]),manifest)
-        self.assertEqual(manifest['version'],'0.21.0')
+        self.assertEqual(manifest['version'],'0.21.1')
         self.assertEqual(manifest['stats']['original_cards'],637)
         self.assertEqual(manifest['stats']['general_new_cards'],339)
         supp=json.loads((data/'supplements'/'manifest.json').read_text(encoding='utf-8'))

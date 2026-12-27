@@ -66,6 +66,9 @@ def run(root=ROOT):
         if report['incremental_delta'].get('ledger_gap_append_unchanged') is True:
             html=html.replace('Проверено спрямо публичната навигация на официалния източник на','Последна действителна целева проверка на препратка:')
             detail=f'Full v{full} navigation baseline from {base_date}; independent metadata count through v0.14.0 and targeted /840 verification in v0.17.0 remain the last such observations. v0.19 carried forward the exact 626-note corpus; v{report["edition"]} preserves that prefix and adds 11 IBE source-reviewed case notes addressing 10 selected local checklist gaps. No new numbered rule-navigation references, pointer promotions or fresh count. The separate v0.14.0 crosswalk is inherited unchanged. This is citation breadth, not a live check or reproduction of БЕРОН.'
+        if report['incremental_delta'].get('in_place_correction_epoch') is True:
+            html=html.replace('Проверено спрямо публичната навигация на официалния източник на','Последна действителна целева проверка на номер на препратка:')
+            detail=f'Full v{full} navigation baseline from {base_date}; independent metadata count through v0.14.0 and targeted /840 numbered-reference verification in v0.17.0 remain the last such observations. v0.21.0 inherited exact v0.20.0 knowledge; v{report["edition"]} makes two in-place corrections using existing official /491 and /540 rules. No added cards, numbered navigation IDs, pointer promotions or fresh navigation metadata count. One more card now has a primary official БЕРОН URL, not a new cited ID. The separate v0.14.0 crosswalk is inherited unchanged. See CORRECTION-EPOCH-v211.json for source conflict, current corrected records and explicitly archival restoration provenance. This is citation breadth, not a live check or reproduction of БЕРОН.'
         html=html.replace(original,e(detail))
     (Path(root)/'BERON-COVERAGE.html').write_text(html,encoding='utf-8')
 

@@ -38,9 +38,9 @@ def block(y,title,body):
 C.bookmarkPage('guide');C.addOutlineEntry('Ръководство','guide',0,False);y=pg('РЪКОВОДСТВО   /   GUIDE');y=para(y-8,'Словопис.\nПреди да пишеш.','SerifBold',29,35)-9
 y=para(y,'Справочник за човек и локален агент','Bold',13,17,clr=green)-12
 y=para(y,'Кой е правилният член? Слято ли се пише думата? Къде се поставя запетаята? Как се оформя репликата? Избери подходящата справка: правило, словоформа или официален източник.')-17
-y=block(y,'01  /  Чети тук',f'{len(cards)} авторски бележки с примери: правопис, граматика, пунктуация, главни букви, сложни думи, имена, употреба на думи и оформяне на текст. Запазен е отделният обхват от 73 бележки по раздел 3080. Това не е препечатка на БЕРОН.{" Правилата са от v0.20.0." if VERSION=="0.21.0" else ""}')
+y=block(y,'01  /  Чети тук',f'{len(cards)} авторски бележки с примери: правопис, граматика, пунктуация, главни букви, сложни думи, имена, употреба на думи и оформяне на текст. Запазен е отделният обхват от 73 бележки по раздел 3080. Това не е препечатка на БЕРОН.{" Правилата са от v0.20.0." if VERSION=="0.21.0" else " Две поправки." if VERSION=="0.21.1" else ""}')
 y=block(y,'02  /  Търси офлайн','Разархивирай целия ZIP и отвори START.html. Опиши въпроса в „Попитай“. В Lexicon.html потърси значение, синоним, словоформа, пренасяне, честота, засвидетелствано значение, термин или глаголна конструкция. За оформянето потърси 3080 в „Правила“.')
-y=block(y,'03  /  За агент',f'Посочи папката и SKILL.md. Интерфейси: {24 if VERSION=="0.21.0" else 23} стандартни MCP инструмента само за четене през stdio или Python с JSON. Примери за настройка има в configs/. При известна тема избери scope. При труден казус пробвай и ranking=fielded; стандартното търсене се запазва. Провери обхвата чрез fact-coverage и датата на препратките чрез beron-coverage. Локалните справки не изпращат текст към външен модел. Провери смисъла и източника: търсенето не дава автоматична присъда.')
+y=block(y,'03  /  За агент',f'Посочи папката и SKILL.md. Интерфейси: {24 if VERSION in ("0.21.0","0.21.1") else 23} стандартни MCP инструмента само за четене през stdio или Python с JSON. Примери за настройка има в configs/. При известна тема избери scope. При труден казус пробвай и ranking=fielded; стандартното търсене се запазва. Провери обхвата чрез fact-coverage и датата на препратките чрез beron-coverage. Локалните справки не изпращат текст към външен модел. Провери смисъла и източника: търсенето не дава автоматична присъда.')
 assert y>22,y;C.showPage()
 C.bookmarkPage('areas');C.addOutlineEntry('Области на помагалото','areas',0,False);y=pg('КАКВО ДА ТЪРСИШ   /   TOPIC OVERVIEW');y=para(y,'От въпроса към правилото','SerifBold',20,26)-10
 for lab,txt,url in [
@@ -112,6 +112,8 @@ report=json.loads((P/'references/BERON-COVERAGE.json').read_text(encoding='utf-8
 y=para(y,'БЕРОН: какво е проверено?','SerifBold',20,26)-10
 if VERSION=='0.21.0':
  y=para(y,'Непроменен обхват на правилата: v0.20.0.','Bold',9.2,12,clr=green)-5
+elif VERSION=='0.21.1':
+ y=para(y,'Поправено издание v0.21.1; основа v0.20.0.','Bold',9.2,12,clr=green)-5
 y=block(y,'Препратки ≠ извлечени правила',f"Към {report['checked_utc'][:10]} г. има {m['cited_cards_or_topics_ids']} от {m['navigation_nodes']} различни навигационни ID, цитирани в нашите карти и онлайн препратки. В предходното издание са {base['cited_cards_or_topics_ids']}. Това не е процент на извлечени правила, тяхната пълнота или точност.")
 if report.get('incremental_delta'):
  delta=report['incremental_delta'];previous=report['previous_edition'];full=report.get('full_navigation_baseline_edition',previous);date=report['source_navigation_snapshot_checked_utc'][:10];promotions=len(delta.get('promoted_pointer_ids',[]));promotion_text='една съществуваща препратка, добавена и към карта' if promotions==1 else f'{promotions} съществуващи препратки, добавени и към карти'
@@ -121,6 +123,8 @@ if report.get('incremental_delta'):
   audit_note=f'Навигационната основа е от v{full} ({date}), с независима проверка на броя във v0.14.0 и последна проверена препратка във v{delta["previous_source_check_edition"]}. Във v{report["edition"]} има 12 нови авторски бележки, включително отделна словникова справка. Няма нова номерирана препратка, проверка на навигацията или преброяване.'
  elif delta.get('non_beron_append_unchanged') is True:
   audit_note=f'Пълният навигационен обзор е от v{full} ({date}); проверките до архивираното v{previous} са пренесени без промяна. {delta.get("appended_ibl_card_count", len(cards)-delta["previous_card_count"])} нови авторски бележки са от ИБЕ, без нови препратки към БЕРОН или нова проверка на неговата навигация.'
+ elif delta.get('in_place_correction_epoch') is True:
+  audit_note=f'Навигационната основа от v{full} ({date}), независимото преброяване във v0.14.0 и целевата проверка във v0.17.0 са запазени. Поправени са 2 от 637 бележки по вече цитирани /491 и /540. Няма нова проверка на навигацията или преброяване; 11 бележки по 10 избрани въпроса са от v0.20.0.'
  elif delta.get('ledger_gap_append_unchanged') is True:
   audit_note=f'Навигационната основа от v{full} ({date}), независимото преброяване във v0.14.0 и целевата проверка във v0.17.0 са запазени. Във v{report["edition"]} са добавени 11 бележки по 10 избрани въпроса от ИБЕ. Няма нова проверка на навигацията или преброяване, нови номерирани препратки или прехвърляне на указатели към карти.'
  elif delta.get('technical_review_carry_unchanged') is True:
@@ -144,13 +148,28 @@ C.bookmarkPage('fact-review');C.addOutlineEntry('Проверени въпрос
 facts=json.loads((P/'references/FACT-COVERAGE.json').read_text(encoding='utf-8'));fc=facts['counts'];st=fc['check_statuses']
 if VERSION=='0.21.0':
  y=para(y,'Непроменен обхват на правилата: v0.20.0.','Bold',9.2,12,clr=green)-5
+elif VERSION=='0.21.1':
+ y=para(y,'Поправено издание v0.21.1; основа v0.20.0.','Bold',9.2,12,clr=green)-5
 y=block(y,'Отделен краен списък на проверките',f"{fc['themes']} тематични области и {fc['review_checks']} избрани конкретни въпроса. {st['explicit_selected_fact']} разгледани в локални бележки, {st['source_checked_gap']} проверени пропуска, {st['related_only']} свързани, {st['uncertain']} нуждаещи се от проверка и {st['external_dataset_missing']} липсващи официални ресурса. Това НЕ е общият брой на правилата и изключенията на българския език.")
-if VERSION in ('0.20.0','0.21.0'):
+if VERSION in ('0.20.0','0.21.0','0.21.1'):
  y=block(y,'Резултат от избрания преглед',f"10 предишни пропуска са разгледани в 11 нови бележки от ИБЕ. Остават {fc['review_checks']-st['explicit_selected_fact']} въпроса извън изрично разгледаните факти. Общо {fc['original_notes']} бележки, {fc['scoped_notes']} по области и {fc['descriptive_notes']} описателни; {fc['structured_source_occurrences']} позовавания към {fc['distinct_structured_source_urls']} различни адреса.")
 y=block(y,'Официалната навигация е различна','Отделните 20 мостови препратки дават свързани или частични бележки. 52 вътрешни навигационни ID нямат структурирана препратка. Нито една препратка не удостоверява изчерпателна фактическа опора. Не е извършено ново преброяване.')
 y=block(y,'За човек и агент','Отвори FACT-COVERAGE.html или използвай fact-coverage gaps. При неясна роля или значение поискай контекст. Не се извежда оценка за правилност или автоматична редакция и не се използва външен модел.')
 assert y>28,y;C.showPage()
-if VERSION in ('0.20.0','0.21.0'):
+if VERSION=='0.21.1':
+ C.bookmarkPage('correction-v211');C.addOutlineEntry('Две поправени бележки — v0.21.1','correction-v211',0,False);y=pg('ПОПРАВКИ  /  SOURCE ERRATUM');y=para(y,'Две уточнения по източници','SerifBold',20,26)-10
+ y=block(y,'Официалната норма е водеща','Правилата в БЕРОН на МОН са първостепенни. Справките на ИБЕ и научните публикации поясняват контекста; не отменят официални правила. Две бележки са поправени, без нови карти или нови номерирани препратки.')
+ y=para(y,'gram-v110-reflexive-short-speaker','Mono',8.4,12,clr=green)-3
+ y=para(y,'При собствено притежание на подлога в 1. и 2. лице (ед. и мн. ч.) кратката форма си не е единствен избор. В 3. лице за собственото притежание е необходимо свой или си. Ограничителният съвет от 2017 г. противоречи по този въпрос на обхвата в БЕРОН и на пряката справка на ИБЕ от 2018 г.; не го прилагаме като норма.',size=9.4,leading=13)-9
+ link(L,y,'БЕРОН: §21.2, /540 ↗','https://beron.mon.bg/rechnik/540');y-=16
+ link(L,y,'ИБЕ: пряка справка /926, 2018 ↗','https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926');y-=16
+ link(L,y,'Историческият противоречив съвет, 2017 ↗','https://ibl.bas.bg/pishi_pravilno/toy-se-obadi-na-zhena-mu/');y-=24
+ y=para(y,'gram-count-broken','Mono',8.4,12,clr=green)-3
+ y=para(y,'Разграничаваме самостоятелна предложна група от разширено съгласувано определение, в което има предлог. Вложеният предлог сам по себе си не прекъсва количествената връзка. Това е контекстуално пояснение на Кунева, а не промяна на официалната норма.',size=9.4,leading=13)-9
+ link(L,y,'БЕРОН: §19.2.3.2–3, /491 ↗','https://beron.mon.bg/rechnik/491');y-=16
+ link(L,y,'И. Кунева, 2019, с. 170 ↗','https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2');y-=22
+ y=para(y,'Поправените примери са в картотеката. CORRECTION-EPOCH-v211.json пази точните предишни и нови бележки, източниците и границите на уточненията.',size=9,leading=12,clr=muted);assert y>28,y;C.showPage()
+if VERSION in ('0.20.0','0.21.0','0.21.1'):
  morph=json.loads((P/'references/MORPHOSYNTAX-AUTHORITY-AUDIT.json').read_text(encoding='utf-8'));dom={d['id']:d for d in morph['domains']};official=dom['official-inflection-types'];book=dom['grammatical-dictionary-2025'];study=dom['verb-types-study-2024'];syn=dom['syntax-and-valency']
  C.bookmarkPage('morph-audit');C.addOutlineEntry('Морфология: отделни мерки','morph-audit',0,False);y=pg('МОРФОЛОГИЯ  /  MORPHOSYNTAX AUDIT');y=para(y,'Различни мерки, различни източници','SerifBold',20,26)-10
  y=block(y,'БЕРОН: обявен от издателя мащаб',f"{official['website_reported_type_count']} формоизменителни типа и около {official['website_reported_approximate_word_form_count']:,} словоформи. Това не е независимо преброяване. Пълните официални типове, членство, парадигми и изключения не са включени.");link(L,y,'БЕРОН: описание на ресурсите ↗',official['publisher_source']);y-=19
@@ -161,7 +180,7 @@ if VERSION in ('0.20.0','0.21.0'):
  y=block(y,'Синтаксисът е самостоятелна област','Проектът на ИБЕ за нормативна граматика разглежда синтактичните групи и изречението. Отчетът за 2025 г. описва завършен етап на изследване. Не е установен пълен публикуван брой на синтактични правила или изключения.');link(L,y,'Проект на ИБЕ ↗',syn['project_source']);y-=17;link(L,y,'Отчет на ИБЕ за 2025 г. ↗',syn['project_stage_report_source']);y-=19
  y=block(y,'Глаголна съчетаемост',f"Локалният ресурс BVFL има {syn['local_independent_bvfl_frame_description_rows']:,} описателни рамки за {syn['local_independent_bvfl_source_lemma_strings']:,} леми. Това не е брой нормативни правила. Изследването от 2021 г. е ограничено до конкретни синтактични групи.");link(L,y,'Изследване на синтактични групи ↗',syn['example_research_source']);y-=15
  y=para(y,'Нито една от тези мерки не е процент на граматична пълнота. Подробности: MORPHOSYNTAX-AUTHORITY-AUDIT.json.',size=9.0,leading=12,clr=muted);assert y>28,y;C.showPage()
-if VERSION=='0.21.0':
+if VERSION in ('0.21.0','0.21.1'):
  verb=json.loads((P/'references/VERB-THEMATIC-CLASSES-2024.json').read_text(encoding='utf-8'));vs=verb['source'];vc=verb['historical_reported_counts']
  C.bookmarkPage('verb-patterns-2024');C.addOutlineEntry('Глаголни модели: исторически източник, 2024','verb-patterns-2024',0,False);y=pg('ГЛАГОЛНИ МОДЕЛИ  /  HISTORICAL VERB PATTERNS');y=para(y,'Глаголна тематична рамка','SerifBold',20,26)-10
  y=block(y,'Изследване от 2024 г.',f"Руска Станчева, Известия на ИБЕ, XXXVII, с. 7–56, DOI {vs['doi']}. Авторската публикация е CC BY 4.0; тук има нормализирана фактологична адаптация, а не препечатан текст или речникови таблици.");link(L,y,'Публикация, таблица 19 ↗',vs['table_locators'][0]);y-=17;link(L,y,'Допълнение към таблицата ↗',vs['table_locators'][1]);y-=17;link(L,y,'Лиценз CC BY 4.0 ↗',vs['license_url']);y-=19

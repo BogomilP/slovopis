@@ -1,6 +1,7 @@
 """Read and validate a dated aggregate-only БЕРОН citation audit; never make a network request."""
 from pathlib import Path
 import hashlib
+import gzip
 import json
 import re
 from datetime import datetime, timezone
@@ -66,7 +67,10 @@ def knowledge_edition(root=ROOT):
 def load_audit(root=ROOT):
     directory = Path(root) / 'references'
     edition = knowledge_edition(root)
-    report = json.loads((directory / 'BERON-COVERAGE.json').read_text(encoding='utf-8'))
+    raw_report = (directory / 'BERON-COVERAGE.json').read_bytes()
+    if edition=='0.21.1' and _sha(raw_report)!=_V211_AUDIT_SHA:
+        raise ValueError('v0.21.1 current audit bytes differ')
+    report = json.loads(raw_report)
     if report.get('schema_version') != 1 or report.get('edition') != edition:
         raise ValueError('Audit does not match the local edition.')
     records = {}
@@ -286,6 +290,83 @@ def _validate_v200_gap_append(report,old,cards,directory,oldraw):
         or any({k:v for k,v in row.items()if k not in ('previous_delta','previous_cited_ids')}!={k:v for k,v in before.items()if k not in ('previous_delta','previous_cited_ids')}for row,before in zip(report['items'],old['items']))):
         raise ValueError('incremental v0.20 exact gap closure or inherited navigation metadata differs')
 
+_V211_LEDGER='CORRECTION-EPOCH-v211.json'
+_V211_LEDGER_SHA='25664af6d3227f644461b9b262b5329dbebc20845cbbf18b2d7c325587eb568d'
+_V211_HISTORICAL_ARCHIVE='HISTORICAL-RESTORE-v211.json.gz'
+_V211_HISTORICAL_SHA='6f56a1f2c801a5619689f47fa38102753513d89b139e481c96b33b61790610d1'
+_V211_CORPUS_SHA='21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8'
+_V200_AUDIT_SHA='4e6d8231387d9de790358dc71d885d6c444d3363f6ab70e5c632f5576b2caa3f'
+_V210_PATTERN_SCOPE='KNOWLEDGE-EDITION-v210-PATTERNS.json'
+_V211_AUDIT_SHA='242fdbadcdbc60b0662e014d7ac8716ee0787e67289681ae7e2fae232e7be644'
+
+def restore_v211_previous_cards(cards, directory=ROOT/'references'):
+    """Restore only the two exact v0.21.1 reviewed in-place records to v0.20."""
+    try:
+        if not isinstance(cards,list) or len(cards)!=637 or _sha(_canonical(cards))!=_V211_CORPUS_SHA:
+            raise ValueError('v0.21.1 corrected corpus checksum differs')
+        ledger=_pinned_json(directory,_V211_LEDGER,_V211_LEDGER_SHA)
+        if (ledger['schema_version']!=1 or ledger['edition']!='0.21.1' or ledger['prior_release']!='0.21.0'
+            or ledger['prior_knowledge_edition']!='0.20.0' or ledger['original_record_count']!=637 or ledger['new_cards']!=0
+            or ledger['prior_corpus_sha256']!=_V200_CORPUS_SHA or ledger['current_corpus_sha256']!=_V211_CORPUS_SHA
+            or ledger['numbered_reference_id_delta']!=[] or ledger['existing_numbered_source_ids']!=[491,540]):
+            raise ValueError('v0.21.1 exact correction ledger differs')
+        expected={170:'gram-count-broken',501:'gram-v110-reflexive-short-speaker'}
+        if len(ledger['replacements'])!=2 or {entry['index']:entry['id']for entry in ledger['replacements']}!=expected:
+            raise ValueError('v0.21.1 correction indices differ')
+        archive_path='references/'+_V211_HISTORICAL_ARCHIVE
+        if ledger['historical_restore_archive']!={'path':archive_path,'sha256':_V211_HISTORICAL_SHA,
+                'normative_current_guidance':False,'ordinary_lookup_returns_old_bodies':False}:
+            raise ValueError('v0.21.1 historical restoration scope differs')
+        raw=(Path(directory)/_V211_HISTORICAL_ARCHIVE).read_bytes()
+        if _sha(raw)!=_V211_HISTORICAL_SHA:
+            raise ValueError('v0.21.1 compressed historical restoration checksum differs')
+        archive=json.loads(gzip.decompress(raw))
+        if (archive['schema_version']!=1 or archive['prior_corpus_sha256']!=_V200_CORPUS_SHA
+                or len(archive['records'])!=2 or {entry['index']:entry['id']for entry in archive['records']}!=expected):
+            raise ValueError('v0.21.1 exact historical restoration indices differ')
+        historic={entry['index']:entry for entry in archive['records']}
+        prior=list(cards)
+        for entry in ledger['replacements']:
+            i=entry['index'];old=historic[i]['historical_record'];new=entry['corrected_record']
+            recordhash=_sha(json.dumps(old,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8'))
+            if (old['id']!=expected[i] or new['id']!=expected[i] or cards[i]!=new or 'prior_record'in entry
+                    or entry['historical_record_archive']!=archive_path or entry['prior_record_sha256']!=recordhash
+                    or historic[i]['record_sha256']!=recordhash):
+                raise ValueError('v0.21.1 exact historical or corrected record differs')
+            prior[i]=old
+        if _sha(_canonical(prior))!=_V200_CORPUS_SHA or reference_ids(prior)!=reference_ids(cards):
+            raise ValueError('v0.21.1 restored corpus or numbered references differ')
+        return prior
+    except (KeyError,TypeError,OSError)as exc:
+        raise ValueError('v0.21.1 invalid pinned correction ledger')from exc
+
+def _validate_v211_epoch(report,old,cards,directory,oldraw):
+    prior=restore_v211_previous_cards(cards,directory)
+    d=report['incremental_delta'];v=old['navigation_snapshot_validation']
+    scope=_pinned_json(directory,_V210_PATTERN_SCOPE,_KNOWLEDGE_SCOPE_SHA)
+    if (_sha(_canonical(report))!=_V211_AUDIT_SHA or report['edition']!='0.21.1' or report['previous_edition']!='0.20.0'
+        or report['previous_audit_file']!='references/BERON-COVERAGE-v200.json' or _sha(oldraw)!=_V200_AUDIT_SHA
+        or d['previous_audit_sha256']!=_V200_AUDIT_SHA or old['edition']!='0.20.0'
+        or d['previous_card_count']!=637 or d['previous_source_check_edition']!='0.17.0' or d['previous_audit_was_carry_forward']is not True
+        or d['correction_ledger_file']!='references/'+_V211_LEDGER or d['correction_ledger_sha256']!=_V211_LEDGER_SHA
+        or d['historical_restore_archive_file']!='references/'+_V211_HISTORICAL_ARCHIVE or d['historical_restore_archive_sha256']!=_V211_HISTORICAL_SHA
+        or d['prior_feature_scope_file']!='references/'+_V210_PATTERN_SCOPE or d['prior_feature_scope_sha256']!=_KNOWLEDGE_SCOPE_SHA
+        or scope['release_edition']!='0.21.0' or scope['knowledge_edition']!='0.20.0'
+        or scope['pinned_sha256']['references/editorial-cards.json']!=_V200_CORPUS_SHA
+        or scope['pinned_sha256']['references/BERON-COVERAGE.json']!=_V200_AUDIT_SHA
+        or d['corrected_record_count']!=2 or d['new_cards']!=0 or d['existing_numbered_source_ids']!=[491,540]
+        or d['new_reference_ids']!=[] or d['promoted_pointer_ids']!=[]
+        or report['checked_utc']!=old['checked_utc'] or report['metrics']!=old['metrics']
+        or report['cards_with_direct_beron_main_url']!=old['cards_with_direct_beron_main_url']+1
+        or report['navigation_snapshot_validation']!=dict(v,method='in_place_correction_knowledge_navigation_unchanged')
+        or old['incremental_delta'].get('ledger_gap_append_unchanged')is not True
+        or any(report[k]!=old[k] for k in ('source_navigation_snapshot_checked_utc','full_navigation_baseline_edition','official_data_offline',
+            'official_publisher_reported_scale','source','baseline_0_6_0_metrics','baseline_audit_file','online_pointer_count',
+            'cited_cards_and_topic_ids_unmatched','separate_source_crosswalk'))
+        or any({k:v for k,v in row.items()if k not in ('previous_delta','previous_cited_ids')}!={k:v for k,v in before.items()if k not in ('previous_delta','previous_cited_ids')}for row,before in zip(report['items'],old['items']))):
+        raise ValueError('v0.21.1 exact correction or inherited navigation metadata differs')
+    return prior
+
 def _validate_incremental(report, cards, topics, directory):
     """Verify exact cumulative increments and return the full baseline edition/date."""
     try:
@@ -322,7 +403,10 @@ def _validate_incremental(report, cards, topics, directory):
         gap_append = delta.get('ledger_gap_append_unchanged') is True
         if gap_append != (report['edition']=='0.20.0') or ('ledger_gap_append_unchanged' in delta and not gap_append) or (gap_append and (carry_forward or external_append or case_append)):
             raise ValueError('invalid incremental restricted gap closure marker')
-        unchanged_check = carry_forward or external_append or case_append or gap_append
+        correction211 = delta.get('in_place_correction_epoch') is True
+        if correction211 != (report['edition']=='0.21.1') or ('in_place_correction_epoch' in delta and not correction211) or (correction211 and (carry_forward or external_append or case_append or gap_append)):
+            raise ValueError('invalid v0.21.1 in-place correction marker')
+        unchanged_check = carry_forward or external_append or case_append or gap_append or correction211
         if (case_append != (report['edition']=='0.18.0')
             or 'rule_navigation_append_unchanged' in delta and not case_append
             or case_append and (carry_forward or external_append)):
@@ -344,7 +428,7 @@ def _validate_incremental(report, cards, topics, directory):
             or (external_append and (carry_forward or append_spec is None))
             or 'carry_forward_unchanged' in delta and not carry_forward
             or type(n) is not int or not 0 < n <= len(cards)
-            or (n == len(cards)) != carry_forward
+            or (n == len(cards)) != (carry_forward or correction211)
             or not re.fullmatch(r'references/BERON-COVERAGE-v[0-9]+\.json',prevpath)):
             raise ValueError('invalid incremental baseline or zero-delta carry-forward marker')
         oldraw = (directory/Path(prevpath).name).read_bytes()
@@ -431,7 +515,7 @@ def _validate_incremental(report, cards, topics, directory):
             _validate_v200_gap_append(report,old,cards,directory,oldraw)
         if case_append:
             _validate_v180_case_append(report,old,cards,directory,oldraw)
-        previous_cards = _validate_v170_epoch(report,old,cards,directory) if correction_epoch else cards[:n]
+        previous_cards = _validate_v211_epoch(report,old,cards,directory,oldraw) if correction211 else _validate_v170_epoch(report,old,cards,directory) if correction_epoch else cards[:n]
         old_prefix = _canonical(previous_cards)
         if (_sha(old_prefix) != old['input_sha256']['editorial-cards.json']
             or old['input_sha256']['TOPICS.json'] != report['input_sha256']['TOPICS.json']):
@@ -488,7 +572,7 @@ def _validate_incremental(report, cards, topics, directory):
         if not unchanged_check and report['checked_utc'] <= old['checked_utc']:
             raise ValueError('incremental source check date did not advance')
         crosswalk = report.get('separate_source_crosswalk')
-        if not external_append and not correction_epoch and not case_append and not technical_carry and not gap_append and (report['edition'] == '0.14.0' or crosswalk is not None):
+        if not external_append and not correction_epoch and not case_append and not technical_carry and not gap_append and not correction211 and (report['edition'] == '0.14.0' or crosswalk is not None):
             if verification.get('independent_metadata_count_check') is not True:
                 raise ValueError('incremental independent metadata count check missing')
             _validate_separate_crosswalk(crosswalk,report,old,ids,oldcombined,combined_ids,cards,directory)

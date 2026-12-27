@@ -26,7 +26,7 @@ class TestV090(unittest.TestCase):
         rows=cli('coverage','usage');self.assertEqual(len(rows),9);self.assertEqual(sum(x['card_count'] for x in rows),32)
     def test_mcp_exact_audit_version_and_source_details(self):
         c=Client();self.addCleanup(c.close);c.initialize()
-        p=c.call('bg_beron_coverage',limit=12)['result']['structuredContent'];self.assertEqual(p['metadata']['edition'],'0.20.0');self.assertEqual(p['metadata']['metrics']['cited_cards_or_topics_ids'],267)
+        p=c.call('bg_beron_coverage',limit=12)['result']['structuredContent'];self.assertEqual(p['metadata']['edition'],'0.21.1');self.assertEqual(p['metadata']['metrics']['cited_cards_or_topics_ids'],267)
         p=c.call('bg_section',query='780',limit=12)['result']['structuredContent'];self.assertEqual(p['total'],4);self.assertTrue(all(x['url']=='https://beron.mon.bg/rechnik/780' for x in p['items']))
         self.assertEqual(len(c.request('tools/list')['result']['tools']),24)
 

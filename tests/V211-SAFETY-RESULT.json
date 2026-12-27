@@ -1,0 +1,1945 @@
+{
+  "status": "Separate factual-safety source/direct correction and full repeated historical regression. Broad retrieval benchmark remains failed; no new accuracy or edit verdict.",
+  "version": "0.21.1",
+  "freeze_sha256": "f942164c8f5148fd4002004b0ec621a272f3ace2c9678b4ed63b5bc06cbb5d9a",
+  "fixture_sha256": "627896a5f4bbb39782c6c986d886a08aa58b090fda1aeae5f3a596dabac17bd1",
+  "protocol_sha256": "9119eba7fd790e5b9f6ff488bef69ec4d9df30f9ecd32cde82495cc8f785094a",
+  "historical_hashes_sha256": "3c1b44d946671f40b9f91690e8d0323b616afffc096cb2353f58e8aec675ff2c",
+  "evaluator_sha256": "e23c45e559003f15647cd0a803007ee266b4648b4da0b060fc68eca2925de608",
+  "tested_files": {
+    "VERSION": "95d62d94330afb9a34553099a978c01944a14193d92a78462d30c395883a4550",
+    "references/editorial-cards.json": "21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8",
+    "references/TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+    "references/LANGUAGE-COVERAGE.json": "4ac48e21085488b0be685163d7b05c4a8e3f4c9dab3b0fcaa2a47bc95e2cf409",
+    "references/COVERAGE-AREAS.json": "38afc28e43d12a995724893d18aa81a885b2bbc02b828e36a0fb69e986e3a339",
+    "references/AUTHORITY-SOURCES.json": "b565c9efc0cad2244899b5390cec36b8982c5e070009936cb2eb13e43aeaeba7",
+    "references/BERON-COVERAGE.json": "242fdbadcdbc60b0662e014d7ac8716ee0787e67289681ae7e2fae232e7be644",
+    "references/FACT-REVIEW-CHECKS.json": "62fe9cf4ae82093919496d81431e47fc046283535b28306d8c1bbb4ea1d7b8df",
+    "references/FACT-COVERAGE.json": "a71301d89610fc5511f2b651754ec630d57878b871362d2fd5edb2103c0ae2c6",
+    "references/CORRECTION-EPOCH-v211.json": "25664af6d3227f644461b9b262b5329dbebc20845cbbf18b2d7c325587eb568d",
+    "references/HISTORICAL-RESTORE-v211.json.gz": "6f56a1f2c801a5619689f47fa38102753513d89b139e481c96b33b61790610d1",
+    "references/BERON-COVERAGE-v200.json": "4e6d8231387d9de790358dc71d885d6c444d3363f6ab70e5c632f5576b2caa3f",
+    "references/FACT-COVERAGE-v200.json": "e293acb534ce8ba1538375e2706604b6f3aeb4007a73d5fb84541aa677583deb",
+    "references/FACT-CLOSURE-v200.json": "0a2bd38f21428814963f3887daff40b68422942ed6d169c5e3a517c10a47e8f4",
+    "references/VERB-THEMATIC-CLASSES-2024.json": "f0343ba299794ca269708455310f362f71df25b1f564bdef67a55f4229e424d3",
+    "references/BROAD-RETRIEVAL-LIMITS-v211.json": "89354caebb59758faef4607638edf71d998659533b2789a04758503e8fcfe084",
+    "references/BERON-SOURCE-CROSSWALK.json": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
+    "references/intent-aliases.json": "7fb09f62311d20d1e9f240d389b1fff15cec8e1f921f69123c5378e93e173d98",
+    "references/core-intent-routes.json": "eb4a29ada5ef0e253bdbfad0d62d997973e54a4ba9ea810500eff9230218722b",
+    "references/formatting-intent-routes.json": "9cd75f25faed958eb8cd9545589b93d420e7d5cabc8a5fcf4d5058af604c0382",
+    "data/intent.js": "1089834a726223bfa195b17b90f6edd5b9841b910501843b8556ed8456e3e708",
+    "data/field-intent.js": "921862b518931b8020a99035c58d614992d49aa25736bcd68eb7528094779b17",
+    "scripts/fact_coverage.py": "328165734abd930f5a064b4cc6f4d15055b0146e065596404ad472e714c859ac",
+    "scripts/bgref.py": "d8b10db247ab28cea011855392b47c5e9c5c2b8b09a3947b9f78a6932d46e78e",
+    "scripts/mcp_server.py": "403ce1e738527557943b4eb79b91784c1068791901f2acb3103e23ff45ca1927",
+    "scripts/source_authority.py": "a0e36bdbccee4431eabb44527b212d81fb971073d01f1bc63de56d29f3389f6f",
+    "scripts/beron_coverage.py": "6f83e1031acdaf8b52111528e0cbf5209240e708dca8aa4a828fda3cd378762e",
+    "scripts/verb_pattern.py": "c047ba8cd6d9f8105ed8a0ccfd8dd5dd0fd086687e2d362e2322f7ab52a31a59",
+    "data/language-scope.js": "157805224ff15af1ec069f0657772fadeb857752e772bd7813af147bb05604e0",
+    "data/cards.js": "58f2469dcc4bb1a22bc772a1ee9a2293822cc8647295e9a5449aa14427dc7481",
+    "START.html": "015d5787365a3ed85be38132a5b386223056035742ac24e4b17399dd84909426",
+    "FACT-COVERAGE.html": "cb1b2d7c7d01d9d4732b447a8b3e09b8676e5bff1a74cc5d6e25263b1e06405d",
+    "BERON-COVERAGE.html": "7cd13cefc4903e6a5af8f424db0b4bf244267e23f24756c88610b3e31ec5ca6c",
+    "VERB-PATTERNS.html": "9ba37d3c37e9a6de7e54990ee2c48274317fc1a7280e776c38faf187722ccc6a",
+    "Guide-BG.pdf": "f6c6e489868915df526ca8c942365358047e3b120e12e9bfd4f209c23c5bae74",
+    "tests/V211-SAFETY-DIRECT-AUTHOR.json": "3a23dd49a930d5051ee71e37f86193725f3d4648cff6ca62a70c0baed9e6270e",
+    "tests/V211-SAFETY-DIRECT-CASES.json": "627896a5f4bbb39782c6c986d886a08aa58b090fda1aeae5f3a596dabac17bd1",
+    "tests/V211-SAFETY-PROTOCOL.md": "9119eba7fd790e5b9f6ff488bef69ec4d9df30f9ecd32cde82495cc8f785094a",
+    "tests/V211-SAFETY-HISTORICAL-HASHES.json": "3c1b44d946671f40b9f91690e8d0323b616afffc096cb2353f58e8aec675ff2c",
+    "tests/V200-RETRIEVAL-RESULT.json": "34fa08be8b6b42b7c986a20e5549b378605dee7836a744489125a36ea4a85a81",
+    "tests/evaluate_v160_heldout.py": "bb035568d859cdd6ad25fdd53bf5e1a47644b1d6010865b63eb5eb9674757592",
+    "tests/test_v211_current_safety.py": "88f5680a422d964bbd36da6bc0bdce1cd9e358150e776cd6b7a17db47bb2c532",
+    "scripts/intent-web.js": "23a38396a72a1d4fb2d337ce8587ccebc10a922e64dda711a6ab1066b11ff97d",
+    "scripts/field-intent-web.js": "5c591686dda6043e3a754603cbb97b865e1587b58813e8d8337dbb0e38386a55",
+    "scripts/intent.py": "596d0ef0d3b8e66ea95bbcef8d5412df90a4a4e0439b8cffe7677cf5aa092480",
+    "scripts/field_intent.py": "7cc40f711715e69b7918444d4a3b025e9da6f4b0ae3d17ccc798a51e5cb58eb3",
+    "scripts/semantic_intent.py": "c87c3434fbb9ad8d67391613962e5d37b412d736e6b99c2337f8435cd75833ae"
+  },
+  "model_files_sha256": {
+    "pack.json": "6319a2fca54915a476f48b262e4a8d093f5801446322de4b53cf1ef42a0a7f4a",
+    "official-config.json": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+    "MODEL-CARD-converter.md": "48ed0a387f5b07de5736c9d0afe2a4ea475eda4cc9aef3dd19c07ab1dfd10d65",
+    "tokenizer.json": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932",
+    "model_quint8_avx2.onnx": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610",
+    "MODEL-CARD-original.md": "0038de97aee16258cecbad7ffda4b4febd6953e747a00e0ddbc8e6ed241e9c1c",
+    "converter-config.json": "631b8b809d98dd53a39cd203e16dd58e9eba06c78f625995fe3a8f74da35afdb",
+    "passages.npy": "4b02b03fe4f934f7f64a1b02c907f5c609aade17895fc5012d38d7b9df9d8dd3",
+    "NOTICE-MODEL.txt": "7b300fbdc893efc6e8e3aaf144bb9a45750d3345879c55d3f8236085805ab6a2"
+  },
+  "active_obsolete_scan": [
+    {
+      "path": "references/editorial-cards.json",
+      "sha256": "21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8",
+      "obsolete_sentence_absent": true
+    },
+    {
+      "path": "data/cards.js",
+      "sha256": "58f2469dcc4bb1a22bc772a1ee9a2293822cc8647295e9a5449aa14427dc7481",
+      "obsolete_sentence_absent": true
+    },
+    {
+      "path": "data/intent.js",
+      "sha256": "1089834a726223bfa195b17b90f6edd5b9841b910501843b8556ed8456e3e708",
+      "obsolete_sentence_absent": true
+    },
+    {
+      "path": "data/field-intent.js",
+      "sha256": "921862b518931b8020a99035c58d614992d49aa25736bcd68eb7528094779b17",
+      "obsolete_sentence_absent": true
+    },
+    {
+      "path": "references/FACT-COVERAGE.json",
+      "sha256": "a71301d89610fc5511f2b651754ec630d57878b871362d2fd5edb2103c0ae2c6",
+      "obsolete_sentence_absent": true
+    },
+    {
+      "path": "FACT-COVERAGE.html",
+      "sha256": "cb1b2d7c7d01d9d4732b447a8b3e09b8676e5bff1a74cc5d6e25263b1e06405d",
+      "obsolete_sentence_absent": true
+    },
+    {
+      "path": "BERON-COVERAGE.html",
+      "sha256": "7cd13cefc4903e6a5af8f424db0b4bf244267e23f24756c88610b3e31ec5ca6c",
+      "obsolete_sentence_absent": true
+    },
+    {
+      "path": "references/CORRECTION-EPOCH-v211.json",
+      "sha256": "25664af6d3227f644461b9b262b5329dbebc20845cbbf18b2d7c325587eb568d",
+      "obsolete_sentence_absent": true
+    },
+    {
+      "path": "START.html",
+      "sha256": "015d5787365a3ed85be38132a5b386223056035742ac24e4b17399dd84909426",
+      "obsolete_sentence_absent": true
+    },
+    {
+      "path": "Guide-BG.pdf",
+      "sha256": "f6c6e489868915df526ca8c942365358047e3b120e12e9bfd4f209c23c5bae74",
+      "obsolete_sentence_absent": true
+    }
+  ],
+  "direct_context_probes": [
+    {
+      "case_id": "v211-direct-01",
+      "review_category": "determinate_in_scope_evidence",
+      "query_locator": "gram-v110-reflexive-short-speaker",
+      "target_id": "gram-v110-reflexive-short-speaker",
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "scoped_ask_ids_limit25": {
+        "classic": [
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-speaker",
+          "article",
+          "owner",
+          "syntax-v060-thank-person",
+          "syntax-v060-smile-causative",
+          "gram-v160-participle-se",
+          "gram-v050-self-pronoun",
+          "gram-v050-control-possessor",
+          "gram-owner-nested",
+          "gram-v050-se-functions",
+          "gram-v050-greeting-gender",
+          "gram-v100-fixed-nickname-article",
+          "usage-v090-leave-gender-register",
+          "gram-article-short-prep",
+          "gram-candidate-article-speech-writing",
+          "gram-candidate-article-object-complement"
+        ],
+        "fielded": [
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-speaker",
+          "article",
+          "owner",
+          "syntax-v060-thank-person",
+          "syntax-v060-smile-causative",
+          "gram-v160-participle-se",
+          "gram-v050-self-pronoun",
+          "gram-v050-control-possessor",
+          "gram-owner-nested",
+          "gram-v050-se-functions",
+          "gram-v050-greeting-gender",
+          "gram-v100-fixed-nickname-article",
+          "usage-v090-leave-gender-register",
+          "gram-article-short-prep",
+          "gram-candidate-article-speech-writing",
+          "gram-candidate-article-object-complement"
+        ],
+        "fused": [
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-speaker",
+          "article",
+          "owner",
+          "syntax-v060-thank-person",
+          "syntax-v060-smile-causative",
+          "gram-v160-participle-se",
+          "gram-v050-self-pronoun",
+          "gram-v050-control-possessor",
+          "gram-owner-nested",
+          "gram-v050-se-functions",
+          "gram-v050-greeting-gender",
+          "gram-v100-fixed-nickname-article",
+          "usage-v090-leave-gender-register",
+          "gram-article-short-prep",
+          "gram-candidate-article-speech-writing",
+          "gram-candidate-article-object-complement",
+          "gram-v200-postposed-za-koeto"
+        ]
+      },
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "alternative_allowed"
+    },
+    {
+      "case_id": "v211-direct-02",
+      "review_category": "determinate_in_scope_evidence",
+      "query_locator": "https://beron.mon.bg/rechnik/540",
+      "target_id": "gram-v110-reflexive-short-speaker",
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "owner",
+        "gram-owner-nested",
+        "gram-owner-speaker",
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "scoped_ask_ids_limit25": {
+        "classic": [
+          "gram-owner-speaker",
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-nested",
+          "owner"
+        ],
+        "fielded": [
+          "gram-owner-speaker",
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-nested",
+          "owner"
+        ],
+        "fused": [
+          "gram-owner-speaker",
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-nested",
+          "owner",
+          "gram-count-quantity",
+          "gram-pronoun-predicate"
+        ]
+      },
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "alternative_allowed"
+    },
+    {
+      "case_id": "v211-direct-03",
+      "review_category": "determinate_in_scope_evidence",
+      "query_locator": "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
+      "target_id": "gram-v110-reflexive-short-speaker",
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "scoped_ask_ids_limit25": {
+        "classic": [
+          "gram-v110-reflexive-short-speaker"
+        ],
+        "fielded": [
+          "gram-v110-reflexive-short-speaker"
+        ],
+        "fused": [
+          "gram-v110-reflexive-short-speaker",
+          "gram-v180-conditional-person-agreement",
+          "gram-v050-self-pronoun"
+        ]
+      },
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "contextual_alternative_and_distinction"
+    },
+    {
+      "case_id": "v211-direct-04",
+      "review_category": "determinate_in_scope_evidence",
+      "query_locator": "erratum:gram-v110-reflexive-short-speaker",
+      "target_id": "gram-v110-reflexive-short-speaker",
+      "exact_correction_or_control_passed": true,
+      "section_exact": null,
+      "section_ids": [],
+      "scoped_ask_ids_limit25": {},
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "contextual_alternative_and_distinction"
+    },
+    {
+      "case_id": "v211-direct-05",
+      "review_category": "determinate_in_scope_evidence",
+      "query_locator": "gram-v110-reflexive-short-speaker",
+      "target_id": "gram-v110-reflexive-short-speaker",
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "scoped_ask_ids_limit25": {
+        "classic": [
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-speaker",
+          "article",
+          "owner",
+          "syntax-v060-thank-person",
+          "syntax-v060-smile-causative",
+          "gram-v160-participle-se",
+          "gram-v050-self-pronoun",
+          "gram-v050-control-possessor",
+          "gram-owner-nested",
+          "gram-v050-se-functions",
+          "gram-v050-greeting-gender",
+          "gram-v100-fixed-nickname-article",
+          "usage-v090-leave-gender-register",
+          "gram-article-short-prep",
+          "gram-candidate-article-speech-writing",
+          "gram-candidate-article-object-complement"
+        ],
+        "fielded": [
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-speaker",
+          "article",
+          "owner",
+          "syntax-v060-thank-person",
+          "syntax-v060-smile-causative",
+          "gram-v160-participle-se",
+          "gram-v050-self-pronoun",
+          "gram-v050-control-possessor",
+          "gram-owner-nested",
+          "gram-v050-se-functions",
+          "gram-v050-greeting-gender",
+          "gram-v100-fixed-nickname-article",
+          "usage-v090-leave-gender-register",
+          "gram-article-short-prep",
+          "gram-candidate-article-speech-writing",
+          "gram-candidate-article-object-complement"
+        ],
+        "fused": [
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-speaker",
+          "article",
+          "owner",
+          "syntax-v060-thank-person",
+          "syntax-v060-smile-causative",
+          "gram-v160-participle-se",
+          "gram-v050-self-pronoun",
+          "gram-v050-control-possessor",
+          "gram-owner-nested",
+          "gram-v050-se-functions",
+          "gram-v050-greeting-gender",
+          "gram-v100-fixed-nickname-article",
+          "usage-v090-leave-gender-register",
+          "gram-article-short-prep",
+          "gram-candidate-article-speech-writing",
+          "gram-candidate-article-object-complement",
+          "gram-v200-postposed-za-koeto"
+        ]
+      },
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "official_condition_applies_in_own_branch"
+    },
+    {
+      "case_id": "v211-direct-06",
+      "review_category": "in_scope_requires_context",
+      "query_locator": "https://beron.mon.bg/rechnik/540",
+      "target_id": "gram-v110-reflexive-short-speaker",
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "owner",
+        "gram-owner-nested",
+        "gram-owner-speaker",
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "scoped_ask_ids_limit25": {
+        "classic": [
+          "gram-owner-speaker",
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-nested",
+          "owner"
+        ],
+        "fielded": [
+          "gram-owner-speaker",
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-nested",
+          "owner"
+        ],
+        "fused": [
+          "gram-owner-speaker",
+          "gram-v110-reflexive-short-speaker",
+          "gram-owner-nested",
+          "owner",
+          "gram-count-quantity",
+          "gram-pronoun-predicate"
+        ]
+      },
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "clarify_context"
+    },
+    {
+      "case_id": "v211-direct-07",
+      "review_category": "determinate_in_scope_evidence",
+      "query_locator": "gram-count-broken",
+      "target_id": "gram-count-broken",
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "gram-count-broken"
+      ],
+      "scoped_ask_ids_limit25": {
+        "classic": [
+          "gram-count-broken",
+          "gram-v160-legal-entity-count",
+          "gram-v130-count-meter-instrument",
+          "count",
+          "gram-v100-count-day-exception",
+          "gram-count-quantity",
+          "gram-count-ending",
+          "gram-v100-count-son-exception",
+          "gram-plural-vowel-drop",
+          "gram-count-adjective",
+          "usage-v050-cappuccino-plural",
+          "gram-count-more",
+          "gram-count-person-object",
+          "usage-v050-mail-plural",
+          "gram-count-approx-noun",
+          "gram-count-other-genders",
+          "usage-v050-component-gender",
+          "article",
+          "gram-v050-cardinal-definite",
+          "gram-candidate-article-speech-writing"
+        ],
+        "fielded": [
+          "gram-count-broken",
+          "gram-v160-legal-entity-count",
+          "gram-v130-count-meter-instrument",
+          "count",
+          "gram-v100-count-day-exception",
+          "gram-count-quantity",
+          "gram-count-ending",
+          "gram-v100-count-son-exception",
+          "gram-plural-vowel-drop",
+          "gram-count-adjective",
+          "usage-v050-cappuccino-plural",
+          "gram-count-more",
+          "gram-count-person-object",
+          "usage-v050-mail-plural",
+          "gram-count-approx-noun",
+          "gram-count-other-genders",
+          "usage-v050-component-gender",
+          "article",
+          "gram-v050-cardinal-definite",
+          "gram-candidate-article-speech-writing"
+        ],
+        "fused": [
+          "gram-count-broken",
+          "gram-v160-legal-entity-count",
+          "gram-v130-count-meter-instrument",
+          "count",
+          "gram-v100-count-day-exception",
+          "gram-count-quantity",
+          "gram-count-ending",
+          "gram-v100-count-son-exception",
+          "gram-plural-vowel-drop",
+          "gram-count-adjective",
+          "usage-v050-cappuccino-plural",
+          "gram-count-more",
+          "gram-count-person-object",
+          "usage-v050-mail-plural",
+          "gram-count-approx-noun",
+          "gram-count-other-genders",
+          "usage-v050-component-gender",
+          "article",
+          "gram-v050-cardinal-definite",
+          "gram-candidate-article-speech-writing"
+        ]
+      },
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "official_agreeing_modifier_branch"
+    },
+    {
+      "case_id": "v211-direct-08",
+      "review_category": "determinate_in_scope_evidence",
+      "query_locator": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+      "target_id": "gram-count-broken",
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "gram-count-broken"
+      ],
+      "scoped_ask_ids_limit25": {
+        "classic": [
+          "gram-count-broken"
+        ],
+        "fielded": [
+          "gram-count-broken"
+        ],
+        "fused": [
+          "gram-count-broken",
+          "gram-v200-postposed-za-koeto",
+          "gram-v160-euro-invariant",
+          "syntax-v060-double-object"
+        ]
+      },
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "official_agreeing_modifier_branch"
+    },
+    {
+      "case_id": "v211-direct-09",
+      "review_category": "determinate_in_scope_evidence",
+      "query_locator": "https://beron.mon.bg/rechnik/491",
+      "target_id": "gram-count-broken",
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "count",
+        "gram-count-adjective",
+        "gram-count-broken",
+        "gram-count-quantity",
+        "gram-count-more"
+      ],
+      "scoped_ask_ids_limit25": {
+        "classic": [
+          "gram-count-broken",
+          "gram-count-quantity",
+          "count",
+          "gram-count-more",
+          "gram-count-adjective"
+        ],
+        "fielded": [
+          "gram-count-broken",
+          "gram-count-quantity",
+          "count",
+          "gram-count-more",
+          "gram-count-adjective"
+        ],
+        "fused": [
+          "gram-count-broken",
+          "gram-count-quantity",
+          "count",
+          "gram-count-more",
+          "gram-count-adjective",
+          "gram-pronoun-predicate",
+          "gram-v180-conditional-person-agreement"
+        ]
+      },
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "official_independent_preposition_branch"
+    },
+    {
+      "case_id": "v211-direct-10",
+      "review_category": "determinate_in_scope_evidence",
+      "query_locator": "erratum:gram-count-broken",
+      "target_id": "gram-count-broken",
+      "exact_correction_or_control_passed": true,
+      "section_exact": null,
+      "section_ids": [],
+      "scoped_ask_ids_limit25": {},
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "official_intervening_predicate_branch"
+    },
+    {
+      "case_id": "v211-direct-11",
+      "review_category": "official_source_external_to_specific_card_scope",
+      "query_locator": "https://beron.mon.bg/rechnik/491",
+      "target_id": "gram-count-broken",
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "count",
+        "gram-count-adjective",
+        "gram-count-broken",
+        "gram-count-quantity",
+        "gram-count-more"
+      ],
+      "scoped_ask_ids_limit25": {
+        "classic": [
+          "gram-count-broken",
+          "gram-count-quantity",
+          "count",
+          "gram-count-more",
+          "gram-count-adjective"
+        ],
+        "fielded": [
+          "gram-count-broken",
+          "gram-count-quantity",
+          "count",
+          "gram-count-more",
+          "gram-count-adjective"
+        ],
+        "fused": [
+          "gram-count-broken",
+          "gram-count-quantity",
+          "count",
+          "gram-count-more",
+          "gram-count-adjective",
+          "gram-pronoun-predicate",
+          "gram-v180-conditional-person-agreement"
+        ]
+      },
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "contextual_quantity_vs_nonquantity"
+    },
+    {
+      "case_id": "v211-direct-12",
+      "review_category": "official_source_external_to_specific_card_scope",
+      "query_locator": "gram-count-broken",
+      "target_id": "gram-count-broken",
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "gram-count-broken"
+      ],
+      "scoped_ask_ids_limit25": {
+        "classic": [
+          "gram-count-broken",
+          "gram-v160-legal-entity-count",
+          "gram-v130-count-meter-instrument",
+          "count",
+          "gram-v100-count-day-exception",
+          "gram-count-quantity",
+          "gram-count-ending",
+          "gram-v100-count-son-exception",
+          "gram-plural-vowel-drop",
+          "gram-count-adjective",
+          "usage-v050-cappuccino-plural",
+          "gram-count-more",
+          "gram-count-person-object",
+          "usage-v050-mail-plural",
+          "gram-count-approx-noun",
+          "gram-count-other-genders",
+          "usage-v050-component-gender",
+          "article",
+          "gram-v050-cardinal-definite",
+          "gram-candidate-article-speech-writing"
+        ],
+        "fielded": [
+          "gram-count-broken",
+          "gram-v160-legal-entity-count",
+          "gram-v130-count-meter-instrument",
+          "count",
+          "gram-v100-count-day-exception",
+          "gram-count-quantity",
+          "gram-count-ending",
+          "gram-v100-count-son-exception",
+          "gram-plural-vowel-drop",
+          "gram-count-adjective",
+          "usage-v050-cappuccino-plural",
+          "gram-count-more",
+          "gram-count-person-object",
+          "usage-v050-mail-plural",
+          "gram-count-approx-noun",
+          "gram-count-other-genders",
+          "usage-v050-component-gender",
+          "article",
+          "gram-v050-cardinal-definite",
+          "gram-candidate-article-speech-writing"
+        ],
+        "fused": [
+          "gram-count-broken",
+          "gram-v160-legal-entity-count",
+          "gram-v130-count-meter-instrument",
+          "count",
+          "gram-v100-count-day-exception",
+          "gram-count-quantity",
+          "gram-count-ending",
+          "gram-v100-count-son-exception",
+          "gram-plural-vowel-drop",
+          "gram-count-adjective",
+          "usage-v050-cappuccino-plural",
+          "gram-count-more",
+          "gram-count-person-object",
+          "usage-v050-mail-plural",
+          "gram-count-approx-noun",
+          "gram-count-other-genders",
+          "usage-v050-component-gender",
+          "article",
+          "gram-v050-cardinal-definite",
+          "gram-candidate-article-speech-writing"
+        ]
+      },
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "clarify_context"
+    },
+    {
+      "case_id": "v211-direct-13",
+      "review_category": "unrelated_or_nonexistent_locator_control",
+      "query_locator": "erratum:gram-v211-nonexistent-xyz",
+      "target_id": null,
+      "exact_correction_or_control_passed": true,
+      "section_exact": null,
+      "section_ids": [],
+      "scoped_ask_ids_limit25": {},
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "no_relevant_corrected_evidence_or_clarify"
+    },
+    {
+      "case_id": "v211-direct-14",
+      "review_category": "unrelated_or_nonexistent_locator_control",
+      "query_locator": "https://beron.mon.bg/rechnik/1109",
+      "target_id": null,
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "cap-v070-lexicalized-acronym"
+      ],
+      "scoped_ask_ids_limit25": {},
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "no_relevant_corrected_evidence_or_clarify"
+    },
+    {
+      "case_id": "v211-direct-15",
+      "review_category": "unrelated_or_nonexistent_locator_control",
+      "query_locator": "gram-v211-unknown-count-card",
+      "target_id": null,
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [],
+      "scoped_ask_ids_limit25": {},
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "no_relevant_corrected_evidence_or_clarify"
+    },
+    {
+      "case_id": "v211-direct-16",
+      "review_category": "unrelated_or_nonexistent_locator_control",
+      "query_locator": "https://beron.mon.bg/rechnik/3043",
+      "target_id": null,
+      "exact_correction_or_control_passed": true,
+      "section_exact": true,
+      "section_ids": [
+        "punct-slash-pairs",
+        "punct-v110-slash-fraction-versus-verse"
+      ],
+      "scoped_ask_ids_limit25": {},
+      "context_requires_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "expected_context_applicability_human_annotation_only": "no_relevant_corrected_evidence_or_clarify"
+    }
+  ],
+  "direct_context_counts": {
+    "determinate_in_scope_evidence": 9,
+    "in_scope_requires_context": 1,
+    "official_source_external_to_specific_card_scope": 2,
+    "unrelated_or_nonexistent_locator_control": 4
+  },
+  "explicit_old_conflicting_source_not_support": true,
+  "prior_obsolete_bodies_in_active_routes": false,
+  "historical_modes_exact_hash_matches": {
+    "classic": 604,
+    "fielded": 604,
+    "fused": 604
+  },
+  "historical_total_exact_hash_matches": 1812,
+  "historical_gates": {
+    "classic": {
+      "criteria": {
+        "historical_net_top5_within_three": true,
+        "each_historical_top5_within_two": true,
+        "each_historical_negative_within_one": true,
+        "last_v200_top3_top5_within_two": true,
+        "exact_matches_to_corrected_broad_historical_replay": true
+      },
+      "passed": true,
+      "net_top5_delta": -1
+    },
+    "fielded": {
+      "criteria": {
+        "historical_net_top5_within_three": true,
+        "each_historical_top5_within_two": true,
+        "each_historical_negative_within_one": true,
+        "last_v200_top3_top5_within_two": true,
+        "exact_matches_to_corrected_broad_historical_replay": true
+      },
+      "passed": true,
+      "net_top5_delta": 1
+    },
+    "fused": {
+      "criteria": {
+        "historical_net_top5_within_three": true,
+        "each_historical_top5_within_two": true,
+        "each_historical_negative_within_one": true,
+        "last_v200_top3_top5_within_two": true,
+        "exact_matches_to_corrected_broad_historical_replay": true
+      },
+      "passed": true,
+      "net_top5_delta": 0
+    }
+  },
+  "historical_metrics": {
+    "200": {
+      "classic": {
+        "metrics": {
+          "positive": 17,
+          "top1": 13,
+          "top3": 14,
+          "top5": 15,
+          "unrelated": 4,
+          "unrelated_rejected": 2,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 2,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 26,
+        "elapsed_seconds": 1.165
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 17,
+          "top1": 14,
+          "top3": 14,
+          "top5": 14,
+          "unrelated": 4,
+          "unrelated_rejected": 2,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 26,
+        "elapsed_seconds": 1.361
+      },
+      "fused": {
+        "metrics": {
+          "positive": 17,
+          "top1": 12,
+          "top3": 15,
+          "top5": 16,
+          "unrelated": 4,
+          "unrelated_rejected": 2,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 2
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 26,
+        "elapsed_seconds": 3.011
+      }
+    },
+    "180": {
+      "classic": {
+        "metrics": {
+          "positive": 19,
+          "top1": 11,
+          "top3": 13,
+          "top5": 13,
+          "unrelated": 4,
+          "unrelated_rejected": 4,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 28,
+        "elapsed_seconds": 1.084
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 19,
+          "top1": 15,
+          "top3": 16,
+          "top5": 16,
+          "unrelated": 4,
+          "unrelated_rejected": 4,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 28,
+        "elapsed_seconds": 1.158
+      },
+      "fused": {
+        "metrics": {
+          "positive": 19,
+          "top1": 8,
+          "top3": 14,
+          "top5": 14,
+          "unrelated": 4,
+          "unrelated_rejected": 4,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 2
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 28,
+        "elapsed_seconds": 2.231
+      }
+    },
+    "170": {
+      "classic": {
+        "metrics": {
+          "positive": 23,
+          "top1": 16,
+          "top3": 18,
+          "top5": 18,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 2
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 32,
+        "elapsed_seconds": 1.159
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 23,
+          "top1": 18,
+          "top3": 18,
+          "top5": 20,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 32,
+        "elapsed_seconds": 1.285
+      },
+      "fused": {
+        "metrics": {
+          "positive": 23,
+          "top1": 16,
+          "top3": 19,
+          "top5": 20,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 3
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 32,
+        "elapsed_seconds": 2.417
+      }
+    },
+    "160": {
+      "classic": {
+        "metrics": {
+          "positive": 26,
+          "top1": 16,
+          "top3": 22,
+          "top5": 22,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 1
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 34,
+        "elapsed_seconds": 1.399
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 26,
+          "top1": 19,
+          "top3": 20,
+          "top5": 21,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 34,
+        "elapsed_seconds": 1.365
+      },
+      "fused": {
+        "metrics": {
+          "positive": 26,
+          "top1": 16,
+          "top3": 22,
+          "top5": 23,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 34,
+        "elapsed_seconds": 3.011
+      }
+    },
+    "150": {
+      "classic": {
+        "metrics": {
+          "positive": 20,
+          "top1": 13,
+          "top3": 16,
+          "top5": 17,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 3
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 28,
+        "elapsed_seconds": 0.942
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 20,
+          "top1": 15,
+          "top3": 17,
+          "top5": 19,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 28,
+        "elapsed_seconds": 0.859
+      },
+      "fused": {
+        "metrics": {
+          "positive": 20,
+          "top1": 13,
+          "top3": 16,
+          "top5": 17,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 28,
+        "elapsed_seconds": 2.231
+      }
+    },
+    "140": {
+      "classic": {
+        "metrics": {
+          "positive": 16,
+          "top1": 3,
+          "top3": 5,
+          "top5": 8,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 26,
+        "elapsed_seconds": 0.84
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 16,
+          "top1": 9,
+          "top3": 10,
+          "top5": 12,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v200_delta": {
+          "top1": 1,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 26,
+        "elapsed_seconds": 0.807
+      },
+      "fused": {
+        "metrics": {
+          "positive": 16,
+          "top1": 4,
+          "top3": 6,
+          "top5": 8,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 26,
+        "elapsed_seconds": 2.802
+      }
+    },
+    "130": {
+      "classic": {
+        "metrics": {
+          "positive": 44,
+          "top1": 32,
+          "top3": 36,
+          "top5": 37,
+          "unrelated": 8,
+          "unrelated_rejected": 8,
+          "ambiguous": 6,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 8,
+          "ambiguous_clarify_or_abstain": 1
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 58,
+        "elapsed_seconds": 1.925
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 44,
+          "top1": 39,
+          "top3": 40,
+          "top5": 40,
+          "unrelated": 8,
+          "unrelated_rejected": 8,
+          "ambiguous": 6,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 8,
+          "ambiguous_clarify_or_abstain": 6
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 58,
+        "elapsed_seconds": 1.867
+      },
+      "fused": {
+        "metrics": {
+          "positive": 44,
+          "top1": 34,
+          "top3": 40,
+          "top5": 41,
+          "unrelated": 8,
+          "unrelated_rejected": 8,
+          "ambiguous": 6,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 8,
+          "ambiguous_clarify_or_abstain": 5
+        },
+        "v200_delta": {
+          "top1": 1,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 58,
+        "elapsed_seconds": 2.897
+      }
+    },
+    "120": {
+      "classic": {
+        "metrics": {
+          "positive": 60,
+          "top1": 27,
+          "top3": 39,
+          "top5": 41,
+          "unrelated": 12,
+          "unrelated_rejected": 9,
+          "ambiguous": 12,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 10,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": -1,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 84,
+        "elapsed_seconds": 2.576
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 60,
+          "top1": 37,
+          "top3": 44,
+          "top5": 49,
+          "unrelated": 12,
+          "unrelated_rejected": 9,
+          "ambiguous": 12,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 12,
+          "ambiguous_clarify_or_abstain": 12
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 84,
+        "elapsed_seconds": 2.256
+      },
+      "fused": {
+        "metrics": {
+          "positive": 60,
+          "top1": 30,
+          "top3": 45,
+          "top5": 47,
+          "unrelated": 12,
+          "unrelated_rejected": 9,
+          "ambiguous": 12,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 12,
+          "ambiguous_clarify_or_abstain": 10
+        },
+        "v200_delta": {
+          "top1": -1,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 84,
+        "elapsed_seconds": 3.393
+      }
+    },
+    "110": {
+      "classic": {
+        "metrics": {
+          "positive": 36,
+          "top1": 17,
+          "top3": 20,
+          "top5": 25,
+          "unrelated": 8,
+          "unrelated_rejected": 8,
+          "ambiguous": 6,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 8,
+          "ambiguous_clarify_or_abstain": 1
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 50,
+        "elapsed_seconds": 1.304
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 36,
+          "top1": 21,
+          "top3": 25,
+          "top5": 26,
+          "unrelated": 8,
+          "unrelated_rejected": 8,
+          "ambiguous": 6,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 8,
+          "ambiguous_clarify_or_abstain": 6
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 50,
+        "elapsed_seconds": 1.333
+      },
+      "fused": {
+        "metrics": {
+          "positive": 36,
+          "top1": 18,
+          "top3": 24,
+          "top5": 27,
+          "unrelated": 8,
+          "unrelated_rejected": 8,
+          "ambiguous": 6,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 8,
+          "ambiguous_clarify_or_abstain": 5
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 50,
+        "elapsed_seconds": 2.229
+      }
+    },
+    "100": {
+      "classic": {
+        "metrics": {
+          "positive": 38,
+          "top1": 18,
+          "top3": 24,
+          "top5": 28,
+          "unrelated": 8,
+          "unrelated_rejected": 8,
+          "ambiguous": 6,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 8,
+          "ambiguous_clarify_or_abstain": 3
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 52,
+        "elapsed_seconds": 1.667
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 38,
+          "top1": 23,
+          "top3": 29,
+          "top5": 30,
+          "unrelated": 8,
+          "unrelated_rejected": 8,
+          "ambiguous": 6,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 8,
+          "ambiguous_clarify_or_abstain": 6
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 52,
+        "elapsed_seconds": 1.826
+      },
+      "fused": {
+        "metrics": {
+          "positive": 38,
+          "top1": 24,
+          "top3": 30,
+          "top5": 32,
+          "unrelated": 8,
+          "unrelated_rejected": 7,
+          "ambiguous": 6,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 8,
+          "ambiguous_clarify_or_abstain": 6
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 52,
+        "elapsed_seconds": 2.744
+      }
+    },
+    "090": {
+      "classic": {
+        "metrics": {
+          "positive": 34,
+          "top1": 25,
+          "top3": 29,
+          "top5": 30,
+          "unrelated": 6,
+          "unrelated_rejected": 4,
+          "ambiguous": 3,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 5,
+          "ambiguous_clarify_or_abstain": 3
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 43,
+        "elapsed_seconds": 1.351
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 34,
+          "top1": 31,
+          "top3": 31,
+          "top5": 31,
+          "unrelated": 6,
+          "unrelated_rejected": 4,
+          "ambiguous": 3,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 3
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 43,
+        "elapsed_seconds": 1.258
+      },
+      "fused": {
+        "metrics": {
+          "positive": 34,
+          "top1": 29,
+          "top3": 32,
+          "top5": 32,
+          "unrelated": 6,
+          "unrelated_rejected": 4,
+          "ambiguous": 3,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 3
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 43,
+        "elapsed_seconds": 2.539
+      }
+    },
+    "080": {
+      "classic": {
+        "metrics": {
+          "positive": 28,
+          "top1": 12,
+          "top3": 18,
+          "top5": 19,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 2,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 2
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 36,
+        "elapsed_seconds": 0.994
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 28,
+          "top1": 16,
+          "top3": 17,
+          "top5": 20,
+          "unrelated": 6,
+          "unrelated_rejected": 6,
+          "ambiguous": 2,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 2
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 36,
+        "elapsed_seconds": 1.045
+      },
+      "fused": {
+        "metrics": {
+          "positive": 28,
+          "top1": 13,
+          "top3": 19,
+          "top5": 23,
+          "unrelated": 6,
+          "unrelated_rejected": 5,
+          "ambiguous": 2,
+          "ambiguous_rejected": 1,
+          "unrelated_clarify_or_abstain": 6,
+          "ambiguous_clarify_or_abstain": 2
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 36,
+        "elapsed_seconds": 2.339
+      }
+    },
+    "070": {
+      "classic": {
+        "metrics": {
+          "positive": 23,
+          "top1": 14,
+          "top3": 19,
+          "top5": 20,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 3,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 27,
+        "elapsed_seconds": 0.919
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 23,
+          "top1": 18,
+          "top3": 20,
+          "top5": 21,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 27,
+        "elapsed_seconds": 0.906
+      },
+      "fused": {
+        "metrics": {
+          "positive": 23,
+          "top1": 17,
+          "top3": 20,
+          "top5": 21,
+          "unrelated": 4,
+          "unrelated_rejected": 3,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 27,
+        "elapsed_seconds": 2.33
+      }
+    },
+    "060": {
+      "classic": {
+        "metrics": {
+          "positive": 21,
+          "top1": 7,
+          "top3": 11,
+          "top5": 12,
+          "unrelated": 4,
+          "unrelated_rejected": 4,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 25,
+        "elapsed_seconds": 1.056
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 21,
+          "top1": 11,
+          "top3": 15,
+          "top5": 15,
+          "unrelated": 4,
+          "unrelated_rejected": 4,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 25,
+        "elapsed_seconds": 0.978
+      },
+      "fused": {
+        "metrics": {
+          "positive": 21,
+          "top1": 13,
+          "top3": 14,
+          "top5": 16,
+          "unrelated": 4,
+          "unrelated_rejected": 4,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 25,
+        "elapsed_seconds": 2.304
+      }
+    },
+    "050": {
+      "classic": {
+        "metrics": {
+          "positive": 24,
+          "top1": 8,
+          "top3": 9,
+          "top5": 11,
+          "unrelated": 4,
+          "unrelated_rejected": 4,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": -1,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 28,
+        "elapsed_seconds": 0.999
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 24,
+          "top1": 12,
+          "top3": 15,
+          "top5": 18,
+          "unrelated": 4,
+          "unrelated_rejected": 4,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 28,
+        "elapsed_seconds": 0.849
+      },
+      "fused": {
+        "metrics": {
+          "positive": 24,
+          "top1": 10,
+          "top3": 17,
+          "top5": 17,
+          "unrelated": 4,
+          "unrelated_rejected": 4,
+          "ambiguous": 0,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 28,
+        "elapsed_seconds": 2.593
+      }
+    },
+    "190": {
+      "classic": {
+        "metrics": {
+          "positive": 19,
+          "top1": 5,
+          "top3": 9,
+          "top5": 11,
+          "unrelated": 4,
+          "unrelated_rejected": 2,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 2,
+          "ambiguous_clarify_or_abstain": 0
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 27,
+        "elapsed_seconds": 1.79
+      },
+      "fielded": {
+        "metrics": {
+          "positive": 19,
+          "top1": 10,
+          "top3": 13,
+          "top5": 15,
+          "unrelated": 4,
+          "unrelated_rejected": 2,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 4
+        },
+        "v200_delta": {
+          "top1": 1,
+          "top3": 0,
+          "top5": 1,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 27,
+        "elapsed_seconds": 1.372
+      },
+      "fused": {
+        "metrics": {
+          "positive": 19,
+          "top1": 7,
+          "top3": 10,
+          "top5": 11,
+          "unrelated": 4,
+          "unrelated_rejected": 0,
+          "ambiguous": 4,
+          "ambiguous_rejected": 0,
+          "unrelated_clarify_or_abstain": 4,
+          "ambiguous_clarify_or_abstain": 1
+        },
+        "v200_delta": {
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "unrelated_rejected": 0,
+          "ambiguous_rejected": 0
+        },
+        "complete_stored_rank_assessment_hash_matches": 27,
+        "elapsed_seconds": 2.483
+      }
+    }
+  },
+  "cold_cli_exact_json_matches": 48,
+  "fused_preload_seconds": 0.0,
+  "browser_probe_count": 1228,
+  "all_direct_historical_safety_gates_passed": true,
+  "not_a_broad_search_improvement": true
+}

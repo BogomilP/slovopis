@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "edition": "0.20.0",
+  "edition": "0.21.1",
   "source_checks_date": "2026-12-27",
-  "corpus_sha256": "c2657809d9dd0094ced11a956a252d87fb835506c7e9f4a2ef544d45e1d6f760",
+  "corpus_sha256": "21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8",
   "counts": {
     "cards": 637,
-    "structured_main_and_supporting_occurrences": 839,
-    "distinct_structured_urls": 584,
+    "structured_main_and_supporting_occurrences": 841,
+    "distinct_structured_urls": 585,
     "cards_marked_descriptive": 39
   },
   "families": {
@@ -14,8 +14,8 @@
       "label_bg": "БЕРОН — кодифицирана справка",
       "primary_landing_url": "https://beron.mon.bg/rechnik/0",
       "evidential_role": "Consult the exact codified spelling/punctuation page and its conditions; a local pointer is not the official source text or applicability determination.",
-      "main_card_urls": 382,
-      "structured_citation_occurrences": 471,
+      "main_card_urls": 383,
+      "structured_citation_occurrences": 472,
       "distinct_structured_urls": 263
     },
     "beron_preface": {
@@ -47,16 +47,16 @@
       "primary_landing_url": "https://ibl.bas.bg/ezikovispravki/",
       "evidential_role": "Specialist case consultation: compare the particular context and current codified rule; not every response generalizes to all contexts.",
       "main_card_urls": 142,
-      "structured_citation_occurrences": 228,
-      "distinct_structured_urls": 202
+      "structured_citation_occurrences": 229,
+      "distinct_structured_urls": 203
     },
     "ibe_explainer": {
       "label_bg": "ИБЕ–БАН — Написаното остава. Пиши правилно!",
       "primary_landing_url": "https://ibl.bas.bg/pishi_pravilno/",
       "evidential_role": "Specialist explanatory article: practical context and distinctions; separate from formal rulebook text.",
-      "main_card_urls": 94,
-      "structured_citation_occurrences": 105,
-      "distinct_structured_urls": 90
+      "main_card_urls": 93,
+      "structured_citation_occurrences": 104,
+      "distinct_structured_urls": 89
     },
     "ibe_lexical_reference": {
       "label_bg": "ИБЕ–БАН — Речник на българския език",
@@ -89,13 +89,21 @@
       "main_card_urls": 0,
       "structured_citation_occurrences": 1,
       "distinct_structured_urls": 1
+    },
+    "ibe_bulgarian_language_journal_research": {
+      "label_bg": "Български език — конкретна научна справка на ИБЕ–БАН",
+      "primary_landing_url": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+      "evidential_role": "Exact reviewed Kuneva (2019), p.170; scholarly clarification of nested agreeing modifier, subordinate to Ministry БЕРОН codified §§19.2.3.2–3. No host-wide trust or separate normative verdict.",
+      "main_card_urls": 0,
+      "structured_citation_occurrences": 1,
+      "distinct_structured_urls": 1
     }
   },
   "policy": [
-    "For codified spelling/punctuation and official lexical forms, prefer current exact БЕРОН page or official dictionary; consider IBE consultations and explanatory articles for applicable contexts and variants.",
+    "For standard Bulgarian, the exact Ministry of Education БЕРОН codified rule or official lexical entry takes precedence. IBE consultations may clarify its applicable context and variants; scholarly and explanatory material supports interpretation, never overrides the codified rule.",
     "For a case about meaning, distinguish the current standard, lexical register and historical/descriptive evidence; other primary scholarship and verified secondary sources may help compare uses.",
     "For a narrow legal standard, use the relevant statutory text and actual jurisdiction/effective version.",
-    "If sources differ, compare edition, exact facts and conditions. Do not invent a resolution, automatically rewrite, or treat a ranking score or URL family as proof of correctness. Ask for context when needed.",
+    "If sources differ, compare edition, exact facts and conditions. When codified Ministry/БЕРОН scope and an explainer conflict, follow the codified scope and report the conflict; do not invent a resolution, automatically rewrite, or treat rank or URL family as proof of correctness. Ask for context when needed.",
     "Open corpora, lexicons, model outputs and frequency are independently licensed descriptive resources, never a normative authority by themselves.",
     "This is a count of existing local citations, not a full list of official pages, not an extract, authority score, or comprehensive coverage. The v0.14 full navigation topology and crosswalk are inherited, plus a separately checked /840 target.",
     "For quantity notation in a document explicitly following SI, apply the exact BIPM technical guidance for percent spacing; in ordinary Bulgarian prose use the exact IBE consultation. Distinguish the convention from normative grammatical authority and do not mechanically change an existing quotation or unknown register."

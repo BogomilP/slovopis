@@ -1,6 +1,6 @@
 {
-  "edition": "0.20.0",
-  "status": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. Includes verified ten-item finite gap checklist closure; context and editorial judgment remain necessary.",
+  "edition": "0.21.1",
+  "status": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. The ten prior finite gap closures and topical inventory are retained; two existing cards are precisely corrected or clarified using Ministry БЕРОН as primary authority, without new fact-count claims. Context and editorial judgment remain necessary.",
   "groups": {
     "orthography": {
       "label": "Правопис · Orthography",
@@ -836,6 +836,7 @@
         "https://beron.mon.bg/rechnik/519",
         "https://beron.mon.bg/rechnik/526",
         "https://beron.mon.bg/rechnik/513",
+        "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
         "https://beron.mon.bg/rechnik/530",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2492",
         "https://beron.mon.bg/rechnik/540",
@@ -932,11 +933,11 @@
         "https://ibl.bas.bg/pishi_pravilno/abv-poiska-v-ili-abv-poiskaha/",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelno-ime-igrovigrovi-3/1567",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-ela-malkiyat-4/341",
-        "https://ibl.bas.bg/pishi_pravilno/toy-se-obadi-na-zhena-mu/",
         "https://ibl.bas.bg/pishi_pravilno/tchiy-interes-i-tchii-interesi/",
         "https://ibl.bas.bg/pishi_pravilno/namalyam-i-otsenyam-vmesto-namalyavam-i-otsenyavam/",
         "https://ibl.bas.bg/pishi_pravilno/kratka-istoriya-na-ela-elate/",
         "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
         "https://beron.mon.bg/rechnik/558",
         "https://ibl.bas.bg/pishi_pravilno/polovin-polovina-polovino/",
         "https://ibl.bas.bg/pishi_pravilno/tvoyat-rodnina-e-golyam-haymana-a-pak-tyahnata-rodnina-v-strashna-hayta/",
@@ -1105,7 +1106,8 @@
             "https://beron.mon.bg/rechnik/491",
             "https://beron.mon.bg/rechnik/519",
             "https://beron.mon.bg/rechnik/526",
-            "https://beron.mon.bg/rechnik/513"
+            "https://beron.mon.bg/rechnik/513",
+            "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2"
           ],
           "gaps": [
             "Дълбока проверка на основни контексти, но не пълен списък на лексикални изключения."
@@ -1635,13 +1637,14 @@
             "https://ibl.bas.bg/pishi_pravilno/abv-poiska-v-ili-abv-poiskaha/",
             "https://ibl.bas.bg/ezikovispravki/vaprosi/prilagatelno-ime-igrovigrovi-3/1567",
             "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-ela-malkiyat-4/341",
-            "https://ibl.bas.bg/pishi_pravilno/toy-se-obadi-na-zhena-mu/",
+            "https://beron.mon.bg/rechnik/540",
             "https://ibl.bas.bg/pishi_pravilno/tchiy-interes-i-tchii-interesi/",
             "https://ibl.bas.bg/pishi_pravilno/namalyam-i-otsenyam-vmesto-namalyavam-i-otsenyavam/",
             "https://ibl.bas.bg/pishi_pravilno/kratka-istoriya-na-ela-elate/",
             "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940",
             "https://beron.mon.bg/rechnik/331",
-            "https://beron.mon.bg/rechnik/300"
+            "https://beron.mon.bg/rechnik/300",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926"
           ],
           "gaps": [
             "Selected compositional and lexical distinctions; not automatic syntactic parsing or comprehensive morphology."

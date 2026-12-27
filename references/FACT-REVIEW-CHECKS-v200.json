@@ -1,0 +1,1397 @@
+{
+  "schema_version": 1,
+  "baseline_edition": "0.19.0",
+  "reviewed_date": "2026-12-27",
+  "status": "Same finite 102 named local questions, with ten prior source-checked gaps independently addressed by eleven new original notes. Not all official rules.",
+  "method": "Retains all 102 check IDs and 92 other check records byte-equivalent in canonical form; ten source-checked gap states become explicit scoped notes only after blind factual authoring, independent exact-source/overlap review, and accepted scope clarifications. Source URLs are exact locators; no whole official resource or correctness verdict.",
+  "themes": [
+    {
+      "id": "graphical-units",
+      "title_bg": "Графеми и звукове",
+      "scope": "orthography",
+      "checks": [
+        {
+          "id": "graphical-units.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Кога една буква съответства на повече от един звук и кога съседни букви пресичат морфемна граница?",
+          "card_ids": [
+            "orth-letter-sound",
+            "orth-v070-letter-dz",
+            "orth-v070-letter-yu",
+            "orth-letter-dzh-boundary"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "graphical-units.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Как се различават йо и ьо; кога краен ъ е допустим?",
+          "card_ids": [
+            "orth-letter-soft-sign",
+            "orth-letter-final-hard-sign"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "graphical-units.03",
+          "status": "uncertain",
+          "question_bg": "Всички конкретни лексикални и произносителни изключения при необичайни графемни съчетания?",
+          "card_ids": [
+            "orth-principle-tradition"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "orthographic-principles",
+      "title_bg": "Правопис и проверка на основата",
+      "scope": "orthography",
+      "checks": [
+        {
+          "id": "orthographic-principles.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Разграничение между произносителна промяна и запазена морфемна форма при представки и съгласни.",
+          "card_ids": [
+            "orth-principle-sound-check",
+            "orth-principle-prefix-assimilation",
+            "orth-principle-phonetic"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "orthographic-principles.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Защо контекстът или традицията могат да са условие за избор на изписване?",
+          "card_ids": [
+            "orth-principle-syntax",
+            "orth-principle-tradition"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "orthographic-principles.03",
+          "status": "external_dataset_missing",
+          "question_bg": "Официален пълен словник с всяка отделна приета словоформа и изключение.",
+          "card_ids": [],
+          "additional_source_urls": [
+            "https://beron.mon.bg/beron"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vowel-alternation",
+      "title_bg": "Редуване и изговор на гласните",
+      "scope": "orthography",
+      "checks": [
+        {
+          "id": "vowel-alternation.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Променливо я/е според ударение, следваща гласна и палатална среда; избрани изключения.",
+          "card_ids": [
+            "orth-yat-diagnosis",
+            "orth-yat-unstressed",
+            "orth-yat-next-vowel",
+            "orth-yat-palatal-cluster",
+            "orth-yat-past-e-exception",
+            "orth-yat-derived-exception"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "vowel-alternation.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Различни позиции на чужди гласни и групи -ия/-иа-.",
+          "card_ids": [
+            "orth-foreign-vowels"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "vowel-alternation.03",
+          "status": "uncertain",
+          "question_bg": "Пълният набор на лексикално зависимите редувания не е проверен по официален словник.",
+          "card_ids": [
+            "orth-yat-derived-exception"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "morpheme-spelling",
+      "title_bg": "Морфеми, групи и удвоявания",
+      "scope": "orthography",
+      "checks": [
+        {
+          "id": "morpheme-spelling.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Вмъкване/изпадане на ъ и групи с р/л според образуването на формата.",
+          "card_ids": [
+            "orth-schwa-adjective",
+            "orth-schwa-participle",
+            "orth-schwa-loan-noun",
+            "orth-schwa-ism",
+            "orth-r-schwa",
+            "orth-r-schwa-verbs"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "morpheme-spelling.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Двойно н/т, еднакви съгласни на морфемна граница, чужди двойни букви.",
+          "card_ids": [
+            "orth-double-n-adjective",
+            "orth-double-n-derived",
+            "orth-double-n-nik",
+            "orth-double-t-article",
+            "orth-double-prefix",
+            "orth-foreign-double"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "morpheme-spelling.03",
+          "status": "explicit_selected_fact",
+          "question_bg": "Смисловата двойка отичам/оттичам при подуване срещу движение на течност: изписване според значението.",
+          "card_ids": [
+            "orth-double-prefix",
+            "orth-v200-oticham-otticham"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preposition-choice",
+      "title_bg": "Предлози и съседен звук",
+      "scope": "orthography",
+      "checks": [
+        {
+          "id": "preposition-choice.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Разширяване на в/с според началния звук и избрани употреби.",
+          "card_ids": [
+            "orth-preposition-enlarged",
+            "prep"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "preposition-choice.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Лексикално обусловени варианти при време и избрани съчетания.",
+          "card_ids": [
+            "usage-v130-year-preposition"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "preposition-choice.03",
+          "status": "uncertain",
+          "question_bg": "Пълният списък от контекстни и стилистични варианти на предлозите не е изчерпан.",
+          "card_ids": [
+            "orth-principle-syntax"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "line-break",
+      "title_bg": "Пренос между редове",
+      "scope": "orthography",
+      "checks": [
+        {
+          "id": "line-break.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Й, ьо и буквени съчетания дж/дз; единична гласна или съгласна и морфемна граница.",
+          "card_ids": [
+            "orth-break-y",
+            "orth-break-dzh-dz",
+            "orth-break-soft-sign",
+            "orth-break-single-vowel",
+            "orth-break-single-consonant",
+            "orth-break-morpheme-boundary"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "line-break.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Съседни гласни, идентични съгласни и едносрични думи.",
+          "card_ids": [
+            "orth-v070-break-neighbor-vowels",
+            "orth-v070-break-identical-consonants",
+            "orth-v070-break-no-syllable"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "line-break.03",
+          "status": "uncertain",
+          "question_bg": "Изчерпателна официална проверка на автоматично предложени преноси за всяка словоформа.",
+          "card_ids": [
+            "orth-break-consonant-cluster"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "abbreviations",
+      "title_bg": "Графични съкращения и мерни записи",
+      "scope": "orthography",
+      "checks": [
+        {
+          "id": "abbreviations.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Точка, интервал, инициално съкращение, латински графичен запис, съкращения до число и име.",
+          "card_ids": [
+            "orth-abbrev-short",
+            "orth-abbrev-units",
+            "orth-abbrev-space",
+            "orth-abbrev-latin-initial",
+            "orth-v070-abbrev-latin-graphic",
+            "orth-v070-abbrev-number-context",
+            "orth-v070-abbrev-name-context"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "abbreviations.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Отделни книжовни форми за съкращаване на стотинка и милион в числов запис.",
+          "card_ids": [
+            "orth-abbrev-units",
+            "orth-v070-abbrev-number-context",
+            "orth-v200-currency-million-abbreviations"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986"
+          ]
+        },
+        {
+          "id": "abbreviations.03",
+          "status": "explicit_selected_fact",
+          "question_bg": "Разлика между съкратеното нарицателно тв и точно графично име/марка с различни регистри.",
+          "card_ids": [
+            "cap-v070-lexicalized-acronym",
+            "cap-v070-spoken-initial-name",
+            "orth-v200-tv-abbreviation-brand"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stress-and-sound",
+      "title_bg": "Ударение и правоговор",
+      "scope": "orthography",
+      "checks": [
+        {
+          "id": "stress-and-sound.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Ударение за разграничаване на омографи и различаване на ѝ от и.",
+          "card_ids": [
+            "orth-stress-disambiguation",
+            "accent"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "stress-and-sound.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Конкретна двойка сърма/сарма с различно значение и ударение.",
+          "card_ids": [
+            "usage-v130-sarma-thread"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "stress-and-sound.03",
+          "status": "external_dataset_missing",
+          "question_bg": "Пълни официални ударения, произносителни записи и речникови парадигми не са налични офлайн.",
+          "card_ids": [],
+          "additional_source_urls": [
+            "https://beron.mon.bg/beron"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personal-names",
+      "title_bg": "Лични имена и производни",
+      "scope": "capitalization",
+      "checks": [
+        {
+          "id": "personal-names.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Съставни имена, фамилни компоненти, множествено число и притежателни прилагателни.",
+          "card_ids": [
+            "cap-v070-double-personal-name",
+            "cap-v070-name-plural-versus-type",
+            "cap-possessive-adjective",
+            "cap-v070-compound-possessive"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "personal-names.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Традиционни чужди компоненти, частици и говорими буквени имена.",
+          "card_ids": [
+            "cap-v070-foreign-original-casing",
+            "cap-v070-foreign-particles-position",
+            "cap-v070-spoken-initial-name",
+            "name-v090-mac-surname"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "personal-names.03",
+          "status": "uncertain",
+          "question_bg": "Пълният списък на действително установените собствени имена и персонални изключения.",
+          "card_ids": [
+            "names-original-identity"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "official-event-names",
+      "title_bg": "Събития, заглавия и номера",
+      "scope": "capitalization",
+      "checks": [
+        {
+          "id": "official-event-names.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Съставно собствено име с редно числително с думи или с цифра; следваща обща дума.",
+          "card_ids": [
+            "cap-v070-ordinal-form-of-name"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/upotreba-na-glavni-i-malki-bukvi-1/2606"
+          ]
+        },
+        {
+          "id": "official-event-names.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Индивидуализирано съоръжение/документ с номер срещу общо описание.",
+          "card_ids": [
+            "cap-v100-numbered-document-name",
+            "cap-v110-numbered-facility",
+            "cap-title-multiword"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "official-event-names.03",
+          "status": "explicit_selected_fact",
+          "question_bg": "Конкретно календарно събитие, празник, епоха и художествено заглавие срещу общо название.",
+          "card_ids": [
+            "cap-holiday-calendar",
+            "cap-v100-greetings-named-event",
+            "cap-v090-period-versus-style",
+            "cap-v090-music-terms"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "institutions-and-fields",
+      "title_bg": "Институции, роли и области",
+      "scope": "capitalization",
+      "checks": [
+        {
+          "id": "institutions-and-fields.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Официално индивидуално име, съкратено име на институция, орган срещу територия.",
+          "card_ids": [
+            "cap-common-or-name",
+            "cap-short-institution",
+            "cap-v100-municipality-territory-body",
+            "cap-v100-department-label"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "institutions-and-fields.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Обща професия или област на знание срещу точно название, титлите и формално обръщение.",
+          "card_ids": [
+            "cap-profession-qualification",
+            "cap-v090-field-degree-context",
+            "cap-v090-formal-title-address"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "institutions-and-fields.03",
+          "status": "uncertain",
+          "question_bg": "При динамично преименуване на организация точната актуална форма изисква официален документ.",
+          "card_ids": [
+            "cap-short-institution"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "geography-science-names",
+      "title_bg": "Места, природа, наука и обекти",
+      "scope": "capitalization",
+      "checks": [
+        {
+          "id": "geography-science-names.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Общ географски вид или индивидуален обект, посоки, регионални производни.",
+          "card_ids": [
+            "cap-direction-region",
+            "cap-geopolitical",
+            "cap-derived-place",
+            "cap-v090-derived-region-name"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "geography-science-names.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Небесни тела, съзвездия, циклони, таксони, порода и сорт.",
+          "card_ids": [
+            "cap-earth-or-ground",
+            "cap-v130-constellation-cyclone",
+            "cap-v110-taxon-rank",
+            "cap-v110-breed-named-variety",
+            "cap-v070-product-instance"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "geography-science-names.03",
+          "status": "explicit_selected_fact",
+          "question_bg": "Медицински, религиозни и художествени названия с различна функция.",
+          "card_ids": [
+            "cap-v110-geographic-medical-term",
+            "cap-v090-religious-sacred-name",
+            "cap-v090-divine-idiom",
+            "cap-art-religion"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "compound-noun-relation",
+      "title_bg": "Съставни названия и равноправност",
+      "scope": "compounds",
+      "checks": [
+        {
+          "id": "compound-noun-relation.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Подчинена или равноправна съставка; членуване при съставно наименование и приложение.",
+          "card_ids": [
+            "compound-sub-noun",
+            "compound-noun-head-first",
+            "compound-equal-nouns",
+            "comp-v130-member-state-apposition"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "compound-noun-relation.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Трети уточняващ елемент, длъжност, установено литературно име.",
+          "card_ids": [
+            "compound-third-word",
+            "comp-v100-job-title-phrase",
+            "comp-v110-literary-name-common"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "compound-noun-relation.03",
+          "status": "uncertain",
+          "question_bg": "Всички нови терминологични съставни названия изискват отделна лексикална проверка.",
+          "card_ids": [
+            "compound-overview"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "compound-adjectives",
+      "title_bg": "Сложни прилагателни, числителни и степени",
+      "scope": "compounds",
+      "checks": [
+        {
+          "id": "compound-adjectives.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Равноправни и подчинени основи, цвят, числително и сложно производно прилагателно.",
+          "card_ids": [
+            "compound-equal-adj",
+            "compound-adj-numeral",
+            "compound-adj-country",
+            "colors",
+            "comp-v080-derived-adjective-hyphen"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "compound-adjectives.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Цифрови/буквени компоненти, обща крайна част, числово изменение.",
+          "card_ids": [
+            "compound-number-noun",
+            "compound-hyphen-numbers",
+            "comp-v080-multiword-numeral-adjective",
+            "comp-v100-numeric-inflection",
+            "comp-v100-shared-ending-omission"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "prefix-and-acronym",
+      "title_bg": "Заемки, представки и абревиатури",
+      "scope": "compounds",
+      "checks": [
+        {
+          "id": "prefix-and-acronym.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Свързана чужда основа срещу свободна дума и отделна абревиатура.",
+          "card_ids": [
+            "compound-prefix-borrowed",
+            "compound-foreign-independent",
+            "compound-letters-abbr",
+            "comp-v080-borrowed-bound-versus-free"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "prefix-and-acronym.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Установена дума, получена от произнасяне на буквено съкращение.",
+          "card_ids": [
+            "cap-v070-lexicalized-acronym",
+            "usage-v090-acronym-derived-word"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "prefix-and-acronym.03",
+          "status": "explicit_selected_fact",
+          "question_bg": "Представка пред лексикализирано название срещу запазено блоково съкращение (постковид/пост-КОВИД).",
+          "card_ids": [
+            "compound-prefix-borrowed",
+            "compound-letters-abbr",
+            "cap-v070-lexicalized-acronym",
+            "comp-v200-postcovid-acronym"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particles-negation",
+      "title_bg": "Отрицание, частиците по/най и съюзи",
+      "scope": "compounds",
+      "checks": [
+        {
+          "id": "particles-negation.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Отрицателна частица при глагол, прилагателно, причастие или предикативно качество; противопоставяне.",
+          "card_ids": [
+            "compound-not-verb",
+            "compound-not-adjective",
+            "comp-v100-negative-participle-function",
+            "comp-v140-ni-predicate",
+            "comp-candidate-nevinagi-contrast"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "particles-negation.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Степенуване, частиците и разграничаване на синтактични съчетания.",
+          "card_ids": [
+            "compound-degree-emphasis",
+            "comp-v100-degree-nonadjective",
+            "compound-ni-word",
+            "compound-conjunction-sense"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "particles-negation.03",
+          "status": "uncertain",
+          "question_bg": "Степени и отрицание при нови творчески словосъчетания изискват проверка на функцията.",
+          "card_ids": [
+            "comp-v100-creative-phrase-hyphen"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "temporal-place-adverbs",
+      "title_bg": "Наречия и лексикални съчетания",
+      "scope": "compounds",
+      "checks": [
+        {
+          "id": "temporal-place-adverbs.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Пространствена близост срещу приблизителна мярка; продължителност срещу липса на край.",
+          "card_ids": [
+            "comp-v180-nearby-distance",
+            "comp-v180-endless-contrast"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "temporal-place-adverbs.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Фиксиран времеви ден, повторение, звукоподражание и традиционен чужд израз.",
+          "card_ids": [
+            "comp-v080-other-day",
+            "compound-repeat-adverb",
+            "comp-v080-sound-interjection",
+            "comp-v080-traditional-foreign-spelling"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "temporal-place-adverbs.03",
+          "status": "uncertain",
+          "question_bg": "Лексикализираните наречия не са изчерпани от общия механизъм.",
+          "card_ids": [
+            "compound-adverb-fused"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "foreign-name-sounds",
+      "title_bg": "Предаване на чуждо звучене",
+      "scope": "names",
+      "checks": [
+        {
+          "id": "foreign-name-sounds.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Дължина, носови гласни, йотуване, мекост, удвоени букви, th и испански c/z.",
+          "card_ids": [
+            "names-foreign-vowel-length",
+            "names-foreign-nasal",
+            "names-foreign-iotation",
+            "names-foreign-soft-ending",
+            "names-foreign-double",
+            "names-foreign-th",
+            "names-foreign-spanish"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "foreign-name-sounds.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Руска фамилна форма, класически съчетания и част от чужда фамилия.",
+          "card_ids": [
+            "name-v090-russian-surname-ending",
+            "name-v090-classical-au-eu",
+            "name-v090-english-possessive-apostrophe"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "foreign-name-sounds.03",
+          "status": "explicit_selected_fact",
+          "question_bg": "Допустима срещу препоръчвана географска дублетна форма и производно (Йерусалим).",
+          "card_ids": [
+            "name-v090-established-translation",
+            "name-v200-jerusalem-variants"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transliteration-identity",
+      "title_bg": "Идентичност, латиница и превод на имена",
+      "scope": "names",
+      "checks": [
+        {
+          "id": "transliteration-identity.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Законова транслитерация, крайно/вътрешно -ия и Български/Bulgarski.",
+          "card_ids": [
+            "names-latin-law",
+            "name-v090-ia-position",
+            "name-v090-bulgarski-variant"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "transliteration-identity.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Оригинална идентичност, превод на обща част и име на учреждение.",
+          "card_ids": [
+            "names-original-identity",
+            "names-translation-or-script",
+            "name-v090-latin-geo-common-word",
+            "name-v090-latin-institution-translation"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "transliteration-identity.03",
+          "status": "related_only",
+          "question_bg": "Актуално държавно официално име срещу кратко или преводно установено наименование: свързан източник, конкретният актуален случай се проверява.",
+          "card_ids": [
+            "name-v090-established-translation",
+            "names-original-identity"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definite-article",
+      "title_bg": "Членуване и синтактична роля",
+      "scope": "grammar",
+      "checks": [
+        {
+          "id": "definite-article.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Подлог срещу допълнение, страдателна конструкция, приложение и кратък член при ето го.",
+          "card_ids": [
+            "gram-article-passive",
+            "gram-article-apposition",
+            "gram-v180-eto-object-article"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "definite-article.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Самостоятелно обръщение със субстантивирано определение; пряка проверка на синтактичната функция.",
+          "card_ids": [
+            "gram-v110-article-direct-address"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "definite-article.03",
+          "status": "related_only",
+          "question_bg": "Смесено изброително приложение към подлог в множествено число: обща свързана справка, не отделно проверена норма.",
+          "card_ids": [
+            "gram-article-apposition"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obosobeno-opredelenie-ili-prilozhenie-sled-zapetaya-ili-tire-7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "count-number-gender",
+      "title_bg": "Число, род и броене",
+      "scope": "grammar",
+      "checks": [
+        {
+          "id": "count-number-gender.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Бройна форма за лица/предмети, приблизителни числа, избрани изключения за ден и юридически лица.",
+          "card_ids": [
+            "gram-count-person-object",
+            "gram-count-approx-noun",
+            "gram-v100-count-day-exception",
+            "gram-v160-legal-entity-count"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "count-number-gender.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Форми при хартия/растение, съществително или прилагателно в сегашен контекст, лексикален род.",
+          "card_ids": [
+            "gram-v100-leaf-paper-plural",
+            "gram-v160-present-noun-adjective",
+            "gram-v160-neuter-referent"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "count-number-gender.03",
+          "status": "uncertain",
+          "question_bg": "Форма след сложни дробни и десетични количества и всички актуални речникови изключения.",
+          "card_ids": [
+            "gram-count-approx-noun"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "relative-oblique",
+      "title_bg": "Относителни и косвени местоименни форми",
+      "scope": "grammar",
+      "checks": [
+        {
+          "id": "relative-oblique.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Разлика между лице, предмет и институция при относително местоимение; допустими всекиго/всекиму.",
+          "card_ids": [
+            "gram-pronoun-person",
+            "gram-pronoun-thing",
+            "gram-v050-corporate-relative",
+            "gram-v050-optional-universal-oblique"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "relative-oblique.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Абстрактно и лично значение на привидно едно и също название (авторитет): относително местоимение според смисъл и функция.",
+          "card_ids": [
+            "gram-pronoun-person",
+            "gram-pronoun-thing",
+            "gram-v050-corporate-relative",
+            "gram-v200-abstract-authority-relative"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reflexive-possessive",
+      "title_bg": "Клитики, се/си и притежание",
+      "scope": "grammar",
+      "checks": [
+        {
+          "id": "reflexive-possessive.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Се при страдателно или възвратно значение; си без притежателна функция.",
+          "card_ids": [
+            "gram-v050-se-functions",
+            "gram-v050-si-benefactive"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "reflexive-possessive.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Притежателят при вложена конструкция, контролиран подлог и референт на кратка възвратна форма.",
+          "card_ids": [
+            "gram-owner-nested",
+            "gram-v050-control-possessor",
+            "gram-v110-reflexive-short-speaker"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "reflexive-possessive.03",
+          "status": "uncertain",
+          "question_bg": "Всички контекстно двусмислени притежатели при относителни подчинени изречения.",
+          "card_ids": [
+            "gram-owner-nested",
+            "gram-v050-control-possessor"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "agreement-units",
+      "title_bg": "Съгласуване в сложни именни групи",
+      "scope": "grammar",
+      "checks": [
+        {
+          "id": "agreement-units.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Координирани подлози, цялостна единица, придружителен компонент, общо определение.",
+          "card_ids": [
+            "syntax-v060-coordinated-subjects",
+            "gram-agree-unit",
+            "gram-agree-with",
+            "gram-v050-twoqual-one-two"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "agreement-units.02",
+          "status": "related_only",
+          "question_bg": "Подлози с или: налична свързана категория, но няма пълна проверка на всички съчетания на лице/число.",
+          "card_ids": [
+            "syntax-v060-coordinated-subjects"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sglasuvane-na-podlog-i-skazuemo-momcheto-ili-momicheto-shche-doyde-10"
+          ]
+        },
+        {
+          "id": "agreement-units.03",
+          "status": "uncertain",
+          "question_bg": "Колективни количествени изрази повечето/част от и смесено лице на координирани групи.",
+          "card_ids": [
+            "gram-agree-unit"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "verb-morphology",
+      "title_bg": "Глаголен вид, повелителност и деепричастие",
+      "scope": "grammar",
+      "checks": [
+        {
+          "id": "verb-morphology.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Редовен несвършен процес срещу свършен; повелителна форма на присвоя.",
+          "card_ids": [
+            "gram-v110-imperfective-yavam",
+            "gram-v180-prisvoya-imperative"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "verb-morphology.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Подлог, време, безличност и вид при деепричастните конструкции.",
+          "card_ids": [
+            "gram-gerund-subject",
+            "gram-gerund-time",
+            "gram-gerund-impersonal",
+            "gram-v110-gerund-aspect"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "verb-morphology.03",
+          "status": "uncertain",
+          "question_bg": "Смислова едновременност при сложни перфектни конструкции не е независимо проверена като отделен случай.",
+          "card_ids": [
+            "gram-gerund-time"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "modal-evidential",
+      "title_bg": "Наклонение, модалност и време",
+      "scope": "grammar",
+      "checks": [
+        {
+          "id": "modal-evidential.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Мога/може, необходимо, отрицателно бъдеще, условно спомагателно и причастно съгласуване.",
+          "card_ids": [
+            "gram-v150-moga-mozhe",
+            "syntax-v150-modal-necessary",
+            "gram-v150-negative-future",
+            "gram-v180-conditional-person-agreement"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "modal-evidential.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Избрани минали причастия, вложено време и позиция на кратки форми.",
+          "card_ids": [
+            "gram-v050-participles-imperfect-aorist",
+            "gram-v160-embedded-tense",
+            "gram-v050-clitic-position"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "modal-evidential.03",
+          "status": "uncertain",
+          "question_bg": "Преизказност, заключителност и несвидетелски форми с/без спомагателен глагол не са систематично преброени.",
+          "card_ids": [
+            "gram-v050-participles-imperfect-aorist",
+            "gram-v160-embedded-tense"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "valency-context",
+      "title_bg": "Глаголно управление и референция",
+      "scope": "grammar",
+      "checks": [
+        {
+          "id": "valency-context.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Аргумент срещу обстоятелствено пояснение, подразбиращо се допълнение, допълнение при отговор.",
+          "card_ids": [
+            "syntax-v060-arguments-adjuncts",
+            "syntax-v060-implicit-object",
+            "syntax-v060-reply-object"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "valency-context.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Благодаря на лице и референция на относителна конструкция.",
+          "card_ids": [
+            "syntax-v060-thank-person",
+            "syntax-v060-relative-reference"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "valency-context.03",
+          "status": "explicit_selected_fact",
+          "question_bg": "Постпоставено за което след реактивна формула: регистър и стил, не безусловна граматична забрана.",
+          "card_ids": [
+            "syntax-v060-thank-person",
+            "syntax-v060-relative-reference",
+            "gram-v200-postposed-za-koeto"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/za-koeto/"
+          ]
+        },
+        {
+          "id": "valency-context.04",
+          "status": "uncertain",
+          "question_bg": "Продуктивна валентност извън лексикално засвидетелстваните рамки не е проверена изчерпателно.",
+          "card_ids": [
+            "syntax-v060-arguments-adjuncts"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "simple-and-embedded-punctuation",
+      "title_bg": "Запетая и граници на изреченията",
+      "scope": "punctuation",
+      "checks": [
+        {
+          "id": "simple-and-embedded-punctuation.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Граница при условие, съседни съюзи, уточняващи думи и темпорално наречие.",
+          "card_ids": [
+            "punct-comma-preposed-condition",
+            "punct-comma-adjacent-conjunctions",
+            "punct-comma-only-when",
+            "punct-v130-temporal-adverb-boundary"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "simple-and-embedded-punctuation.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Винаги като част от първата клауза и независимо с въпросителна подчинена структура: контраст към уточняващите думи.",
+          "card_ids": [
+            "punct-comma-only-when",
+            "punct-v130-temporal-adverb-boundary",
+            "punct-v200-vinagi-nezavisimo-boundaries"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984"
+          ]
+        },
+        {
+          "id": "simple-and-embedded-punctuation.03",
+          "status": "explicit_selected_fact",
+          "question_bg": "Сложни съюзи освен да и освен ако, различни от обикновена да-конструкция: точно място на границата.",
+          "card_ids": [
+            "punct-comma-complex-conjunction",
+            "punct-comma-da-chain-list",
+            "punct-v200-osven-da-ako"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
+          ]
+        },
+        {
+          "id": "simple-and-embedded-punctuation.04",
+          "status": "related_only",
+          "question_bg": "Тире и запетая при демонстративно въведена да-конструкция: отделните правила са локални; провери комбинирания случай.",
+          "card_ids": [
+            "punct-v080-dash-demonstrative-da",
+            "punct-comma-da-in-middle"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2482"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particles-parenthesis",
+      "title_bg": "Вметнатост, съюзност и частици",
+      "scope": "punctuation",
+      "checks": [
+        {
+          "id": "particles-parenthesis.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Лексикално вметнат израз, интегрирана предложна фраза, съединително наречие и усилваща частица.",
+          "card_ids": [
+            "punct-v180-lexical-parenthetical-contrast",
+            "punct-v180-prepositional-boundaries",
+            "punct-v180-connector-adverbs",
+            "punct-v180-dialogue-emphasis-particles"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "particles-parenthesis.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Ред на доводи срещу действителна позиция.",
+          "card_ids": [
+            "punct-v180-sequence-place-contrast"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "particles-parenthesis.03",
+          "status": "uncertain",
+          "question_bg": "Пълен речник на контекстно вметнати/невметнати употреби и индивидуални изключения.",
+          "card_ids": [
+            "punct-v180-lexical-parenthetical-contrast"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "terminal-and-combined-signs",
+      "title_bg": "Краен знак, скоби и кавички",
+      "scope": "punctuation",
+      "checks": [
+        {
+          "id": "terminal-and-combined-signs.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Пряк и косвен въпрос, външна запетая при скоби и еквивалентно означение.",
+          "card_ids": [
+            "punct-v080-question-indirect-vs-main",
+            "punct-v080-parenthesis-external-comma",
+            "punct-v080-parenthesis-equivalent"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "terminal-and-combined-signs.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Елипса, вътрешни кавички, съвпадащи крайни знаци и маскирани букви.",
+          "card_ids": [
+            "terminal-ellipsis-combined",
+            "quote-nesting",
+            "punct-v110-star-masked-text"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "terminal-and-combined-signs.03",
+          "status": "uncertain",
+          "question_bg": "Специализирани редакционни конвенции за прекъснат говор извън изрично разгледаните случаи.",
+          "card_ids": [
+            "punct-v110-star-masked-text"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "structured-layout",
+      "title_bg": "Оформление на списъци, таблици и заглавия",
+      "scope": "formatting",
+      "checks": [
+        {
+          "id": "structured-layout.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Въвеждане на списък, графичен маркер, дълги елементи, заглавие, надпис и клетка.",
+          "card_ids": [
+            "layout-list-marker",
+            "layout-list-intro",
+            "layout-list-long-items",
+            "layout-heading-period",
+            "layout-caption-text",
+            "layout-table-cell"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "structured-layout.02",
+          "status": "uncertain",
+          "question_bg": "Специализирани административни бланки, етикети и пощенски оформление по конкретни външни стандарти.",
+          "card_ids": [
+            "layout-caption-text",
+            "layout-table-cell"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "dialogue-citation",
+      "title_bg": "Диалог, вграден цитат и източници",
+      "scope": "formatting",
+      "checks": [
+        {
+          "id": "dialogue-citation.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Реплика и авторова реч, вмъкване, действие отделно от глагол за говорене.",
+          "card_ids": [
+            "tag",
+            "dialog-action-diagnostic"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "dialogue-citation.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Пропуск в цитат, вложени кавички, вторично цитиране, автор-година, бележки.",
+          "card_ids": [
+            "format-quote-omission",
+            "quote-nesting",
+            "format-cite-secondary",
+            "format-cite-author-year",
+            "footnote-parenthesis-scope"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "dialogue-citation.03",
+          "status": "related_only",
+          "question_bg": "Съвременни цифрови библиографски стандарти са отделни от общата българска пунктуационна норма.",
+          "card_ids": [
+            "format-cite-author-year",
+            "format-cite-secondary"
+          ],
+          "additional_source_urls": []
+        }
+      ]
+    },
+    {
+      "id": "letters-technical",
+      "title_bg": "Официално писмо и количествен запис",
+      "scope": "formatting",
+      "checks": [
+        {
+          "id": "letters-technical.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Начало на писмо, звателна титла, учтива форма, отделен подпис.",
+          "card_ids": [
+            "cap-v070-letter-start",
+            "gram-vocative-title",
+            "gram-polite-one-many",
+            "punct-v150-letter-signature"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/pravila-pri-ofitsialna-korespondentsiya-i-tchast-2/"
+          ]
+        },
+        {
+          "id": "letters-technical.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Хилядни групи, проценти и векове: контекст на обща и техническа SI нотация.",
+          "card_ids": [
+            "punct-v110-number-thousands-spacing",
+            "punct-candidate-percent-notation",
+            "punct-v180-century-numerals"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "letters-technical.03",
+          "status": "uncertain",
+          "question_bg": "Пълна система от специализирана метрологична, единична и неопределеностна нотация извън проверените случаи.",
+          "card_ids": [
+            "punct-candidate-percent-notation"
+          ],
+          "additional_source_urls": [
+            "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meaning-variants",
+      "title_bg": "Значение, дублети и регистър",
+      "scope": "usage",
+      "checks": [
+        {
+          "id": "meaning-variants.01",
+          "status": "explicit_selected_fact",
+          "question_bg": "Смислови близки думи в икономика, дипломация, причина/цел, метрология и заличаване.",
+          "card_ids": [
+            "usage-v090-economical-economic",
+            "usage-v090-diplomatic-adjectives",
+            "usage-v130-purpose-cause",
+            "usage-v090-metrology-weather",
+            "usage-v090-incurable-indelible"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "meaning-variants.02",
+          "status": "explicit_selected_fact",
+          "question_bg": "Допустими варианти, лексикален предпочитан избор и стил: роднинско название, отдава/удава, народен празник.",
+          "card_ids": [
+            "usage-v130-niece-doublet",
+            "usage-v090-udava-otdava",
+            "usage-v180-festival-register",
+            "usage-v090-opponent-contest"
+          ],
+          "additional_source_urls": []
+        },
+        {
+          "id": "meaning-variants.03",
+          "status": "explicit_selected_fact",
+          "question_bg": "Препоръчваните варианти при пинсета/пинцет и отпадналият по-стар вариант надолнище: допустимост, предпочитание и историческа норма.",
+          "card_ids": [
+            "usage-v130-niece-doublet",
+            "usage-v200-tweezers-variants",
+            "usage-v200-nadolnishte-current"
+          ],
+          "additional_source_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930"
+          ]
+        },
+        {
+          "id": "meaning-variants.04",
+          "status": "external_dataset_missing",
+          "question_bg": "Пълен актуален официален речник на значения, нови/остарели форми, вариантност и норма.",
+          "card_ids": [],
+          "additional_source_urls": [
+            "https://beron.mon.bg/beron",
+            "https://ibl.bas.bg/rbe/"
+          ]
+        }
+      ]
+    }
+  ]
+}

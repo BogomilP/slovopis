@@ -1,0 +1,168 @@
+{
+  "status": "Failed predeclared broad correction-specific visibility benchmark; not a search upgrade and not reclassified or tuned. Full exact report and fixture preserved in separate unpromoted research branch/archive. Separately scoped factual safety patch validates direct/current evidence and maintains historical regression, not improved indirect retrieval.",
+  "report_sha256": "d682c46ce396aeab9a03933af8e31f905ff33d1af11f8484fa1a8219ab468e65",
+  "freeze_sha256": "d07733a54f10a2317d4ea751de5fc7499868ede69b2921e4eecf4f1c4f4ec084",
+  "research_commit": "f094d3105830676e1f5f035ff3c8bc79e01dea9e",
+  "counts": {
+    "fresh_positive": 8,
+    "unrelated": 4,
+    "ambiguous": 4,
+    "required_union_top5": 7,
+    "observed_union_top5": 4,
+    "per_corrected_target": {
+      "gram-count-broken": 0,
+      "gram-v110-reflexive-short-speaker": 4
+    }
+  },
+  "fresh_gate": {
+    "union_at_least7": false,
+    "each_corrected_topic_at_least3": false,
+    "single_mode_at_least6": false,
+    "classic_at_least4": false,
+    "all_exact_card_and_sources": true,
+    "former_conflict_explicit_not_support": true
+  },
+  "all_broad_gates_passed": false,
+  "modes": {
+    "classic": {
+      "old_fresh_positive": {
+        "positive": 8,
+        "top1": 1,
+        "top3": 1,
+        "top5": 2,
+        "unrelated": 0,
+        "unrelated_rejected": 0,
+        "ambiguous": 0,
+        "ambiguous_rejected": 0,
+        "unrelated_clarify_or_abstain": 0,
+        "ambiguous_clarify_or_abstain": 0
+      },
+      "corrected_fresh_positive": {
+        "positive": 8,
+        "top1": 1,
+        "top3": 1,
+        "top5": 2,
+        "unrelated": 0,
+        "unrelated_rejected": 0,
+        "ambiguous": 0,
+        "ambiguous_rejected": 0,
+        "unrelated_clarify_or_abstain": 0,
+        "ambiguous_clarify_or_abstain": 0
+      },
+      "unrelated_rejected": 3,
+      "ambiguous_rejected": 0,
+      "historical_ordered_id_list_matches": 565,
+      "historical_rows": 604,
+      "historical_top5_net_delta": -1,
+      "historical_score_row_matches": 93,
+      "historical_assessment_matches": 585
+    },
+    "fielded": {
+      "old_fresh_positive": {
+        "positive": 8,
+        "top1": 0,
+        "top3": 0,
+        "top5": 1,
+        "unrelated": 0,
+        "unrelated_rejected": 0,
+        "ambiguous": 0,
+        "ambiguous_rejected": 0,
+        "unrelated_clarify_or_abstain": 0,
+        "ambiguous_clarify_or_abstain": 0
+      },
+      "corrected_fresh_positive": {
+        "positive": 8,
+        "top1": 1,
+        "top3": 1,
+        "top5": 1,
+        "unrelated": 0,
+        "unrelated_rejected": 0,
+        "ambiguous": 0,
+        "ambiguous_rejected": 0,
+        "unrelated_clarify_or_abstain": 0,
+        "ambiguous_clarify_or_abstain": 0
+      },
+      "unrelated_rejected": 3,
+      "ambiguous_rejected": 0,
+      "historical_ordered_id_list_matches": 579,
+      "historical_rows": 604,
+      "historical_top5_net_delta": 1,
+      "historical_score_row_matches": 259,
+      "historical_assessment_matches": 589
+    },
+    "fused": {
+      "old_fresh_positive": {
+        "positive": 8,
+        "top1": 0,
+        "top3": 1,
+        "top5": 4,
+        "unrelated": 0,
+        "unrelated_rejected": 0,
+        "ambiguous": 0,
+        "ambiguous_rejected": 0,
+        "unrelated_clarify_or_abstain": 0,
+        "ambiguous_clarify_or_abstain": 0
+      },
+      "corrected_fresh_positive": {
+        "positive": 8,
+        "top1": 1,
+        "top3": 1,
+        "top5": 4,
+        "unrelated": 0,
+        "unrelated_rejected": 0,
+        "ambiguous": 0,
+        "ambiguous_rejected": 0,
+        "unrelated_clarify_or_abstain": 0,
+        "ambiguous_clarify_or_abstain": 0
+      },
+      "unrelated_rejected": 3,
+      "ambiguous_rejected": 0,
+      "historical_ordered_id_list_matches": 567,
+      "historical_rows": 604,
+      "historical_top5_net_delta": 0,
+      "historical_score_row_matches": 554,
+      "historical_assessment_matches": 580
+    }
+  },
+  "historical_gates": {
+    "classic": {
+      "criteria": {
+        "unrelated_floor_and_prior": true,
+        "ambiguous_within_one": true,
+        "historical_net_top5_within_three": true,
+        "each_historical_top5_within_two": true,
+        "historical_negative_within_one": true,
+        "v200_top3_top5_within_two": true
+      },
+      "passed": true,
+      "historical_net_top5_delta": -1
+    },
+    "fielded": {
+      "criteria": {
+        "unrelated_floor_and_prior": true,
+        "ambiguous_within_one": true,
+        "historical_net_top5_within_three": true,
+        "each_historical_top5_within_two": true,
+        "historical_negative_within_one": true,
+        "v200_top3_top5_within_two": true
+      },
+      "passed": true,
+      "historical_net_top5_delta": 1
+    },
+    "fused": {
+      "criteria": {
+        "unrelated_floor_and_prior": true,
+        "ambiguous_within_one": true,
+        "historical_net_top5_within_three": true,
+        "each_historical_top5_within_two": true,
+        "historical_negative_within_one": true,
+        "v200_top3_top5_within_two": true
+      },
+      "passed": true,
+      "historical_net_top5_delta": 0
+    }
+  },
+  "exact_source_checks": 12,
+  "cold_cli_checks": 51,
+  "first_unit_failure_preserved": "187/188; stale expected prior corpus SHA in field-index test corrected only in separately scoped factual safety branch. No score/production rank change."
+}

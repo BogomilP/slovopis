@@ -1,6 +1,6 @@
 {
-  "edition": "0.20.0",
-  "scope": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. Includes verified ten-item finite gap checklist closure; context and editorial judgment remain necessary.",
+  "edition": "0.21.1",
+  "scope": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. The ten prior finite gap closures and topical inventory are retained; two existing cards are precisely corrected or clarified using Ministry БЕРОН as primary authority, without new fact-count claims. Context and editorial judgment remain necessary.",
   "groups": {
     "orthography": {
       "label": "Правопис · Orthography",

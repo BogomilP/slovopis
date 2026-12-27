@@ -1,0 +1,28 @@
+{
+  "status": "Actual side-by-side offline vector upgrade verified, prior nine pack hashes unchanged, all nine newly copied files match independently built corrected pack. No model download.",
+  "old_files_sha256": {
+    "MODEL-CARD-converter.md": "48ed0a387f5b07de5736c9d0afe2a4ea475eda4cc9aef3dd19c07ab1dfd10d65",
+    "MODEL-CARD-original.md": "0038de97aee16258cecbad7ffda4b4febd6953e747a00e0ddbc8e6ed241e9c1c",
+    "NOTICE-MODEL.txt": "7b300fbdc893efc6e8e3aaf144bb9a45750d3345879c55d3f8236085805ab6a2",
+    "converter-config.json": "631b8b809d98dd53a39cd203e16dd58e9eba06c78f625995fe3a8f74da35afdb",
+    "model_quint8_avx2.onnx": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610",
+    "official-config.json": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+    "pack.json": "5b4bf8c8ced8fad70bdf5a84485fb35e058a0f7d063ad02c0a6c3ee6572ac690",
+    "passages.npy": "491b40028d6d52d8b0a9237fb12c346c304535a9368552e9626c0ffd8a217f22",
+    "tokenizer.json": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932"
+  },
+  "new_files_sha256": {
+    "pack.json": "6319a2fca54915a476f48b262e4a8d093f5801446322de4b53cf1ef42a0a7f4a",
+    "official-config.json": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+    "MODEL-CARD-converter.md": "48ed0a387f5b07de5736c9d0afe2a4ea475eda4cc9aef3dd19c07ab1dfd10d65",
+    "tokenizer.json": "cd98e5698b201ba914efb8c18b6709fa8735ab71dcad8d2b431e52e8bf68d932",
+    "model_quint8_avx2.onnx": "7486bedf9a52c6bab73586272c5bdc866ac077a77d6aac4ff1d8f3bdb02c7610",
+    "MODEL-CARD-original.md": "0038de97aee16258cecbad7ffda4b4febd6953e747a00e0ddbc8e6ed241e9c1c",
+    "converter-config.json": "631b8b809d98dd53a39cd203e16dd58e9eba06c78f625995fe3a8f74da35afdb",
+    "passages.npy": "4b02b03fe4f934f7f64a1b02c907f5c609aade17895fc5012d38d7b9df9d8dd3",
+    "NOTICE-MODEL.txt": "7b300fbdc893efc6e8e3aaf144bb9a45750d3345879c55d3f8236085805ab6a2"
+  },
+  "update_sha256": "4d2ed3bebff1365f580ce3bca379d503871abec565fd07615810db45cc166658",
+  "exact_new_matches": 9,
+  "exact_prior_matches": 9
+}

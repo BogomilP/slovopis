@@ -1,5 +1,6 @@
 """Append-only case evidence across the immutable v0.17 correction epoch."""
 from pathlib import Path
+from historical_corpus import historical_v200
 import hashlib,json,shutil,sys,tempfile,unittest
 ROOT=Path(__file__).resolve().parents[1];R=ROOT/'references';sys.path.insert(0,str(ROOT/'scripts'));sys.path.insert(0,str(ROOT/'tools'))
 from beron_coverage import load_audit,reference_ids,reconstruct_v160_corpus
@@ -14,7 +15,7 @@ class V180Audit(unittest.TestCase):
  def clone(self,d):
   b=Path(d);rr=b/'references';rr.mkdir();shutil.copyfile(ROOT/'VERSION',b/'VERSION')
   for p in [*R.glob('BERON-*.json'),R/'editorial-cards.json',R/'TOPICS.json',R/'CORRECTION-EPOCH-v170.json',R/LEDGER]:shutil.copyfile(p,rr/p.name)
-  (rr/'editorial-cards.json').write_bytes(canon(load(rr/'editorial-cards.json')[:626]));(b/'VERSION').write_text('0.18.0\n',encoding='ascii');shutil.copyfile(rr/'BERON-COVERAGE-v180.json',rr/'BERON-COVERAGE.json')
+  (rr/'editorial-cards.json').write_bytes(canon(historical_v200()[:626]));(b/'VERSION').write_text('0.18.0\n',encoding='ascii');shutil.copyfile(rr/'BERON-COVERAGE-v180.json',rr/'BERON-COVERAGE.json')
   return b
  def test_latest_archive_lineage_unchanged_rule_navigation(self):
   with tempfile.TemporaryDirectory() as d:r=load_audit(self.clone(d))
@@ -22,9 +23,9 @@ class V180Audit(unittest.TestCase):
   self.assertEqual(sha((R/'BERON-COVERAGE-v170.json').read_bytes()),OLD_AUDIT);old=load(R/'BERON-COVERAGE-v170.json');self.assertEqual(r['checked_utc'],old['checked_utc']);self.assertEqual(r['metrics'],old['metrics'])
   d=r['incremental_delta'];self.assertTrue(d['rule_navigation_append_unchanged']);self.assertEqual(d['appended_case_count'],12);self.assertEqual(d['appended_beron_lexical_primary_count'],1);self.assertEqual(d['new_reference_ids'],[]);self.assertEqual(d['promoted_pointer_ids'],[]);self.assertEqual(d['previous_source_check_edition'],'0.17.0');self.assertFalse(d['previous_audit_was_carry_forward'])
   v=r['navigation_snapshot_validation'];self.assertTrue(v['no_fresh_source_check']);self.assertFalse(v['targeted_exact_reference_verification']);self.assertFalse(v['independent_metadata_count_check']);self.assertTrue(v['inherited_independent_metadata_count_check']);self.assertEqual(r['separate_source_crosswalk'],old['separate_source_crosswalk'])
-  cards=load(R/'editorial-cards.json')[:626];self.assertEqual(sha(canon(cards)),NEW);self.assertEqual(sha(canon(cards[:614])),OLD);self.assertEqual(reference_ids(cards),reference_ids(cards[:614]));self.assertEqual(len(reconstruct_v160_corpus(cards[:614],R)),600);self.assertEqual(sha((R/LEDGER).read_bytes()),LEDGER_SHA)
+  cards=historical_v200()[:626];self.assertEqual(sha(canon(cards)),NEW);self.assertEqual(sha(canon(cards[:614])),OLD);self.assertEqual(reference_ids(cards),reference_ids(cards[:614]));self.assertEqual(len(reconstruct_v160_corpus(cards[:614],R)),600);self.assertEqual(sha((R/LEDGER).read_bytes()),LEDGER_SHA)
  def test_current_lexeme_is_not_a_numbered_rule(self):
-  cards=load(R/'editorial-cards.json')[:626];lex=[c for c in cards[614:]if c['url'].startswith('https://beron.mon.bg/leksema/')];self.assertEqual([x['id']for x in lex],['gram-v180-conditional-person-agreement']);self.assertFalse(reference_ids(cards[614:]));self.assertEqual(lex[0]['url'],'https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940')
+  cards=historical_v200()[:626];lex=[c for c in cards[614:]if c['url'].startswith('https://beron.mon.bg/leksema/')];self.assertEqual([x['id']for x in lex],['gram-v180-conditional-person-agreement']);self.assertFalse(reference_ids(cards[614:]));self.assertEqual(lex[0]['url'],'https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940')
  def test_tamper_fails_even_rehashing_immediate_inputs(self):
   modes=('ledger','previous','card_old','card_new','source','marker','lexical_count','fresh_check_claim','targeted_claim','date','crosswalk','new_reference','prior_epoch_marker')
   for mode in modes:

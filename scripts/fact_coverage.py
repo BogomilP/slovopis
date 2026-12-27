@@ -8,6 +8,13 @@ from beron_coverage import load_audit,reference_ids,knowledge_edition
 ROOT=Path(__file__).resolve().parents[1]
 CHECKS_SHA='62fe9cf4ae82093919496d81431e47fc046283535b28306d8c1bbb4ea1d7b8df'
 CARDS_SHA='c2657809d9dd0094ced11a956a252d87fb835506c7e9f4a2ef544d45e1d6f760'
+V211_CARDS_SHA='21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8'
+V211_LEDGER_SHA='25664af6d3227f644461b9b262b5329dbebc20845cbbf18b2d7c325587eb568d'
+V200_MATRIX_SHA='e293acb534ce8ba1538375e2706604b6f3aeb4007a73d5fb84541aa677583deb'
+V211_LEDGER='CORRECTION-EPOCH-v211.json'
+V211_HISTORICAL_ARCHIVE='HISTORICAL-RESTORE-v211.json.gz'
+V211_HISTORICAL_ARCHIVE_SHA='6f56a1f2c801a5619689f47fa38102753513d89b139e481c96b33b61790610d1'
+V211_INPUTS={'LANGUAGE-COVERAGE.json':'4ac48e21085488b0be685163d7b05c4a8e3f4c9dab3b0fcaa2a47bc95e2cf409','AUTHORITY-SOURCES.json':'b565c9efc0cad2244899b5390cec36b8982c5e070009936cb2eb13e43aeaeba7','BERON-COVERAGE.json':'242fdbadcdbc60b0662e014d7ac8716ee0787e67289681ae7e2fae232e7be644'}
 STATES={'explicit_selected_fact':'A local original note explicitly addresses this selected scoped distinction; not every exception.',
         'related_only':'Linked context or a related local distinction; exact question not independently resolved here.',
         'source_checked_gap':'Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict.',
@@ -54,11 +61,27 @@ def _validate_closure(R,d,digest,cards,checklist):
  if actual!=counts or sy['local_independent_bvfl_frame_description_rows']!=su['bvfl']['frame_description_rows'] or sy['local_independent_bvfl_source_lemma_strings']!=su['bvfl']['distinct_source_lemma_strings'] or a['complete_official_type_assignments_bundled'] or a['complete_official_paradigm_export_bundled'] or b['rights_basis']['redistributed'] or b['rights_basis']['reuse_license_verified'] or b['final_edition_inflection_type_total_verified'] is not None or c['final_2025_verb_type_total_verified'] is not None or sy['published_complete_syntax_denominator_verified'] is not None or facts['official_total_fact_denominator'] is not None or facts['official_factual_completeness_measured']:raise ValueError('Independent morphology/authority provenance differs')
  return rows,domains['domains']
 def make_matrix(root=ROOT):
- root=Path(root);edition=knowledge_edition(root);R=root/'references';raw={f:(R/f).read_bytes() for f in FILES};digest={f:_sha(b)for f,b in raw.items()};d={f:json.loads(b)for f,b in raw.items()}
- if edition!='0.20.0' or digest['FACT-REVIEW-CHECKS.json']!=CHECKS_SHA or digest['editorial-cards.json']!=CARDS_SHA:raise ValueError('Unreviewed fact-checklist edition or corpus; regenerate through a reviewed release.')
+ root=Path(root);edition=knowledge_edition(root);R=root/'references';corrected=edition=='0.21.1';files=FILES+((V211_LEDGER,'FACT-COVERAGE-v200.json','FACT-REVIEW-CHECKS-v200.json') if corrected else ());raw={f:(R/f).read_bytes() for f in files};digest={f:_sha(b)for f,b in raw.items()};d={f:json.loads(b)for f,b in raw.items()}
+ current_sha=V211_CARDS_SHA if corrected else CARDS_SHA
+ if edition not in ('0.20.0','0.21.1') or digest['FACT-REVIEW-CHECKS.json']!=CHECKS_SHA or digest['editorial-cards.json']!=current_sha:raise ValueError('Unreviewed fact-checklist edition or corpus; regenerate through a reviewed release.')
  cards=d['editorial-cards.json'];byid={c['id']:c for c in cards};scope=d['LANGUAGE-COVERAGE.json'];authority=d['AUTHORITY-SOURCES.json'];audit=load_audit(root);cross=d['BERON-SOURCE-CROSSWALK.json'];checklist=d['FACT-REVIEW-CHECKS.json'];m=audit['metrics']
- if len(cards)!=len(byid) or len(cards)!=637 or authority['corpus_sha256']!=CARDS_SHA or authority['counts']['cards']!=637 or scope['edition']!=edition or audit['edition']!=edition or checklist['baseline_edition']!='0.19.0':raise ValueError('Coverage inputs are stale')
- closure,domains=_validate_closure(R,d,digest,cards,checklist)
+ if len(cards)!=len(byid) or len(cards)!=637 or authority['corpus_sha256']!=current_sha or authority['counts']['cards']!=637 or scope['edition']!=edition or audit['edition']!=edition or checklist['baseline_edition']!='0.19.0':raise ValueError('Coverage inputs are stale')
+ prior_cards=cards;errata=[]
+ if corrected:
+  from beron_coverage import restore_v211_previous_cards
+  if any(digest[k]!=h for k,h in V211_INPUTS.items()):raise ValueError('Corrected scope, authority or navigation source metadata differs')
+  if digest[V211_LEDGER]!=V211_LEDGER_SHA or digest['FACT-COVERAGE-v200.json']!=V200_MATRIX_SHA or digest['FACT-REVIEW-CHECKS-v200.json']!=CHECKS_SHA:raise ValueError('Correction ledger or historical fact snapshot differs')
+  digest[V211_HISTORICAL_ARCHIVE]=_sha((R/V211_HISTORICAL_ARCHIVE).read_bytes())
+  if digest[V211_HISTORICAL_ARCHIVE]!=V211_HISTORICAL_ARCHIVE_SHA:raise ValueError('Historical correction archive differs')
+  prior_cards=restore_v211_previous_cards(cards,R)
+  canon=lambda rows:(json.dumps(rows,ensure_ascii=False,indent=2)+'\n').encode()
+  if _sha(canon(prior_cards))!=CARDS_SHA:raise ValueError('Restored v0.20 closure corpus differs')
+  change=d[V211_LEDGER];errata=change['replacements'];archive=d['FACT-COVERAGE-v200.json']
+  historical_record_sha=lambda r:_sha(json.dumps(r,ensure_ascii=False,separators=(',',':'),sort_keys=True).encode())
+  historical_archive={'path':'references/'+V211_HISTORICAL_ARCHIVE,'sha256':V211_HISTORICAL_ARCHIVE_SHA,'normative_current_guidance':False,'ordinary_lookup_returns_old_bodies':False}
+  if change['historical_restore_archive']!=historical_archive or [r['index']for r in errata]!=[170,501] or any(r['corrected_record']!=cards[r['index']] or 'prior_record' in r or r['prior_record_sha256']!=historical_record_sha(prior_cards[r['index']]) or r['historical_record_archive']!=historical_archive['path'] for r in errata) or archive['counts']['original_notes']!=637 or archive['counts']['review_checks']!=102:raise ValueError('Exact reviewed correction records differ')
+ closure,domains=_validate_closure(R,d,digest,prior_cards,checklist)
+ if corrected and closure!=archive['closure']:raise ValueError('Correction epoch must preserve all ten historical closures')
  sc=defaultdict(list)
  for key,g in scope['groups'].items():
   for ident in g['card_ids']:
@@ -86,7 +109,11 @@ def make_matrix(root=ROOT):
   themes.append({'kind':'review_theme','id':theme['id'],'scope':theme['scope'],'title_bg':theme['title_bg'],'checks':checks,'check_statuses':dict(Counter(c['status']for c in checks))})
  expected={'explicit_selected_fact':75,'related_only':5,'source_checked_gap':0,'uncertain':19,'external_dataset_missing':3}
  if len(themes)!=34 or {k:counts[k]for k in STATES}!=expected or len(seen)!=102:raise ValueError('Unreviewed checklist state inventory')
- return {'schema_version':1,'edition':edition,'baseline_edition':'0.19.0','reviewed_date':checklist['reviewed_date'],'status':checklist['status'],'method':checklist['method'],'official_factual_completeness_measured':False,'official_total_fact_denominator':None,'automatic_edit_authorized':False,'normative_correctness_assessed':False,'requires_context_verification':True,'new_numbered_navigation_source_check':False,'input_sha256':digest,'status_definitions':STATES,'counts':{'original_notes':len(cards),'scoped_notes':sum(bool(x['scopes'])for x in inventory),'orientation_notes':sum(not x['scopes']for x in inventory),'descriptive_notes':authority['counts']['cards_marked_descriptive'],'topics':len(d['TOPICS.json']),'themes':len(themes),'review_checks':len(seen),'check_statuses':expected,'structured_source_occurrences':authority['counts']['structured_main_and_supporting_occurrences'],'distinct_structured_source_urls':authority['counts']['distinct_structured_urls']},'navigation_summary':{'source':audit['source'],'full_navigation_baseline_utc':audit['source_navigation_snapshot_checked_utc'],'last_targeted_numbered_check_utc':audit['checked_utc'],'last_targeted_numbered_check_edition':'0.17.0','last_independent_metadata_count_edition':'0.14.0','observed_navigation':m['navigation_nodes'],'structured_navigation':m['cited_cards_or_topics_ids'],'observed_content':m['content_nodes'],'structured_content':m['cited_content_ids'],'observed_terminal':m['leaf_nodes'],'structured_terminal':m['cited_leaf_ids'],'bridge_only_terminal':len(bridge_ids),'uncited_navigation':m['navigation_nodes']-m['cited_cards_or_topics_ids'],'uncited_nonterminal_navigation':sum(x['uncited_nonterminal_navigation']for x in navigation),'uncited_content':m['content_nodes']-m['cited_content_ids'],'uncited_navigation_only':sum(x['uncited_navigation_only']for x in navigation),'terminal_structured_or_bridge':m['cited_leaf_ids']+len(bridge_ids),'interpretation':'Dated publisher navigation observations and existing locally reviewed bridges. All observed terminal destinations have a structured locator or selective bridge, but neither a locator nor a bridge establishes complete individual rule facts or exceptions.'},'official_data_offline':audit['official_data_offline'],'navigation_roots':navigation,'authority_families':authority['families'],'themes':themes,'inventory':inventory,'closure':closure,'authority_domains':domains,'closure_summary':{'prior_source_checked_gap_count':10,'closed_selected_checks':10,'new_original_notes':11,'unresolved_related_or_external_checks':27,'interpretation':'All ten previously recorded source-checked local questions now have explicit scoped notes. Remaining 27 are uncertain, related-only or missing an official external dataset. Not a complete official fact census.'},'limitations':['The checklist counts named local review questions, not all official rule atoms or a percent of Bulgarian-language knowledge. A topic can contain multiple rules, exceptions, and productive lexical instances.','The ten v0.19 source-checked gaps are now explicitly addressed by scoped original notes; this closes a local review queue, not all official grammar. Publisher morphology counts, historical research and bundled descriptive data have different units.','Related and uncertain entries do not warrant corrections. The current reference cannot establish correctness from a match, source label, or absence.','No whole official dictionary, pronunciation archive, editorial body, official full rule inventory or unlicensed dataset is reconstructed. The actual complete authoritative fact denominator is unknown.']}
+ matrix={'schema_version':1,'edition':edition,'baseline_edition':'0.20.0' if corrected else '0.19.0','reviewed_date':checklist['reviewed_date'],'status':checklist['status'],'method':checklist['method'],'official_factual_completeness_measured':False,'official_total_fact_denominator':None,'automatic_edit_authorized':False,'normative_correctness_assessed':False,'requires_context_verification':True,'new_numbered_navigation_source_check':False,'input_sha256':digest,'status_definitions':STATES,'counts':{'original_notes':len(cards),'scoped_notes':sum(bool(x['scopes'])for x in inventory),'orientation_notes':sum(not x['scopes']for x in inventory),'descriptive_notes':authority['counts']['cards_marked_descriptive'],'topics':len(d['TOPICS.json']),'themes':len(themes),'review_checks':len(seen),'check_statuses':expected,'structured_source_occurrences':authority['counts']['structured_main_and_supporting_occurrences'],'distinct_structured_source_urls':authority['counts']['distinct_structured_urls']},'navigation_summary':{'source':audit['source'],'full_navigation_baseline_utc':audit['source_navigation_snapshot_checked_utc'],'last_targeted_numbered_check_utc':audit['checked_utc'],'last_targeted_numbered_check_edition':'0.17.0','last_independent_metadata_count_edition':'0.14.0','observed_navigation':m['navigation_nodes'],'structured_navigation':m['cited_cards_or_topics_ids'],'observed_content':m['content_nodes'],'structured_content':m['cited_content_ids'],'observed_terminal':m['leaf_nodes'],'structured_terminal':m['cited_leaf_ids'],'bridge_only_terminal':len(bridge_ids),'uncited_navigation':m['navigation_nodes']-m['cited_cards_or_topics_ids'],'uncited_nonterminal_navigation':sum(x['uncited_nonterminal_navigation']for x in navigation),'uncited_content':m['content_nodes']-m['cited_content_ids'],'uncited_navigation_only':sum(x['uncited_navigation_only']for x in navigation),'terminal_structured_or_bridge':m['cited_leaf_ids']+len(bridge_ids),'interpretation':'Dated publisher navigation observations and existing locally reviewed bridges. All observed terminal destinations have a structured locator or selective bridge, but neither a locator nor a bridge establishes complete individual rule facts or exceptions.'},'official_data_offline':audit['official_data_offline'],'navigation_roots':navigation,'authority_families':authority['families'],'themes':themes,'inventory':inventory,'closure':closure,'authority_domains':domains,'closure_summary':{'prior_source_checked_gap_count':10,'closed_selected_checks':10,'new_original_notes':11,'unresolved_related_or_external_checks':27,'interpretation':'All ten previously recorded source-checked local questions now have explicit scoped notes. Remaining 27 are uncertain, related-only or missing an official external dataset. Not a complete official fact census.'},'limitations':['The checklist counts named local review questions, not all official rule atoms or a percent of Bulgarian-language knowledge. A topic can contain multiple rules, exceptions, and productive lexical instances.','The ten v0.19 source-checked gaps are now explicitly addressed by scoped original notes; this closes a local review queue, not all official grammar. Publisher morphology counts, historical research and bundled descriptive data have different units.','Related and uncertain entries do not warrant corrections. The current reference cannot establish correctness from a match, source label, or absence.','No whole official dictionary, pronunciation archive, editorial body, official full rule inventory or unlicensed dataset is reconstructed. The actual complete authoritative fact denominator is unknown.']}
+ if corrected:
+  matrix['errata']=errata
+  matrix['correction_summary']={'prior_release':'0.21.0','prior_knowledge_edition':'0.20.0','in_place_corrections':len(errata),'new_original_notes':0,'new_check_closures':0,'historical_restore_archive':historical_archive,'source_precedence':'Official Ministry/БЕРОН codified rules precede consultation clarification and scholarly commentary. Conflicts are expressly identified, not normative support.','interpretation':'Two corrections retain the same 637 note IDs, 102 parent checks and ten historical closures. Not a new completeness measurement or authorization to edit text.'}
+ return matrix
 def validate_matrix(matrix,root=ROOT):
  if matrix!=make_matrix(root):raise ValueError('Fact-coverage matrix differs from the exact reviewed inputs')
  return matrix
@@ -95,7 +122,8 @@ def _load_matrix_cached():return validate_matrix(json.loads((ROOT/'references/FA
 def load_matrix():
  # Keep the prior cached behavior, but never let a warm feature-only process
  # bypass the exact release-scope pins if any inherited input changes.
- knowledge_edition(ROOT)
+ edition=knowledge_edition(ROOT)
+ if edition=='0.21.1':return validate_matrix(json.loads((ROOT/'references/FACT-COVERAGE.json').read_bytes()))
  return _load_matrix_cached()
 def _norm(x):return unicodedata.normalize('NFC',x).casefold().strip().rstrip('/')
 def lookup(query=''):
@@ -103,11 +131,13 @@ def lookup(query=''):
  try:query.encode('utf-8')
  except UnicodeError:raise ValueError('query contains invalid Unicode')
  x=load_matrix();q=_norm(query);themes=x['themes'];inventory=x['inventory'];checks=[c for t in themes for c in t['checks']]
- meta={k:v for k,v in x.items()if k not in ('themes','inventory','navigation_roots','authority_families','closure','authority_domains')}
+ meta={k:v for k,v in x.items()if k not in ('themes','inventory','navigation_roots','authority_families','closure','authority_domains','errata')}
  if not q or q=='themes':items=themes;kind='themes'
  elif q=='inventory':items=inventory;kind='inventory'
  elif q=='navigation':items=x['navigation_roots'];kind='navigation'
  elif q=='closure':items=x['closure'];kind='closure'
+ elif q=='errata' and 'errata' in x:items=x['errata'];kind='errata'
+ elif q.startswith('erratum:') and 'errata' in x:items=[];kind='exact_erratum'
  elif q=='authority':items=x['authority_domains'];kind='authority'
  elif q=='morphology':items=x['authority_domains'][:4];kind='morphology'
  elif q=='syntax':items=[z for z in x['authority_domains'] if z['id']=='syntax-and-valency'];kind='syntax'
@@ -120,4 +150,16 @@ def lookup(query=''):
  elif q.startswith('https://'):
   items=[c for c in checks if any(q==_norm(u)for u in c['local_note_source_urls']+c['additional_source_urls'])];items.extend(c for c in inventory if any(q==_norm(u)for u in [c['primary_url'],*c['supporting_urls']]));kind='exact_source'
  else:items=[t for t in themes if q in _norm(t['title_bg']) or any(q in _norm(c['question_bg'])for c in t['checks'])];kind='literal_theme_or_question'
+ # Only matching corrected IDs or exact reviewed source locators gain a separate
+ # correction-evidence record. Superseded conflict evidence is never a current locator.
+ if kind in ('exact_card','exact_source','exact_erratum'):
+  for r in x.get('errata',[]):
+   role=None
+   if kind=='exact_erratum' and q=='erratum:'+_norm(r['id']):role='exact_erratum'
+   elif kind=='exact_card' and q==_norm(r['id']):role='corrected_card'
+   elif kind=='exact_source':
+    if q==_norm(r.get('historical_conflict',{}).get('url','')):role='historical_conflict_not_support'
+    elif q==_norm(r['primary_official_source']):role='current_official_source'
+    elif any(q==_norm(u) for u in r['corrected_record'].get('supporting_urls',[])):role='current_supporting_source'
+   if role:items.append({'kind':'correction_evidence','id':'erratum:'+r['id'],'card_id':r['id'],'match_role':role,'source_role':role,'historical_conflict_is_normative_support':False,'correction':r})
  return {'query':query,'selection':kind,'results':items,'metadata_scope':'Finite local evidence/audit metadata; not proof of full rule coverage.',**meta}

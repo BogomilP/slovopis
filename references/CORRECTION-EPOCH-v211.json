@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "edition": "0.21.1",
+  "prior_release": "0.21.0",
+  "prior_release_commit": "8b4197e00fc37fa27fe3ebf5e5511e09a28465a3",
+  "prior_knowledge_edition": "0.20.0",
+  "reviewed_date": "2026-12-27",
+  "scope": "Two in-place source-verified corrections only. Official Ministry БЕРОН codified rules precede other sources; direct consultations clarify rather than override, scholarly advice is scoped and subordinate; source disagreements are explicit. No new normative card IDs or new numbered navigation metadata enumeration. No auto-edits.",
+  "prior_corpus_sha256": "c2657809d9dd0094ced11a956a252d87fb835506c7e9f4a2ef544d45e1d6f760",
+  "current_corpus_sha256": "21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8",
+  "original_record_count": 637,
+  "new_cards": 0,
+  "numbered_reference_id_delta": [],
+  "existing_numbered_source_ids": [
+    491,
+    540
+  ],
+  "replacements": [
+    {
+      "id": "gram-count-broken",
+      "index": 170,
+      "kind": "bounded_clarification",
+      "corrected_record": {
+        "id": "gram-count-broken",
+        "title": "Защо шест от коридорите, а не бройната форма?",
+        "en": "Count construction interrupted by preposition or predicate",
+        "group": "Бройна форма",
+        "body": "Т. 19.2.3.2–3 от БЕРОН различава съгласувано определение, което запазва бройната форма, от предлог или глагол, които прекъсват пряката връзка между числителното и броеното съществително. Ако самото броено множество е отделна предложна група (например шест от коридорите), нужна е обикновената форма за мн.ч. И. Кунева (2019) уточнява вложения случай: предлогът вътре в разширено определение не прекъсва непременно количествената група. Установи синтактичната връзка, а не само наличие на дума между числителното и съществителното. Това не решава всички дробни количества или лексикални изключения.",
+        "example": "Преброих шест коридора. Шест от коридорите са проходими. Шест са коридорите, които ще ремонтираме. Петте изработени от майстора шкафа са монтирани. / Пет от шкафовете са монтирани.",
+        "tags": "предлог глагол между числително брой думи six of the count form broken phrase",
+        "url": "https://beron.mon.bg/rechnik/491",
+        "authority": "Original guidance based on official Ministry/БЕРОН §19.2.3.2–3; the nested modifier distinction is explicitly clarified in linked IBE scholarly language-culture article (2019, p. 170), not an independent replacement of the codified rule.",
+        "supporting_urls": [
+          "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2"
+        ]
+      },
+      "primary_official_source": "https://beron.mon.bg/rechnik/491",
+      "official_rule": "§19.2.3.2–3",
+      "supporting_scholarly_source": {
+        "url": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+        "author": "Илияна Кунева / Iliyana Kuneva",
+        "doi": "10.7546/BL.LXVI.19.04.11",
+        "printed_page": 170,
+        "scope": "Preposition inside expanded agreeing modifier does not itself break direct quantity relation; distinction from independent от group."
+      },
+      "why": "Prior conditional direct-relation guidance could be misread as any intervening preposition. Add specific nested-modifier clarification and original contrast, not an unrestricted new decimal count rule.",
+      "prior_record_sha256": "ed8aefaecfcbff2461ac4f37ab7038a4e5397f67485f79767f352f6148a138ce",
+      "historical_record_archive": "references/HISTORICAL-RESTORE-v211.json.gz"
+    },
+    {
+      "id": "gram-v110-reflexive-short-speaker",
+      "index": 501,
+      "kind": "material_erratum",
+      "corrected_record": {
+        "id": "gram-v110-reflexive-short-speaker",
+        "title": "Моята или своята книга, но книгата ми или си?",
+        "en": "Short reflexive possessive for speaker and addressee",
+        "group": "Граматика / Местоимения",
+        "body": "Когато притежанието е на подлога, т. 21.2 от БЕРОН изисква свой или си, ако подлогът не е говорещият или слушащият. При притежание на самия подлог в първо и второ лице, ед. и мн. ч., пряката справка на ИБЕ уточнява, че са допустими както кратките обикновени притежателни форми ми, ти, ни, ви, така и си; при пълните форми също има избор. По-ограничителният съвет в публикация от 2017 г. не отменя тази граница и прякото уточнение от 2018 г. Не подменяй форма, която назовава друг притежател; при сложна конструкция установи действителния подлог и притежателя.",
+        "example": "Аз прибрах ключовете ми / си. Ти прибра ключовете ти / си. Той прибра ключовете си (своите); Той прибра ключовете му (на друг мъж, ако контекстът го установява).",
+        "tags": "свой мой твой си ми ти притежание говорещ слушател първо второ лице кратко местоимение reflexive possessive first second person",
+        "url": "https://beron.mon.bg/rechnik/540",
+        "authority": "Original independently phrased editorial guidance: normative scope from the cited official Ministry/БЕРОН rule, explicit short-form alternatives from the 2018 IBE consultation. Earlier 2017 explainer conflicts on this precise issue; see correction ledger. No automatic judgment.",
+        "supporting_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926"
+        ]
+      },
+      "primary_official_source": "https://beron.mon.bg/rechnik/540",
+      "official_rule": "§21.2",
+      "supporting_consultation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
+        "published_date": "2018-05-01",
+        "scope": "Explicit alternatives in 1st/2nd person singular and plural; cites OPR 2012 §21.2."
+      },
+      "historical_conflict": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/toy-se-obadi-na-zhena-mu/",
+        "published_date": "2017-09-27",
+        "scope": "The former source explicitly treats only си as literary for first/second-person self-possession in an object. This conflicts with the direct codified scope and later explicit consultation. It is not normative support for the corrected statement."
+      },
+      "why": "Existing card incorrectly stated exclusive си for first/second-person short forms. Preserve exact historical versions, distinguish the source conflict, and avoid automatic replacement.",
+      "prior_record_sha256": "9db99a4c714267a489200a53be75f0602d42c39a8bd91c43b683e7c81dee5f5b",
+      "historical_record_archive": "references/HISTORICAL-RESTORE-v211.json.gz"
+    }
+  ],
+  "pre_output_independent_review": "Both exact corrected records checked against Ministry/BЕРОН direct rules, explicit consultation, and scoped scholarly supporting source; own-possession and nested-modifier caveat tightened; distinct original examples. No rankings observed.",
+  "historical_restore_archive": {
+    "path": "references/HISTORICAL-RESTORE-v211.json.gz",
+    "sha256": "6f56a1f2c801a5619689f47fa38102753513d89b139e481c96b33b61790610d1",
+    "normative_current_guidance": false,
+    "ordinary_lookup_returns_old_bodies": false
+  },
+  "separate_safety_scope": "Source-reviewed factual safety repair; original preservation, not broad retrieval improvement. Historical conflicting guidance is opt-in archival provenance only. Default correction routes return current corrected text and source conflict metadata, never old body."
+}

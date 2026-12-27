@@ -2,7 +2,7 @@
 from pathlib import Path
 import hashlib,json,shutil,sys,tempfile,unittest
 ROOT=Path(__file__).resolve().parents[1];R=ROOT/'references';sys.path.insert(0,str(ROOT/'scripts'))
-from beron_coverage import load_audit,reference_ids
+from beron_coverage import load_audit,reference_ids,restore_v211_previous_cards
 OLD='48f9c5fc0e21198070b064edd23618147f8684bb58a9607c922c08d7a4f22c10'
 PREFIX='4e9b7bfef2aa06ed0d6841d9a7095c5055e49c123eb3d07239eb4e682b16a807'
 CURRENT='c2657809d9dd0094ced11a956a252d87fb835506c7e9f4a2ef544d45e1d6f760'
@@ -14,9 +14,11 @@ class V200Audit(unittest.TestCase):
  def clone(self,d):
   b=Path(d);rr=b/'references';rr.mkdir();(b/'VERSION').write_text('0.20.0\n',encoding='ascii')
   for p in [*R.glob('BERON-*.json'),R/'editorial-cards.json',R/'TOPICS.json',R/'CORRECTION-EPOCH-v170.json',R/'CURATED-CASE-APPEND-v180.json',R/LEDGER]:shutil.copyfile(p,rr/p.name)
+  (rr/'editorial-cards.json').write_bytes(canon(restore_v211_previous_cards(load(R/'editorial-cards.json'),R)));shutil.copyfile(rr/'BERON-COVERAGE-v200.json',rr/'BERON-COVERAGE.json')
   return b
  def test_exact_append_and_inherited_claim(self):
-  r=load_audit();old=load(R/'BERON-COVERAGE-v190.json');cards=load(R/'editorial-cards.json');ledger=load(R/LEDGER)
+  with tempfile.TemporaryDirectory()as d:r=load_audit(self.clone(d))
+  old=load(R/'BERON-COVERAGE-v190.json');cards=restore_v211_previous_cards(load(R/'editorial-cards.json'),R);ledger=load(R/LEDGER)
   self.assertEqual(len(cards),637);self.assertEqual(len({c['id']for c in cards}),637);self.assertEqual(sha(canon(cards[:626])),PREFIX);self.assertEqual(sha(canon(cards)),CURRENT);self.assertEqual(sha((R/'BERON-COVERAGE-v190.json').read_bytes()),OLD);self.assertEqual(sha((R/LEDGER).read_bytes()),LEDGER_SHA)
   self.assertEqual(ledger['appended_card_ids'],[c['id']for c in cards[626:]]);self.assertEqual(len(ledger['closed_selected_checks']),10);self.assertFalse(reference_ids(cards[626:]));self.assertEqual(r['edition'],'0.20.0');self.assertEqual(r['metrics'],old['metrics']);self.assertEqual(r['checked_utc'],old['checked_utc']);self.assertEqual(r['separate_source_crosswalk'],old['separate_source_crosswalk']);d=r['incremental_delta'];self.assertTrue(d['ledger_gap_append_unchanged']);self.assertEqual(d['appended_case_count'],11);self.assertEqual(d['closed_selected_checks'],10);self.assertEqual(d['previous_audit_sha256'],OLD);self.assertEqual(d['previous_source_check_edition'],'0.17.0');self.assertTrue(r['navigation_snapshot_validation']['no_fresh_source_check'])
  def test_rehashed_tampering_and_false_claims_fail(self):

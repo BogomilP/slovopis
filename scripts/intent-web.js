@@ -30,6 +30,7 @@ r.sort((a,b)=>b.score-a.score||(a.id<b.id?-1:1));const domain=raw.some(t=>(d.dom
 function iSourceFamily(url){
  if(typeof url!=='string'||!url||/[\x00-\x20\x7f\\]/.test(url))return 'unclassified';
  if(url==='https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf')return 'bipm_si_quantity_standard';
+ if(url==='https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2')return 'ibe_bulgarian_language_journal_research';
  const m=/^https:\/\/(beron\.mon\.bg|ibl\.bas\.bg|dv\.parliament\.bg)(\/[^?#]*)?(?:\?[^#]*)?(?:#[^\n]*)?$/.exec(url);
  if(!m)return 'unclassified';
  const host=m[1],path=m[2]||'/';

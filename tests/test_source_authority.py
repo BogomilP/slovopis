@@ -13,6 +13,9 @@ from intent import assess_query,ask
 from test_mcp import Client
 
 CASES=[
+ ('https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2','ibe_bulgarian_language_journal_research'),
+ ('https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=3','unclassified'),
+ ('https://www.balgarskiezik.eu/','unclassified'),
  ('https://beron.mon.bg/rechnik/3080','beron_codified_reference'),
  ('https://beron.mon.bg/rechnik/549/','beron_codified_reference'),
  ('https://beron.mon.bg/rechnik/0','beron_preface'),

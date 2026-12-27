@@ -229,7 +229,9 @@ class TestBeronCoverage(unittest.TestCase):
         bridge={x['source_id'] for x in cjson['rows'] if x['status']!='new_note'}
         self.assertEqual(bridge,{93,479,549,982,996,1017,1126,1137,1549,1574,1619,1623,1635,2398,2404,2647,2823,2830,2846,2957});self.assertFalse(bridge&(reference_ids(cards)|reference_ids(topics)))
         self.assertEqual({x['source_id'] for x in cjson['rows'] if x['status']=='new_note'},{1122,1133,1729})
-        self.assertEqual(r['cards_with_direct_beron_main_url'],383)
+        self.assertEqual(r['cards_with_direct_beron_main_url'],384)
+        archived=json.loads((ROOT/'references/BERON-COVERAGE-v200.json').read_bytes())
+        self.assertEqual(archived['cards_with_direct_beron_main_url'],383)
 
     def test_crosswalk_tamper_rejected_even_if_immediate_hash_updated(self):
         for corruption in ('false-inclusion','false-count','no-check','denominator','bridge-now-structured','source-date','invalid-card'):

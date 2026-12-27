@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.21.0
+# Versioned agent integration • v0.21.1
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -218,7 +218,7 @@ The established 23 methods, stdio transport, pagination and caller scope/advisor
 
 The `FACT-CLOSURE-v200.json` ledger and prior exact corpus/checklist hashes prevent silent retrospective closure and preserve each previous check. Do not equate morphology paradigms, word forms, types, official rule facts and a syntax inventory. Never authorize editing from metadata. [Authority scope and rights](MORPHOSYNTAX-AUTHORITY.md).
 
-### 0.21.0 — explicit historical verb grid (feature-only)
+### 0.21.0 — unpublished explicit historical verb grid (prior evidence)
 
 All previously discoverable read-only methods retain their contracts; the 24th is `bg_verb_pattern`. Call with explicitly analyzed features, for example:
 
@@ -229,3 +229,8 @@ All previously discoverable read-only methods retain their contracts; the 24th i
 The same names are CLI options: `python -B scripts/bgref.py verb-pattern --present е --aorist о --imperfect е --aspect imperfective --transitivity transitive`. Each field is optional. Present values е/и/а, aorist а/о/и/Ø, imperfect а/е, aspect imperfective/perfective and transitivity transitive/intransitive refer to the caller's prior analysis of the historical representative slots and intended lexical sense. Omit or mark unknown values to inspect partial combinations; explicitly ambiguous, graphic я or aorist е produce clarification, not silent normalization. Ø means actual zero. Results distinguish exact macrotype reference, partial candidates, no table match and clarification. The response requires context verification, explicitly sets normative correctness/edit authority/official type assignment/surface analysis to false, and does not infer a lemma, membership of the reported 282 types or generate word forms. Use the same offline human view [VERB-PATTERNS.html](../VERB-PATTERNS.html).
 
 The current rule/fact corpus remains the exact v0.20 corpus: 637 notes, 31 pointers; 102 selected checks (75 explicit, 27 unresolved) and ten cumulative local closures, with the v0.20 numbered citation audit unchanged. All established 23 tool contracts and retrieval rankings stay unchanged. The verified matching v0.20 optional E5 vectors are compatible as-is; the historical grid/fact metadata are excluded from encoder input. Do not treat the feature query as an automatic analysis or correction. Adopt side-by-side, not during active editing.
+
+
+### 0.21.1 — two corrected records, same 24 read-only tools
+
+The separately licensed verb-pattern grid and API retain their explicit-feature-only contract. The exact current corrected records are `gram-v110-reflexive-short-speaker` (Ministry/БЕРОН /540 §21.2 and direct IBE /926, first/second-person ordinary and reflexive short self-possessive alternatives) and `gram-count-broken` (Ministry/БЕРОН /491 §§19.2.3.2–3 and Kuneva 2019 p. 170, embedded modifier vs separate partitive group). Official Ministry codified rules take priority; consultations clarify contextual conditions, scholarly evidence is limited and source conflicts are disclosed. Query `bg_fact_coverage {"query":"errata"}`, or CLI `fact-coverage errata`, for exact historical/current records and conflict provenance; no parent closure is added. The 637-note/31-pointer corpus, 102 selected checks and 27 unresolved remain numerically unchanged. Do not automatically rewrite a user's forms based on prior results or the errata. The v0.20 optional vector pack is incompatible with the corrected canonical; use new matching regenerated vectors from the same immutable model or dependency-free modes. Prior unpublished feature-only parity is historical, not corrected-corpus evaluation.

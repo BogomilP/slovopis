@@ -1,4 +1,4 @@
-# Optional local multilingual semantic pack — 0.21.0
+# Optional local multilingual semantic pack — 0.21.1
 
 The default retrieval engine remains fully offline and dependency-free. The optional encoder is not a universal proof of Bulgarian correctness; it is a candidate-ranking aid for a local Python 3.10+ process. No model or wheel is committed to this source repository, no online inference or API is used, and the optional setup never runs automatically as part of a query.
 
@@ -266,7 +266,7 @@ Real offline upgrade tested: all nine old-pack hashes and all nine new-pack hash
 
 The complete three-file canonical E5 corpus and immutable model files are byte-identical to v0.18. The existing verified v0.18 pack (657 documents, 1314 passage views; vector SHA-256 `4838be39bf96b8f00f74aa39d5716a22f27b36e5e8665f20c984cc997c8e6427`) is directly compatible, without vector rebuild or extra transfer. Exact legacy fused parity verified on 551 previous fixture rows and 27 replay queries. The new fact-review tool never invokes the encoder. No alternate fusion promoted. Windows hardware latency unverified.
 
-## v0.20.0 vector-only update (also current for v0.21)
+## v0.20.0 vector-only update (historical; matched unpublished v0.21.0)
 
 Reuse the same pinned MIT E5 AVX2 model/tokenizer. Version 0.20.0 encodes 668 documents (637 notes +31 pointers) into 1336 views. Vector file: 2,052,224 bytes, SHA-256 `491b40028d6d52d8b0a9237fb12c346c304535a9368552e9626c0ffd8a217f22`. Separate `Slovopis-v0.20.0-E5-vector-update.zip`: 1,894,549 bytes SHA-256 `bdee2f06ef13bab3af486c82432e9bdd0a304df02ec8497773fd4b9c4b45adc6`.
 
@@ -276,6 +276,18 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v190-or-v180
 
 Actual offline side-by-side upgrade passed all nine old-pack and nine newly copied-model/vector file checks; no new model download. Frozen ten independent new fact prompts: classic top1/3/5 8/9/9, fielded 9/9/9, optional E5 8/10/10; union top5 10/10. Each raw mode rejected only two of four unrelated, none of four ambiguous. The previous pack remains intact for rollback; use the matching pack with v0.20 or the exact corpus-identical v0.21. Optional model is not a universal improvement, not a checker or default requirement. Windows hardware execution remains unverified.
 
-## v0.21.0 feature-only release: reuse the v0.20 pack
+## v0.21.0 unpublished feature-only snapshot (historical compatibility)
 
 The feature-only release preserves the same exact canonical 637 notes, 31 pointers and aliases: 668 documents and 1,336 passage views. Reuse an independently verified v0.20 pack with the same pinned MIT E5 model/tokenizer and vector SHA-256 `491b40028d6d52d8b0a9237fb12c346c304535a9368552e9626c0ffd8a217f22`. No new encoding, model download or vector update is necessary. A mismatched earlier pack still fails closed, not silently regenerates. The new historical verb-pattern tool and finite review are independent deterministic reference lookups, excluded from passage indexing; neither invokes the optional encoder. No new retrieval accuracy claim is made. Preserve side-by-side deployment and existing validated rollback.
+
+
+## v0.21.1 corrected canonical: regenerate vectors
+
+Two original cards changed in place; 637 total notes and 31 pointers still yield 668 documents and 1,336 passage views. The corrected canonical SHA-256 is `21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8`. Despite unchanged document count, old v0.20/v0.21.0 vectors are not compatible. Reuse the same independently verified immutable MIT model/tokenizer in a new directory, regenerate a matching version-bound vector index with `tools/build_semantic_pack.py --pack /absolute/local/v211-semantic-pack`, and keep the prior working pack intact. Runtime never silently regenerates or downloads; absent/mismatched pack falls back. No optional model is needed for either the historical verb selector or finite evidence/errata lookups; neither is encoded into passages. No corrected-corpus ranking or new vector metrics are asserted here before independently sealed validation.
+
+**v0.21.1 factual safety vector update:** 668 documents / 1,336 passage views. Exact vector file 2,052,224 bytes, SHA-256 `4b02b03fe4f934f7f64a1b02c907f5c609aade17895fc5012d38d7b9df9d8dd3`. The separate `Slovopis-v0.21.1-E5-vector-update.zip` is 1,894,596 bytes, SHA-256 `4d2ed3bebff1365f580ce3bca379d503871abec565fd07615810db45cc166658`. Actual offline updater verified all nine unchanged prior model-pack files and all nine exact new files against the independently rebuilt current pack. No model download. Keep the prior directory intact.
+
+```bash
+python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v200-pack" --vector-update "/absolute/local/Slovopis-v0.21.1-E5-vector-update.zip" --to-pack "/absolute/local/v211-pack" --sha256 4d2ed3bebff1365f580ce3bca379d503871abec565fd07615810db45cc166658
+```
+The earlier broad contrary-context visibility test failed at 4/8 union; this separate factual-safety correction is not a ranking improvement. [Current safety validation](VALIDATION-v211-SAFETY.json) records exact historical regression and direct context checks.

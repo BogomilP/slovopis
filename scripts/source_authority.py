@@ -17,6 +17,9 @@ def source_family(url):
     # Only the reviewed technical standard, not a general trusted hostname.
     if url=='https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf':
         return 'bipm_si_quantity_standard'
+    # Reviewed exact published scholarly locator; not a generally trusted host.
+    if url=='https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2':
+        return 'ibe_bulgarian_language_journal_research'
     m=_LOCATOR.fullmatch(url)
     if not m:return 'unclassified'
     host,path=m.group(1),m.group(2) or '/'

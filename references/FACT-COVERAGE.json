@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "edition": "0.20.0",
-  "baseline_edition": "0.19.0",
+  "edition": "0.21.1",
+  "baseline_edition": "0.20.0",
   "reviewed_date": "2026-12-27",
   "status": "Same finite 102 named local questions, with ten prior source-checked gaps independently addressed by eleven new original notes. Not all official rules.",
   "method": "Retains all 102 check IDs and 92 other check records byte-equivalent in canonical form; ten source-checked gap states become explicit scoped notes only after blind factual authoring, independent exact-source/overlap review, and accepted scope clarifications. Source URLs are exact locators; no whole official resource or correctness verdict.",
@@ -12,16 +12,20 @@
   "requires_context_verification": true,
   "new_numbered_navigation_source_check": false,
   "input_sha256": {
-    "editorial-cards.json": "c2657809d9dd0094ced11a956a252d87fb835506c7e9f4a2ef544d45e1d6f760",
+    "editorial-cards.json": "21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8",
     "TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
-    "LANGUAGE-COVERAGE.json": "c53ad62f1e084a3dbfeed0b6639d59f92f837de3394ce3a4c2c0b486f1307183",
-    "AUTHORITY-SOURCES.json": "8de7532b0e218d40f069d5b8bacd5a1e6baa2854c8eb43fbb7866191c9078770",
-    "BERON-COVERAGE.json": "4e6d8231387d9de790358dc71d885d6c444d3363f6ab70e5c632f5576b2caa3f",
+    "LANGUAGE-COVERAGE.json": "4ac48e21085488b0be685163d7b05c4a8e3f4c9dab3b0fcaa2a47bc95e2cf409",
+    "AUTHORITY-SOURCES.json": "b565c9efc0cad2244899b5390cec36b8982c5e070009936cb2eb13e43aeaeba7",
+    "BERON-COVERAGE.json": "242fdbadcdbc60b0662e014d7ac8716ee0787e67289681ae7e2fae232e7be644",
     "BERON-SOURCE-CROSSWALK.json": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
     "FACT-REVIEW-CHECKS.json": "62fe9cf4ae82093919496d81431e47fc046283535b28306d8c1bbb4ea1d7b8df",
     "FACT-CLOSURE-v200.json": "0a2bd38f21428814963f3887daff40b68422942ed6d169c5e3a517c10a47e8f4",
     "MORPHOSYNTAX-AUTHORITY-AUDIT.json": "577396212e96e23169c91680f3edbca5285c0480fdac41a499cf481627697d5d",
-    "V200-EDITORIAL-REVIEW.json": "ca58ad6d1400b45a1d19096e42f01ffe076f3deb51fe6f76c148429428d566a6"
+    "V200-EDITORIAL-REVIEW.json": "ca58ad6d1400b45a1d19096e42f01ffe076f3deb51fe6f76c148429428d566a6",
+    "CORRECTION-EPOCH-v211.json": "25664af6d3227f644461b9b262b5329dbebc20845cbbf18b2d7c325587eb568d",
+    "FACT-COVERAGE-v200.json": "e293acb534ce8ba1538375e2706604b6f3aeb4007a73d5fb84541aa677583deb",
+    "FACT-REVIEW-CHECKS-v200.json": "62fe9cf4ae82093919496d81431e47fc046283535b28306d8c1bbb4ea1d7b8df",
+    "HISTORICAL-RESTORE-v211.json.gz": "6f56a1f2c801a5619689f47fa38102753513d89b139e481c96b33b61790610d1"
   },
   "status_definitions": {
     "explicit_selected_fact": "A local original note explicitly addresses this selected scoped distinction; not every exception.",
@@ -45,8 +49,8 @@
       "uncertain": 19,
       "external_dataset_missing": 3
     },
-    "structured_source_occurrences": 839,
-    "distinct_structured_source_urls": 584
+    "structured_source_occurrences": 841,
+    "distinct_structured_source_urls": 585
   },
   "navigation_summary": {
     "source": "https://beron.mon.bg/rechnik/0",
@@ -324,8 +328,8 @@
       "label_bg": "БЕРОН — кодифицирана справка",
       "primary_landing_url": "https://beron.mon.bg/rechnik/0",
       "evidential_role": "Consult the exact codified spelling/punctuation page and its conditions; a local pointer is not the official source text or applicability determination.",
-      "main_card_urls": 382,
-      "structured_citation_occurrences": 471,
+      "main_card_urls": 383,
+      "structured_citation_occurrences": 472,
       "distinct_structured_urls": 263
     },
     "beron_preface": {
@@ -357,16 +361,16 @@
       "primary_landing_url": "https://ibl.bas.bg/ezikovispravki/",
       "evidential_role": "Specialist case consultation: compare the particular context and current codified rule; not every response generalizes to all contexts.",
       "main_card_urls": 142,
-      "structured_citation_occurrences": 228,
-      "distinct_structured_urls": 202
+      "structured_citation_occurrences": 229,
+      "distinct_structured_urls": 203
     },
     "ibe_explainer": {
       "label_bg": "ИБЕ–БАН — Написаното остава. Пиши правилно!",
       "primary_landing_url": "https://ibl.bas.bg/pishi_pravilno/",
       "evidential_role": "Specialist explanatory article: practical context and distinctions; separate from formal rulebook text.",
-      "main_card_urls": 94,
-      "structured_citation_occurrences": 105,
-      "distinct_structured_urls": 90
+      "main_card_urls": 93,
+      "structured_citation_occurrences": 104,
+      "distinct_structured_urls": 89
     },
     "ibe_lexical_reference": {
       "label_bg": "ИБЕ–БАН — Речник на българския език",
@@ -396,6 +400,14 @@
       "label_bg": "BIPM — Международна система единици (SI)",
       "primary_landing_url": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf",
       "evidential_role": "Exact SI Brochure 9th edition, v4.01 June 2026 §5.4.7: technical quantity notation only, not Bulgarian normative orthography or an instruction to rewrite ordinary prose. CC BY 4.0; only independently summarized factual condition is retained.",
+      "main_card_urls": 0,
+      "structured_citation_occurrences": 1,
+      "distinct_structured_urls": 1
+    },
+    "ibe_bulgarian_language_journal_research": {
+      "label_bg": "Български език — конкретна научна справка на ИБЕ–БАН",
+      "primary_landing_url": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+      "evidential_role": "Exact reviewed Kuneva (2019), p.170; scholarly clarification of nested agreeing modifier, subordinate to Ministry БЕРОН codified §§19.2.3.2–3. No host-wide trust or separate normative verdict.",
       "main_card_urls": 0,
       "structured_citation_occurrences": 1,
       "distinct_structured_urls": 1
@@ -2007,7 +2019,7 @@
             "https://beron.mon.bg/rechnik/540",
             "https://ibl.bas.bg/ezikovispravki/vaprosi/mestoimeniya-1/2676",
             "https://ibl.bas.bg/ezikovispravki/vaprosi/mestoimeniya-1",
-            "https://ibl.bas.bg/pishi_pravilno/toy-se-obadi-na-zhena-mu/"
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926"
           ],
           "depth_notice": "A local original note explicitly addresses this selected scoped distinction; not every exception."
         },
@@ -5642,7 +5654,9 @@
       ],
       "source_family": "beron_codified_reference",
       "primary_url": "https://beron.mon.bg/rechnik/491",
-      "supporting_urls": [],
+      "supporting_urls": [
+        "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2"
+      ],
       "descriptive_scope": false,
       "numbered_beron_reference_ids": [
         491
@@ -10931,11 +10945,15 @@
       "scopes": [
         "grammar"
       ],
-      "source_family": "ibe_explainer",
-      "primary_url": "https://ibl.bas.bg/pishi_pravilno/toy-se-obadi-na-zhena-mu/",
-      "supporting_urls": [],
+      "source_family": "beron_codified_reference",
+      "primary_url": "https://beron.mon.bg/rechnik/540",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926"
+      ],
       "descriptive_scope": false,
-      "numbered_beron_reference_ids": [],
+      "numbered_beron_reference_ids": [
+        540
+      ],
       "evidence_depth": "independent_note_not_full_source"
     },
     {
@@ -13639,5 +13657,87 @@
     "The ten v0.19 source-checked gaps are now explicitly addressed by scoped original notes; this closes a local review queue, not all official grammar. Publisher morphology counts, historical research and bundled descriptive data have different units.",
     "Related and uncertain entries do not warrant corrections. The current reference cannot establish correctness from a match, source label, or absence.",
     "No whole official dictionary, pronunciation archive, editorial body, official full rule inventory or unlicensed dataset is reconstructed. The actual complete authoritative fact denominator is unknown."
-  ]
+  ],
+  "errata": [
+    {
+      "id": "gram-count-broken",
+      "index": 170,
+      "kind": "bounded_clarification",
+      "corrected_record": {
+        "id": "gram-count-broken",
+        "title": "Защо шест от коридорите, а не бройната форма?",
+        "en": "Count construction interrupted by preposition or predicate",
+        "group": "Бройна форма",
+        "body": "Т. 19.2.3.2–3 от БЕРОН различава съгласувано определение, което запазва бройната форма, от предлог или глагол, които прекъсват пряката връзка между числителното и броеното съществително. Ако самото броено множество е отделна предложна група (например шест от коридорите), нужна е обикновената форма за мн.ч. И. Кунева (2019) уточнява вложения случай: предлогът вътре в разширено определение не прекъсва непременно количествената група. Установи синтактичната връзка, а не само наличие на дума между числителното и съществителното. Това не решава всички дробни количества или лексикални изключения.",
+        "example": "Преброих шест коридора. Шест от коридорите са проходими. Шест са коридорите, които ще ремонтираме. Петте изработени от майстора шкафа са монтирани. / Пет от шкафовете са монтирани.",
+        "tags": "предлог глагол между числително брой думи six of the count form broken phrase",
+        "url": "https://beron.mon.bg/rechnik/491",
+        "authority": "Original guidance based on official Ministry/БЕРОН §19.2.3.2–3; the nested modifier distinction is explicitly clarified in linked IBE scholarly language-culture article (2019, p. 170), not an independent replacement of the codified rule.",
+        "supporting_urls": [
+          "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2"
+        ]
+      },
+      "primary_official_source": "https://beron.mon.bg/rechnik/491",
+      "official_rule": "§19.2.3.2–3",
+      "supporting_scholarly_source": {
+        "url": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+        "author": "Илияна Кунева / Iliyana Kuneva",
+        "doi": "10.7546/BL.LXVI.19.04.11",
+        "printed_page": 170,
+        "scope": "Preposition inside expanded agreeing modifier does not itself break direct quantity relation; distinction from independent от group."
+      },
+      "why": "Prior conditional direct-relation guidance could be misread as any intervening preposition. Add specific nested-modifier clarification and original contrast, not an unrestricted new decimal count rule.",
+      "prior_record_sha256": "ed8aefaecfcbff2461ac4f37ab7038a4e5397f67485f79767f352f6148a138ce",
+      "historical_record_archive": "references/HISTORICAL-RESTORE-v211.json.gz"
+    },
+    {
+      "id": "gram-v110-reflexive-short-speaker",
+      "index": 501,
+      "kind": "material_erratum",
+      "corrected_record": {
+        "id": "gram-v110-reflexive-short-speaker",
+        "title": "Моята или своята книга, но книгата ми или си?",
+        "en": "Short reflexive possessive for speaker and addressee",
+        "group": "Граматика / Местоимения",
+        "body": "Когато притежанието е на подлога, т. 21.2 от БЕРОН изисква свой или си, ако подлогът не е говорещият или слушащият. При притежание на самия подлог в първо и второ лице, ед. и мн. ч., пряката справка на ИБЕ уточнява, че са допустими както кратките обикновени притежателни форми ми, ти, ни, ви, така и си; при пълните форми също има избор. По-ограничителният съвет в публикация от 2017 г. не отменя тази граница и прякото уточнение от 2018 г. Не подменяй форма, която назовава друг притежател; при сложна конструкция установи действителния подлог и притежателя.",
+        "example": "Аз прибрах ключовете ми / си. Ти прибра ключовете ти / си. Той прибра ключовете си (своите); Той прибра ключовете му (на друг мъж, ако контекстът го установява).",
+        "tags": "свой мой твой си ми ти притежание говорещ слушател първо второ лице кратко местоимение reflexive possessive first second person",
+        "url": "https://beron.mon.bg/rechnik/540",
+        "authority": "Original independently phrased editorial guidance: normative scope from the cited official Ministry/БЕРОН rule, explicit short-form alternatives from the 2018 IBE consultation. Earlier 2017 explainer conflicts on this precise issue; see correction ledger. No automatic judgment.",
+        "supporting_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926"
+        ]
+      },
+      "primary_official_source": "https://beron.mon.bg/rechnik/540",
+      "official_rule": "§21.2",
+      "supporting_consultation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
+        "published_date": "2018-05-01",
+        "scope": "Explicit alternatives in 1st/2nd person singular and plural; cites OPR 2012 §21.2."
+      },
+      "historical_conflict": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/toy-se-obadi-na-zhena-mu/",
+        "published_date": "2017-09-27",
+        "scope": "The former source explicitly treats only си as literary for first/second-person self-possession in an object. This conflicts with the direct codified scope and later explicit consultation. It is not normative support for the corrected statement."
+      },
+      "why": "Existing card incorrectly stated exclusive си for first/second-person short forms. Preserve exact historical versions, distinguish the source conflict, and avoid automatic replacement.",
+      "prior_record_sha256": "9db99a4c714267a489200a53be75f0602d42c39a8bd91c43b683e7c81dee5f5b",
+      "historical_record_archive": "references/HISTORICAL-RESTORE-v211.json.gz"
+    }
+  ],
+  "correction_summary": {
+    "prior_release": "0.21.0",
+    "prior_knowledge_edition": "0.20.0",
+    "in_place_corrections": 2,
+    "new_original_notes": 0,
+    "new_check_closures": 0,
+    "historical_restore_archive": {
+      "path": "references/HISTORICAL-RESTORE-v211.json.gz",
+      "sha256": "6f56a1f2c801a5619689f47fa38102753513d89b139e481c96b33b61790610d1",
+      "normative_current_guidance": false,
+      "ordinary_lookup_returns_old_bodies": false
+    },
+    "source_precedence": "Official Ministry/БЕРОН codified rules precede consultation clarification and scholarly commentary. Conflicts are expressly identified, not normative support.",
+    "interpretation": "Two corrections retain the same 637 note IDs, 102 parent checks and ten historical closures. Not a new completeness measurement or authorization to edit text."
+  }
 }

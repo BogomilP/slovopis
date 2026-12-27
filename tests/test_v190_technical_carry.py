@@ -1,5 +1,6 @@
 """Exact unchanged v0.18 corpus and audit lineage, including adversarial metadata tampering."""
 from pathlib import Path
+from historical_corpus import historical_v200
 import hashlib,json,shutil,sys,tempfile,unittest
 ROOT=Path(__file__).resolve().parents[1];R=ROOT/'references';sys.path.insert(0,str(ROOT/'scripts'));sys.path.insert(0,str(ROOT/'tools'))
 from beron_coverage import load_audit
@@ -11,7 +12,7 @@ class TechnicalCarry(unittest.TestCase):
  def clone(self,d):
   b=Path(d);rr=b/'references';rr.mkdir();shutil.copyfile(ROOT/'VERSION',b/'VERSION')
   for p in [*R.glob('BERON-*.json'),R/'editorial-cards.json',R/'TOPICS.json',R/'CORRECTION-EPOCH-v170.json',R/'CURATED-CASE-APPEND-v180.json']:shutil.copyfile(p,rr/p.name)
-  (rr/'editorial-cards.json').write_bytes(canon(json.loads((rr/'editorial-cards.json').read_bytes())[:626]));(b/'VERSION').write_text('0.19.0\n',encoding='ascii');shutil.copyfile(rr/'BERON-COVERAGE-v190.json',rr/'BERON-COVERAGE.json')
+  (rr/'editorial-cards.json').write_bytes(canon(historical_v200()[:626]));(b/'VERSION').write_text('0.19.0\n',encoding='ascii');shutil.copyfile(rr/'BERON-COVERAGE-v190.json',rr/'BERON-COVERAGE.json')
   return b
  def test_exact_prior_archive_and_current_no_fresh_claim(self):
   with tempfile.TemporaryDirectory() as d:r=load_audit(self.clone(d))

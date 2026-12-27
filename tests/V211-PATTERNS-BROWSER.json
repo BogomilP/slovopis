@@ -1,0 +1,504 @@
+{
+  "edition": "0.21.1",
+  "tested_sha256": {
+    "VERB-PATTERNS.html": "9ba37d3c37e9a6de7e54990ee2c48274317fc1a7280e776c38faf187722ccc6a",
+    "references/VERB-THEMATIC-CLASSES-2024.json": "f0343ba299794ca269708455310f362f71df25b1f564bdef67a55f4229e424d3",
+    "scripts/verb_pattern.py": "c047ba8cd6d9f8105ed8a0ccfd8dd5dd0fd086687e2d362e2322f7ab52a31a59",
+    "tools/build_verb_patterns.py": "9d555f7c6977429da011cef550a1309a0c8d909a7a99063e68bfc75fed64060e",
+    "tests/evaluate_v211_verb_pattern_browser.py": "8e0c1bec9156104c0d95d5f8c1be1368fffb581ca6718c145e954eff810b3bff"
+  },
+  "checks": [
+    {
+      "name": "Byte-reproducible builder",
+      "passed": true
+    },
+    {
+      "name": "Exact local URL",
+      "passed": true
+    },
+    {
+      "name": "Exact embedded source",
+      "passed": true
+    },
+    {
+      "name": "Accessible labelled selects",
+      "passed": true
+    },
+    {
+      "name": "Exact typed input controls",
+      "passed": true
+    },
+    {
+      "name": "Only select inputs, no raw lemma field",
+      "passed": true
+    },
+    {
+      "name": "Accessible live result status",
+      "passed": true
+    },
+    {
+      "name": "No external script or stylesheet",
+      "passed": true
+    },
+    {
+      "name": "Source attribution",
+      "passed": true
+    },
+    {
+      "name": "Explicit limitations and non-population notice",
+      "passed": true
+    },
+    {
+      "name": "Reference, reader and coverage local links",
+      "passed": true
+    },
+    {
+      "name": "Exact class 1, profile transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-01/transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 1, profile transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-01/transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 1, profile intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-01/intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 1, profile intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-01/intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 2, profile transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-02/transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 2, profile transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-02/transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 2, profile intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-02/intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 2, profile intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-02/intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 3, profile transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-03/transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 3, profile transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-03/transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 3, profile intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-03/intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 3, profile intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-03/intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 4, profile transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-04/transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 4, profile transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-04/transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 4, profile intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-04/intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 4, profile intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-04/intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 5, profile transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-05/transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 5, profile transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-05/transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 5, profile intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-05/intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 5, profile intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-05/intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 6, profile transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-06/transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 6, profile transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-06/transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 6, profile intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-06/intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 6, profile intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-06/intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 7, profile transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-07/transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 7, profile transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-07/transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 7, profile intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-07/intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 7, profile intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-07/intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 8, profile transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-08/transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 8, profile transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-08/transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 8, profile intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-08/intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 8, profile intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-08/intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 9, profile transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-09/transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 9, profile transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-09/transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 9, profile intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-09/intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 9, profile intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-09/intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 10, profile transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-10/transitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 10, profile transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-10/transitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 10, profile intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-10/intransitive-imperfective",
+      "passed": true
+    },
+    {
+      "name": "Exact class 10, profile intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "Exact one conceptual result class-10/intransitive-perfective",
+      "passed": true
+    },
+    {
+      "name": "All forty conceptual cells unique",
+      "passed": true
+    },
+    {
+      "name": "All unknown",
+      "passed": true
+    },
+    {
+      "name": "All unknown independent expected status/count",
+      "passed": true
+    },
+    {
+      "name": "Partial vowel",
+      "passed": true
+    },
+    {
+      "name": "Partial vowel independent expected status/count",
+      "passed": true
+    },
+    {
+      "name": "Partial profile",
+      "passed": true
+    },
+    {
+      "name": "Partial profile independent expected status/count",
+      "passed": true
+    },
+    {
+      "name": "Actual zero is not omitted",
+      "passed": true
+    },
+    {
+      "name": "Actual zero is not omitted independent expected status/count",
+      "passed": true
+    },
+    {
+      "name": "Explicit ambiguity",
+      "passed": true
+    },
+    {
+      "name": "Explicit ambiguity independent expected status/count",
+      "passed": true
+    },
+    {
+      "name": "Raw graphic present",
+      "passed": true
+    },
+    {
+      "name": "Raw graphic present independent expected status/count",
+      "passed": true
+    },
+    {
+      "name": "Raw graphic aorist",
+      "passed": true
+    },
+    {
+      "name": "Raw graphic aorist independent expected status/count",
+      "passed": true
+    },
+    {
+      "name": "Raw graphic imperfect",
+      "passed": true
+    },
+    {
+      "name": "Raw graphic imperfect independent expected status/count",
+      "passed": true
+    },
+    {
+      "name": "Aorist e not silently aliased",
+      "passed": true
+    },
+    {
+      "name": "Aorist e not silently aliased independent expected status/count",
+      "passed": true
+    },
+    {
+      "name": "Multiple clarifications",
+      "passed": true
+    },
+    {
+      "name": "Multiple clarifications independent expected status/count",
+      "passed": true
+    },
+    {
+      "name": "No table match",
+      "passed": true
+    },
+    {
+      "name": "No table match independent expected status/count",
+      "passed": true
+    },
+    {
+      "name": "Desktop exact sample",
+      "passed": true
+    },
+    {
+      "name": "Desktop no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "Mobile exact sample",
+      "passed": true
+    },
+    {
+      "name": "380px mobile exact no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "Mobile all unknown",
+      "passed": true
+    },
+    {
+      "name": "380px mobile 40 candidates no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "No remote requests, JavaScript errors or resource failures",
+      "passed": true
+    }
+  ],
+  "passed": 121,
+  "total": 121,
+  "conceptual_combinations_verified": 40,
+  "population_of_each_cell_verified": false,
+  "complete_refined_type_inventory_bundled": false,
+  "remote_requests": [],
+  "errors": [],
+  "resource_failures": []
+}

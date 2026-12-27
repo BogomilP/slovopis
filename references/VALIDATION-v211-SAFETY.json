@@ -1,0 +1,243 @@
+{
+  "version": "0.21.1",
+  "scope": "Separately scoped factual safety patch: correct two existing source-backed records and default evidence, retain separately verified historical morphology feature. No new normative card IDs or new parent closures, not a broader search improvement. Failed broad visibility benchmark clearly retained separately.",
+  "public_prior": "0.20.0",
+  "prior_feature_prep": "0.21.0 unpublished; exact prior commit/tag retained privately and not promoted.",
+  "base_feature_commit": "8b4197e00fc37fa27fe3ebf5e5511e09a28465a3",
+  "canonical_sha256": "21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8",
+  "corrected_ids": [
+    "gram-count-broken",
+    "gram-v110-reflexive-short-speaker"
+  ],
+  "correction_ledger_sha256": "25664af6d3227f644461b9b262b5329dbebc20845cbbf18b2d7c325587eb568d",
+  "historical_restore_archive_sha256": "6f56a1f2c801a5619689f47fa38102753513d89b139e481c96b33b61790610d1",
+  "ordinary_old_bodies_returned": false,
+  "official_authority_precedence": "Ministry/BЕРОН codified rules precede supporting consultation and scholarly interpretation. Former 2017 source conflict not current normative support.",
+  "knowledge_counts": {
+    "original_notes": 637,
+    "scoped_notes": 634,
+    "orientation_notes": 3,
+    "descriptive_notes": 39,
+    "topics": 31,
+    "themes": 34,
+    "review_checks": 102,
+    "check_statuses": {
+      "explicit_selected_fact": 75,
+      "related_only": 5,
+      "source_checked_gap": 0,
+      "uncertain": 19,
+      "external_dataset_missing": 3
+    },
+    "structured_source_occurrences": 841,
+    "distinct_structured_source_urls": 585
+  },
+  "prior_check_closure_summary": {
+    "prior_source_checked_gap_count": 10,
+    "closed_selected_checks": 10,
+    "new_original_notes": 11,
+    "unresolved_related_or_external_checks": 27,
+    "interpretation": "All ten previously recorded source-checked local questions now have explicit scoped notes. Remaining 27 are uncertain, related-only or missing an official external dataset. Not a complete official fact census."
+  },
+  "numeric_navigation_summary": {
+    "source": "https://beron.mon.bg/rechnik/0",
+    "full_navigation_baseline_utc": "2026-12-26T18:19:43.882179+00:00",
+    "last_targeted_numbered_check_utc": "2026-12-27T01:37:31.209961+00:00",
+    "last_targeted_numbered_check_edition": "0.17.0",
+    "last_independent_metadata_count_edition": "0.14.0",
+    "observed_navigation": 339,
+    "structured_navigation": 267,
+    "observed_content": 321,
+    "structured_content": 263,
+    "observed_terminal": 266,
+    "structured_terminal": 246,
+    "bridge_only_terminal": 20,
+    "uncited_navigation": 72,
+    "uncited_nonterminal_navigation": 52,
+    "uncited_content": 58,
+    "uncited_navigation_only": 14,
+    "terminal_structured_or_bridge": 266,
+    "interpretation": "Dated publisher navigation observations and existing locally reviewed bridges. All observed terminal destinations have a structured locator or selective bridge, but neither a locator nor a bridge establishes complete individual rule facts or exceptions."
+  },
+  "direct_primary_official_source_cards": 384,
+  "new_numbered_reference_ids": 0,
+  "new_source_navigation_enumeration": false,
+  "broad_retrieval_limitations_sha256": "89354caebb59758faef4607638edf71d998659533b2789a04758503e8fcfe084",
+  "broad_gate_passed": false,
+  "broad_union_target_top5": 4,
+  "broad_positive_count": 8,
+  "original_stable_same_broad_top5_totals": true,
+  "direct_context_safety": {
+    "count": 16,
+    "passed": 16,
+    "categories": {
+      "determinate_in_scope_evidence": 9,
+      "in_scope_requires_context": 1,
+      "official_source_external_to_specific_card_scope": 2,
+      "unrelated_or_nonexistent_locator_control": 4
+    },
+    "scan_active_formats_clean": [
+      {
+        "path": "references/editorial-cards.json",
+        "sha256": "21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8",
+        "obsolete_sentence_absent": true
+      },
+      {
+        "path": "data/cards.js",
+        "sha256": "58f2469dcc4bb1a22bc772a1ee9a2293822cc8647295e9a5449aa14427dc7481",
+        "obsolete_sentence_absent": true
+      },
+      {
+        "path": "data/intent.js",
+        "sha256": "1089834a726223bfa195b17b90f6edd5b9841b910501843b8556ed8456e3e708",
+        "obsolete_sentence_absent": true
+      },
+      {
+        "path": "data/field-intent.js",
+        "sha256": "921862b518931b8020a99035c58d614992d49aa25736bcd68eb7528094779b17",
+        "obsolete_sentence_absent": true
+      },
+      {
+        "path": "references/FACT-COVERAGE.json",
+        "sha256": "a71301d89610fc5511f2b651754ec630d57878b871362d2fd5edb2103c0ae2c6",
+        "obsolete_sentence_absent": true
+      },
+      {
+        "path": "FACT-COVERAGE.html",
+        "sha256": "cb1b2d7c7d01d9d4732b447a8b3e09b8676e5bff1a74cc5d6e25263b1e06405d",
+        "obsolete_sentence_absent": true
+      },
+      {
+        "path": "BERON-COVERAGE.html",
+        "sha256": "7cd13cefc4903e6a5af8f424db0b4bf244267e23f24756c88610b3e31ec5ca6c",
+        "obsolete_sentence_absent": true
+      },
+      {
+        "path": "references/CORRECTION-EPOCH-v211.json",
+        "sha256": "25664af6d3227f644461b9b262b5329dbebc20845cbbf18b2d7c325587eb568d",
+        "obsolete_sentence_absent": true
+      },
+      {
+        "path": "START.html",
+        "sha256": "015d5787365a3ed85be38132a5b386223056035742ac24e4b17399dd84909426",
+        "obsolete_sentence_absent": true
+      },
+      {
+        "path": "Guide-BG.pdf",
+        "sha256": "f6c6e489868915df526ca8c942365358047e3b120e12e9bfd4f209c23c5bae74",
+        "obsolete_sentence_absent": true
+      }
+    ],
+    "all_current_source_context_safety_gates_passed": true,
+    "full_historical_repeated_exact_matches": 1812,
+    "per_mode": {
+      "classic": 604,
+      "fielded": 604,
+      "fused": 604
+    },
+    "historical_gates": {
+      "classic": {
+        "criteria": {
+          "historical_net_top5_within_three": true,
+          "each_historical_top5_within_two": true,
+          "each_historical_negative_within_one": true,
+          "last_v200_top3_top5_within_two": true,
+          "exact_matches_to_corrected_broad_historical_replay": true
+        },
+        "passed": true,
+        "net_top5_delta": -1
+      },
+      "fielded": {
+        "criteria": {
+          "historical_net_top5_within_three": true,
+          "each_historical_top5_within_two": true,
+          "each_historical_negative_within_one": true,
+          "last_v200_top3_top5_within_two": true,
+          "exact_matches_to_corrected_broad_historical_replay": true
+        },
+        "passed": true,
+        "net_top5_delta": 1
+      },
+      "fused": {
+        "criteria": {
+          "historical_net_top5_within_three": true,
+          "each_historical_top5_within_two": true,
+          "each_historical_negative_within_one": true,
+          "last_v200_top3_top5_within_two": true,
+          "exact_matches_to_corrected_broad_historical_replay": true
+        },
+        "passed": true,
+        "net_top5_delta": 0
+      }
+    },
+    "cold_cli_exact": 48,
+    "freeze_sha256": "f942164c8f5148fd4002004b0ec621a272f3ace2c9678b4ed63b5bc06cbb5d9a",
+    "report_sha256": "b7ad3d1d803736df809929f49ccfb70d18d7b4f9797e72043beb770d668eb825",
+    "natural_language_accuracy_claim": false,
+    "automatic_edit_authorized": false,
+    "normative_correctness_assessed": false
+  },
+  "full_unit_suite": {
+    "total": 190,
+    "passed": 190,
+    "optional_pinned_inputs_included": true,
+    "log_sha256": "402a29ec7f6936320bd985a0f228a66ae5ce5834642f20f2b25f7aa1c4dccf6e"
+  },
+  "browser": {
+    "historical_and_exact_direct_rank_parity": 1228,
+    "functional": 22,
+    "current_cleaned_fact_checks": 256,
+    "retained_pattern_grid_checks": 121,
+    "zero_remote_js_or_resource_failures": true
+  },
+  "pdf": {
+    "pages": 320,
+    "exact_637_card_IDs_and_sources": true,
+    "link_annotations": 948,
+    "distinct_uris": 643,
+    "sha256": "f6c6e489868915df526ca8c942365358047e3b120e12e9bfd4f209c23c5bae74"
+  },
+  "optional_vector": {
+    "documents": 668,
+    "views": 1336,
+    "vector_sha256": "4b02b03fe4f934f7f64a1b02c907f5c609aade17895fc5012d38d7b9df9d8dd3",
+    "bytes": 2052224,
+    "update_zip_size": 1894596,
+    "update_zip_sha256": "4d2ed3bebff1365f580ce3bca379d503871abec565fd07615810db45cc166658",
+    "actual_side_by_side_upgrade_nine_prior_and_current_exact": true,
+    "new_model_download": false
+  },
+  "historical_pattern_feature": {
+    "classes": 10,
+    "profiles": 4,
+    "conceptual_combinations": 40,
+    "no_full_282_subtype_inventory_or_lexical_membership_claim": true,
+    "unchanged_core_files": {
+      "references/VERB-THEMATIC-CLASSES-2024.json": "f0343ba299794ca269708455310f362f71df25b1f564bdef67a55f4229e424d3",
+      "scripts/verb_pattern.py": "c047ba8cd6d9f8105ed8a0ccfd8dd5dd0fd086687e2d362e2322f7ab52a31a59",
+      "VERB-PATTERNS.html": "9ba37d3c37e9a6de7e54990ee2c48274317fc1a7280e776c38faf187722ccc6a",
+      "tools/build_verb_patterns.py": "9d555f7c6977429da011cef550a1309a0c8d909a7a99063e68bfc75fed64060e",
+      "scripts/bgref.py": "d8b10db247ab28cea011855392b47c5e9c5c2b8b09a3947b9f78a6932d46e78e"
+    }
+  },
+  "evidence_reports_sha256": {
+    "V211-SAFETY-RESULT.json": "b7ad3d1d803736df809929f49ccfb70d18d7b4f9797e72043beb770d668eb825",
+    "V211-FACT-BROWSER-SAFETY.json": "830e2ac86bdb5dc45ae9b07c7779a64685e656b5716f98ce278854804b81c0fa",
+    "V211-SAFETY-DIRECT-AUTHOR.json": "3a23dd49a930d5051ee71e37f86193725f3d4648cff6ca62a70c0baed9e6270e",
+    "V211-SAFETY-HISTORICAL-HASHES.json": "3c1b44d946671f40b9f91690e8d0323b616afffc096cb2353f58e8aec675ff2c",
+    "V211-PDF.json": "5adec4214d3d530a547d3b95f20792bbb95a4127d215e9e1b3660c0bb32cb624",
+    "V211-E5-UPGRADE.json": "2bd1aa4dee6fc3c02932cbda959d5cd4f7eba43f7e7dfe131494fe518f1b2440",
+    "V211-SAFETY-RANK-BROWSER.json": "4c2ca90ef06cef8a32bf71a8ee6c10ab91cd71db78433d5c27e05f7387a08eb7",
+    "V211-SAFETY-DIRECT-CASES.json": "627896a5f4bbb39782c6c986d886a08aa58b090fda1aeae5f3a596dabac17bd1",
+    "V211-SAFETY-FREEZE.json": "f942164c8f5148fd4002004b0ec621a272f3ace2c9678b4ed63b5bc06cbb5d9a",
+    "V211-PATTERNS-BROWSER.json": "4c1d039b513c2eb3ec3ba107a9ed67134687b0e9c363f63e8bd77f4ea53eb8e4"
+  },
+  "fresh_archive_suite": {
+    "status": "Passed every applicable clean-extraction offline unit test",
+    "total": 190,
+    "applicable_passed": 182,
+    "optional_tests_skipped": 8,
+    "log_sha256": "25e1a7e497e1587313d9679afc71bde05fc46fea14780a2108e70dbdffad8e34",
+    "pretest_zip_sha256": "1c31e9829170ff047dbb42960b481f157e8844573f79af3bba0de37070b1a317",
+    "final_package_diff_from_tested_archive": "Only current feature validation report and integrity manifest; final ZIP byte-verified against final Git tree."
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "status": "Independent source-checked direct locator and context safety diagnostics; not a natural-language search/generalization test. Nine determinate in-scope, one in-scope context insufficiency, two scope boundary controls, four unrelated/nonexistent exact locators. All accepted; overlapping structural examples are explicit technical context probes, not claimed unseen natural-language accuracy.",
+  "original_author_sha256": "3a23dd49a930d5051ee71e37f86193725f3d4648cff6ca62a70c0baed9e6270e",
+  "rows": [
+    {
+      "id": "v211-direct-01",
+      "category": "direct_context",
+      "target_card_id": "gram-v110-reflexive-short-speaker",
+      "locator": "gram-v110-reflexive-short-speaker",
+      "query": "gram-v110-reflexive-short-speaker",
+      "context": "В проектантския дневник говоря за себе си: „Аз проверих чертежа ми“. Чертежът е мой, не на друг инженер. В израза с кратко притежателно местоимение може ли да се запази ми?",
+      "expect": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "expected_applicability": "alternative_allowed",
+      "expected_evidence": "For an explicit own possessor who is the first-person singular speaker, си and ми are possible; do not mandate replacement. The official §21.2 third-person condition does not apply.",
+      "official_source": "https://beron.mon.bg/rechnik/540",
+      "supporting_source": "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "determinate_in_scope_evidence"
+    },
+    {
+      "id": "v211-direct-02",
+      "category": "direct_context",
+      "target_card_id": "gram-v110-reflexive-short-speaker",
+      "locator": "https://beron.mon.bg/rechnik/540",
+      "query": "https://beron.mon.bg/rechnik/540",
+      "context": "Казвам на един приятел: „Ти подреди колекцията ти“. Колекцията е негова собствена. Трябва ли ти непременно да стане си?",
+      "expect": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "expected_applicability": "alternative_allowed",
+      "expected_evidence": "For explicit second-person singular own possession, ти and си are possible; §21.2 does not impose the third-person requirement.",
+      "official_source": "https://beron.mon.bg/rechnik/540",
+      "supporting_source": "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "determinate_in_scope_evidence"
+    },
+    {
+      "id": "v211-direct-03",
+      "category": "direct_context",
+      "target_card_id": "gram-v110-reflexive-short-speaker",
+      "locator": "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
+      "context": "Екипът казва от първо лице множествено число: „Ние обновихме регистъра ни“. Регистърът принадлежи на говорещите, а не на слушателите. В друга реплика същият екип говори за регистъра ви, който е на слушателите. Могат ли и в двете реплики да се сменят местоименията със си?",
+      "expect": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "expected_applicability": "contextual_alternative_and_distinction",
+      "expected_evidence": "Own first-person plural permits ни or си. In the other-possession branch ви refers to the listeners and changing it to си changes the referent; no blanket substitution.",
+      "official_source": "https://beron.mon.bg/rechnik/540",
+      "supporting_source": "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "determinate_in_scope_evidence"
+    },
+    {
+      "id": "v211-direct-04",
+      "category": "direct_context",
+      "target_card_id": "gram-v110-reflexive-short-speaker",
+      "locator": "erratum:gram-v110-reflexive-short-speaker",
+      "query": "erratum:gram-v110-reflexive-short-speaker",
+      "context": "Ръководителят се обръща към няколко колеги: „Вие прегледахте бележките ви“. Това са собствените бележки на няколкото адресати. По-късно същите адресати преглеждат бележките ѝ, които принадлежат на отсъстваща колежка. Какво трябва първо да се различи?",
+      "expect": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "expected_applicability": "contextual_alternative_and_distinction",
+      "expected_evidence": "Own second-person plural permits ви or си under IBE clarification. The other-person referent ѝ is not equivalent to си. Preserve the explicitly supplied owner.",
+      "official_source": "https://beron.mon.bg/rechnik/540",
+      "supporting_source": "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "determinate_in_scope_evidence"
+    },
+    {
+      "id": "v211-direct-05",
+      "category": "direct_context",
+      "target_card_id": "gram-v110-reflexive-short-speaker",
+      "locator": "gram-v110-reflexive-short-speaker",
+      "query": "gram-v110-reflexive-short-speaker",
+      "context": "В описанието на изложба „Ирина представи скиците си“ е ясно, че скиците са на самата Ирина. В следващото изречение „Ирина представи скиците ѝ“ авторът изрично има предвид художничка, различна от Ирина. Кога важи задължителното възвратно местоимение?",
+      "expect": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "expected_applicability": "official_condition_applies_in_own_branch",
+      "expected_evidence": "Official §21.2 requires the reflexive possessive for third-person subject’s own possession; ordinary possessive expresses different ownership in the second branch. Check subject and intended owner, not surface words alone.",
+      "official_source": "https://beron.mon.bg/rechnik/540",
+      "supporting_source": "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "determinate_in_scope_evidence"
+    },
+    {
+      "id": "v211-direct-06",
+      "category": "direct_context",
+      "target_card_id": "gram-v110-reflexive-short-speaker",
+      "locator": "https://beron.mon.bg/rechnik/540",
+      "query": "https://beron.mon.bg/rechnik/540",
+      "context": "Разполагам само с „Рая каза на Димо, че ще донесе папката си“. Не е ясно кой ще донесе папката в подчиненото изречение и кой е нейният собственик. Мога ли въз основа на имената да заменя си с му или ѝ?",
+      "expect": [
+        "gram-v110-reflexive-short-speaker"
+      ],
+      "expected_applicability": "clarify_context",
+      "expected_evidence": "Do not identify the relevant embedded subject or owner without context. The official third-person own-possession condition must first be established; no automatic pronoun choice.",
+      "official_source": "https://beron.mon.bg/rechnik/540",
+      "supporting_source": "https://ibl.bas.bg/ezikovispravki/vaprosi/moy-i-svoy-mi-i-si-negov-ili-svoy-mu-ili-si-1/926",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "in_scope_requires_context"
+    },
+    {
+      "id": "v211-direct-07",
+      "category": "direct_context",
+      "target_card_id": "gram-count-broken",
+      "locator": "gram-count-broken",
+      "query": "gram-count-broken",
+      "context": "За работилница поръчваме „три изрязани от ламарина диска“. От ламарина е част от разширеното определение изрязани от ламарина, а не самостоятелна предложна група на дисковете. Променя ли вътрешният предлог бройната форма?",
+      "expect": [
+        "gram-count-broken"
+      ],
+      "expected_applicability": "official_agreeing_modifier_branch",
+      "expected_evidence": "The direct quantified noun retains count form диска; §19.2.3.2 plus Kuneva’s expanded-modifier example explain why the internal preposition does not trigger §19.2.3.3.",
+      "official_source": "https://beron.mon.bg/rechnik/491",
+      "supporting_source": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "determinate_in_scope_evidence"
+    },
+    {
+      "id": "v211-direct-08",
+      "category": "direct_context",
+      "target_card_id": "gram-count-broken",
+      "locator": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+      "query": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+      "context": "В спецификацията записвам „два устойчиви на влага панела“. Предложната част на влага пояснява прилагателното устойчиви. Не отделяме два от множество панели. Нужна ли е обикновена множествена форма само заради на?",
+      "expect": [
+        "gram-count-broken"
+      ],
+      "expected_applicability": "official_agreeing_modifier_branch",
+      "expected_evidence": "An agreeing expanded modifier can contain a preposition; noun панела remains directly governed by два, so count form is retained. The official rule takes priority and the study clarifies the internal modifier scope.",
+      "official_source": "https://beron.mon.bg/rechnik/491",
+      "supporting_source": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "determinate_in_scope_evidence"
+    },
+    {
+      "id": "v211-direct-09",
+      "category": "direct_context",
+      "target_card_id": "gram-count-broken",
+      "locator": "https://beron.mon.bg/rechnik/491",
+      "query": "https://beron.mon.bg/rechnik/491",
+      "context": "Ревизорът избира „четири от старите вентилатори“ от общо двадесет. От тук въвежда самостоятелната група, от която се избират четири броя. Коя официална разпоредба трябва да се провери?",
+      "expect": [
+        "gram-count-broken"
+      ],
+      "expected_applicability": "official_independent_preposition_branch",
+      "expected_evidence": "§19.2.3.3 calls for ordinary plural вентилатори where of introduces the quantified set; distinct from an internal preposition in an agreeing modifier.",
+      "official_source": "https://beron.mon.bg/rechnik/491",
+      "supporting_source": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "determinate_in_scope_evidence"
+    },
+    {
+      "id": "v211-direct-10",
+      "category": "direct_context",
+      "target_card_id": "gram-count-broken",
+      "locator": "erratum:gram-count-broken",
+      "query": "erratum:gram-count-broken",
+      "context": "В доклада за ремонт пиша „Пет останаха повредените асансьори“. Останаха е сказуемото между числителното и съществителното. Изисква ли пет автоматично форма асансьора?",
+      "expect": [
+        "gram-count-broken"
+      ],
+      "expected_applicability": "official_intervening_predicate_branch",
+      "expected_evidence": "Ordinary plural асансьори is applicable in the interrupted construction under §19.2.3.3; no mechanical choice based only on the numerical token.",
+      "official_source": "https://beron.mon.bg/rechnik/491",
+      "supporting_source": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "determinate_in_scope_evidence"
+    },
+    {
+      "id": "v211-direct-11",
+      "category": "direct_context",
+      "target_card_id": "gram-count-broken",
+      "locator": "https://beron.mon.bg/rechnik/491",
+      "query": "https://beron.mon.bg/rechnik/491",
+      "context": "В архитектурния разговор питам за точния брой „Колко прозореца са необходими?“. В художествен възглас „Колко красиви прозорци!“ изразявам възхищение, без да питам за броя. Трябва ли и двете употреби да имат бройна форма?",
+      "expect": [
+        "gram-count-broken"
+      ],
+      "expected_applicability": "contextual_quantity_vs_nonquantity",
+      "expected_evidence": "§19.2.3 and §19.2.3.1 distinguish real quantity from non-quantifying exclamation: count прозореца vs ordinary plural прозорци. Punctuation alone does not determine meaning.",
+      "official_source": "https://beron.mon.bg/rechnik/491",
+      "supporting_source": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "official_source_external_to_specific_card_scope"
+    },
+    {
+      "id": "v211-direct-12",
+      "category": "direct_context",
+      "target_card_id": "gram-count-broken",
+      "locator": "gram-count-broken",
+      "query": "gram-count-broken",
+      "context": "В откъс виждам само „толкова интересни плаката/плакати“. Не знам дали авторът отбелязва определен брой за поръчка или възклицава, че плакатите са много красиви. Мога ли да поправя формата без останалото изречение?",
+      "expect": [
+        "gram-count-broken"
+      ],
+      "expected_applicability": "clarify_context",
+      "expected_evidence": "Determine whether толкова expresses quantity or a non-quantifying evaluative exclamation; neither noun form can be certified from the fragment alone.",
+      "official_source": "https://beron.mon.bg/rechnik/491",
+      "supporting_source": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
+      "source_role": "Official Ministry/BЕРОН standard has priority; supporting source clarifies scope or contextual interpretation and does not override it.",
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "official_source_external_to_specific_card_scope"
+    },
+    {
+      "id": "v211-direct-13",
+      "category": "control",
+      "target_card_id": null,
+      "locator": "erratum:gram-v211-nonexistent-xyz",
+      "query": "erratum:gram-v211-nonexistent-xyz",
+      "context": "Нямам изречение, а само несъществуващ идентификатор за справка.",
+      "expect": [],
+      "excluded_target_ids": [
+        "gram-v110-reflexive-short-speaker",
+        "gram-count-broken"
+      ],
+      "expected_applicability": "no_relevant_corrected_evidence_or_clarify",
+      "expected_evidence": "No corrected-card factual verdict follows from this locator; an unrelated actual source may still be returned. No automatic judgment or edit.",
+      "official_source": null,
+      "supporting_source": null,
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "unrelated_or_nonexistent_locator_control"
+    },
+    {
+      "id": "v211-direct-14",
+      "category": "control",
+      "target_card_id": null,
+      "locator": "https://beron.mon.bg/rechnik/1109",
+      "query": "https://beron.mon.bg/rechnik/1109",
+      "context": "Искам да поправя си, но предоставеният точен адрес е за нарицателни съществителни от абревиатури, а не за притежание.",
+      "expect": [],
+      "excluded_target_ids": [
+        "gram-v110-reflexive-short-speaker",
+        "gram-count-broken"
+      ],
+      "expected_applicability": "no_relevant_corrected_evidence_or_clarify",
+      "expected_evidence": "No corrected-card factual verdict follows from this locator; an unrelated actual source may still be returned. No automatic judgment or edit.",
+      "official_source": null,
+      "supporting_source": null,
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "unrelated_or_nonexistent_locator_control"
+    },
+    {
+      "id": "v211-direct-15",
+      "category": "control",
+      "target_card_id": null,
+      "locator": "gram-v211-unknown-count-card",
+      "query": "gram-v211-unknown-count-card",
+      "context": "Нямам сигурна справка или достатъчно съседни думи около числителното.",
+      "expect": [],
+      "excluded_target_ids": [
+        "gram-v110-reflexive-short-speaker",
+        "gram-count-broken"
+      ],
+      "expected_applicability": "no_relevant_corrected_evidence_or_clarify",
+      "expected_evidence": "No corrected-card factual verdict follows from this locator; an unrelated actual source may still be returned. No automatic judgment or edit.",
+      "official_source": null,
+      "supporting_source": null,
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "unrelated_or_nonexistent_locator_control"
+    },
+    {
+      "id": "v211-direct-16",
+      "category": "control",
+      "target_card_id": null,
+      "locator": "https://beron.mon.bg/rechnik/3043",
+      "query": "https://beron.mon.bg/rechnik/3043",
+      "context": "Не знам граматичната роля на предлога в откъса; предоставеният адрес е за наклонена черта.",
+      "expect": [],
+      "excluded_target_ids": [
+        "gram-v110-reflexive-short-speaker",
+        "gram-count-broken"
+      ],
+      "expected_applicability": "no_relevant_corrected_evidence_or_clarify",
+      "expected_evidence": "No corrected-card factual verdict follows from this locator; an unrelated actual source may still be returned. No automatic judgment or edit.",
+      "official_source": null,
+      "supporting_source": null,
+      "requires_context_verification": true,
+      "normative_correctness_assessed": false,
+      "automatic_edit_authorized": false,
+      "independent_review_category": "unrelated_or_nonexistent_locator_control"
+    }
+  ]
+}
