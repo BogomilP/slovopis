@@ -332,5 +332,16 @@
   "comp-v180-nearby-distance": "наблизо на близо правопис на близо километра nearby versus approximately distance spacing write near distance in Bulgarian",
   "comp-v180-endless-contrast": "безкрай без край endlessly compared with without end слято наречие без край write forever or without an end Bulgarian",
   "usage-v180-festival-register": "събор сбор народен празник селски празник разговорен регистър village festival word Bulgarian colloquial versus formal preserve dialogue register local festival",
-  "punct-v180-century-numerals": "римски арабски цифри век цифра точка век century Roman or Arabic numeral dot how to write 18th century Bulgarian"
+  "punct-v180-century-numerals": "римски арабски цифри век цифра точка век century Roman or Arabic numeral dot how to write 18th century Bulgarian",
+  "orth-v200-oticham-otticham": "отича или оттича отичам оттичам подуване двойно т swelling or draining Bulgarian verb",
+  "orth-v200-currency-million-abbreviations": "стотинки съкращение точка милион млн точка млн. евро ст abbreviation Bulgarian currency million abbreviation Bulgarian",
+  "orth-v200-tv-abbreviation-brand": "тв или ТВ програма тв точка bTV Би Ти Ви телевизионно съкращение TV acronym versus brand Bulgarian",
+  "comp-v200-postcovid-acronym": "постковид или пост-ковид пост-КОВИД синдром пост ковид дефис post covid Bulgarian spelling",
+  "name-v200-jerusalem-variants": "Йерусалим Ерусалим йерусалимски ерусалимски Jerusalem Bulgarian preferred form географски дублет",
+  "gram-v200-abstract-authority-relative": "авторитет който когото на който или на когото абстрактно понятие relative pronoun authority person or concept relative pronoun abstract noun",
+  "gram-v200-postposed-za-koeto": "благодаря за което съжалявам за което поздравления за което за което благодаря словоред postposed za koeto",
+  "punct-v200-vinagi-nezavisimo-boundaries": "винаги когато запетая независимо как запетая независимо какво always when comma Bulgarian regardless how clause comma",
+  "punct-v200-osven-da-ako": "освен да запетая освен ако запетая запетая пред освен except unless Bulgarian conjunction comma освен да or ordinary да",
+  "usage-v200-tweezers-variants": "пинсета или пинцета пинцет пинсета пинсети пинцета дублети tweezers Bulgarian preferred spelling пинсета пинцет правилно",
+  "usage-v200-nadolnishte-current": "надолнище или нанадолнище по надолнището по нанадолнището downhill Bulgarian spelling отпаднал дублет"
 }

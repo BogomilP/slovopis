@@ -1,0 +1,1992 @@
+{
+  "method": "Offline exact-source crosswalk UI acceptance. Requires an existing Chromium and Playwright Python.\nRun from the checkout with --browser /path/to/chromium. No downloads or HTTP navigation.\nCompares all 23 canonical rows with actual CLI results in both Modes and locator forms.\n",
+  "tested_sha256": {
+    "START.html": "0115db5eb8a23e8958010ce12ec7ac71fd1e2c71699b4a3b404d007add5edc9e",
+    "SOURCE-CROSSWALK.html": "1babe6980dce3823942a80cb93b3d82fe65de9f4111648a229a9ce13653c8a1b",
+    "data/language-scope.js": "13f432302dae8d0cc91fbd0e3bfa86f1ee0c20cebf69fbadbacf5ce264ba6d31",
+    "data/cards.js": "934cc5827bbc07e57f15c8ae373bda90145a06d92e1485d6256df57822ea9394",
+    "references/BERON-SOURCE-CROSSWALK.json": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
+    "scripts/source_crosswalk.py": "a3a472715fa7c24a1e646a86b5c1ccc5637c7fce0768d36c3af4eff9aef6084e",
+    "scripts/bgref.py": "f10e03f8b76087f618b92e62358e4ca994750894b81c4e95f94efaba293f5e8c"
+  },
+  "exact_cases": [
+    {
+      "source_id": 93,
+      "form": "id",
+      "mode": "rules",
+      "status": "partial",
+      "source_url": "https://beron.mon.bg/rechnik/93",
+      "expected_ids": [
+        "quote",
+        "question-exclaim",
+        "semicolon",
+        "parenthesis",
+        "terminal-ellipsis-combined",
+        "punct-comma-adversative",
+        "punct-dash-detached",
+        "punct-colon-clarifying-clause"
+      ],
+      "actual_ids": [
+        "quote",
+        "question-exclaim",
+        "semicolon",
+        "parenthesis",
+        "terminal-ellipsis-combined",
+        "punct-comma-adversative",
+        "punct-dash-detached",
+        "punct-colon-clarifying-clause"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 93,
+      "form": "id",
+      "mode": "coverage",
+      "status": "partial",
+      "source_url": "https://beron.mon.bg/rechnik/93",
+      "expected_ids": [
+        "quote",
+        "question-exclaim",
+        "semicolon",
+        "parenthesis",
+        "terminal-ellipsis-combined",
+        "punct-comma-adversative",
+        "punct-dash-detached",
+        "punct-colon-clarifying-clause"
+      ],
+      "actual_ids": [
+        "quote",
+        "question-exclaim",
+        "semicolon",
+        "parenthesis",
+        "terminal-ellipsis-combined",
+        "punct-comma-adversative",
+        "punct-dash-detached",
+        "punct-colon-clarifying-clause"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 93,
+      "form": "url",
+      "mode": "rules",
+      "status": "partial",
+      "source_url": "https://beron.mon.bg/rechnik/93",
+      "expected_ids": [
+        "quote",
+        "question-exclaim",
+        "semicolon",
+        "parenthesis",
+        "terminal-ellipsis-combined",
+        "punct-comma-adversative",
+        "punct-dash-detached",
+        "punct-colon-clarifying-clause"
+      ],
+      "actual_ids": [
+        "quote",
+        "question-exclaim",
+        "semicolon",
+        "parenthesis",
+        "terminal-ellipsis-combined",
+        "punct-comma-adversative",
+        "punct-dash-detached",
+        "punct-colon-clarifying-clause"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 93,
+      "form": "url",
+      "mode": "coverage",
+      "status": "partial",
+      "source_url": "https://beron.mon.bg/rechnik/93",
+      "expected_ids": [
+        "quote",
+        "question-exclaim",
+        "semicolon",
+        "parenthesis",
+        "terminal-ellipsis-combined",
+        "punct-comma-adversative",
+        "punct-dash-detached",
+        "punct-colon-clarifying-clause"
+      ],
+      "actual_ids": [
+        "quote",
+        "question-exclaim",
+        "semicolon",
+        "parenthesis",
+        "terminal-ellipsis-combined",
+        "punct-comma-adversative",
+        "punct-dash-detached",
+        "punct-colon-clarifying-clause"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 479,
+      "form": "id",
+      "mode": "rules",
+      "status": "partial",
+      "source_url": "https://beron.mon.bg/rechnik/479",
+      "expected_ids": [
+        "gram-count-ending",
+        "gram-v130-count-meter-instrument"
+      ],
+      "actual_ids": [
+        "gram-count-ending",
+        "gram-v130-count-meter-instrument"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 479,
+      "form": "id",
+      "mode": "coverage",
+      "status": "partial",
+      "source_url": "https://beron.mon.bg/rechnik/479",
+      "expected_ids": [
+        "gram-count-ending",
+        "gram-v130-count-meter-instrument"
+      ],
+      "actual_ids": [
+        "gram-count-ending",
+        "gram-v130-count-meter-instrument"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 479,
+      "form": "url",
+      "mode": "rules",
+      "status": "partial",
+      "source_url": "https://beron.mon.bg/rechnik/479",
+      "expected_ids": [
+        "gram-count-ending",
+        "gram-v130-count-meter-instrument"
+      ],
+      "actual_ids": [
+        "gram-count-ending",
+        "gram-v130-count-meter-instrument"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 479,
+      "form": "url",
+      "mode": "coverage",
+      "status": "partial",
+      "source_url": "https://beron.mon.bg/rechnik/479",
+      "expected_ids": [
+        "gram-count-ending",
+        "gram-v130-count-meter-instrument"
+      ],
+      "actual_ids": [
+        "gram-count-ending",
+        "gram-v130-count-meter-instrument"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 549,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/549",
+      "expected_ids": [
+        "gram-gerund-subject",
+        "gram-gerund-time",
+        "gram-v110-gerund-aspect"
+      ],
+      "actual_ids": [
+        "gram-gerund-subject",
+        "gram-gerund-time",
+        "gram-v110-gerund-aspect"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 549,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/549",
+      "expected_ids": [
+        "gram-gerund-subject",
+        "gram-gerund-time",
+        "gram-v110-gerund-aspect"
+      ],
+      "actual_ids": [
+        "gram-gerund-subject",
+        "gram-gerund-time",
+        "gram-v110-gerund-aspect"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 549,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/549",
+      "expected_ids": [
+        "gram-gerund-subject",
+        "gram-gerund-time",
+        "gram-v110-gerund-aspect"
+      ],
+      "actual_ids": [
+        "gram-gerund-subject",
+        "gram-gerund-time",
+        "gram-v110-gerund-aspect"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 549,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/549",
+      "expected_ids": [
+        "gram-gerund-subject",
+        "gram-gerund-time",
+        "gram-v110-gerund-aspect"
+      ],
+      "actual_ids": [
+        "gram-gerund-subject",
+        "gram-gerund-time",
+        "gram-v110-gerund-aspect"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 982,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/982",
+      "expected_ids": [
+        "cap-direction-region"
+      ],
+      "actual_ids": [
+        "cap-direction-region"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 982,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/982",
+      "expected_ids": [
+        "cap-direction-region"
+      ],
+      "actual_ids": [
+        "cap-direction-region"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 982,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/982",
+      "expected_ids": [
+        "cap-direction-region"
+      ],
+      "actual_ids": [
+        "cap-direction-region"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 982,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/982",
+      "expected_ids": [
+        "cap-direction-region"
+      ],
+      "actual_ids": [
+        "cap-direction-region"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 996,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/996",
+      "expected_ids": [
+        "cap-measure-currency"
+      ],
+      "actual_ids": [
+        "cap-measure-currency"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 996,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/996",
+      "expected_ids": [
+        "cap-measure-currency"
+      ],
+      "actual_ids": [
+        "cap-measure-currency"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 996,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/996",
+      "expected_ids": [
+        "cap-measure-currency"
+      ],
+      "actual_ids": [
+        "cap-measure-currency"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 996,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/996",
+      "expected_ids": [
+        "cap-measure-currency"
+      ],
+      "actual_ids": [
+        "cap-measure-currency"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1017,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1017",
+      "expected_ids": [
+        "cap-art-religion",
+        "cap-v090-religious-sacred-name"
+      ],
+      "actual_ids": [
+        "cap-art-religion",
+        "cap-v090-religious-sacred-name"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1017,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1017",
+      "expected_ids": [
+        "cap-art-religion",
+        "cap-v090-religious-sacred-name"
+      ],
+      "actual_ids": [
+        "cap-art-religion",
+        "cap-v090-religious-sacred-name"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1017,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1017",
+      "expected_ids": [
+        "cap-art-religion",
+        "cap-v090-religious-sacred-name"
+      ],
+      "actual_ids": [
+        "cap-art-religion",
+        "cap-v090-religious-sacred-name"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1017,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1017",
+      "expected_ids": [
+        "cap-art-religion",
+        "cap-v090-religious-sacred-name"
+      ],
+      "actual_ids": [
+        "cap-art-religion",
+        "cap-v090-religious-sacred-name"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1122,
+      "form": "id",
+      "mode": "rules",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1122",
+      "expected_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-heading-period",
+        "layout-subtitle",
+        "layout-heading-multiple"
+      ],
+      "actual_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-heading-period",
+        "layout-subtitle",
+        "layout-heading-multiple"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1122,
+      "form": "id",
+      "mode": "coverage",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1122",
+      "expected_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-heading-period",
+        "layout-subtitle",
+        "layout-heading-multiple"
+      ],
+      "actual_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-heading-period",
+        "layout-subtitle",
+        "layout-heading-multiple"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1122,
+      "form": "url",
+      "mode": "rules",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1122",
+      "expected_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-heading-period",
+        "layout-subtitle",
+        "layout-heading-multiple"
+      ],
+      "actual_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-heading-period",
+        "layout-subtitle",
+        "layout-heading-multiple"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1122,
+      "form": "url",
+      "mode": "coverage",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1122",
+      "expected_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-heading-period",
+        "layout-subtitle",
+        "layout-heading-multiple"
+      ],
+      "actual_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-heading-period",
+        "layout-subtitle",
+        "layout-heading-multiple"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1126,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1126",
+      "expected_ids": [
+        "stage-manner",
+        "stage-middle-end"
+      ],
+      "actual_ids": [
+        "stage-manner",
+        "stage-middle-end"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1126,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1126",
+      "expected_ids": [
+        "stage-manner",
+        "stage-middle-end"
+      ],
+      "actual_ids": [
+        "stage-manner",
+        "stage-middle-end"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1126,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1126",
+      "expected_ids": [
+        "stage-manner",
+        "stage-middle-end"
+      ],
+      "actual_ids": [
+        "stage-manner",
+        "stage-middle-end"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1126,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1126",
+      "expected_ids": [
+        "stage-manner",
+        "stage-middle-end"
+      ],
+      "actual_ids": [
+        "stage-manner",
+        "stage-middle-end"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1133,
+      "form": "id",
+      "mode": "rules",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1133",
+      "expected_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-table-cell"
+      ],
+      "actual_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-table-cell"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1133,
+      "form": "id",
+      "mode": "coverage",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1133",
+      "expected_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-table-cell"
+      ],
+      "actual_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-table-cell"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1133,
+      "form": "url",
+      "mode": "rules",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1133",
+      "expected_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-table-cell"
+      ],
+      "actual_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-table-cell"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1133,
+      "form": "url",
+      "mode": "coverage",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1133",
+      "expected_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-table-cell"
+      ],
+      "actual_ids": [
+        "cap-v140-standalone-heading-table",
+        "layout-table-cell"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1137,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1137",
+      "expected_ids": [
+        "layout-diagram-label",
+        "layout-list-long-items",
+        "layout-list-grammar"
+      ],
+      "actual_ids": [
+        "layout-diagram-label",
+        "layout-list-long-items",
+        "layout-list-grammar"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1137,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1137",
+      "expected_ids": [
+        "layout-diagram-label",
+        "layout-list-long-items",
+        "layout-list-grammar"
+      ],
+      "actual_ids": [
+        "layout-diagram-label",
+        "layout-list-long-items",
+        "layout-list-grammar"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1137,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1137",
+      "expected_ids": [
+        "layout-diagram-label",
+        "layout-list-long-items",
+        "layout-list-grammar"
+      ],
+      "actual_ids": [
+        "layout-diagram-label",
+        "layout-list-long-items",
+        "layout-list-grammar"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1137,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1137",
+      "expected_ids": [
+        "layout-diagram-label",
+        "layout-list-long-items",
+        "layout-list-grammar"
+      ],
+      "actual_ids": [
+        "layout-diagram-label",
+        "layout-list-long-items",
+        "layout-list-grammar"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1549,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1549",
+      "expected_ids": [
+        "compound-repeat-adverb"
+      ],
+      "actual_ids": [
+        "compound-repeat-adverb"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1549,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1549",
+      "expected_ids": [
+        "compound-repeat-adverb"
+      ],
+      "actual_ids": [
+        "compound-repeat-adverb"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1549,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1549",
+      "expected_ids": [
+        "compound-repeat-adverb"
+      ],
+      "actual_ids": [
+        "compound-repeat-adverb"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1549,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1549",
+      "expected_ids": [
+        "compound-repeat-adverb"
+      ],
+      "actual_ids": [
+        "compound-repeat-adverb"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1574,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1574",
+      "expected_ids": [
+        "compound-noun-head-first",
+        "comp-v130-member-state-apposition"
+      ],
+      "actual_ids": [
+        "compound-noun-head-first",
+        "comp-v130-member-state-apposition"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1574,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1574",
+      "expected_ids": [
+        "compound-noun-head-first",
+        "comp-v130-member-state-apposition"
+      ],
+      "actual_ids": [
+        "compound-noun-head-first",
+        "comp-v130-member-state-apposition"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1574,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1574",
+      "expected_ids": [
+        "compound-noun-head-first",
+        "comp-v130-member-state-apposition"
+      ],
+      "actual_ids": [
+        "compound-noun-head-first",
+        "comp-v130-member-state-apposition"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1574,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1574",
+      "expected_ids": [
+        "compound-noun-head-first",
+        "comp-v130-member-state-apposition"
+      ],
+      "actual_ids": [
+        "compound-noun-head-first",
+        "comp-v130-member-state-apposition"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1619,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1619",
+      "expected_ids": [
+        "cap-v070-spoken-initial-name"
+      ],
+      "actual_ids": [
+        "cap-v070-spoken-initial-name"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1619,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1619",
+      "expected_ids": [
+        "cap-v070-spoken-initial-name"
+      ],
+      "actual_ids": [
+        "cap-v070-spoken-initial-name"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1619,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1619",
+      "expected_ids": [
+        "cap-v070-spoken-initial-name"
+      ],
+      "actual_ids": [
+        "cap-v070-spoken-initial-name"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1619,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1619",
+      "expected_ids": [
+        "cap-v070-spoken-initial-name"
+      ],
+      "actual_ids": [
+        "cap-v070-spoken-initial-name"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1623,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1623",
+      "expected_ids": [
+        "compound-adj-adverb"
+      ],
+      "actual_ids": [
+        "compound-adj-adverb"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1623,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1623",
+      "expected_ids": [
+        "compound-adj-adverb"
+      ],
+      "actual_ids": [
+        "compound-adj-adverb"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1623,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1623",
+      "expected_ids": [
+        "compound-adj-adverb"
+      ],
+      "actual_ids": [
+        "compound-adj-adverb"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1623,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1623",
+      "expected_ids": [
+        "compound-adj-adverb"
+      ],
+      "actual_ids": [
+        "compound-adj-adverb"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1635,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1635",
+      "expected_ids": [
+        "compound-conjunction-sense",
+        "usage-v050-temporal-conjunction",
+        "punct-comma-complex-conjunction"
+      ],
+      "actual_ids": [
+        "compound-conjunction-sense",
+        "usage-v050-temporal-conjunction",
+        "punct-comma-complex-conjunction"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1635,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1635",
+      "expected_ids": [
+        "compound-conjunction-sense",
+        "usage-v050-temporal-conjunction",
+        "punct-comma-complex-conjunction"
+      ],
+      "actual_ids": [
+        "compound-conjunction-sense",
+        "usage-v050-temporal-conjunction",
+        "punct-comma-complex-conjunction"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1635,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1635",
+      "expected_ids": [
+        "compound-conjunction-sense",
+        "usage-v050-temporal-conjunction",
+        "punct-comma-complex-conjunction"
+      ],
+      "actual_ids": [
+        "compound-conjunction-sense",
+        "usage-v050-temporal-conjunction",
+        "punct-comma-complex-conjunction"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1635,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/1635",
+      "expected_ids": [
+        "compound-conjunction-sense",
+        "usage-v050-temporal-conjunction",
+        "punct-comma-complex-conjunction"
+      ],
+      "actual_ids": [
+        "compound-conjunction-sense",
+        "usage-v050-temporal-conjunction",
+        "punct-comma-complex-conjunction"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1729,
+      "form": "id",
+      "mode": "rules",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1729",
+      "expected_ids": [
+        "comp-v140-ni-predicate",
+        "compound-ni-word"
+      ],
+      "actual_ids": [
+        "comp-v140-ni-predicate",
+        "compound-ni-word"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1729,
+      "form": "id",
+      "mode": "coverage",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1729",
+      "expected_ids": [
+        "comp-v140-ni-predicate",
+        "compound-ni-word"
+      ],
+      "actual_ids": [
+        "comp-v140-ni-predicate",
+        "compound-ni-word"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1729,
+      "form": "url",
+      "mode": "rules",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1729",
+      "expected_ids": [
+        "comp-v140-ni-predicate",
+        "compound-ni-word"
+      ],
+      "actual_ids": [
+        "comp-v140-ni-predicate",
+        "compound-ni-word"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 1729,
+      "form": "url",
+      "mode": "coverage",
+      "status": "new_note",
+      "source_url": "https://beron.mon.bg/rechnik/1729",
+      "expected_ids": [
+        "comp-v140-ni-predicate",
+        "compound-ni-word"
+      ],
+      "actual_ids": [
+        "comp-v140-ni-predicate",
+        "compound-ni-word"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2398,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2398",
+      "expected_ids": [
+        "turn",
+        "format-quote-intro"
+      ],
+      "actual_ids": [
+        "turn",
+        "format-quote-intro"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2398,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2398",
+      "expected_ids": [
+        "turn",
+        "format-quote-intro"
+      ],
+      "actual_ids": [
+        "turn",
+        "format-quote-intro"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2398,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2398",
+      "expected_ids": [
+        "turn",
+        "format-quote-intro"
+      ],
+      "actual_ids": [
+        "turn",
+        "format-quote-intro"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2398,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2398",
+      "expected_ids": [
+        "turn",
+        "format-quote-intro"
+      ],
+      "actual_ids": [
+        "turn",
+        "format-quote-intro"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2404,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2404",
+      "expected_ids": [
+        "free-indirect-colon",
+        "speech-switch"
+      ],
+      "actual_ids": [
+        "free-indirect-colon",
+        "speech-switch"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2404,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2404",
+      "expected_ids": [
+        "free-indirect-colon",
+        "speech-switch"
+      ],
+      "actual_ids": [
+        "free-indirect-colon",
+        "speech-switch"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2404,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2404",
+      "expected_ids": [
+        "free-indirect-colon",
+        "speech-switch"
+      ],
+      "actual_ids": [
+        "free-indirect-colon",
+        "speech-switch"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2404,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2404",
+      "expected_ids": [
+        "free-indirect-colon",
+        "speech-switch"
+      ],
+      "actual_ids": [
+        "free-indirect-colon",
+        "speech-switch"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2647,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2647",
+      "expected_ids": [
+        "tag",
+        "interrupt"
+      ],
+      "actual_ids": [
+        "tag",
+        "interrupt"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2647,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2647",
+      "expected_ids": [
+        "tag",
+        "interrupt"
+      ],
+      "actual_ids": [
+        "tag",
+        "interrupt"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2647,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2647",
+      "expected_ids": [
+        "tag",
+        "interrupt"
+      ],
+      "actual_ids": [
+        "tag",
+        "interrupt"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2647,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2647",
+      "expected_ids": [
+        "tag",
+        "interrupt"
+      ],
+      "actual_ids": [
+        "tag",
+        "interrupt"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2823,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2823",
+      "expected_ids": [
+        "punct-numeric-decimal"
+      ],
+      "actual_ids": [
+        "punct-numeric-decimal"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2823,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2823",
+      "expected_ids": [
+        "punct-numeric-decimal"
+      ],
+      "actual_ids": [
+        "punct-numeric-decimal"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2823,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2823",
+      "expected_ids": [
+        "punct-numeric-decimal"
+      ],
+      "actual_ids": [
+        "punct-numeric-decimal"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2823,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2823",
+      "expected_ids": [
+        "punct-numeric-decimal"
+      ],
+      "actual_ids": [
+        "punct-numeric-decimal"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2830,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2830",
+      "expected_ids": [
+        "punct-numeric-ordinal",
+        "comp-v100-numeric-inflection"
+      ],
+      "actual_ids": [
+        "punct-numeric-ordinal",
+        "comp-v100-numeric-inflection"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2830,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2830",
+      "expected_ids": [
+        "punct-numeric-ordinal",
+        "comp-v100-numeric-inflection"
+      ],
+      "actual_ids": [
+        "punct-numeric-ordinal",
+        "comp-v100-numeric-inflection"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2830,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2830",
+      "expected_ids": [
+        "punct-numeric-ordinal",
+        "comp-v100-numeric-inflection"
+      ],
+      "actual_ids": [
+        "punct-numeric-ordinal",
+        "comp-v100-numeric-inflection"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2830,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2830",
+      "expected_ids": [
+        "punct-numeric-ordinal",
+        "comp-v100-numeric-inflection"
+      ],
+      "actual_ids": [
+        "punct-numeric-ordinal",
+        "comp-v100-numeric-inflection"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2846,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2846",
+      "expected_ids": [
+        "layout-list-marker"
+      ],
+      "actual_ids": [
+        "layout-list-marker"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2846,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2846",
+      "expected_ids": [
+        "layout-list-marker"
+      ],
+      "actual_ids": [
+        "layout-list-marker"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2846,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2846",
+      "expected_ids": [
+        "layout-list-marker"
+      ],
+      "actual_ids": [
+        "layout-list-marker"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2846,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2846",
+      "expected_ids": [
+        "layout-list-marker"
+      ],
+      "actual_ids": [
+        "layout-list-marker"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2957,
+      "form": "id",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2957",
+      "expected_ids": [
+        "compound-degree-emphasis",
+        "compound-noun-head-first",
+        "compound-equal-adj",
+        "orth-abbrev-space"
+      ],
+      "actual_ids": [
+        "compound-degree-emphasis",
+        "compound-noun-head-first",
+        "compound-equal-adj",
+        "orth-abbrev-space"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2957,
+      "form": "id",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2957",
+      "expected_ids": [
+        "compound-degree-emphasis",
+        "compound-noun-head-first",
+        "compound-equal-adj",
+        "orth-abbrev-space"
+      ],
+      "actual_ids": [
+        "compound-degree-emphasis",
+        "compound-noun-head-first",
+        "compound-equal-adj",
+        "orth-abbrev-space"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2957,
+      "form": "url",
+      "mode": "rules",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2957",
+      "expected_ids": [
+        "compound-degree-emphasis",
+        "compound-noun-head-first",
+        "compound-equal-adj",
+        "orth-abbrev-space"
+      ],
+      "actual_ids": [
+        "compound-degree-emphasis",
+        "compound-noun-head-first",
+        "compound-equal-adj",
+        "orth-abbrev-space"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    },
+    {
+      "source_id": 2957,
+      "form": "url",
+      "mode": "coverage",
+      "status": "related",
+      "source_url": "https://beron.mon.bg/rechnik/2957",
+      "expected_ids": [
+        "compound-degree-emphasis",
+        "compound-noun-head-first",
+        "compound-equal-adj",
+        "orth-abbrev-space"
+      ],
+      "actual_ids": [
+        "compound-degree-emphasis",
+        "compound-noun-head-first",
+        "compound-equal-adj",
+        "orth-abbrev-space"
+      ],
+      "cli_parity": true,
+      "metadata_parity": true,
+      "count_parity": true,
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Fresh file reader defaults to classic Ask",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Offline CSP intact",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Local crosswalk footer link",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All 92 combinations: 23 exact IDs and URLs in Rules and Coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy exact Rules 3080",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy exact Rules 3520",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy coverage alias",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Legacy natural Ask",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Crosswalk ID does not intercept Ask",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Invalid or non-exact locators never trigger crosswalk",
+      "passed": true,
+      "details": [
+        {
+          "query": "https://example.org/rechnik/93",
+          "mode": "rules",
+          "passed": true
+        },
+        {
+          "query": "https://example.org/rechnik/93",
+          "mode": "coverage",
+          "passed": true
+        },
+        {
+          "query": "93 and 479",
+          "mode": "rules",
+          "passed": true
+        },
+        {
+          "query": "93 and 479",
+          "mode": "coverage",
+          "passed": true
+        },
+        {
+          "query": "https://beron.mon.bg/rechnik/93?x=1",
+          "mode": "rules",
+          "passed": true
+        },
+        {
+          "query": "https://beron.mon.bg/rechnik/93?x=1",
+          "mode": "coverage",
+          "passed": true
+        },
+        {
+          "query": "https://BERON.mon.bg/rechnik/93",
+          "mode": "rules",
+          "passed": true
+        },
+        {
+          "query": "https://BERON.mon.bg/rechnik/93",
+          "mode": "coverage",
+          "passed": true
+        },
+        {
+          "query": "99999999",
+          "mode": "rules",
+          "passed": true
+        },
+        {
+          "query": "99999999",
+          "mode": "coverage",
+          "passed": true
+        },
+        {
+          "query": "https://beron.mon.bg/rechnik/x/93",
+          "mode": "rules",
+          "passed": true
+        },
+        {
+          "query": "https://beron.mon.bg/rechnik/x/93",
+          "mode": "coverage",
+          "passed": true
+        },
+        {
+          "query": "093",
+          "mode": "rules",
+          "passed": true
+        },
+        {
+          "query": "093",
+          "mode": "coverage",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Malformed crosswalk fails closed: missing_card",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Malformed crosswalk fails closed: duplicate_card",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Malformed crosswalk fails closed: bad_url",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Rules crosswalk stays inside 384px viewport",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Coverage crosswalk stays inside 384px viewport",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Local footer navigation reaches generated crosswalk page",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Standalone crosswalk fits 384px viewport",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Standalone exact mapping rows and links",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "No HTTP(S) requests",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "No JS errors",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "No failed resources",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "browser_version": "158.0.8127.0",
+  "functional_passed": 21,
+  "functional_total": 21,
+  "exact_passed": 92
+}

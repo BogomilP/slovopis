@@ -1,6 +1,6 @@
 {
-  "edition": "0.19.0",
-  "status": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. Includes reviewed factual case additions; context and editorial judgment remain necessary.",
+  "edition": "0.20.0",
+  "status": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. Includes verified ten-item finite gap checklist closure; context and editorial judgment remain necessary.",
   "groups": {
     "orthography": {
       "label": "Правопис · Orthography",
@@ -83,10 +83,13 @@
         "orth-v110-nonpunct-technical-symbol",
         "orth-candidate-preposition-before-list",
         "orth-candidate-shared-complement-preps",
-        "orth-candidate-imenik-imennik"
+        "orth-candidate-imenik-imennik",
+        "orth-v200-oticham-otticham",
+        "orth-v200-currency-million-abbreviations",
+        "orth-v200-tv-abbreviation-brand"
       ],
-      "count": 79,
-      "new_card_count": 27,
+      "count": 82,
+      "new_card_count": 30,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/15",
         "https://beron.mon.bg/rechnik/22",
@@ -153,7 +156,12 @@
         "https://beron.mon.bg/rechnik/96",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/udvoyavane-na-predlozite-v-i-s-4/625",
         "https://ibl.bas.bg/pishi_pravilno/oshte-za-vazmozhnostite-i-kolebaniyata-pri-udvoyavaneto-na-predlozite-v-i-s/",
-        "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/"
+        "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
       ],
       "areas": [
         {
@@ -602,6 +610,31 @@
             "orth-candidate-imenik-imennik"
           ],
           "count": 3
+        },
+        {
+          "label": "Двойни съгласни и точни графични съкращения · 0.20",
+          "new_card_ids": [
+            "orth-v200-oticham-otticham",
+            "orth-v200-currency-million-abbreviations",
+            "orth-v200-tv-abbreviation-brand"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
+          ],
+          "card_ids": [
+            "orth-v200-oticham-otticham",
+            "orth-v200-currency-million-abbreviations",
+            "orth-v200-tv-abbreviation-brand"
+          ],
+          "count": 3
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -774,10 +807,12 @@
         "gram-candidate-razseya-otchaya",
         "gram-v180-eto-object-article",
         "gram-v180-conditional-person-agreement",
-        "gram-v180-prisvoya-imperative"
+        "gram-v180-prisvoya-imperative",
+        "gram-v200-abstract-authority-relative",
+        "gram-v200-postposed-za-koeto"
       ],
-      "count": 166,
-      "new_card_count": 116,
+      "count": 168,
+      "new_card_count": 118,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/288",
         "https://beron.mon.bg/rechnik/300",
@@ -946,7 +981,9 @@
         "https://ibl.bas.bg/pishi_pravilno/da-se-razseyame-za-da-ne-se-ottchayame/",
         "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=11",
         "https://ibl.bas.bg/pishi_pravilno/kolko-lesno-e-da-sme-utchtivi/",
-        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1629"
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1629",
+        "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/",
+        "https://ibl.bas.bg/pishi_pravilno/za-koeto/"
       ],
       "areas": [
         {
@@ -1834,6 +1871,26 @@
             "gram-v180-prisvoya-imperative"
           ],
           "count": 3
+        },
+        {
+          "label": "Абстрактна референция и стилистичен словоред · 0.20",
+          "new_card_ids": [
+            "gram-v200-abstract-authority-relative",
+            "gram-v200-postposed-za-koeto"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/",
+            "https://ibl.bas.bg/pishi_pravilno/za-koeto/"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
+          ],
+          "card_ids": [
+            "gram-v200-abstract-authority-relative",
+            "gram-v200-postposed-za-koeto"
+          ],
+          "count": 2
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -1974,10 +2031,12 @@
         "punct-v180-sequence-place-contrast",
         "punct-v180-prepositional-boundaries",
         "punct-v180-connector-adverbs",
-        "punct-v180-century-numerals"
+        "punct-v180-century-numerals",
+        "punct-v200-vinagi-nezavisimo-boundaries",
+        "punct-v200-osven-da-ako"
       ],
-      "count": 134,
-      "new_card_count": 52,
+      "count": 136,
+      "new_card_count": 54,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/1944",
         "https://beron.mon.bg/rechnik/1947",
@@ -2104,7 +2163,11 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2024",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2218",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2133",
-        "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/371"
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/371",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
       ],
       "areas": [
         {
@@ -2810,6 +2873,28 @@
             "punct-v180-century-numerals"
           ],
           "count": 6
+        },
+        {
+          "label": "Точни граници при винаги, независимо и освен · 0.20",
+          "new_card_ids": [
+            "punct-v200-vinagi-nezavisimo-boundaries",
+            "punct-v200-osven-da-ako"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
+          ],
+          "card_ids": [
+            "punct-v200-vinagi-nezavisimo-boundaries",
+            "punct-v200-osven-da-ako"
+          ],
+          "count": 2
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -3479,10 +3564,11 @@
         "comp-v140-ni-predicate",
         "comp-candidate-nevinagi-contrast",
         "comp-v180-nearby-distance",
-        "comp-v180-endless-contrast"
+        "comp-v180-endless-contrast",
+        "comp-v200-postcovid-acronym"
       ],
-      "count": 74,
-      "new_card_count": 47,
+      "count": 75,
+      "new_card_count": 48,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/1213",
         "https://beron.mon.bg/rechnik/1227",
@@ -3564,7 +3650,8 @@
         "https://ibl.bas.bg/pishi_pravilno/nevinagi-ne-se-pishe-vinagi-slyato/",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/475",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2673",
-        "https://ibl.bas.bg/ezikovispravki/vaprosi/chastitsi-po-i-nay-5/1990"
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/chastitsi-po-i-nay-5/1990",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587"
       ],
       "areas": [
         {
@@ -4012,6 +4099,23 @@
             "comp-v180-endless-contrast"
           ],
           "count": 2
+        },
+        {
+          "label": "Лексикализирано название и буквено съкращение · 0.20",
+          "new_card_ids": [
+            "comp-v200-postcovid-acronym"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
+          ],
+          "card_ids": [
+            "comp-v200-postcovid-acronym"
+          ],
+          "count": 1
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -4042,10 +4146,11 @@
         "name-v090-latin-geo-common-word",
         "name-v090-latin-institution-translation",
         "name-v090-bulgarski-variant",
-        "name-v090-ia-position"
+        "name-v090-ia-position",
+        "name-v200-jerusalem-variants"
       ],
-      "count": 24,
-      "new_card_count": 11,
+      "count": 25,
+      "new_card_count": 12,
       "verified_reference_urls": [
         "https://beron.mon.bg/rechnik/588",
         "https://beron.mon.bg/rechnik/929",
@@ -4056,7 +4161,8 @@
         "https://beron.mon.bg/rechnik/710",
         "https://beron.mon.bg/rechnik/722",
         "https://beron.mon.bg/rechnik/743",
-        "https://beron.mon.bg/rechnik/780"
+        "https://beron.mon.bg/rechnik/780",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595"
       ],
       "areas": [
         {
@@ -4174,6 +4280,23 @@
             "name-v090-ia-position"
           ],
           "count": 4
+        },
+        {
+          "label": "Допустим и предпочитан вариант на географско име · 0.20",
+          "new_card_ids": [
+            "name-v200-jerusalem-variants"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
+          ],
+          "card_ids": [
+            "name-v200-jerusalem-variants"
+          ],
+          "count": 1
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -4568,10 +4691,12 @@
         "usage-v150-zaimstvam",
         "usage-v160-overlap-cover",
         "orth-candidate-imenik-imennik",
-        "usage-v180-festival-register"
+        "usage-v180-festival-register",
+        "usage-v200-tweezers-variants",
+        "usage-v200-nadolnishte-current"
       ],
-      "count": 30,
-      "new_card_count": 30,
+      "count": 32,
+      "new_card_count": 32,
       "verified_reference_urls": [
         "https://ibl.bas.bg/rbe/%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%B0%D1%82",
         "https://ibl.bas.bg/pishi_pravilno/dali-platat-e-efektiven/",
@@ -4606,7 +4731,9 @@
         "https://ibl.bas.bg/pishi_pravilno/zaimstvame-vzaimno/",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/1077",
         "https://ibl.bas.bg/pishi_pravilno/imenitsi-i-imennitsi/",
-        "https://ibl.bas.bg/ezikovispravki/vaprosi/stilistichna-kharakteristika-na-dumi-i-izrazi-5/1020"
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/stilistichna-kharakteristika-na-dumi-i-izrazi-5/1020",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930"
       ],
       "areas": [
         {
@@ -4817,6 +4944,26 @@
             "usage-v180-festival-register"
           ],
           "count": 1
+        },
+        {
+          "label": "Предпочитани и исторически отпаднали дублети · 0.20",
+          "new_card_ids": [
+            "usage-v200-tweezers-variants",
+            "usage-v200-nadolnishte-current"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
+          ],
+          "card_ids": [
+            "usage-v200-tweezers-variants",
+            "usage-v200-nadolnishte-current"
+          ],
+          "count": 2
         }
       ],
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
@@ -4904,9 +5051,12 @@
         "orth-v110-nonpunct-technical-symbol",
         "orth-candidate-preposition-before-list",
         "orth-candidate-shared-complement-preps",
-        "orth-candidate-imenik-imennik"
+        "orth-candidate-imenik-imennik",
+        "orth-v200-oticham-otticham",
+        "orth-v200-currency-million-abbreviations",
+        "orth-v200-tv-abbreviation-brand"
       ],
-      "count": 79,
+      "count": 82,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "grammar": {
@@ -5077,9 +5227,11 @@
         "gram-candidate-razseya-otchaya",
         "gram-v180-eto-object-article",
         "gram-v180-conditional-person-agreement",
-        "gram-v180-prisvoya-imperative"
+        "gram-v180-prisvoya-imperative",
+        "gram-v200-abstract-authority-relative",
+        "gram-v200-postposed-za-koeto"
       ],
-      "count": 166,
+      "count": 168,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "punctuation": {
@@ -5218,9 +5370,11 @@
         "punct-v180-sequence-place-contrast",
         "punct-v180-prepositional-boundaries",
         "punct-v180-connector-adverbs",
-        "punct-v180-century-numerals"
+        "punct-v180-century-numerals",
+        "punct-v200-vinagi-nezavisimo-boundaries",
+        "punct-v200-osven-da-ako"
       ],
-      "count": 134,
+      "count": 136,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "1936": {
@@ -5359,9 +5513,11 @@
         "punct-v180-sequence-place-contrast",
         "punct-v180-prepositional-boundaries",
         "punct-v180-connector-adverbs",
-        "punct-v180-century-numerals"
+        "punct-v180-century-numerals",
+        "punct-v200-vinagi-nezavisimo-boundaries",
+        "punct-v200-osven-da-ako"
       ],
-      "count": 134,
+      "count": 136,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "capitalization": {
@@ -5592,9 +5748,10 @@
         "comp-v140-ni-predicate",
         "comp-candidate-nevinagi-contrast",
         "comp-v180-nearby-distance",
-        "comp-v180-endless-contrast"
+        "comp-v180-endless-contrast",
+        "comp-v200-postcovid-acronym"
       ],
-      "count": 74,
+      "count": 75,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "1213": {
@@ -5673,9 +5830,10 @@
         "comp-v140-ni-predicate",
         "comp-candidate-nevinagi-contrast",
         "comp-v180-nearby-distance",
-        "comp-v180-endless-contrast"
+        "comp-v180-endless-contrast",
+        "comp-v200-postcovid-acronym"
       ],
-      "count": 74,
+      "count": 75,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "names": {
@@ -5704,9 +5862,10 @@
         "name-v090-latin-geo-common-word",
         "name-v090-latin-institution-translation",
         "name-v090-bulgarski-variant",
-        "name-v090-ia-position"
+        "name-v090-ia-position",
+        "name-v200-jerusalem-variants"
       ],
-      "count": 24,
+      "count": 25,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     },
     "formatting": {
@@ -5907,13 +6066,15 @@
         "usage-v150-zaimstvam",
         "usage-v160-overlap-cover",
         "orth-candidate-imenik-imennik",
-        "usage-v180-festival-register"
+        "usage-v180-festival-register",
+        "usage-v200-tweezers-variants",
+        "usage-v200-nadolnishte-current"
       ],
-      "count": 30,
+      "count": 32,
       "scope": "Original independent reference notes. Topic coverage is not official completeness."
     }
   },
-  "unique_new_card_count": 328,
+  "unique_new_card_count": 339,
   "source_crosswalk": {
     "93": {
       "source_id": 93,

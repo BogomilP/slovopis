@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.19.0
+# Versioned agent integration • v0.20.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -200,3 +200,18 @@ All 22 existing tools, exact references and no-verdict/no-edit assessment fields
 ### 0.19.0 — finite evidence coverage API (23 read-only tools)
 
 Existing 22 methods and all ranking/source/scope contracts are unchanged. Additive `bg_fact_coverage` has the same `query`, `limit`, `offset` pagination pattern. `query:"gaps"` retrieves unresolved review questions; `query:"status:source_checked_gap"` selects the ten checked source-backed case gaps; `query:"inventory"` gives all 626 original note IDs and exact source links; `query:"navigation"` gives only the inherited public-source navigation aggregates and bridge distinctions. `query:"scope:grammar"`, an exact card/check/theme ID, source URL or literal question text allows more focused inspection. CLI equivalents: `python -B scripts/bgref.py fact-coverage gaps` or `... fact-coverage status:source_checked_gap`. No external requests or model inference by this tool. `official_factual_completeness_measured=false`, `official_total_fact_denominator=null`, `automatic_edit_authorized=false`, `normative_correctness_assessed=false` and context verification distinguish coverage from a verdict. The 102 selected questions form a finite review queue, not the total number of grammar rules. The separately tested comparison experiment is not included in production. Existing classic, alternate fielded and optional E5 choices remain; the exact verified v0.18 E5 pack works without changes. Adopt side-by-side, not during active writing.
+
+### 0.20.0 — exact selected-case closures and separate authority domains
+
+The established 23 methods, stdio transport, pagination and caller scope/advisory flags are unchanged. `bg_fact_coverage` / JSON CLI add literal selectors:
+
+| Query | Records | Meaning |
+| --- | ---: | --- |
+| `closure` | 10 | Exact old and current local checks, new card IDs, source branches |
+| `authority` | 6 | Distinct morphology, syntax, source-edition and fact-inventory types |
+| `morphology` | 4 | Publisher quantities, 2025 edition, 2024 historical study, local descriptive records |
+| `syntax` | 1 | Separate research scope and descriptive valency |
+| `gaps` | 27 | 19 uncertain, five related-only, three missing external official resources |
+| `status:source_checked_gap` | 0 | All ten previously checked selected cases have explicit original notes, not an official completion claim |
+
+The `FACT-CLOSURE-v200.json` ledger and prior exact corpus/checklist hashes prevent silent retrospective closure and preserve each previous check. Do not equate morphology paradigms, word forms, types, official rule facts and a syntax inventory. Never authorize editing from metadata. [Authority scope and rights](MORPHOSYNTAX-AUTHORITY.md).

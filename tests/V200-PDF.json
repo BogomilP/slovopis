@@ -1,0 +1,72 @@
+{
+  "pages": 317,
+  "link_annotations": 938,
+  "distinct_uris": 638,
+  "all_card_ids_and_same_page_main_and_supporting_urls_verified": 637,
+  "authority_page": [
+    316
+  ],
+  "audit_page": [
+    301
+  ],
+  "finite_review_page": [
+    302
+  ],
+  "morphosyntax_audit_pages": [
+    303,
+    304
+  ],
+  "v200_new_note_pages": [
+    290,
+    291,
+    292,
+    293,
+    294,
+    295
+  ],
+  "v180_retained_note_pages": [
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290
+  ],
+  "corrected_note_pages": {
+    "tag": 5,
+    "gram-v110-article-direct-address": 227
+  },
+  "source_crosswalk_exact_urls_verified": 23,
+  "out_of_bounds_spans_or_links": 0,
+  "embedded_notices": [
+    "DejaVu-notice.txt",
+    "Project-notices.txt",
+    "BVFL-source-notice.md"
+  ],
+  "bytes": 1249812,
+  "sha256": "ea98fc93285225841fd92e33d9540cea803c02f8f319f0ec5e3fb13136ed6dd6",
+  "rendered_visual_sample": [
+    1,
+    5,
+    227,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    301,
+    302,
+    303,
+    304,
+    316,
+    317
+  ]
+}

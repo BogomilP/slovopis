@@ -11,9 +11,11 @@ class TechnicalCarry(unittest.TestCase):
  def clone(self,d):
   b=Path(d);rr=b/'references';rr.mkdir();shutil.copyfile(ROOT/'VERSION',b/'VERSION')
   for p in [*R.glob('BERON-*.json'),R/'editorial-cards.json',R/'TOPICS.json',R/'CORRECTION-EPOCH-v170.json',R/'CURATED-CASE-APPEND-v180.json']:shutil.copyfile(p,rr/p.name)
+  (rr/'editorial-cards.json').write_bytes(canon(json.loads((rr/'editorial-cards.json').read_bytes())[:626]));(b/'VERSION').write_text('0.19.0\n',encoding='ascii');shutil.copyfile(rr/'BERON-COVERAGE-v190.json',rr/'BERON-COVERAGE.json')
   return b
  def test_exact_prior_archive_and_current_no_fresh_claim(self):
-  r=load_audit();raw=(R/'BERON-COVERAGE-v180.json').read_bytes();old=json.loads(raw);self.assertEqual(sha(raw),OLD);self.assertEqual(r['edition'],'0.19.0');self.assertEqual(r['metrics'],old['metrics']);self.assertEqual(r['input_sha256'],old['input_sha256']);self.assertEqual(r['checked_utc'],old['checked_utc']);self.assertEqual(r['separate_source_crosswalk'],old['separate_source_crosswalk']);d=r['incremental_delta'];self.assertTrue(d['technical_review_carry_unchanged']);self.assertTrue(d['carry_forward_unchanged']);self.assertEqual(d['previous_source_check_edition'],'0.17.0');self.assertEqual(d['new_reference_ids'],[]);self.assertEqual(d['promoted_pointer_ids'],[]);self.assertEqual(d['previous_audit_sha256'],OLD)
+  with tempfile.TemporaryDirectory() as d:r=load_audit(self.clone(d))
+  raw=(R/'BERON-COVERAGE-v180.json').read_bytes();old=json.loads(raw);self.assertEqual(sha(raw),OLD);self.assertEqual(r['edition'],'0.19.0');self.assertEqual(r['metrics'],old['metrics']);self.assertEqual(r['input_sha256'],old['input_sha256']);self.assertEqual(r['checked_utc'],old['checked_utc']);self.assertEqual(r['separate_source_crosswalk'],old['separate_source_crosswalk']);d=r['incremental_delta'];self.assertTrue(d['technical_review_carry_unchanged']);self.assertTrue(d['carry_forward_unchanged']);self.assertEqual(d['previous_source_check_edition'],'0.17.0');self.assertEqual(d['new_reference_ids'],[]);self.assertEqual(d['promoted_pointer_ids'],[]);self.assertEqual(d['previous_audit_sha256'],OLD)
  def test_hash_pinned_archive_and_inherited_claim_tamper(self):
   for mode in ('old_rehashed','card_rehashed','marker','carry_marker','false_fresh','false_independence','false_targeted','wrong_date','wrong_previous','crosswalk','scope_count'):
    with self.subTest(mode=mode),tempfile.TemporaryDirectory()as d:
@@ -35,5 +37,5 @@ class TechnicalCarry(unittest.TestCase):
     with self.assertRaises(ValueError):load_audit(b)
  def test_html_exact_current_lineage(self):
   with tempfile.TemporaryDirectory()as d:
-   b=self.clone(d);run(b);h=(b/'BERON-COVERAGE.html').read_text(encoding='utf-8');self.assertEqual(h,(ROOT/'BERON-COVERAGE.html').read_text(encoding='utf-8'));self.assertIn('exact v0.18 card corpus and dated audit carried forward',h);self.assertIn('targeted /840 verification in v0.17.0',h);self.assertIn('not new numbered rule-navigation references or a fresh count',h);self.assertNotIn('<script',h)
+   b=self.clone(d);run(b);h=(b/'BERON-COVERAGE.html').read_text(encoding='utf-8');self.assertEqual(sha(h.encode()),'68ba0619610cf780b6ca7251be3b48580ac30636318f31e1bc58a10bb692c2d8');self.assertIn('exact v0.18 card corpus and dated audit carried forward',h);self.assertIn('targeted /840 verification in v0.17.0',h);self.assertIn('not new numbered rule-navigation references or a fresh count',h);self.assertNotIn('<script',h)
 if __name__=='__main__':unittest.main()

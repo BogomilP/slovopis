@@ -7,7 +7,7 @@ def cli(mode, q):
     return json.loads(subprocess.check_output([sys.executable,'-B',str(ROOT/'scripts'/'bgref.py'),mode,q],encoding='utf-8'))
 class TestV040(unittest.TestCase):
     def test_scopes_and_exact_card(self):
-        for scope,count in [('orthography',79),('grammar',166),('punctuation',134),('1936',134),('capitalization',69),('compounds',74),('names',24),('usage',30),('3080',73),('3520',9)]:
+        for scope,count in [('orthography',82),('grammar',168),('punctuation',136),('1936',136),('capitalization',69),('compounds',75),('names',25),('usage',32),('3080',73),('3520',9)]:
             with self.subTest(scope=scope): self.assertEqual(len(cli('section',scope)),count)
         r=cli('section','names-foreign-th')
         self.assertEqual(r[0]['id'],'names-foreign-th');self.assertEqual(r[0]['url'],'https://beron.mon.bg/rechnik/649')
@@ -16,9 +16,9 @@ class TestV040(unittest.TestCase):
         manifest=json.loads((data/'manifest.json').read_text(encoding='utf-8'))
         b=(data/'stats.js').read_text(encoding='utf-8').strip()
         self.assertEqual(json.loads(b[len('BGLOAD("stats",'):-2]),manifest)
-        self.assertEqual(manifest['version'],'0.19.0')
-        self.assertEqual(manifest['stats']['original_cards'],626)
-        self.assertEqual(manifest['stats']['general_new_cards'],328)
+        self.assertEqual(manifest['version'],'0.20.0')
+        self.assertEqual(manifest['stats']['original_cards'],637)
+        self.assertEqual(manifest['stats']['general_new_cards'],339)
         supp=json.loads((data/'supplements'/'manifest.json').read_text(encoding='utf-8'))
         self.assertEqual(len(supp['sources']),9)
         for source in supp['sources']:

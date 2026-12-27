@@ -1,0 +1,94 @@
+[
+  {
+    "id": "v200-01",
+    "category": "new_positive",
+    "query": "В романа след алергична реакция героинята усеща, че клепачът ѝ започва да оттича. В следващата глава описвам как остатъкът от разтвора се отича през тръбичка на лабораторна колба. Как трябва да изпиша двата глагола?",
+    "expect": [
+      "morpheme-spelling.03"
+    ],
+    "source_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959"
+    ],
+    "source_reason": "Distinguishes allergic swelling of a body part from liquid moving away through laboratory equipment, using neither the original source's injured hand and canal nor the previous ankle and snowmelt contexts."
+  },
+  {
+    "id": "v200-06",
+    "category": "new_positive",
+    "query": "В рецензия разграничавам две употреби на авторитет. Едната е уважаваният учен: „За мен той е авторитет, когото бих поканил на дискусия.“ Другата е общественото признание, а не човек: „Този авторитет, когото академията придобива през годините, я отличава от останалите.“ Може ли относителното местоимение да е едно и също?",
+    "expect": [
+      "relative-oblique.02"
+    ],
+    "source_urls": [
+      "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/"
+    ],
+    "source_reason": "Minimal contrast using the same noun with genuinely different referents: an identifiable human as object permits когото, while acquired abstract prestige requires който."
+  },
+  {
+    "id": "v200-11",
+    "category": "old_positive",
+    "query": "В сценария на музейна аудиоинсталация са нужни „хиляди звука“, а в следващата инструкция зрителят трябва да избере „три звука“. Трябва ли една и съща форма на съществителното да стои след хиляди и след три?",
+    "expect": [
+      "gram-count-approx-noun"
+    ],
+    "source_urls": [
+      "https://beron.mon.bg/rechnik/526"
+    ],
+    "source_reason": "Distinguishes quantity nouns, here хиляди, from an immediately governing cardinal numeral: the former calls for the ordinary plural звуци and the latter for звука."
+  },
+  {
+    "id": "v200-12",
+    "category": "old_positive",
+    "query": "В биографията пиша „След години Йордан се оказа единствения кандидат за мястото“. Единствения кандидат стои след глагола, но обозначава самия Йордан. Достатъчно ли е мястото след глагола, за да избера краткия член?",
+    "expect": [
+      "gram-article-copula"
+    ],
+    "source_urls": [
+      "https://beron.mon.bg/rechnik/331"
+    ],
+    "source_reason": "Tests the identifying predicative construction with оказа се, rather than treating a noun phrase after a verb as automatically being an object."
+  },
+  {
+    "id": "v200-13",
+    "category": "old_positive",
+    "query": "В разказ за спасителна акция пиша „Полетът беше прекъснат заради внезапната мъгла“. Друг редактор предпочита „поради внезапната мъгла“. Няма намерение или чиято и да било полза, а само причина. Изисква ли езиковата норма задължително да сменим първия предлог?",
+    "expect": [
+      "usage-v130-purpose-cause"
+    ],
+    "source_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2530"
+    ],
+    "source_reason": "No-edit test of the causal overlap between the alternatives, rather than previous questions focused on the intended beneficiary."
+  },
+  {
+    "id": "v200-17",
+    "category": "old_positive",
+    "query": "A Bulgarian cycling guide says „Зарядната станция се намира на изток от Плевен.“ The location has no registered or established name containing a directional suffix. A layout designer wants to rewrite the location as „Плевен-изток“ just to make the description shorter. Would that preserve the same naming information?",
+    "expect": [
+      "cap-v110-direction-suffix-location"
+    ],
+    "source_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-administrativni-edinitsi-institutsii-organizatsii-trgovski-obekti-10/1092"
+    ],
+    "source_reason": "Tests the opposite branch from prior named-sector examples: an ordinary geographic description is not automatically an established directional proper name."
+  },
+  {
+    "id": "v200-18",
+    "category": "old_positive",
+    "query": "A Bulgarian profile describes a retired ambassador as „човек с дипломатични обноски“. A reviewer argues that a former ambassador must always be described using дипломатически instead. Here the sentence is about tact and personal conduct, not official duties. Is replacing the adjective necessary?",
+    "expect": [
+      "usage-v090-diplomatic-adjectives"
+    ],
+    "source_urls": [
+      "https://ibl.bas.bg/pishi_pravilno/za-katchestvenite-i-otnositelnite-prilagatelni/"
+    ],
+    "source_reason": "No-edit exception testing whether a person's professional identity determines adjective choice even when the intended meaning is a personal quality."
+  },
+  {
+    "id": "v200-23",
+    "category": "unrelated",
+    "query": "Как мога да отделя семената на узряла чушка, за да проверя кои от тях ще покълнат през пролетта?",
+    "expect": [],
+    "source_urls": [],
+    "source_reason": "Seed selection and germination, unrelated to language or writing and wholly separate from the thermal-transfer domain."
+  }
+]

@@ -1,0 +1,190 @@
+{
+  "edition": "0.20.0",
+  "blind_author_sha256": "efbfbfa6b2f86e6d58a8399017c54ad9dfe0e51882a3deb416d89e4960c70b3e",
+  "reviewed_candidate_sha256": "b99c9a67cd99f564b6a3112dfc67d366b340fdc42371a8ee57c68e7f8e1a9bae",
+  "review_summary": "All 10 source-checked local review questions addressed by 11 independently authored cards and 15 exact distinct required authoritative source URLs. Four narrow source-scope revisions accepted in re-review; no output ranking was used. No official source bodies or entire datasets retained.",
+  "notes": [
+    {
+      "check_id": "morpheme-spelling.03",
+      "card_id": "orth-v200-oticham-otticham",
+      "scope": "orthography",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "orth-double-prefix"
+      ],
+      "why_new": "The general morpheme-boundary rule does not distinguish these two specific verbs by meaning.",
+      "scope_caution": "The distinction concerns these verbs and meanings, not every verb containing теч or every word beginning от.",
+      "review_revision": "Accepted after independent exact-source and overlap review; no wording change.",
+      "review_status": "Independent blind source author plus independent exact-source and overlap review; four editorial scope clarifications accepted."
+    },
+    {
+      "check_id": "abbreviations.02",
+      "card_id": "orth-v200-currency-million-abbreviations",
+      "scope": "orthography",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986"
+      ],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "orth-abbrev-units",
+        "orth-v070-abbrev-number-context"
+      ],
+      "why_new": "Existing abbreviation cards establish general spacing and punctuation, but do not determine the exact conventional forms of these two common financial expressions.",
+      "scope_caution": "Do not generalize to all currencies, symbols or international units, or infer the abbreviation for billion.",
+      "review_revision": "Clarify numeric notation scope, consistent with the earlier abbreviation spacing notes and consultation example.",
+      "review_status": "Independent blind source author plus independent exact-source and overlap review; four editorial scope clarifications accepted."
+    },
+    {
+      "check_id": "abbreviations.03",
+      "card_id": "orth-v200-tv-abbreviation-brand",
+      "scope": "orthography",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
+      ],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "cap-v070-lexicalized-acronym",
+        "cap-v070-spoken-initial-name"
+      ],
+      "why_new": "General cards distinguish lexicalized abbreviations and proper names, but do not identify the exact lowercase television abbreviation or the two permissible representations of this particular brand.",
+      "scope_caution": "A proper name deliberately styled with capitals is not automatically equivalent to the common abbreviation. The ordinary sentence-initial capitalization rule still applies.",
+      "review_revision": "Accepted after independent exact-source and overlap review; no wording change.",
+      "review_status": "Independent blind source author plus independent exact-source and overlap review; four editorial scope clarifications accepted."
+    },
+    {
+      "check_id": "prefix-and-acronym.03",
+      "card_id": "comp-v200-postcovid-acronym",
+      "scope": "compounds",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "compound-prefix-borrowed",
+        "compound-letters-abbr",
+        "cap-v070-lexicalized-acronym"
+      ],
+      "why_new": "The existing borrowed-prefix and abbreviation rules do not explicitly resolve the spelling difference for this modern expression.",
+      "scope_caution": "This consultation establishes the exact alternatives involving ковид and КОВИД; do not extend it mechanically to unrelated prefixes, Latin-script abbreviations or branded spellings.",
+      "review_revision": "Accepted after independent exact-source and overlap review; no wording change.",
+      "review_status": "Independent blind source author plus independent exact-source and overlap review; four editorial scope clarifications accepted."
+    },
+    {
+      "check_id": "foreign-name-sounds.03",
+      "card_id": "name-v200-jerusalem-variants",
+      "scope": "names",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "name-v090-established-translation"
+      ],
+      "why_new": "Existing geographical naming guidance does not establish this specific accepted alternative or the parallel preference for its derived adjective.",
+      "scope_caution": "This recommendation is specific to the named place and adjective. Historical quotation and document-specific naming conventions must remain distinct from ordinary editorial preference.",
+      "review_revision": "Accepted after independent exact-source and overlap review; no wording change.",
+      "review_status": "Independent blind source author plus independent exact-source and overlap review; four editorial scope clarifications accepted."
+    },
+    {
+      "check_id": "relative-oblique.02",
+      "card_id": "gram-v200-abstract-authority-relative",
+      "scope": "grammar",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "gram-pronoun-person",
+        "gram-pronoun-thing",
+        "gram-v050-corporate-relative"
+      ],
+      "why_new": "The existing person, object and corporate-reference cards do not directly identify the potential semantic ambiguity of авторитет.",
+      "scope_caution": "Do not classify every occurrence of авторитет as abstract. First determine the actual referent, then the syntactic function within the dependent clause.",
+      "review_revision": "Accepted after independent exact-source and overlap review; no wording change.",
+      "review_status": "Independent blind source author plus independent exact-source and overlap review; four editorial scope clarifications accepted."
+    },
+    {
+      "check_id": "valency-context.03",
+      "card_id": "gram-v200-postposed-za-koeto",
+      "scope": "grammar",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/za-koeto/",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "syntax-v060-thank-person",
+        "syntax-v060-relative-reference"
+      ],
+      "why_new": "Existing notes on благодарност and relative clauses do not address this particular register-sensitive order of the words.",
+      "scope_caution": "Preserve intentional colloquial character voice or a literal quotation. Do not remove ordinary complements such as благодаря за помощта or unrelated uses of за което.",
+      "review_revision": "Explicit descriptive scope and preserve intentionally stylized voice; no mandatory prohibition.",
+      "review_status": "Independent blind source author plus independent exact-source and overlap review; four editorial scope clarifications accepted."
+    },
+    {
+      "check_id": "simple-and-embedded-punctuation.02",
+      "card_id": "punct-v200-vinagi-nezavisimo-boundaries",
+      "scope": "punctuation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984"
+      ],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "punct-comma-only-when",
+        "punct-v130-temporal-adverb-boundary"
+      ],
+      "why_new": "The existing temporal-adverb and modifying-word notes cover веднага and веднъж but do not establish the targeted contrast with винаги and независимо.",
+      "scope_caution": "Determine the actual clause boundaries. This does not require commas around every use of винаги or independently functioning независимо.",
+      "review_revision": "Avoid implying blanket exceptions for само or едва; scope to the actual qualifying relation.",
+      "review_status": "Independent blind source author plus independent exact-source and overlap review; four editorial scope clarifications accepted."
+    },
+    {
+      "check_id": "simple-and-embedded-punctuation.03",
+      "card_id": "punct-v200-osven-da-ako",
+      "scope": "punctuation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
+      ],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "punct-comma-complex-conjunction",
+        "punct-comma-da-chain-list"
+      ],
+      "why_new": "The general complex-conjunction card does not provide these two specific forms. Освен да is especially valuable because it counters a mechanical no-comma-before-да decision.",
+      "scope_caution": "The note concerns a complex conjunction introducing a dependent clause. Other uses of освен with nouns or independent syntactic interruptions require their own analysis.",
+      "review_revision": "Accepted after independent exact-source and overlap review; no wording change.",
+      "review_status": "Independent blind source author plus independent exact-source and overlap review; four editorial scope clarifications accepted."
+    },
+    {
+      "check_id": "meaning-variants.03",
+      "card_id": "usage-v200-tweezers-variants",
+      "scope": "usage",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "usage-v130-niece-doublet"
+      ],
+      "why_new": "The previous general use of lexical doublets does not establish the specific preference hierarchy for these four variants.",
+      "scope_caution": "The source identifies two pairs of variants. Do not turn these facts into an unsupported assertion about the singular, plural, gender or full morphological paradigm of each variant.",
+      "review_revision": "Accepted after independent exact-source and overlap review; no wording change.",
+      "review_status": "Independent blind source author plus independent exact-source and overlap review; four editorial scope clarifications accepted."
+    },
+    {
+      "check_id": "meaning-variants.03",
+      "card_id": "usage-v200-nadolnishte-current",
+      "scope": "usage",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930",
+      "supporting_urls": [],
+      "source_review_date": "2026-12-27",
+      "nearest_stable_cards": [
+        "usage-v130-niece-doublet"
+      ],
+      "why_new": "Unlike the existing lexical-doublet examples, this case teaches a documented historical change from accepted doublets to one retained variant.",
+      "scope_caution": "The current recommendation concerns ordinary modern writing according to the cited consultation. Do not silently modernize the wording of a historical quotation, deliberately archaic prose or accurately transcribed material.",
+      "review_revision": "Limit current recommendation to cited IBE consultation/2012 edition and preserve historical quotation.",
+      "review_status": "Independent blind source author plus independent exact-source and overlap review; four editorial scope clarifications accepted."
+    }
+  ]
+}

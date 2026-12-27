@@ -1,6 +1,6 @@
 {
-  "edition": "0.19.0",
-  "scope": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. Includes reviewed factual case additions; context and editorial judgment remain necessary.",
+  "edition": "0.20.0",
+  "scope": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. Includes verified ten-item finite gap checklist closure; context and editorial judgment remain necessary.",
   "groups": {
     "orthography": {
       "label": "Правопис · Orthography",
@@ -318,6 +318,25 @@
           ],
           "gaps": [
             "Narrow factual reference additions only; verify intended syntax, context, register or technical convention. No automatic proofreader or complete normative coverage."
+          ]
+        },
+        {
+          "label": "Двойни съгласни и точни графични съкращения · 0.20",
+          "new_card_ids": [
+            "orth-v200-oticham-otticham",
+            "orth-v200-currency-million-abbreviations",
+            "orth-v200-tv-abbreviation-brand"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
           ]
         }
       ]
@@ -920,6 +939,21 @@
           "gaps": [
             "Distinct source-led cases; verify actual syntactic role, intended meaning and register. No automatic correctness verdict or exhaustive coverage."
           ]
+        },
+        {
+          "label": "Абстрактна референция и стилистичен словоред · 0.20",
+          "new_card_ids": [
+            "gram-v200-abstract-authority-relative",
+            "gram-v200-postposed-za-koeto"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/",
+            "https://ibl.bas.bg/pishi_pravilno/za-koeto/"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
+          ]
         }
       ]
     },
@@ -1376,6 +1410,23 @@
           ],
           "gaps": [
             "Distinct source-led cases; verify actual syntactic role, intended meaning and register. No automatic correctness verdict or exhaustive coverage."
+          ]
+        },
+        {
+          "label": "Точни граници при винаги, независимо и освен · 0.20",
+          "new_card_ids": [
+            "punct-v200-vinagi-nezavisimo-boundaries",
+            "punct-v200-osven-da-ako"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
           ]
         }
       ],
@@ -1962,6 +2013,19 @@
           "gaps": [
             "Distinct source-led cases; verify actual syntactic role, intended meaning and register. No automatic correctness verdict or exhaustive coverage."
           ]
+        },
+        {
+          "label": "Лексикализирано название и буквено съкращение · 0.20",
+          "new_card_ids": [
+            "comp-v200-postcovid-acronym"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
+          ]
         }
       ]
     },
@@ -2045,6 +2109,19 @@
           "gaps": [
             "Selected proper-name constituent vs institution translation, Bulgarian adjective variants and internal/final -ия. The helper is deterministic letter mapping, not a catalog of approved names or a legal identity verification.",
             "Original selected practical facts and new examples; not the source text, complete lexical exception inventory, or full normative coverage."
+          ]
+        },
+        {
+          "label": "Допустим и предпочитан вариант на географско име · 0.20",
+          "new_card_ids": [
+            "name-v200-jerusalem-variants"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
           ]
         }
       ]
@@ -2314,6 +2391,21 @@
           ],
           "gaps": [
             "Distinct source-led cases; verify actual syntactic role, intended meaning and register. No automatic correctness verdict or exhaustive coverage."
+          ]
+        },
+        {
+          "label": "Предпочитани и исторически отпаднали дублети · 0.20",
+          "new_card_ids": [
+            "usage-v200-tweezers-variants",
+            "usage-v200-nadolnishte-current"
+          ],
+          "existing_card_ids": [],
+          "verified_reference_urls": [
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930"
+          ],
+          "gaps": [
+            "Original fact-specific closure of selected review questions, not all rules or exceptions. Verify intended meaning, syntactic role, register and source edition. No automatic correctness verdict."
           ]
         }
       ]

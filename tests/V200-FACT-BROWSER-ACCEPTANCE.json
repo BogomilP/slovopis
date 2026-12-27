@@ -1,0 +1,969 @@
+{
+  "edition": "0.20.0",
+  "tested_sha256": {
+    "FACT-COVERAGE.html": "9551ce49d278122138ff5cdb56192542b92e2f5d5edd1d8a0c6d189d90dbcfab",
+    "START.html": "0115db5eb8a23e8958010ce12ec7ac71fd1e2c71699b4a3b404d007add5edc9e",
+    "references/FACT-COVERAGE.json": "e293acb534ce8ba1538375e2706604b6f3aeb4007a73d5fb84541aa677583deb",
+    "references/MORPHOSYNTAX-AUTHORITY-AUDIT.json": "577396212e96e23169c91680f3edbca5285c0480fdac41a499cf481627697d5d",
+    "references/FACT-CLOSURE-v200.json": "0a2bd38f21428814963f3887daff40b68422942ed6d169c5e3a517c10a47e8f4",
+    "references/FACT-REVIEW-CHECKS-v190.json": "361fbd90eaf9a44dd8b276d658e0bd99c94ac8625366cad607a21ef50ff1bab5",
+    "references/MORPHOSYNTAX-AUTHORITY.md": "247d93ca2f839de988c160a400d96246cc9d668c0487301fbaf9cd1b1c9d5a97"
+  },
+  "checks": [
+    {
+      "name": "New stable reader links to local matrix",
+      "passed": true
+    },
+    {
+      "name": "Correct local URL",
+      "passed": true
+    },
+    {
+      "name": "Static no script",
+      "passed": true
+    },
+    {
+      "name": "Visible no official denominator",
+      "passed": true
+    },
+    {
+      "name": "Exact eight displayed metrics",
+      "passed": true
+    },
+    {
+      "name": "12 navigation root rows",
+      "passed": true
+    },
+    {
+      "name": "Root 0",
+      "passed": true
+    },
+    {
+      "name": "Root 14",
+      "passed": true
+    },
+    {
+      "name": "Root 99",
+      "passed": true
+    },
+    {
+      "name": "Root 117",
+      "passed": true
+    },
+    {
+      "name": "Root 586",
+      "passed": true
+    },
+    {
+      "name": "Root 780",
+      "passed": true
+    },
+    {
+      "name": "Root 818",
+      "passed": true
+    },
+    {
+      "name": "Root 1213",
+      "passed": true
+    },
+    {
+      "name": "Root 1737",
+      "passed": true
+    },
+    {
+      "name": "Root 1802",
+      "passed": true
+    },
+    {
+      "name": "Root 1936",
+      "passed": true
+    },
+    {
+      "name": "Root 3080",
+      "passed": true
+    },
+    {
+      "name": "All themes + inventory + authority + closure",
+      "passed": true
+    },
+    {
+      "name": "Counted scope and caveat are visible",
+      "passed": true
+    },
+    {
+      "name": "Matrix authority and closure exact source records",
+      "passed": true
+    },
+    {
+      "name": "Authority domains section exists",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact row total",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact summary Официални формоизменителни типове и словоформи",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact nested record Официални формоизменителни типове и словоформи",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact summary Граматичен речник, 2025: отделна научна класификация",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact nested record Граматичен речник, 2025: отделна научна класификация",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact summary Исторически изследователски брой на глаголните типове, 2024",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact nested record Исторически изследователски брой на глаголните типове, 2024",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact summary Локални независими морфологични ресурси",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact nested record Локални независими морфологични ресурси",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact summary Синтаксис и глаголна съчетаемост — отделен обхват",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact nested record Синтаксис и глаголна съчетаемост — отделен обхват",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact summary Правописни, пунктуационни и други конкретни нормативни факти",
+      "passed": true
+    },
+    {
+      "name": "Authority domains exact nested record Правописни, пунктуационни и други конкретни нормативни факти",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures section exists",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact row total",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact summary morpheme-spelling.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact nested record morpheme-spelling.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact summary abbreviations.02",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact nested record abbreviations.02",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact summary abbreviations.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact nested record abbreviations.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact summary prefix-and-acronym.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact nested record prefix-and-acronym.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact summary foreign-name-sounds.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact nested record foreign-name-sounds.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact summary relative-oblique.02",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact nested record relative-oblique.02",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact summary valency-context.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact nested record valency-context.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact summary simple-and-embedded-punctuation.02",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact nested record simple-and-embedded-punctuation.02",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact summary simple-and-embedded-punctuation.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact nested record simple-and-embedded-punctuation.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact summary meaning-variants.03",
+      "passed": true
+    },
+    {
+      "name": "Selected check closures exact nested record meaning-variants.03",
+      "passed": true
+    },
+    {
+      "name": "Local authority, closure and matrix links exist",
+      "passed": true
+    },
+    {
+      "name": "Theme graphical-units",
+      "passed": true
+    },
+    {
+      "name": "Theme check count graphical-units",
+      "passed": true
+    },
+    {
+      "name": "Exact check graphical-units.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check graphical-units.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check graphical-units.03",
+      "passed": true
+    },
+    {
+      "name": "Theme orthographic-principles",
+      "passed": true
+    },
+    {
+      "name": "Theme check count orthographic-principles",
+      "passed": true
+    },
+    {
+      "name": "Exact check orthographic-principles.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check orthographic-principles.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check orthographic-principles.03",
+      "passed": true
+    },
+    {
+      "name": "Theme vowel-alternation",
+      "passed": true
+    },
+    {
+      "name": "Theme check count vowel-alternation",
+      "passed": true
+    },
+    {
+      "name": "Exact check vowel-alternation.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check vowel-alternation.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check vowel-alternation.03",
+      "passed": true
+    },
+    {
+      "name": "Theme morpheme-spelling",
+      "passed": true
+    },
+    {
+      "name": "Theme check count morpheme-spelling",
+      "passed": true
+    },
+    {
+      "name": "Exact check morpheme-spelling.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check morpheme-spelling.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check morpheme-spelling.03",
+      "passed": true
+    },
+    {
+      "name": "Theme preposition-choice",
+      "passed": true
+    },
+    {
+      "name": "Theme check count preposition-choice",
+      "passed": true
+    },
+    {
+      "name": "Exact check preposition-choice.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check preposition-choice.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check preposition-choice.03",
+      "passed": true
+    },
+    {
+      "name": "Theme line-break",
+      "passed": true
+    },
+    {
+      "name": "Theme check count line-break",
+      "passed": true
+    },
+    {
+      "name": "Exact check line-break.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check line-break.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check line-break.03",
+      "passed": true
+    },
+    {
+      "name": "Theme abbreviations",
+      "passed": true
+    },
+    {
+      "name": "Theme check count abbreviations",
+      "passed": true
+    },
+    {
+      "name": "Exact check abbreviations.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check abbreviations.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check abbreviations.03",
+      "passed": true
+    },
+    {
+      "name": "Theme stress-and-sound",
+      "passed": true
+    },
+    {
+      "name": "Theme check count stress-and-sound",
+      "passed": true
+    },
+    {
+      "name": "Exact check stress-and-sound.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check stress-and-sound.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check stress-and-sound.03",
+      "passed": true
+    },
+    {
+      "name": "Theme personal-names",
+      "passed": true
+    },
+    {
+      "name": "Theme check count personal-names",
+      "passed": true
+    },
+    {
+      "name": "Exact check personal-names.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check personal-names.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check personal-names.03",
+      "passed": true
+    },
+    {
+      "name": "Theme official-event-names",
+      "passed": true
+    },
+    {
+      "name": "Theme check count official-event-names",
+      "passed": true
+    },
+    {
+      "name": "Exact check official-event-names.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check official-event-names.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check official-event-names.03",
+      "passed": true
+    },
+    {
+      "name": "Theme institutions-and-fields",
+      "passed": true
+    },
+    {
+      "name": "Theme check count institutions-and-fields",
+      "passed": true
+    },
+    {
+      "name": "Exact check institutions-and-fields.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check institutions-and-fields.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check institutions-and-fields.03",
+      "passed": true
+    },
+    {
+      "name": "Theme geography-science-names",
+      "passed": true
+    },
+    {
+      "name": "Theme check count geography-science-names",
+      "passed": true
+    },
+    {
+      "name": "Exact check geography-science-names.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check geography-science-names.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check geography-science-names.03",
+      "passed": true
+    },
+    {
+      "name": "Theme compound-noun-relation",
+      "passed": true
+    },
+    {
+      "name": "Theme check count compound-noun-relation",
+      "passed": true
+    },
+    {
+      "name": "Exact check compound-noun-relation.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check compound-noun-relation.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check compound-noun-relation.03",
+      "passed": true
+    },
+    {
+      "name": "Theme compound-adjectives",
+      "passed": true
+    },
+    {
+      "name": "Theme check count compound-adjectives",
+      "passed": true
+    },
+    {
+      "name": "Exact check compound-adjectives.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check compound-adjectives.02",
+      "passed": true
+    },
+    {
+      "name": "Theme prefix-and-acronym",
+      "passed": true
+    },
+    {
+      "name": "Theme check count prefix-and-acronym",
+      "passed": true
+    },
+    {
+      "name": "Exact check prefix-and-acronym.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check prefix-and-acronym.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check prefix-and-acronym.03",
+      "passed": true
+    },
+    {
+      "name": "Theme particles-negation",
+      "passed": true
+    },
+    {
+      "name": "Theme check count particles-negation",
+      "passed": true
+    },
+    {
+      "name": "Exact check particles-negation.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check particles-negation.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check particles-negation.03",
+      "passed": true
+    },
+    {
+      "name": "Theme temporal-place-adverbs",
+      "passed": true
+    },
+    {
+      "name": "Theme check count temporal-place-adverbs",
+      "passed": true
+    },
+    {
+      "name": "Exact check temporal-place-adverbs.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check temporal-place-adverbs.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check temporal-place-adverbs.03",
+      "passed": true
+    },
+    {
+      "name": "Theme foreign-name-sounds",
+      "passed": true
+    },
+    {
+      "name": "Theme check count foreign-name-sounds",
+      "passed": true
+    },
+    {
+      "name": "Exact check foreign-name-sounds.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check foreign-name-sounds.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check foreign-name-sounds.03",
+      "passed": true
+    },
+    {
+      "name": "Theme transliteration-identity",
+      "passed": true
+    },
+    {
+      "name": "Theme check count transliteration-identity",
+      "passed": true
+    },
+    {
+      "name": "Exact check transliteration-identity.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check transliteration-identity.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check transliteration-identity.03",
+      "passed": true
+    },
+    {
+      "name": "Theme definite-article",
+      "passed": true
+    },
+    {
+      "name": "Theme check count definite-article",
+      "passed": true
+    },
+    {
+      "name": "Exact check definite-article.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check definite-article.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check definite-article.03",
+      "passed": true
+    },
+    {
+      "name": "Theme count-number-gender",
+      "passed": true
+    },
+    {
+      "name": "Theme check count count-number-gender",
+      "passed": true
+    },
+    {
+      "name": "Exact check count-number-gender.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check count-number-gender.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check count-number-gender.03",
+      "passed": true
+    },
+    {
+      "name": "Theme relative-oblique",
+      "passed": true
+    },
+    {
+      "name": "Theme check count relative-oblique",
+      "passed": true
+    },
+    {
+      "name": "Exact check relative-oblique.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check relative-oblique.02",
+      "passed": true
+    },
+    {
+      "name": "Theme reflexive-possessive",
+      "passed": true
+    },
+    {
+      "name": "Theme check count reflexive-possessive",
+      "passed": true
+    },
+    {
+      "name": "Exact check reflexive-possessive.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check reflexive-possessive.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check reflexive-possessive.03",
+      "passed": true
+    },
+    {
+      "name": "Theme agreement-units",
+      "passed": true
+    },
+    {
+      "name": "Theme check count agreement-units",
+      "passed": true
+    },
+    {
+      "name": "Exact check agreement-units.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check agreement-units.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check agreement-units.03",
+      "passed": true
+    },
+    {
+      "name": "Theme verb-morphology",
+      "passed": true
+    },
+    {
+      "name": "Theme check count verb-morphology",
+      "passed": true
+    },
+    {
+      "name": "Exact check verb-morphology.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check verb-morphology.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check verb-morphology.03",
+      "passed": true
+    },
+    {
+      "name": "Theme modal-evidential",
+      "passed": true
+    },
+    {
+      "name": "Theme check count modal-evidential",
+      "passed": true
+    },
+    {
+      "name": "Exact check modal-evidential.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check modal-evidential.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check modal-evidential.03",
+      "passed": true
+    },
+    {
+      "name": "Theme valency-context",
+      "passed": true
+    },
+    {
+      "name": "Theme check count valency-context",
+      "passed": true
+    },
+    {
+      "name": "Exact check valency-context.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check valency-context.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check valency-context.03",
+      "passed": true
+    },
+    {
+      "name": "Exact check valency-context.04",
+      "passed": true
+    },
+    {
+      "name": "Theme simple-and-embedded-punctuation",
+      "passed": true
+    },
+    {
+      "name": "Theme check count simple-and-embedded-punctuation",
+      "passed": true
+    },
+    {
+      "name": "Exact check simple-and-embedded-punctuation.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check simple-and-embedded-punctuation.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check simple-and-embedded-punctuation.03",
+      "passed": true
+    },
+    {
+      "name": "Exact check simple-and-embedded-punctuation.04",
+      "passed": true
+    },
+    {
+      "name": "Theme particles-parenthesis",
+      "passed": true
+    },
+    {
+      "name": "Theme check count particles-parenthesis",
+      "passed": true
+    },
+    {
+      "name": "Exact check particles-parenthesis.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check particles-parenthesis.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check particles-parenthesis.03",
+      "passed": true
+    },
+    {
+      "name": "Theme terminal-and-combined-signs",
+      "passed": true
+    },
+    {
+      "name": "Theme check count terminal-and-combined-signs",
+      "passed": true
+    },
+    {
+      "name": "Exact check terminal-and-combined-signs.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check terminal-and-combined-signs.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check terminal-and-combined-signs.03",
+      "passed": true
+    },
+    {
+      "name": "Theme structured-layout",
+      "passed": true
+    },
+    {
+      "name": "Theme check count structured-layout",
+      "passed": true
+    },
+    {
+      "name": "Exact check structured-layout.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check structured-layout.02",
+      "passed": true
+    },
+    {
+      "name": "Theme dialogue-citation",
+      "passed": true
+    },
+    {
+      "name": "Theme check count dialogue-citation",
+      "passed": true
+    },
+    {
+      "name": "Exact check dialogue-citation.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check dialogue-citation.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check dialogue-citation.03",
+      "passed": true
+    },
+    {
+      "name": "Theme letters-technical",
+      "passed": true
+    },
+    {
+      "name": "Theme check count letters-technical",
+      "passed": true
+    },
+    {
+      "name": "Exact check letters-technical.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check letters-technical.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check letters-technical.03",
+      "passed": true
+    },
+    {
+      "name": "Theme meaning-variants",
+      "passed": true
+    },
+    {
+      "name": "Theme check count meaning-variants",
+      "passed": true
+    },
+    {
+      "name": "Exact check meaning-variants.01",
+      "passed": true
+    },
+    {
+      "name": "Exact check meaning-variants.02",
+      "passed": true
+    },
+    {
+      "name": "Exact check meaning-variants.03",
+      "passed": true
+    },
+    {
+      "name": "Exact check meaning-variants.04",
+      "passed": true
+    },
+    {
+      "name": "Exact all 637 inventory rows",
+      "passed": true
+    },
+    {
+      "name": "All note IDs, source links, scopes and titles",
+      "passed": true
+    },
+    {
+      "name": "Desktop no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "Mobile no horizontal overflow with opened thematic detail",
+      "passed": true
+    },
+    {
+      "name": "Mobile no horizontal overflow with open Authority domains",
+      "passed": true
+    },
+    {
+      "name": "Mobile no horizontal overflow with open Selected check closures",
+      "passed": true
+    },
+    {
+      "name": "Return to existing reader",
+      "passed": true
+    },
+    {
+      "name": "No network/JS/resource failures",
+      "passed": true
+    }
+  ],
+  "passed": 236,
+  "total": 236,
+  "themes_verified": 34,
+  "review_checks_verified": 102,
+  "inventory_note_rows_verified": 637,
+  "authority_domain_rows_verified": 6,
+  "closure_rows_verified": 10,
+  "navigation_root_rows_verified": 12,
+  "remote_requests": [],
+  "errors": [],
+  "resource_failures": []
+}

@@ -7481,5 +7481,138 @@
     "tags": "век римски арабски цифри точка редно числително 18 век XVIII century Roman Arabic ordinal typography",
     "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/371",
     "authority": "Independently authored source-led editorial note; listed consultation or specialist article is an online source pointer, not copied text or a sentence verdict."
+  },
+  {
+    "id": "orth-v200-oticham-otticham",
+    "title": "Отичам или оттичам: подуване или движение на течност?",
+    "en": "Swelling versus liquid drainage: one or two т",
+    "group": "Правопис / Двойни съгласни",
+    "body": "Когато говориш за подуване на част от тялото, употребявай глагола отичам с едно т. Когато имаш предвид отдалечаване чрез течене, употребявай оттичам (се) с две т. Това са различни глаголи, а не правописни дублети.",
+    "example": "Глезенът започна да отича след навяхването. / Дъждовната вода се оттича през решетката.",
+    "tags": "отичам оттича оттичам отича оттича се подуване вода двойно т swelling drainage spelling",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959",
+    "authority": "Independent original editorial note based on the IBE consultation citing the Official Spelling Dictionary (2012), pp. 443 and 447."
+  },
+  {
+    "id": "orth-v200-currency-million-abbreviations",
+    "title": "Ст. и млн.: има ли точка в числов запис?",
+    "en": "Periods in Bulgarian abbreviations for stotinka and million",
+    "group": "Правопис / Съкращения и ударение",
+    "body": "Когато съкращаваш стотинка, използвай ст. При графично съкращаване на милион или милиона използвай млн. И в двата случая точката принадлежи към съкращението. В числовия запис от този вид отделяй числото от буквения запис с интервал. Не прилагай към тези думи правилото за означенията на мерни единици без точка.",
+    "example": "Таксата е 25 ст. на минута. / Проектът получи 3 млн. евро.",
+    "tags": "стотинка ст ст. милион млн млн. съкращение точка интервал stotinka million abbreviation period monetary amount",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
+    "authority": "Independent original editorial note based on two IBE consultations citing the Official Spelling Dictionary (2012), rules 72.1 and 109.1.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986"
+    ]
+  },
+  {
+    "id": "orth-v200-tv-abbreviation-brand",
+    "title": "Тв предаване и bTV: съкращение или собствено име?",
+    "en": "Lowercase television adjective abbreviation versus the bTV brand",
+    "group": "Правопис / Съкращения и ударение",
+    "body": "Когато тв замества прилагателно от типа телевизионен, пиши го с малки букви и без съкращаваща точка в средата на изречението. При названието bTV в кирилски текст са допустими оригиналният запис bTV и вариантът Би Ти Ви. Не пренасяй графичната форма на марката върху нарицателното съкращение.",
+    "example": "Обсъдихме новия тв формат. / Гледахме интервюто по bTV. / Следобед ще го излъчат по Би Ти Ви.",
+    "tags": "тв ТВ телевизионен bTV Би Ти Ви съкращение малки букви собствено име марка television acronym capitalization",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+    "authority": "Independent original editorial note based on the IBE consultations citing the Official Spelling Dictionary (2012), rules 77.4, 39.6 and 77.6.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
+    ]
+  },
+  {
+    "id": "comp-v200-postcovid-acronym",
+    "title": "Постковид или пост-КОВИД: откъде идва дефисът?",
+    "en": "Writing постковид as one word or пост-КОВИД with an acronym",
+    "group": "Слято, полуслято и разделно / Compounds",
+    "body": "Ако в сложната дума използваш лексикализираното название ковид, свържи го с първата съставка пост и напиши постковид слято. При запазено съкращение КОВИД употреби формата пост-КОВИД с дефис. Писането пост-ковид или пост-Ковид не отговаря на тези два модела.",
+    "example": "Клиниката предлага постковид рехабилитация. / В доклада е разгледано пост-КОВИД възстановяването.",
+    "tags": "постковид пост-ковид пост-Ковид пост-КОВИД КОВИД ковид сложна дума съкращение дефис post covid acronym compound spelling",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587",
+    "authority": "Independent original editorial note based on an IBE consultation citing the Official Spelling Dictionary (2012), p. 51."
+  },
+  {
+    "id": "name-v200-jerusalem-variants",
+    "title": "Йерусалим или Ерусалим: допустимост и предпочитан вариант",
+    "en": "Accepted and preferred Bulgarian variants of Jerusalem and its adjective",
+    "group": "Имена / Транскрипция",
+    "body": "И Йерусалим, и Ерусалим са допустими названия на града, но според езиковата справка на ИБЕ за неутрален текст предпочитай Йерусалим. Прилагателните йерусалимски и ерусалимски също са книжовни варианти, като препоръката е за йерусалимски. Не обявявай непрепоръчвания вариант за правописна грешка само защото има предпочитана форма.",
+    "example": "В Йерусалим се проведе изложба на йерусалимски ръкописи. / В по-стария пътепис се среща названието Ерусалим.",
+    "tags": "Йерусалим Ерусалим йерусалимски ерусалимски дублет географско име препоръчителен вариант Jerusalem",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595",
+    "authority": "Independent original editorial note based on the IBE consultation citing the Official Spelling Dictionary (2012), pp. 257 and 309."
+  },
+  {
+    "id": "gram-v200-abstract-authority-relative",
+    "title": "Авторитет, на който или на когото: човек или абстрактно понятие?",
+    "en": "Relative pronoun for authority as an abstract concept versus an individual",
+    "group": "Граматика / Местоимения",
+    "body": "Провери какво назовава думата авторитет в конкретния контекст. Ако става дума за абстрактно влияние, престиж или обществено признание, относителното местоимение е който, дори когато замества допълнение. Ако думата назовава конкретен човек, при служба на допълнение в подчиненото изречение употребявай когото; при подлог остава който. Разграничението е задължително в книжовното писане.",
+    "example": "Той разчиташе на научния си авторитет, благодарение на който получи подкрепа. / Ученият е авторитет, на когото младите специалисти се доверяват. / Ученият е авторитет, който вдъхновява другите.",
+    "tags": "авторитет който когото на когото на който абстрактно съществително лице относително местоимение person abstract authority relative pronoun",
+    "url": "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/",
+    "authority": "Independent original editorial note based on Michaela Moskova's IBE article of 2 May 2024, which explicitly discusses the written-language requirement from the Official Spelling Dictionary (2012)."
+  },
+  {
+    "id": "gram-v200-postposed-za-koeto",
+    "title": "Благодаря за което или за което благодаря: словоред и стил",
+    "en": "Word order and register in postposed за което after reactive expressions",
+    "group": "Граматика / Синтаксис",
+    "body": "В неутрален редактиран текст, когато за което препраща към вече изказано обстоятелство, предпочитай относителният израз да предхожда реакцията: за което благодаря, за което съжалявам. Когато смисълът е достатъчно ясен, можеш да оставиш само благодарността или съжалението като самостоятелна реплика. Обратният словоред се среща в разговорната реч, но ИБЕ препоръчва да се избягва в неутрално писане. Това е стилистична препоръка, а не безусловна граматична забрана. При умишлено разговорна реч в художествен текст прецени гласа на героя; цитатът не се поправя механично.",
+    "example": "Съседите ни помогнаха, за което им благодаря. / Съседите ни помогнаха. Много им благодаря! / В разговорна реплика: – Дойдохте навреме. Благодаря за което!",
+    "tags": "за което благодаря благодаря за което съжалявам за което поздравления за което словоред стилистика разговорна реч stylistic word order gratitude relative clause",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-koeto/",
+    "authority": "Independent original descriptive stylistic guidance based on Tsvetelina Georgieva's IBE article of 4 October 2024; the source makes a stylistic recommendation rather than citing a numbered mandatory spelling rule."
+  },
+  {
+    "id": "punct-v200-vinagi-nezavisimo-boundaries",
+    "title": "Винаги, когато и независимо как: къде е запетаята?",
+    "en": "Clause boundaries with винаги and независимо",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Ако винаги пояснява действието в първото изречение, а когато въвежда следващото, запетаята е между винаги и когато. При зависимо изречение от вида независимо как или независимо каква границата с предходното изречение е пред независимо. Не приравнявай тази употреба с уточняващо само или едва пред съюзната дума: провери към кое изречение принадлежи съответната дума.",
+    "example": "Ще ти помагам винаги, когато ме потърсиш. / Ще започнем ремонта, независимо какво ще е времето.",
+    "tags": "винаги когато независимо как независимо какво запетая уточняваща дума наречие сложно изречение sentence boundary always regardless",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
+    "authority": "Independent original editorial note based on two IBE consultations, both citing the Official Spelling Dictionary (2012), rule 86.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984"
+    ]
+  },
+  {
+    "id": "punct-v200-osven-da-ako",
+    "title": "Освен да и освен ако: запетая пред целия съюз",
+    "en": "Comma placement with the conjunctions освен да and освен ако",
+    "group": "Пунктуация / Разширени граници",
+    "body": "Когато освен да или освен ако въвежда изречение, обозначаващо изключение от казаното преди него, отдели зависимото изречение със запетая пред думата освен. Не поставяй запетая между освен и да или между освен и ако в рамките на този съюз. Разграничавай тази конструкция от обикновено зависимо изречение с да, което допълва глагола без запетая.",
+    "example": "Не виждам друг изход, освен да потърсим помощ. / Ще тръгнем рано, освен ако не завали сняг. / Решихме да тръгнем рано.",
+    "tags": "освен да освен ако запетая сложен съюз изключение да изречение except unless comma",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
+    "authority": "Independent original editorial note based on two IBE consultations citing the Official Spelling Dictionary (2012), rule 86.",
+    "supporting_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
+    ]
+  },
+  {
+    "id": "usage-v200-tweezers-variants",
+    "title": "Пинсета, пинсети, пинцет, пинцета: кои варианти са препоръчителни?",
+    "en": "Accepted and preferred Bulgarian naming variants for tweezers",
+    "group": "Лексика / Пароними",
+    "body": "В справката на ИБЕ названието на инструмента е представено с две двойки допустими варианти: пинсета и пинсети, както и пинцет и пинцета. Предпочитаните форми в съответните двойки са пинсета и пинцет. Не заменяй книжовен вариант единствено поради наличието на препоръчителна форма и не извеждай цялата му граматична парадигма само от списъка на дублетите.",
+    "example": "Използвах пинсета, за да поставя малкия детайл на мястото му. / Пинцетът е част от комплекта за ремонт.",
+    "tags": "пинсета пинсети пинцет пинцета дублет позволени предпочитани форми инструмент tweezers spelling variants",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
+    "authority": "Independent original editorial note based on the exact IBE consultation citing the Official Spelling Dictionary (2012), p. 461. The consultation lists variant preferences; it does not display complete inflection tables."
+  },
+  {
+    "id": "usage-v200-nadolnishte-current",
+    "title": "Нанадолнище или надолнище: кой вариант остава книжовен?",
+    "en": "Current spelling нанадолнище versus former variant надолнище",
+    "group": "Лексика / Пароними",
+    "body": "Според справката на ИБЕ за съвременен неутрален текст избирай нанадолнище, съответно членуваната форма нанадолнището. Нанадолнище и надолнище са били допустими дублети, но по-редкият вариант надолнище не е запазен в кодификацията от 2012 г. Затова тук не става дума просто за предпочитание между два равноправно допустими съвременни варианта. При прецизно възпроизвеждане на стар текст не подменяй историческата форма без основание.",
+    "example": "Велосипедистът намали скоростта по нанадолнището. / След завоя започва стръмно нанадолнище.",
+    "tags": "нанадолнище нанадолнището надолнище надолнището отпаднал дублет съвременна норма downhill slope spelling historical variant",
+    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930",
+    "authority": "Independent original editorial note based on the IBE consultation citing the Official Spelling Dictionary (2012), p. 397, and explicitly identifying the older form as removed in that edition."
   }
 ]

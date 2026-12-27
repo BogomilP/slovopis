@@ -1,6 +1,6 @@
-# Authority-first evidence policy • Slovopis v0.19.0
+# Authority-first evidence policy • Slovopis v0.20.0
 
-Use the exact original source, not a host name, popularity, a rank or the mere presence of a word. All 626 local notes have a primary pointer to a БЕРОН, IBE–BAS or the specific State Gazette source. This inventory counts 824 main/support URLs (569 distinct); 38 notes explicitly label descriptive material. These are counts of local metadata, not the number of complete official rules or a linguistic accuracy score.
+Use the exact original source, not a host name, popularity, a rank or the mere presence of a word. All 637 local notes have a primary pointer to a БЕРОН, IBE–BAS or the specific State Gazette source. This inventory counts 839 main/support URLs (584 distinct); 39 notes explicitly label descriptive material. These are counts of local metadata, not the number of complete official rules or a linguistic accuracy score.
 
 | Source family | Main links | All occurrences | Distinct URLs | Role |
 | --- | ---: | ---: | ---: | --- |
@@ -8,8 +8,8 @@ Use the exact original source, not a host name, popularity, a rank or the mere p
 | [БЕРОН — предговор и обхват](https://beron.mon.bg/rechnik/0) · `beron_preface` | 1 | 1 | 1 | Publication and scope context, not a particular mandatory rule. |
 | [БЕРОН — официална словникова справка](https://beron.mon.bg/) · `beron_lexical_reference` | 1 | 3 | 2 | Verify the particular spelling/inflection in the official lexical entry, not through community morphology. |
 | [БЕРОН — информация за проекта](https://beron.mon.bg/beron) · `beron_project_reference` | 1 | 1 | 1 | Project provenance and official scale, not a particular grammar rule. |
-| [ИБЕ–БАН — Езикови справки](https://ibl.bas.bg/ezikovispravki/) · `ibe_consultation` | 133 | 215 | 189 | Specialist case consultation: compare the particular context and current codified rule; not every response generalizes to all contexts. |
-| [ИБЕ–БАН — Написаното остава. Пиши правилно!](https://ibl.bas.bg/pishi_pravilno/) · `ibe_explainer` | 92 | 103 | 88 | Specialist explanatory article: practical context and distinctions; separate from formal rulebook text. |
+| [ИБЕ–БАН — Езикови справки](https://ibl.bas.bg/ezikovispravki/) · `ibe_consultation` | 142 | 228 | 202 | Specialist case consultation: compare the particular context and current codified rule; not every response generalizes to all contexts. |
+| [ИБЕ–БАН — Написаното остава. Пиши правилно!](https://ibl.bas.bg/pishi_pravilno/) · `ibe_explainer` | 94 | 105 | 90 | Specialist explanatory article: practical context and distinctions; separate from formal rulebook text. |
 | [ИБЕ–БАН — Речник на българския език](https://ibl.bas.bg/rbe/) · `ibe_lexical_reference` | 5 | 13 | 8 | Academic lexicography for meaning, inflection evidence and register. Its historical, dialectal and colloquial entries are not automatically contemporary norms. |
 | [ИБЕ–БАН — научни публикации, наблюдения или други материали](https://ibl.bas.bg/) · `ibe_research_or_other` | 10 | 15 | 15 | Check exact paper/edition and whether observation is descriptive; not a mandatory rule just because of institutional affiliation. |
 | [Държавен вестник — Закон за транслитерацията](https://dv.parliament.bg/DVWeb/showMaterialDV.jsp?idMat=16943) · `state_transliteration_act` | 1 | 1 | 1 | Specific statutory mapping (articles 4–6), not general grammar or individual document/name certification. |

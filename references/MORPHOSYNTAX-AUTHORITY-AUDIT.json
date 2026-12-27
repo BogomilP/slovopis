@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "edition": "0.20.0",
+  "checked_date": "2026-12-27",
+  "status": "Independent source-qualified scope audit, not a reconstruction, an official atomized rule inventory or a permission grant.",
+  "domains": [
+    {
+      "id": "official-inflection-types",
+      "label_bg": "Официални формоизменителни типове и словоформи",
+      "measurement_kind": "publisher-reported website quantities, not independent enumeration",
+      "publisher_source": "https://beron.mon.bg/beron",
+      "website_reported_type_count": 746,
+      "website_reported_approximate_word_form_count": 2400000,
+      "website_count_independently_enumerated": false,
+      "complete_official_type_assignments_bundled": false,
+      "complete_official_paradigm_export_bundled": false,
+      "verified_complete_official_type_records_local": null,
+      "reason_not_a_language_percentage": "Type groups, lexeme assignments and individual inflected forms are different units. No complete assignment/exception table has been independently reviewed or lawfully bundled. A selected lexical source link does not establish a complete documented type. Existing independent descriptive morphology is not the official type system. The website can evolve.",
+      "live_example_checks": [
+        {"source_url": "https://beron.mon.bg/leksema/1e5ed818ec589cfbd902e577f1dc5c11", "representative": "вдъхна", "observation": "Lexical forms and a visible same-type membership count of 526 on the checked public page. Exact page link, not an extracted member list."},
+        {"source_url": "https://beron.mon.bg/leksema/d758ce4da2d2c6942dbccc6639a292cc", "representative": "акумулационен", "observation": "Lexical forms and a visible same-type membership count of 6616 on the checked public page. No full type membership or paradigm table copied."}
+      ]
+    },
+    {
+      "id": "grammatical-dictionary-2025",
+      "label_bg": "Граматичен речник, 2025: отделна научна класификация",
+      "measurement_kind": "specific published scholarly edition and publisher-reported lexical scope",
+      "publisher_source": "https://press.bas.bg/bg/eBooks-105/show-106%28124%29",
+      "title": "Граматичен речник. Флективни типове в българския книжовен език",
+      "publication_year": 2025,
+      "edition_description": "First edition, accompanying academic reference",
+      "isbn": "978-619-245-568-2",
+      "responsible_editor": "Руска Станчева",
+      "publisher_reported_lexeme_lower_bound_exclusive": 90000,
+      "publisher_reported_lexemes_exact": null,
+      "download_verified_free": true,
+      "pdf_file_pages_observed": 288,
+      "printed_numbered_pages_reported": 285,
+      "final_edition_inflection_type_total_verified": null,
+      "rights_basis": {"publisher_reports_free_access": true, "copyright_page_file_page": 3, "colophon_file_page": 287, "copyright_holders": "authors, Institute for Bulgarian Language at BAS, and BAS academic press (2025)", "reuse_license_verified": false, "redistributed": false, "note": "Free download is not an open-data license. Cite the stable publisher landing and obtain a legitimate copy for research. The download link resolves via a publisher-generated URL and is not retained as a permanent API or bundled PDF."},
+      "source_evidence": [
+        {"source_url": "https://press.bas.bg/bg/eBooks-105/show-106%28124%29", "locator": "Publisher listing, PDF preface printed pp. 11–12, theory pp. 15–16, copyright PDF page 3, colophon PDF page 287", "observation": "Publisher listing states above ninety thousand lexemes and hierarchical grammatical classification. The book separates specialist type descriptions from the online lexeme/forms/member component; representative links are reported in the book. No exhaustive final type total stated in reviewed publisher listing/preface/report; no atomized normative rules inventory."},
+        {"source_url": "https://ibl.bas.bg/wp-content/uploads/2026/02/%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%98%D0%91%D0%95_2025.pdf#page=15", "locator": "IBL 2025 annual report, section 2.1, printed pp. 15–16", "observation": "Independent institutional report confirms edition extent, a link from representative terms to online type membership and forms, scope based on attested standard forms and evolving resource."}
+      ],
+      "book_representative_live_matches": [
+        {"book_printed_page": 96, "representative": "баща", "matched_public_source_url": "https://beron.mon.bg/leksema/6d753798f9a6b25599fd2788994a2817", "observed": "Public lexical page and forms; found independently by matching the book representative."},
+        {"book_printed_page": 164, "representative": "такъв", "matched_public_source_url": "https://beron.mon.bg/leksema/c201061bc777dd8f6e4c6c924648d65b", "observed": "Public lexical page, forms and usage information; found independently by matching the book representative."}
+      ],
+      "embedded_annotation_targets_directly_verified": false,
+      "verification_limit": "The reviewed PDF extraction did not expose its embedded annotation URIs. The representative-to-online link is reported by the publication and IBL report; the two exact online lexical examples were independently matched and opened, not claimed to be clicks on the PDF annotations. Complete source text and data are not bundled."
+    },
+    {
+      "id": "verb-types-study-2024",
+      "label_bg": "Исторически изследователски брой на глаголните типове, 2024",
+      "measurement_kind": "historical article-specific type count, not final 2025 edition",
+      "primary_source": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=44",
+      "doi": "10.47810/PIBL.XXXVII.24.01",
+      "publication_year": 2024,
+      "reported_verb_type_count": 282,
+      "reported_verb_lemmas_approximate": 21000,
+      "reported_verb_singleton_types": 72,
+      "source_license": "CC BY 4.0, stated on article first page; no protected 2025 book derivative extracted",
+      "edition_change_examples": [
+        {"type_code": "V3-001", "study_2024_reported_members": 6507, "book_2025_reported_members": 6432},
+        {"type_code": "V3-002", "study_2024_reported_members": 2342, "book_2025_reported_members": 2320}
+      ],
+      "observation_locator": "2024 study printed pp. 49–50; 2025 first-edition book printed p. 271; exact membership counts changed between publications.",
+      "final_2025_verb_type_total_verified": null,
+      "reason_not_additive": "The article-specific 282 is not proof of the later edition's total or an independent subset enumeration of the live website. Do not combine 282, 746, book lexeme counts or independently licensed paradigms into one Bulgarian-language completion number."
+    },
+    {
+      "id": "independent-local-morphology",
+      "label_bg": "Локални независими морфологични ресурси",
+      "measurement_kind": "exact bundled descriptive record counts, not official assignments",
+      "count_metrics_from_local_manifest": true,
+      "sources": [
+        {"id":"unimorph-bg","record_unit":"lemma/form/feature analysis rows","count":55730,"distinct_lemma_strings":2468},
+        {"id":"multext-bg","record_unit":"unique morphology rows","count":55199,"distinct_raw_lemma_strings":22981},
+        {"id":"apertium-bg","record_unit":"finite directional rows","count":93226,"distinct_source_lexical_strings":8178},
+        {"id":"wiktionary-kaikki-bg","record_unit":"selected inflected-form rows","count":323848,"distinct_headword_strings":56049}
+      ],
+      "reason_not_additive": "Record units, sources, scope and overlap differ. Use bg_forms/bg_morphology and their own provenance, not official normative inflection membership or an absence-as-error claim."
+    },
+    {
+      "id": "syntax-and-valency",
+      "label_bg": "Синтаксис и глаголна съчетаемост — отделен обхват",
+      "measurement_kind": "separate normative research domain and descriptive local evidence",
+      "project_source": "https://ibl.bas.bg/normativna-gramatika-na-savremenniya-balgarski-ezik-vtori-etap/",
+      "project_stage_report_source": "https://ibl.bas.bg/wp-content/uploads/2026/02/%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%98%D0%91%D0%95_2025.pdf#page=4",
+      "project_stage_observation": "Separate stage focused on phrase/sentence syntax; 2025 institutional report says the second stage July 2024–May 2025 was accepted by the Scientific Council on 7 July 2025 and text preparation for a monograph on simple syntactic groups was completed. This is not a verified published complete syntax inventory.",
+      "published_complete_syntax_denominator_verified": null,
+      "example_research_source": "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=40",
+      "example_research_locator": "R. Stancheva, 2021, printed pp. 39–48; proceedings CC BY 4.0 stated on PDF page 5.",
+      "example_research_scope": "A bounded study of noun/preposition and preposition/noun syntactic groups, including four noun-to-preposition subtypes according to the stated analytical criteria. Lexically dependent preposition selection is not the morphology-type inventory or a complete syntax grammar.",
+      "local_independent_bvfl_frame_description_rows": 9574,
+      "local_independent_bvfl_source_lemma_strings": 1895,
+      "reason_not_additive": "Local descriptive valency frames are not syntactic rule totals or authoritative acceptance decisions. The complete normative syntax rule/exception denominator remains unverified."
+    },
+    {
+      "id": "normative-rule-fact-inventory",
+      "label_bg": "Правописни, пунктуационни и други конкретни нормативни факти",
+      "measurement_kind": "separate evidence review and dated source navigation counts",
+      "official_total_fact_denominator": null,
+      "official_factual_completeness_measured": false,
+      "local_finite_review_source": "references/FACT-REVIEW-CHECKS.json",
+      "official_navigation_source": "https://beron.mon.bg/rechnik/0",
+      "reason_not_additive": "The local review questions and official numbered navigation IDs are distinct from morphology types, lexical entries, inflected forms, exception inventories or syntactic structures. The local checklist is deliberately finite and scoped, not the complete official fact denominator."
+    }
+  ],
+  "release_boundary": "All observations are source-linked factual metadata and original commentary. This edition does not bundle the copyrighted 2025 academic PDF, its type descriptions, example paradigms, official member lists, editorial text or unlicensed official datasets. No extrapolation from count to completeness."
+}

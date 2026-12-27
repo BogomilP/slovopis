@@ -224,6 +224,37 @@ def _validate_v180_case_append(report, old, cards, directory, oldraw):
         raise ValueError('incremental v0.18 exact case append or inherited navigation metadata differs')
 
 
+_V190_AUDIT_SHA = '48f9c5fc0e21198070b064edd23618147f8684bb58a9607c922c08d7a4f22c10'
+_V200_CORPUS_SHA = 'c2657809d9dd0094ced11a956a252d87fb835506c7e9f4a2ef544d45e1d6f760'
+_V200_CLOSURE_SHA = '0a2bd38f21428814963f3887daff40b68422942ed6d169c5e3a517c10a47e8f4'
+_V200_CLOSURE = 'FACT-CLOSURE-v200.json'
+
+def _validate_v200_gap_append(report,old,cards,directory,oldraw):
+    from source_authority import source_family
+    d=report['incremental_delta']; ledger=_pinned_json(directory,_V200_CLOSURE,_V200_CLOSURE_SHA); added=cards[626:]
+    oldver=old['navigation_snapshot_validation']
+    expected_ver=dict(oldver,method='gap_closure_append_rule_navigation_unchanged')
+    if (report['edition']!='0.20.0' or report['previous_edition']!='0.19.0' or report['previous_audit_file']!='references/BERON-COVERAGE-v190.json'
+        or _sha(oldraw)!=_V190_AUDIT_SHA or old['edition']!='0.19.0' or d['previous_audit_sha256']!=_V190_AUDIT_SHA
+        or d['previous_card_count']!=626 or d['previous_source_check_edition']!='0.17.0' or d['previous_audit_was_carry_forward'] is not True
+        or d['fact_closure_ledger_file']!='references/'+_V200_CLOSURE or d['fact_closure_ledger_sha256']!=_V200_CLOSURE_SHA
+        or d['appended_case_count']!=11 or d['closed_selected_checks']!=10 or d['new_reference_ids']!=[] or d['promoted_pointer_ids']!=[]
+        or len(cards)!=637 or len({c['id']for c in cards})!=637 or _sha(_canonical(cards))!=_V200_CORPUS_SHA
+        or _sha(_canonical(cards[:626]))!=_V180_CORPUS_SHA or ledger['schema_version']!=1
+        or ledger['edition']!='0.20.0' or ledger['prior_edition']!='0.19.0' or ledger['previous_audit_sha256']!=_V190_AUDIT_SHA
+        or ledger['prior_card_count']!=626 or ledger['current_card_count']!=637 or ledger['prior_corpus_sha256']!=_V180_CORPUS_SHA
+        or ledger['current_corpus_sha256']!=_V200_CORPUS_SHA or ledger['topics_sha256']!=_TOPICS_SHA or ledger['crosswalk_sha256']!=_CROSSWALK_SHA
+        or ledger['appended_card_ids']!=[c['id']for c in added] or len(ledger['closed_selected_checks'])!=10 or reference_ids(added)
+        or any(source_family(u) not in ('ibe_consultation','ibe_explainer') for c in added for u in [c['url'],*c.get('supporting_urls',[])])
+        or old['incremental_delta'].get('technical_review_carry_unchanged') is not True or report['navigation_snapshot_validation']!=expected_ver
+        or oldver.get('no_fresh_source_check') is not True or report['checked_utc']!=old['checked_utc'] or report['metrics']!=old['metrics']
+        or _sha((directory/'BERON-SOURCE-CROSSWALK.json').read_bytes())!=_CROSSWALK_SHA
+        or any(report[k]!=old[k] for k in ('source_navigation_snapshot_checked_utc','full_navigation_baseline_edition','official_data_offline',
+            'official_publisher_reported_scale','source','baseline_0_6_0_metrics','baseline_audit_file','cards_with_direct_beron_main_url',
+            'online_pointer_count','cited_cards_and_topic_ids_unmatched','separate_source_crosswalk'))
+        or any({k:v for k,v in row.items()if k not in ('previous_delta','previous_cited_ids')}!={k:v for k,v in before.items()if k not in ('previous_delta','previous_cited_ids')}for row,before in zip(report['items'],old['items']))):
+        raise ValueError('incremental v0.20 exact gap closure or inherited navigation metadata differs')
+
 def _validate_incremental(report, cards, topics, directory):
     """Verify exact cumulative increments and return the full baseline edition/date."""
     try:
@@ -257,7 +288,10 @@ def _validate_incremental(report, cards, topics, directory):
         technical_carry = delta.get('technical_review_carry_unchanged') is True
         if technical_carry != (report['edition']=='0.19.0') or ('technical_review_carry_unchanged' in delta and not technical_carry) or (technical_carry and not carry_forward):
             raise ValueError('invalid technical review carry marker')
-        unchanged_check = carry_forward or external_append or case_append
+        gap_append = delta.get('ledger_gap_append_unchanged') is True
+        if gap_append != (report['edition']=='0.20.0') or ('ledger_gap_append_unchanged' in delta and not gap_append) or (gap_append and (carry_forward or external_append or case_append)):
+            raise ValueError('invalid incremental restricted gap closure marker')
+        unchanged_check = carry_forward or external_append or case_append or gap_append
         if (case_append != (report['edition']=='0.18.0')
             or 'rule_navigation_append_unchanged' in delta and not case_append
             or case_append and (carry_forward or external_append)):
@@ -293,7 +327,7 @@ def _validate_incremental(report, cards, topics, directory):
             or tuple(map(int,old['edition'].split('.'))) >= tuple(map(int,report['edition'].split('.')))):
             raise ValueError('incremental baseline metadata differs')
         previous_delta = old.get('incremental_delta') or {}
-        previous_was_carry = (previous_delta.get('carry_forward_unchanged') is True or previous_delta.get('non_beron_append_unchanged') is True or previous_delta.get('rule_navigation_append_unchanged') is True)
+        previous_was_carry = (previous_delta.get('carry_forward_unchanged') is True or previous_delta.get('non_beron_append_unchanged') is True or previous_delta.get('rule_navigation_append_unchanged') is True or previous_delta.get('ledger_gap_append_unchanged') is True)
         if previous_was_carry and not unchanged_check:
             previous_check_edition = previous_delta.get('previous_source_check_edition',old['previous_edition'])
             if (delta.get('previous_audit_was_carry_forward') is not True
@@ -362,6 +396,8 @@ def _validate_incremental(report, cards, topics, directory):
                 or _sha((directory/'BERON-SOURCE-CROSSWALK.json').read_bytes())!=_CROSSWALK_SHA
                 or any({k:v for k,v in row.items()if k not in ('previous_delta','previous_cited_ids')}!={k:v for k,v in before.items()if k not in ('previous_delta','previous_cited_ids')}for row,before in zip(groups,old['items']))):
                 raise ValueError('incremental technical review exact corpus or inherited audit differs')
+        if gap_append:
+            _validate_v200_gap_append(report,old,cards,directory,oldraw)
         if case_append:
             _validate_v180_case_append(report,old,cards,directory,oldraw)
         previous_cards = _validate_v170_epoch(report,old,cards,directory) if correction_epoch else cards[:n]
@@ -421,7 +457,7 @@ def _validate_incremental(report, cards, topics, directory):
         if not unchanged_check and report['checked_utc'] <= old['checked_utc']:
             raise ValueError('incremental source check date did not advance')
         crosswalk = report.get('separate_source_crosswalk')
-        if not external_append and not correction_epoch and not case_append and not technical_carry and (report['edition'] == '0.14.0' or crosswalk is not None):
+        if not external_append and not correction_epoch and not case_append and not technical_carry and not gap_append and (report['edition'] == '0.14.0' or crosswalk is not None):
             if verification.get('independent_metadata_count_check') is not True:
                 raise ValueError('incremental independent metadata count check missing')
             _validate_separate_crosswalk(crosswalk,report,old,ids,oldcombined,combined_ids,cards,directory)

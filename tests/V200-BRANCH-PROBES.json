@@ -1,0 +1,50 @@
+[
+  {
+    "id": "v200-tech-01",
+    "category": "technical_probe",
+    "query": "For a Bulgarian infographic showing the populations of fictional planets, one value is „12 млн жители“. Unlike a unit symbol, is the shortened word for million supposed to have a period even when space is limited?",
+    "expect": [
+      "abbreviations.02"
+    ],
+    "source_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986"
+    ],
+    "source_reason": "Verifies the separately sourced million branch: the graphic abbreviation млн. requires a period."
+  },
+  {
+    "id": "v200-tech-02",
+    "category": "technical_probe",
+    "query": "В дневника на наблюдател пише „Отбелязвам часа винаги когато чуя първата птица.“ Винаги описва честотата на действието отбелязвам часа. След него нужна ли е запетая пред когато?",
+    "expect": [
+      "simple-and-embedded-punctuation.02"
+    ],
+    "source_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019"
+    ],
+    "source_reason": "Verifies винаги as an adverbial constituent of the first clause, retaining the comma before the subsequent когато clause."
+  },
+  {
+    "id": "v200-tech-03",
+    "category": "technical_probe",
+    "query": "В сценарий за куклен спектакъл сравнявам „Героят реши да се скрие“ и „Героят не виждаше изход освен да се скрие“. Може ли обикновеното правило за реши да се приложи и към второто изречение, или освен да изисква различна пунктуационна граница?",
+    "expect": [
+      "simple-and-embedded-punctuation.03"
+    ],
+    "source_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461"
+    ],
+    "source_reason": "Verifies the distinct conjunction освен да, with the comma before освен, contrasting with an ordinary verb-complement да construction."
+  },
+  {
+    "id": "v200-tech-04",
+    "category": "technical_probe",
+    "query": "В стар туристически дневник от 1985 г. срещам „Там започва стръмно надолнище“. За историческото издание ще запазим оригиналния запис, но подготвяме и съвременна езиково осъвременена версия. Още ли са книжовни варианти надолнище и нанадолнище?",
+    "expect": [
+      "meaning-variants.03"
+    ],
+    "source_urls": [
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930"
+    ],
+    "source_reason": "Verifies the historical distinction: both were previously accepted variants, but only нанадолнище remains included in the 2012 official dictionary. A historical quotation has a separate preservation requirement."
+  }
+]

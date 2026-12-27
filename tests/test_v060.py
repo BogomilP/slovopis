@@ -15,7 +15,7 @@ class TestV060(unittest.TestCase):
         self.assertEqual(hashlib.sha256(raw).hexdigest(),'ac8a78d17f0e74743a28ee80a03a1486d4cf70de377e18f86952d4f44bf1dca1')
         added=c[346:367];self.assertTrue(all(x['id'].startswith('syntax-v060-') for x in added));self.assertEqual(len({x['id'] for x in c}),600)
         self.assertEqual(sum('descriptive' in x['authority'].lower() for x in added),8)
-        grammar=cli('section','grammar');self.assertEqual(len(grammar),166);self.assertEqual(len(cli('section','3080')),73)
+        grammar=cli('section','grammar');self.assertEqual(len(grammar),168);self.assertEqual(len(cli('section','3080')),73)
         self.assertTrue({x['id'] for x in added}<={x['id'] for x in grammar})
 
     def test_ranked_authority_and_exact_source_fragments(self):

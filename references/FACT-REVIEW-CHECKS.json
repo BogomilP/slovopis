@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "baseline_edition": "0.18.0",
+  "baseline_edition": "0.19.0",
   "reviewed_date": "2026-12-27",
-  "status": "Independent, finite review checklist of selected decisions and gaps; not the outline or complete list of official rules. Each check is a named scoped question, not an estimate of all provisions.",
-  "method": "Two independent thematic source/card audits, plus exact local card membership and duplicate inspection. Additional reviewed links are source locators, not a reproduction or newly licensed export. The event-name ordinal distinction is already explicitly covered and is not a new gap.",
+  "status": "Same finite 102 named local questions, with ten prior source-checked gaps independently addressed by eleven new original notes. Not all official rules.",
+  "method": "Retains all 102 check IDs and 92 other check records byte-equivalent in canonical form; ten source-checked gap states become explicit scoped notes only after blind factual authoring, independent exact-source/overlap review, and accepted scope clarifications. Source URLs are exact locators; no whole official resource or correctness verdict.",
   "themes": [
     {
       "id": "graphical-units",
@@ -154,10 +154,11 @@
         },
         {
           "id": "morpheme-spelling.03",
-          "status": "source_checked_gap",
-          "question_bg": "Смисловата двойка отичам/оттичам при подуване срещу оттичане на течност: няма отделна разграничителна бележка.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Смисловата двойка отичам/оттичам при подуване срещу движение на течност: изписване според значението.",
           "card_ids": [
-            "orth-double-prefix"
+            "orth-double-prefix",
+            "orth-v200-oticham-otticham"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959"
@@ -263,11 +264,12 @@
         },
         {
           "id": "abbreviations.02",
-          "status": "source_checked_gap",
-          "question_bg": "Отделни книжовни форми за съкращаване на стотинка и милион в числов запис не са описани конкретно.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Отделни книжовни форми за съкращаване на стотинка и милион в числов запис.",
           "card_ids": [
             "orth-abbrev-units",
-            "orth-v070-abbrev-number-context"
+            "orth-v070-abbrev-number-context",
+            "orth-v200-currency-million-abbreviations"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
@@ -276,11 +278,12 @@
         },
         {
           "id": "abbreviations.03",
-          "status": "source_checked_gap",
-          "question_bg": "Разлика между съкратено нарицателно тв и точно графично име/марка с различни регистри: частично свързани, но няма точната двойка.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Разлика между съкратеното нарицателно тв и точно графично име/марка с различни регистри.",
           "card_ids": [
             "cap-v070-lexicalized-acronym",
-            "cap-v070-spoken-initial-name"
+            "cap-v070-spoken-initial-name",
+            "orth-v200-tv-abbreviation-brand"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
@@ -589,12 +592,13 @@
         },
         {
           "id": "prefix-and-acronym.03",
-          "status": "source_checked_gap",
-          "question_bg": "Представка пред лексикализирано название срещу запазено блоково съкращение (конкретният случай постковид/пост-КОВИД).",
+          "status": "explicit_selected_fact",
+          "question_bg": "Представка пред лексикализирано название срещу запазено блоково съкращение (постковид/пост-КОВИД).",
           "card_ids": [
             "compound-prefix-borrowed",
             "compound-letters-abbr",
-            "cap-v070-lexicalized-acronym"
+            "cap-v070-lexicalized-acronym",
+            "comp-v200-postcovid-acronym"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587"
@@ -714,10 +718,11 @@
         },
         {
           "id": "foreign-name-sounds.03",
-          "status": "source_checked_gap",
+          "status": "explicit_selected_fact",
           "question_bg": "Допустима срещу препоръчвана географска дублетна форма и производно (Йерусалим).",
           "card_ids": [
-            "name-v090-established-translation"
+            "name-v090-established-translation",
+            "name-v200-jerusalem-variants"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595"
@@ -863,12 +868,13 @@
         },
         {
           "id": "relative-oblique.02",
-          "status": "source_checked_gap",
-          "question_bg": "Абстрактно значение на привидно лично название, напр. авторитет; точният смислов контраст липсва.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Абстрактно и лично значение на привидно едно и също название (авторитет): относително местоимение според смисъл и функция.",
           "card_ids": [
             "gram-pronoun-person",
             "gram-pronoun-thing",
-            "gram-v050-corporate-relative"
+            "gram-v050-corporate-relative",
+            "gram-v200-abstract-authority-relative"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/"
@@ -1061,11 +1067,12 @@
         },
         {
           "id": "valency-context.03",
-          "status": "source_checked_gap",
+          "status": "explicit_selected_fact",
           "question_bg": "Постпоставено за което след реактивна формула: регистър и стил, не безусловна граматична забрана.",
           "card_ids": [
             "syntax-v060-thank-person",
-            "syntax-v060-relative-reference"
+            "syntax-v060-relative-reference",
+            "gram-v200-postposed-za-koeto"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/pishi_pravilno/za-koeto/"
@@ -1101,11 +1108,12 @@
         },
         {
           "id": "simple-and-embedded-punctuation.02",
-          "status": "source_checked_gap",
-          "question_bg": "Винаги като част от първата клауза и независимо с въпросителна подчинена структура: отделен контраст към уточняващите думи.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Винаги като част от първата клауза и независимо с въпросителна подчинена структура: контраст към уточняващите думи.",
           "card_ids": [
             "punct-comma-only-when",
-            "punct-v130-temporal-adverb-boundary"
+            "punct-v130-temporal-adverb-boundary",
+            "punct-v200-vinagi-nezavisimo-boundaries"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
@@ -1114,11 +1122,12 @@
         },
         {
           "id": "simple-and-embedded-punctuation.03",
-          "status": "source_checked_gap",
+          "status": "explicit_selected_fact",
           "question_bg": "Сложни съюзи освен да и освен ако, различни от обикновена да-конструкция: точно място на границата.",
           "card_ids": [
             "punct-comma-complex-conjunction",
-            "punct-comma-da-chain-list"
+            "punct-comma-da-chain-list",
+            "punct-v200-osven-da-ako"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
@@ -1360,10 +1369,12 @@
         },
         {
           "id": "meaning-variants.03",
-          "status": "source_checked_gap",
-          "question_bg": "Препоръчваните варианти при пинсета/пинцет и отпадналият по-стар вариант надолнище: не приравнявай допустимост, предпочитание и историческа норма.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Препоръчваните варианти при пинсета/пинцет и отпадналият по-стар вариант надолнище: допустимост, предпочитание и историческа норма.",
           "card_ids": [
-            "usage-v130-niece-doublet"
+            "usage-v130-niece-doublet",
+            "usage-v200-tweezers-variants",
+            "usage-v200-nadolnishte-current"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",

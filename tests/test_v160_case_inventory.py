@@ -40,7 +40,7 @@ class V160(unittest.TestCase):
    family_counts[source_family(c['url'])]+=1
    self.assertEqual([x['url']for x in r['additional_sources']],c.get('supporting_urls',[]))
   self.assertEqual(family_counts,{'ibe_consultation':12,'ibe_explainer':6})
-  self.assertEqual(reference_ids(self.cards),reference_ids(self.cards[:582]));self.assertTrue(load_audit()['incremental_delta']['technical_review_carry_unchanged']);self.assertTrue(json.loads((ROOT/'references/BERON-COVERAGE-v180.json').read_bytes())['incremental_delta']['rule_navigation_append_unchanged']);self.assertTrue(json.loads((ROOT/'references/BERON-COVERAGE-v170.json').read_bytes())['incremental_delta']['corrected_corpus_epoch']);self.assertTrue(json.loads((R/'BERON-COVERAGE-v160.json').read_bytes())['incremental_delta']['non_beron_append_unchanged'])
+  self.assertEqual(reference_ids(self.cards),reference_ids(self.cards[:582]));self.assertTrue(load_audit()['incremental_delta']['ledger_gap_append_unchanged']);self.assertTrue(json.loads((ROOT/'references/BERON-COVERAGE-v180.json').read_bytes())['incremental_delta']['rule_navigation_append_unchanged']);self.assertTrue(json.loads((ROOT/'references/BERON-COVERAGE-v170.json').read_bytes())['incremental_delta']['corrected_corpus_epoch']);self.assertTrue(json.loads((R/'BERON-COVERAGE-v160.json').read_bytes())['incremental_delta']['non_beron_append_unchanged'])
  def test_exact_candidates_scopes_and_mcp_source_non_verdict(self):
   c=Client();self.addCleanup(c.close);c.initialize()
   for card in self.new:

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "edition": "0.19.0",
-  "baseline_edition": "0.18.0",
+  "edition": "0.20.0",
+  "baseline_edition": "0.19.0",
   "reviewed_date": "2026-12-27",
-  "status": "Independent, finite review checklist of selected decisions and gaps; not the outline or complete list of official rules. Each check is a named scoped question, not an estimate of all provisions.",
-  "method": "Two independent thematic source/card audits, plus exact local card membership and duplicate inspection. Additional reviewed links are source locators, not a reproduction or newly licensed export. The event-name ordinal distinction is already explicitly covered and is not a new gap.",
+  "status": "Same finite 102 named local questions, with ten prior source-checked gaps independently addressed by eleven new original notes. Not all official rules.",
+  "method": "Retains all 102 check IDs and 92 other check records byte-equivalent in canonical form; ten source-checked gap states become explicit scoped notes only after blind factual authoring, independent exact-source/overlap review, and accepted scope clarifications. Source URLs are exact locators; no whole official resource or correctness verdict.",
   "official_factual_completeness_measured": false,
   "official_total_fact_denominator": null,
   "automatic_edit_authorized": false,
@@ -12,13 +12,16 @@
   "requires_context_verification": true,
   "new_numbered_navigation_source_check": false,
   "input_sha256": {
-    "editorial-cards.json": "4e9b7bfef2aa06ed0d6841d9a7095c5055e49c123eb3d07239eb4e682b16a807",
+    "editorial-cards.json": "c2657809d9dd0094ced11a956a252d87fb835506c7e9f4a2ef544d45e1d6f760",
     "TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
-    "LANGUAGE-COVERAGE.json": "6c50e5d5504b6b9f29667995683deb0302a2f9e63a3c71c92c8c646f0a08b0f3",
-    "AUTHORITY-SOURCES.json": "390eca711fa468c27ab8b16deceec0c04ed96c6040ec08270efa9abed19bc581",
-    "BERON-COVERAGE.json": "48f9c5fc0e21198070b064edd23618147f8684bb58a9607c922c08d7a4f22c10",
+    "LANGUAGE-COVERAGE.json": "c53ad62f1e084a3dbfeed0b6639d59f92f837de3394ce3a4c2c0b486f1307183",
+    "AUTHORITY-SOURCES.json": "8de7532b0e218d40f069d5b8bacd5a1e6baa2854c8eb43fbb7866191c9078770",
+    "BERON-COVERAGE.json": "4e6d8231387d9de790358dc71d885d6c444d3363f6ab70e5c632f5576b2caa3f",
     "BERON-SOURCE-CROSSWALK.json": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
-    "FACT-REVIEW-CHECKS.json": "361fbd90eaf9a44dd8b276d658e0bd99c94ac8625366cad607a21ef50ff1bab5"
+    "FACT-REVIEW-CHECKS.json": "62fe9cf4ae82093919496d81431e47fc046283535b28306d8c1bbb4ea1d7b8df",
+    "FACT-CLOSURE-v200.json": "0a2bd38f21428814963f3887daff40b68422942ed6d169c5e3a517c10a47e8f4",
+    "MORPHOSYNTAX-AUTHORITY-AUDIT.json": "577396212e96e23169c91680f3edbca5285c0480fdac41a499cf481627697d5d",
+    "V200-EDITORIAL-REVIEW.json": "ca58ad6d1400b45a1d19096e42f01ffe076f3deb51fe6f76c148429428d566a6"
   },
   "status_definitions": {
     "explicit_selected_fact": "A local original note explicitly addresses this selected scoped distinction; not every exception.",
@@ -28,22 +31,22 @@
     "external_dataset_missing": "Required official bulk resource is not bundled or established reusable; separate from individual rule coverage."
   },
   "counts": {
-    "original_notes": 626,
-    "scoped_notes": 623,
+    "original_notes": 637,
+    "scoped_notes": 634,
     "orientation_notes": 3,
-    "descriptive_notes": 38,
+    "descriptive_notes": 39,
     "topics": 31,
     "themes": 34,
     "review_checks": 102,
     "check_statuses": {
-      "explicit_selected_fact": 65,
+      "explicit_selected_fact": 75,
       "related_only": 5,
-      "source_checked_gap": 10,
+      "source_checked_gap": 0,
       "uncertain": 19,
       "external_dataset_missing": 3
     },
-    "structured_source_occurrences": 824,
-    "distinct_structured_source_urls": 569
+    "structured_source_occurrences": 839,
+    "distinct_structured_source_urls": 584
   },
   "navigation_summary": {
     "source": "https://beron.mon.bg/rechnik/0",
@@ -353,17 +356,17 @@
       "label_bg": "ИБЕ–БАН — Езикови справки",
       "primary_landing_url": "https://ibl.bas.bg/ezikovispravki/",
       "evidential_role": "Specialist case consultation: compare the particular context and current codified rule; not every response generalizes to all contexts.",
-      "main_card_urls": 133,
-      "structured_citation_occurrences": 215,
-      "distinct_structured_urls": 189
+      "main_card_urls": 142,
+      "structured_citation_occurrences": 228,
+      "distinct_structured_urls": 202
     },
     "ibe_explainer": {
       "label_bg": "ИБЕ–БАН — Написаното остава. Пиши правилно!",
       "primary_landing_url": "https://ibl.bas.bg/pishi_pravilno/",
       "evidential_role": "Specialist explanatory article: practical context and distinctions; separate from formal rulebook text.",
-      "main_card_urls": 92,
-      "structured_citation_occurrences": 103,
-      "distinct_structured_urls": 88
+      "main_card_urls": 94,
+      "structured_citation_occurrences": 105,
+      "distinct_structured_urls": 90
     },
     "ibe_lexical_reference": {
       "label_bg": "ИБЕ–БАН — Речник на българския език",
@@ -656,23 +659,24 @@
           "theme_id": "morpheme-spelling",
           "scope": "orthography",
           "id": "morpheme-spelling.03",
-          "status": "source_checked_gap",
-          "question_bg": "Смисловата двойка отичам/оттичам при подуване срещу оттичане на течност: няма отделна разграничителна бележка.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Смисловата двойка отичам/оттичам при подуване срещу движение на течност: изписване според значението.",
           "card_ids": [
-            "orth-double-prefix"
+            "orth-double-prefix",
+            "orth-v200-oticham-otticham"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959"
           ],
           "local_note_source_urls": [
-            "https://beron.mon.bg/rechnik/271"
+            "https://beron.mon.bg/rechnik/271",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959"
           ],
-          "depth_notice": "Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict."
+          "depth_notice": "A local original note explicitly addresses this selected scoped distinction; not every exception."
         }
       ],
       "check_statuses": {
-        "explicit_selected_fact": 2,
-        "source_checked_gap": 1
+        "explicit_selected_fact": 3
       }
     },
     {
@@ -851,11 +855,12 @@
           "theme_id": "abbreviations",
           "scope": "orthography",
           "id": "abbreviations.02",
-          "status": "source_checked_gap",
-          "question_bg": "Отделни книжовни форми за съкращаване на стотинка и милион в числов запис не са описани конкретно.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Отделни книжовни форми за съкращаване на стотинка и милион в числов запис.",
           "card_ids": [
             "orth-abbrev-units",
-            "orth-v070-abbrev-number-context"
+            "orth-v070-abbrev-number-context",
+            "orth-v200-currency-million-abbreviations"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
@@ -863,20 +868,23 @@
           ],
           "local_note_source_urls": [
             "https://beron.mon.bg/rechnik/1831",
-            "https://beron.mon.bg/rechnik/1874"
+            "https://beron.mon.bg/rechnik/1874",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986"
           ],
-          "depth_notice": "Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict."
+          "depth_notice": "A local original note explicitly addresses this selected scoped distinction; not every exception."
         },
         {
           "kind": "review_check",
           "theme_id": "abbreviations",
           "scope": "orthography",
           "id": "abbreviations.03",
-          "status": "source_checked_gap",
-          "question_bg": "Разлика между съкратено нарицателно тв и точно графично име/марка с различни регистри: частично свързани, но няма точната двойка.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Разлика между съкратеното нарицателно тв и точно графично име/марка с различни регистри.",
           "card_ids": [
             "cap-v070-lexicalized-acronym",
-            "cap-v070-spoken-initial-name"
+            "cap-v070-spoken-initial-name",
+            "orth-v200-tv-abbreviation-brand"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
@@ -885,14 +893,15 @@
           "local_note_source_urls": [
             "https://beron.mon.bg/rechnik/1109",
             "https://ibl.bas.bg/pishi_pravilno/dzhi-es-em-ili-dzhiesem/",
-            "https://beron.mon.bg/rechnik/939"
+            "https://beron.mon.bg/rechnik/939",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
           ],
-          "depth_notice": "Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict."
+          "depth_notice": "A local original note explicitly addresses this selected scoped distinction; not every exception."
         }
       ],
       "check_statuses": {
-        "explicit_selected_fact": 1,
-        "source_checked_gap": 2
+        "explicit_selected_fact": 3
       }
     },
     {
@@ -1450,12 +1459,13 @@
           "theme_id": "prefix-and-acronym",
           "scope": "compounds",
           "id": "prefix-and-acronym.03",
-          "status": "source_checked_gap",
-          "question_bg": "Представка пред лексикализирано название срещу запазено блоково съкращение (конкретният случай постковид/пост-КОВИД).",
+          "status": "explicit_selected_fact",
+          "question_bg": "Представка пред лексикализирано название срещу запазено блоково съкращение (постковид/пост-КОВИД).",
           "card_ids": [
             "compound-prefix-borrowed",
             "compound-letters-abbr",
-            "cap-v070-lexicalized-acronym"
+            "cap-v070-lexicalized-acronym",
+            "comp-v200-postcovid-acronym"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587"
@@ -1465,14 +1475,14 @@
             "https://beron.mon.bg/rechnik/1578",
             "https://beron.mon.bg/rechnik/1427",
             "https://beron.mon.bg/rechnik/1109",
-            "https://ibl.bas.bg/pishi_pravilno/dzhi-es-em-ili-dzhiesem/"
+            "https://ibl.bas.bg/pishi_pravilno/dzhi-es-em-ili-dzhiesem/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587"
           ],
-          "depth_notice": "Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict."
+          "depth_notice": "A local original note explicitly addresses this selected scoped distinction; not every exception."
         }
       ],
       "check_statuses": {
-        "explicit_selected_fact": 2,
-        "source_checked_gap": 1
+        "explicit_selected_fact": 3
       }
     },
     {
@@ -1669,23 +1679,24 @@
           "theme_id": "foreign-name-sounds",
           "scope": "names",
           "id": "foreign-name-sounds.03",
-          "status": "source_checked_gap",
+          "status": "explicit_selected_fact",
           "question_bg": "Допустима срещу препоръчвана географска дублетна форма и производно (Йерусалим).",
           "card_ids": [
-            "name-v090-established-translation"
+            "name-v090-established-translation",
+            "name-v200-jerusalem-variants"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595"
           ],
           "local_note_source_urls": [
-            "https://beron.mon.bg/rechnik/710"
+            "https://beron.mon.bg/rechnik/710",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595"
           ],
-          "depth_notice": "Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict."
+          "depth_notice": "A local original note explicitly addresses this selected scoped distinction; not every exception."
         }
       ],
       "check_statuses": {
-        "explicit_selected_fact": 2,
-        "source_checked_gap": 1
+        "explicit_selected_fact": 3
       }
     },
     {
@@ -1931,12 +1942,13 @@
           "theme_id": "relative-oblique",
           "scope": "grammar",
           "id": "relative-oblique.02",
-          "status": "source_checked_gap",
-          "question_bg": "Абстрактно значение на привидно лично название, напр. авторитет; точният смислов контраст липсва.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Абстрактно и лично значение на привидно едно и също название (авторитет): относително местоимение според смисъл и функция.",
           "card_ids": [
             "gram-pronoun-person",
             "gram-pronoun-thing",
-            "gram-v050-corporate-relative"
+            "gram-v050-corporate-relative",
+            "gram-v200-abstract-authority-relative"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/"
@@ -1944,14 +1956,14 @@
           "local_note_source_urls": [
             "https://beron.mon.bg/rechnik/530",
             "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/672",
-            "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5"
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5",
+            "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/"
           ],
-          "depth_notice": "Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict."
+          "depth_notice": "A local original note explicitly addresses this selected scoped distinction; not every exception."
         }
       ],
       "check_statuses": {
-        "explicit_selected_fact": 1,
-        "source_checked_gap": 1
+        "explicit_selected_fact": 2
       }
     },
     {
@@ -2290,20 +2302,22 @@
           "theme_id": "valency-context",
           "scope": "grammar",
           "id": "valency-context.03",
-          "status": "source_checked_gap",
+          "status": "explicit_selected_fact",
           "question_bg": "Постпоставено за което след реактивна формула: регистър и стил, не безусловна граматична забрана.",
           "card_ids": [
             "syntax-v060-thank-person",
-            "syntax-v060-relative-reference"
+            "syntax-v060-relative-reference",
+            "gram-v200-postposed-za-koeto"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/pishi_pravilno/za-koeto/"
           ],
           "local_note_source_urls": [
             "https://ibl.bas.bg/pishi_pravilno/da-se-blagodarim-tche-ne-e-neshto-po-slozhno/",
-            "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21"
+            "https://ibl.bas.bg/izvestiya/wp-content/uploads/2022/10/02_Stamenov_2022_IIBE-XXXV_25-89.pdf#page=21",
+            "https://ibl.bas.bg/pishi_pravilno/za-koeto/"
           ],
-          "depth_notice": "Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict."
+          "depth_notice": "A local original note explicitly addresses this selected scoped distinction; not every exception."
         },
         {
           "kind": "review_check",
@@ -2323,8 +2337,7 @@
         }
       ],
       "check_statuses": {
-        "explicit_selected_fact": 2,
-        "source_checked_gap": 1,
+        "explicit_selected_fact": 3,
         "uncertain": 1
       }
     },
@@ -2362,11 +2375,12 @@
           "theme_id": "simple-and-embedded-punctuation",
           "scope": "punctuation",
           "id": "simple-and-embedded-punctuation.02",
-          "status": "source_checked_gap",
-          "question_bg": "Винаги като част от първата клауза и независимо с въпросителна подчинена структура: отделен контраст към уточняващите думи.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Винаги като част от първата клауза и независимо с въпросителна подчинена структура: контраст към уточняващите думи.",
           "card_ids": [
             "punct-comma-only-when",
-            "punct-v130-temporal-adverb-boundary"
+            "punct-v130-temporal-adverb-boundary",
+            "punct-v200-vinagi-nezavisimo-boundaries"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
@@ -2375,20 +2389,23 @@
           "local_note_source_urls": [
             "https://beron.mon.bg/rechnik/2210",
             "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1484",
-            "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2477"
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2477",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984"
           ],
-          "depth_notice": "Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict."
+          "depth_notice": "A local original note explicitly addresses this selected scoped distinction; not every exception."
         },
         {
           "kind": "review_check",
           "theme_id": "simple-and-embedded-punctuation",
           "scope": "punctuation",
           "id": "simple-and-embedded-punctuation.03",
-          "status": "source_checked_gap",
+          "status": "explicit_selected_fact",
           "question_bg": "Сложни съюзи освен да и освен ако, различни от обикновена да-конструкция: точно място на границата.",
           "card_ids": [
             "punct-comma-complex-conjunction",
-            "punct-comma-da-chain-list"
+            "punct-comma-da-chain-list",
+            "punct-v200-osven-da-ako"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
@@ -2396,9 +2413,11 @@
           ],
           "local_note_source_urls": [
             "https://beron.mon.bg/rechnik/2100",
-            "https://beron.mon.bg/rechnik/2130"
+            "https://beron.mon.bg/rechnik/2130",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
           ],
-          "depth_notice": "Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict."
+          "depth_notice": "A local original note explicitly addresses this selected scoped distinction; not every exception."
         },
         {
           "kind": "review_check",
@@ -2422,8 +2441,7 @@
         }
       ],
       "check_statuses": {
-        "explicit_selected_fact": 1,
-        "source_checked_gap": 2,
+        "explicit_selected_fact": 3,
         "related_only": 1
       }
     },
@@ -2833,19 +2851,23 @@
           "theme_id": "meaning-variants",
           "scope": "usage",
           "id": "meaning-variants.03",
-          "status": "source_checked_gap",
-          "question_bg": "Препоръчваните варианти при пинсета/пинцет и отпадналият по-стар вариант надолнище: не приравнявай допустимост, предпочитание и историческа норма.",
+          "status": "explicit_selected_fact",
+          "question_bg": "Препоръчваните варианти при пинсета/пинцет и отпадналият по-стар вариант надолнище: допустимост, предпочитание и историческа норма.",
           "card_ids": [
-            "usage-v130-niece-doublet"
+            "usage-v130-niece-doublet",
+            "usage-v200-tweezers-variants",
+            "usage-v200-nadolnishte-current"
           ],
           "additional_source_urls": [
             "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
             "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930"
           ],
           "local_note_source_urls": [
-            "https://ibl.bas.bg/ezikovispravki/vaprosi/sinonimi-antonimi-omonimi-paronimi-2/2718"
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/sinonimi-antonimi-omonimi-paronimi-2/2718",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930"
           ],
-          "depth_notice": "Targeted authoritative source checks identify a concrete fact/case not explicitly served by the current original cards. Candidate for independent authoring and validation, not a local verdict."
+          "depth_notice": "A local original note explicitly addresses this selected scoped distinction; not every exception."
         },
         {
           "kind": "review_check",
@@ -2864,8 +2886,7 @@
         }
       ],
       "check_statuses": {
-        "explicit_selected_fact": 2,
-        "source_checked_gap": 1,
+        "explicit_selected_fact": 3,
         "external_dataset_missing": 1
       }
     }
@@ -12909,11 +12930,713 @@
       "descriptive_scope": false,
       "numbered_beron_reference_ids": [],
       "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "orth-v200-oticham-otticham",
+      "title_bg": "Отичам или оттичам: подуване или движение на течност?",
+      "scopes": [
+        "orthography"
+      ],
+      "source_family": "ibe_consultation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959",
+      "supporting_urls": [],
+      "descriptive_scope": false,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "orth-v200-currency-million-abbreviations",
+      "title_bg": "Ст. и млн.: има ли точка в числов запис?",
+      "scopes": [
+        "orthography"
+      ],
+      "source_family": "ibe_consultation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986"
+      ],
+      "descriptive_scope": false,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "orth-v200-tv-abbreviation-brand",
+      "title_bg": "Тв предаване и bTV: съкращение или собствено име?",
+      "scopes": [
+        "orthography"
+      ],
+      "source_family": "ibe_consultation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
+      ],
+      "descriptive_scope": false,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "comp-v200-postcovid-acronym",
+      "title_bg": "Постковид или пост-КОВИД: откъде идва дефисът?",
+      "scopes": [
+        "compounds"
+      ],
+      "source_family": "ibe_consultation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587",
+      "supporting_urls": [],
+      "descriptive_scope": false,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "name-v200-jerusalem-variants",
+      "title_bg": "Йерусалим или Ерусалим: допустимост и предпочитан вариант",
+      "scopes": [
+        "names"
+      ],
+      "source_family": "ibe_consultation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595",
+      "supporting_urls": [],
+      "descriptive_scope": false,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-v200-abstract-authority-relative",
+      "title_bg": "Авторитет, на който или на когото: човек или абстрактно понятие?",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_explainer",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/",
+      "supporting_urls": [],
+      "descriptive_scope": false,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-v200-postposed-za-koeto",
+      "title_bg": "Благодаря за което или за което благодаря: словоред и стил",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_explainer",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/za-koeto/",
+      "supporting_urls": [],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "punct-v200-vinagi-nezavisimo-boundaries",
+      "title_bg": "Винаги, когато и независимо как: къде е запетаята?",
+      "scopes": [
+        "punctuation"
+      ],
+      "source_family": "ibe_consultation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984"
+      ],
+      "descriptive_scope": false,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "punct-v200-osven-da-ako",
+      "title_bg": "Освен да и освен ако: запетая пред целия съюз",
+      "scopes": [
+        "punctuation"
+      ],
+      "source_family": "ibe_consultation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
+      "supporting_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
+      ],
+      "descriptive_scope": false,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "usage-v200-tweezers-variants",
+      "title_bg": "Пинсета, пинсети, пинцет, пинцета: кои варианти са препоръчителни?",
+      "scopes": [
+        "usage"
+      ],
+      "source_family": "ibe_consultation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
+      "supporting_urls": [],
+      "descriptive_scope": false,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "usage-v200-nadolnishte-current",
+      "title_bg": "Нанадолнище или надолнище: кой вариант остава книжовен?",
+      "scopes": [
+        "usage"
+      ],
+      "source_family": "ibe_consultation",
+      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930",
+      "supporting_urls": [],
+      "descriptive_scope": false,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
     }
   ],
+  "closure": [
+    {
+      "check_id": "morpheme-spelling.03",
+      "prior_check": {
+        "id": "morpheme-spelling.03",
+        "status": "source_checked_gap",
+        "question_bg": "Смисловата двойка отичам/оттичам при подуване срещу оттичане на течност: няма отделна разграничителна бележка.",
+        "card_ids": [
+          "orth-double-prefix"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959"
+        ]
+      },
+      "current_check": {
+        "id": "morpheme-spelling.03",
+        "status": "explicit_selected_fact",
+        "question_bg": "Смисловата двойка отичам/оттичам при подуване срещу движение на течност: изписване според значението.",
+        "card_ids": [
+          "orth-double-prefix",
+          "orth-v200-oticham-otticham"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959"
+        ]
+      },
+      "new_card_ids": [
+        "orth-v200-oticham-otticham"
+      ],
+      "exact_new_source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959"
+      ],
+      "evidence_scope": "The selected distinction and cited branches only; not all exceptions or source editorial text."
+    },
+    {
+      "check_id": "abbreviations.02",
+      "prior_check": {
+        "id": "abbreviations.02",
+        "status": "source_checked_gap",
+        "question_bg": "Отделни книжовни форми за съкращаване на стотинка и милион в числов запис не са описани конкретно.",
+        "card_ids": [
+          "orth-abbrev-units",
+          "orth-v070-abbrev-number-context"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986"
+        ]
+      },
+      "current_check": {
+        "id": "abbreviations.02",
+        "status": "explicit_selected_fact",
+        "question_bg": "Отделни книжовни форми за съкращаване на стотинка и милион в числов запис.",
+        "card_ids": [
+          "orth-abbrev-units",
+          "orth-v070-abbrev-number-context",
+          "orth-v200-currency-million-abbreviations"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986"
+        ]
+      },
+      "new_card_ids": [
+        "orth-v200-currency-million-abbreviations"
+      ],
+      "exact_new_source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986"
+      ],
+      "evidence_scope": "The selected distinction and cited branches only; not all exceptions or source editorial text."
+    },
+    {
+      "check_id": "abbreviations.03",
+      "prior_check": {
+        "id": "abbreviations.03",
+        "status": "source_checked_gap",
+        "question_bg": "Разлика между съкратено нарицателно тв и точно графично име/марка с различни регистри: частично свързани, но няма точната двойка.",
+        "card_ids": [
+          "cap-v070-lexicalized-acronym",
+          "cap-v070-spoken-initial-name"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
+        ]
+      },
+      "current_check": {
+        "id": "abbreviations.03",
+        "status": "explicit_selected_fact",
+        "question_bg": "Разлика между съкратеното нарицателно тв и точно графично име/марка с различни регистри.",
+        "card_ids": [
+          "cap-v070-lexicalized-acronym",
+          "cap-v070-spoken-initial-name",
+          "orth-v200-tv-abbreviation-brand"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
+        ]
+      },
+      "new_card_ids": [
+        "orth-v200-tv-abbreviation-brand"
+      ],
+      "exact_new_source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
+      ],
+      "evidence_scope": "The selected distinction and cited branches only; not all exceptions or source editorial text."
+    },
+    {
+      "check_id": "prefix-and-acronym.03",
+      "prior_check": {
+        "id": "prefix-and-acronym.03",
+        "status": "source_checked_gap",
+        "question_bg": "Представка пред лексикализирано название срещу запазено блоково съкращение (конкретният случай постковид/пост-КОВИД).",
+        "card_ids": [
+          "compound-prefix-borrowed",
+          "compound-letters-abbr",
+          "cap-v070-lexicalized-acronym"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587"
+        ]
+      },
+      "current_check": {
+        "id": "prefix-and-acronym.03",
+        "status": "explicit_selected_fact",
+        "question_bg": "Представка пред лексикализирано название срещу запазено блоково съкращение (постковид/пост-КОВИД).",
+        "card_ids": [
+          "compound-prefix-borrowed",
+          "compound-letters-abbr",
+          "cap-v070-lexicalized-acronym",
+          "comp-v200-postcovid-acronym"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587"
+        ]
+      },
+      "new_card_ids": [
+        "comp-v200-postcovid-acronym"
+      ],
+      "exact_new_source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587"
+      ],
+      "evidence_scope": "The selected distinction and cited branches only; not all exceptions or source editorial text."
+    },
+    {
+      "check_id": "foreign-name-sounds.03",
+      "prior_check": {
+        "id": "foreign-name-sounds.03",
+        "status": "source_checked_gap",
+        "question_bg": "Допустима срещу препоръчвана географска дублетна форма и производно (Йерусалим).",
+        "card_ids": [
+          "name-v090-established-translation"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595"
+        ]
+      },
+      "current_check": {
+        "id": "foreign-name-sounds.03",
+        "status": "explicit_selected_fact",
+        "question_bg": "Допустима срещу препоръчвана географска дублетна форма и производно (Йерусалим).",
+        "card_ids": [
+          "name-v090-established-translation",
+          "name-v200-jerusalem-variants"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595"
+        ]
+      },
+      "new_card_ids": [
+        "name-v200-jerusalem-variants"
+      ],
+      "exact_new_source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595"
+      ],
+      "evidence_scope": "The selected distinction and cited branches only; not all exceptions or source editorial text."
+    },
+    {
+      "check_id": "relative-oblique.02",
+      "prior_check": {
+        "id": "relative-oblique.02",
+        "status": "source_checked_gap",
+        "question_bg": "Абстрактно значение на привидно лично название, напр. авторитет; точният смислов контраст липсва.",
+        "card_ids": [
+          "gram-pronoun-person",
+          "gram-pronoun-thing",
+          "gram-v050-corporate-relative"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/"
+        ]
+      },
+      "current_check": {
+        "id": "relative-oblique.02",
+        "status": "explicit_selected_fact",
+        "question_bg": "Абстрактно и лично значение на привидно едно и също название (авторитет): относително местоимение според смисъл и функция.",
+        "card_ids": [
+          "gram-pronoun-person",
+          "gram-pronoun-thing",
+          "gram-v050-corporate-relative",
+          "gram-v200-abstract-authority-relative"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/"
+        ]
+      },
+      "new_card_ids": [
+        "gram-v200-abstract-authority-relative"
+      ],
+      "exact_new_source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/"
+      ],
+      "evidence_scope": "The selected distinction and cited branches only; not all exceptions or source editorial text."
+    },
+    {
+      "check_id": "valency-context.03",
+      "prior_check": {
+        "id": "valency-context.03",
+        "status": "source_checked_gap",
+        "question_bg": "Постпоставено за което след реактивна формула: регистър и стил, не безусловна граматична забрана.",
+        "card_ids": [
+          "syntax-v060-thank-person",
+          "syntax-v060-relative-reference"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/za-koeto/"
+        ]
+      },
+      "current_check": {
+        "id": "valency-context.03",
+        "status": "explicit_selected_fact",
+        "question_bg": "Постпоставено за което след реактивна формула: регистър и стил, не безусловна граматична забрана.",
+        "card_ids": [
+          "syntax-v060-thank-person",
+          "syntax-v060-relative-reference",
+          "gram-v200-postposed-za-koeto"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/pishi_pravilno/za-koeto/"
+        ]
+      },
+      "new_card_ids": [
+        "gram-v200-postposed-za-koeto"
+      ],
+      "exact_new_source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/za-koeto/"
+      ],
+      "evidence_scope": "The selected distinction and cited branches only; not all exceptions or source editorial text."
+    },
+    {
+      "check_id": "simple-and-embedded-punctuation.02",
+      "prior_check": {
+        "id": "simple-and-embedded-punctuation.02",
+        "status": "source_checked_gap",
+        "question_bg": "Винаги като част от първата клауза и независимо с въпросителна подчинена структура: отделен контраст към уточняващите думи.",
+        "card_ids": [
+          "punct-comma-only-when",
+          "punct-v130-temporal-adverb-boundary"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984"
+        ]
+      },
+      "current_check": {
+        "id": "simple-and-embedded-punctuation.02",
+        "status": "explicit_selected_fact",
+        "question_bg": "Винаги като част от първата клауза и независимо с въпросителна подчинена структура: контраст към уточняващите думи.",
+        "card_ids": [
+          "punct-comma-only-when",
+          "punct-v130-temporal-adverb-boundary",
+          "punct-v200-vinagi-nezavisimo-boundaries"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984"
+        ]
+      },
+      "new_card_ids": [
+        "punct-v200-vinagi-nezavisimo-boundaries"
+      ],
+      "exact_new_source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984"
+      ],
+      "evidence_scope": "The selected distinction and cited branches only; not all exceptions or source editorial text."
+    },
+    {
+      "check_id": "simple-and-embedded-punctuation.03",
+      "prior_check": {
+        "id": "simple-and-embedded-punctuation.03",
+        "status": "source_checked_gap",
+        "question_bg": "Сложни съюзи освен да и освен ако, различни от обикновена да-конструкция: точно място на границата.",
+        "card_ids": [
+          "punct-comma-complex-conjunction",
+          "punct-comma-da-chain-list"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
+        ]
+      },
+      "current_check": {
+        "id": "simple-and-embedded-punctuation.03",
+        "status": "explicit_selected_fact",
+        "question_bg": "Сложни съюзи освен да и освен ако, различни от обикновена да-конструкция: точно място на границата.",
+        "card_ids": [
+          "punct-comma-complex-conjunction",
+          "punct-comma-da-chain-list",
+          "punct-v200-osven-da-ako"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
+        ]
+      },
+      "new_card_ids": [
+        "punct-v200-osven-da-ako"
+      ],
+      "exact_new_source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
+      ],
+      "evidence_scope": "The selected distinction and cited branches only; not all exceptions or source editorial text."
+    },
+    {
+      "check_id": "meaning-variants.03",
+      "prior_check": {
+        "id": "meaning-variants.03",
+        "status": "source_checked_gap",
+        "question_bg": "Препоръчваните варианти при пинсета/пинцет и отпадналият по-стар вариант надолнище: не приравнявай допустимост, предпочитание и историческа норма.",
+        "card_ids": [
+          "usage-v130-niece-doublet"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930"
+        ]
+      },
+      "current_check": {
+        "id": "meaning-variants.03",
+        "status": "explicit_selected_fact",
+        "question_bg": "Препоръчваните варианти при пинсета/пинцет и отпадналият по-стар вариант надолнище: допустимост, предпочитание и историческа норма.",
+        "card_ids": [
+          "usage-v130-niece-doublet",
+          "usage-v200-tweezers-variants",
+          "usage-v200-nadolnishte-current"
+        ],
+        "additional_source_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930"
+        ]
+      },
+      "new_card_ids": [
+        "usage-v200-tweezers-variants",
+        "usage-v200-nadolnishte-current"
+      ],
+      "exact_new_source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930"
+      ],
+      "evidence_scope": "The selected distinction and cited branches only; not all exceptions or source editorial text."
+    }
+  ],
+  "authority_domains": [
+    {
+      "id": "official-inflection-types",
+      "label_bg": "Официални формоизменителни типове и словоформи",
+      "measurement_kind": "publisher-reported website quantities, not independent enumeration",
+      "publisher_source": "https://beron.mon.bg/beron",
+      "website_reported_type_count": 746,
+      "website_reported_approximate_word_form_count": 2400000,
+      "website_count_independently_enumerated": false,
+      "complete_official_type_assignments_bundled": false,
+      "complete_official_paradigm_export_bundled": false,
+      "verified_complete_official_type_records_local": null,
+      "reason_not_a_language_percentage": "Type groups, lexeme assignments and individual inflected forms are different units. No complete assignment/exception table has been independently reviewed or lawfully bundled. A selected lexical source link does not establish a complete documented type. Existing independent descriptive morphology is not the official type system. The website can evolve.",
+      "live_example_checks": [
+        {
+          "source_url": "https://beron.mon.bg/leksema/1e5ed818ec589cfbd902e577f1dc5c11",
+          "representative": "вдъхна",
+          "observation": "Lexical forms and a visible same-type membership count of 526 on the checked public page. Exact page link, not an extracted member list."
+        },
+        {
+          "source_url": "https://beron.mon.bg/leksema/d758ce4da2d2c6942dbccc6639a292cc",
+          "representative": "акумулационен",
+          "observation": "Lexical forms and a visible same-type membership count of 6616 on the checked public page. No full type membership or paradigm table copied."
+        }
+      ]
+    },
+    {
+      "id": "grammatical-dictionary-2025",
+      "label_bg": "Граматичен речник, 2025: отделна научна класификация",
+      "measurement_kind": "specific published scholarly edition and publisher-reported lexical scope",
+      "publisher_source": "https://press.bas.bg/bg/eBooks-105/show-106%28124%29",
+      "title": "Граматичен речник. Флективни типове в българския книжовен език",
+      "publication_year": 2025,
+      "edition_description": "First edition, accompanying academic reference",
+      "isbn": "978-619-245-568-2",
+      "responsible_editor": "Руска Станчева",
+      "publisher_reported_lexeme_lower_bound_exclusive": 90000,
+      "publisher_reported_lexemes_exact": null,
+      "download_verified_free": true,
+      "pdf_file_pages_observed": 288,
+      "printed_numbered_pages_reported": 285,
+      "final_edition_inflection_type_total_verified": null,
+      "rights_basis": {
+        "publisher_reports_free_access": true,
+        "copyright_page_file_page": 3,
+        "colophon_file_page": 287,
+        "copyright_holders": "authors, Institute for Bulgarian Language at BAS, and BAS academic press (2025)",
+        "reuse_license_verified": false,
+        "redistributed": false,
+        "note": "Free download is not an open-data license. Cite the stable publisher landing and obtain a legitimate copy for research. The download link resolves via a publisher-generated URL and is not retained as a permanent API or bundled PDF."
+      },
+      "source_evidence": [
+        {
+          "source_url": "https://press.bas.bg/bg/eBooks-105/show-106%28124%29",
+          "locator": "Publisher listing, PDF preface printed pp. 11–12, theory pp. 15–16, copyright PDF page 3, colophon PDF page 287",
+          "observation": "Publisher listing states above ninety thousand lexemes and hierarchical grammatical classification. The book separates specialist type descriptions from the online lexeme/forms/member component; representative links are reported in the book. No exhaustive final type total stated in reviewed publisher listing/preface/report; no atomized normative rules inventory."
+        },
+        {
+          "source_url": "https://ibl.bas.bg/wp-content/uploads/2026/02/%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%98%D0%91%D0%95_2025.pdf#page=15",
+          "locator": "IBL 2025 annual report, section 2.1, printed pp. 15–16",
+          "observation": "Independent institutional report confirms edition extent, a link from representative terms to online type membership and forms, scope based on attested standard forms and evolving resource."
+        }
+      ],
+      "book_representative_live_matches": [
+        {
+          "book_printed_page": 96,
+          "representative": "баща",
+          "matched_public_source_url": "https://beron.mon.bg/leksema/6d753798f9a6b25599fd2788994a2817",
+          "observed": "Public lexical page and forms; found independently by matching the book representative."
+        },
+        {
+          "book_printed_page": 164,
+          "representative": "такъв",
+          "matched_public_source_url": "https://beron.mon.bg/leksema/c201061bc777dd8f6e4c6c924648d65b",
+          "observed": "Public lexical page, forms and usage information; found independently by matching the book representative."
+        }
+      ],
+      "embedded_annotation_targets_directly_verified": false,
+      "verification_limit": "The reviewed PDF extraction did not expose its embedded annotation URIs. The representative-to-online link is reported by the publication and IBL report; the two exact online lexical examples were independently matched and opened, not claimed to be clicks on the PDF annotations. Complete source text and data are not bundled."
+    },
+    {
+      "id": "verb-types-study-2024",
+      "label_bg": "Исторически изследователски брой на глаголните типове, 2024",
+      "measurement_kind": "historical article-specific type count, not final 2025 edition",
+      "primary_source": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=44",
+      "doi": "10.47810/PIBL.XXXVII.24.01",
+      "publication_year": 2024,
+      "reported_verb_type_count": 282,
+      "reported_verb_lemmas_approximate": 21000,
+      "reported_verb_singleton_types": 72,
+      "source_license": "CC BY 4.0, stated on article first page; no protected 2025 book derivative extracted",
+      "edition_change_examples": [
+        {
+          "type_code": "V3-001",
+          "study_2024_reported_members": 6507,
+          "book_2025_reported_members": 6432
+        },
+        {
+          "type_code": "V3-002",
+          "study_2024_reported_members": 2342,
+          "book_2025_reported_members": 2320
+        }
+      ],
+      "observation_locator": "2024 study printed pp. 49–50; 2025 first-edition book printed p. 271; exact membership counts changed between publications.",
+      "final_2025_verb_type_total_verified": null,
+      "reason_not_additive": "The article-specific 282 is not proof of the later edition's total or an independent subset enumeration of the live website. Do not combine 282, 746, book lexeme counts or independently licensed paradigms into one Bulgarian-language completion number."
+    },
+    {
+      "id": "independent-local-morphology",
+      "label_bg": "Локални независими морфологични ресурси",
+      "measurement_kind": "exact bundled descriptive record counts, not official assignments",
+      "count_metrics_from_local_manifest": true,
+      "sources": [
+        {
+          "id": "unimorph-bg",
+          "record_unit": "lemma/form/feature analysis rows",
+          "count": 55730,
+          "distinct_lemma_strings": 2468
+        },
+        {
+          "id": "multext-bg",
+          "record_unit": "unique morphology rows",
+          "count": 55199,
+          "distinct_raw_lemma_strings": 22981
+        },
+        {
+          "id": "apertium-bg",
+          "record_unit": "finite directional rows",
+          "count": 93226,
+          "distinct_source_lexical_strings": 8178
+        },
+        {
+          "id": "wiktionary-kaikki-bg",
+          "record_unit": "selected inflected-form rows",
+          "count": 323848,
+          "distinct_headword_strings": 56049
+        }
+      ],
+      "reason_not_additive": "Record units, sources, scope and overlap differ. Use bg_forms/bg_morphology and their own provenance, not official normative inflection membership or an absence-as-error claim."
+    },
+    {
+      "id": "syntax-and-valency",
+      "label_bg": "Синтаксис и глаголна съчетаемост — отделен обхват",
+      "measurement_kind": "separate normative research domain and descriptive local evidence",
+      "project_source": "https://ibl.bas.bg/normativna-gramatika-na-savremenniya-balgarski-ezik-vtori-etap/",
+      "project_stage_report_source": "https://ibl.bas.bg/wp-content/uploads/2026/02/%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%98%D0%91%D0%95_2025.pdf#page=4",
+      "project_stage_observation": "Separate stage focused on phrase/sentence syntax; 2025 institutional report says the second stage July 2024–May 2025 was accepted by the Scientific Council on 7 July 2025 and text preparation for a monograph on simple syntactic groups was completed. This is not a verified published complete syntax inventory.",
+      "published_complete_syntax_denominator_verified": null,
+      "example_research_source": "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=40",
+      "example_research_locator": "R. Stancheva, 2021, printed pp. 39–48; proceedings CC BY 4.0 stated on PDF page 5.",
+      "example_research_scope": "A bounded study of noun/preposition and preposition/noun syntactic groups, including four noun-to-preposition subtypes according to the stated analytical criteria. Lexically dependent preposition selection is not the morphology-type inventory or a complete syntax grammar.",
+      "local_independent_bvfl_frame_description_rows": 9574,
+      "local_independent_bvfl_source_lemma_strings": 1895,
+      "reason_not_additive": "Local descriptive valency frames are not syntactic rule totals or authoritative acceptance decisions. The complete normative syntax rule/exception denominator remains unverified."
+    },
+    {
+      "id": "normative-rule-fact-inventory",
+      "label_bg": "Правописни, пунктуационни и други конкретни нормативни факти",
+      "measurement_kind": "separate evidence review and dated source navigation counts",
+      "official_total_fact_denominator": null,
+      "official_factual_completeness_measured": false,
+      "local_finite_review_source": "references/FACT-REVIEW-CHECKS.json",
+      "official_navigation_source": "https://beron.mon.bg/rechnik/0",
+      "reason_not_additive": "The local review questions and official numbered navigation IDs are distinct from morphology types, lexical entries, inflected forms, exception inventories or syntactic structures. The local checklist is deliberately finite and scoped, not the complete official fact denominator."
+    }
+  ],
+  "closure_summary": {
+    "prior_source_checked_gap_count": 10,
+    "closed_selected_checks": 10,
+    "new_original_notes": 11,
+    "unresolved_related_or_external_checks": 27,
+    "interpretation": "All ten previously recorded source-checked local questions now have explicit scoped notes. Remaining 27 are uncertain, related-only or missing an official external dataset. Not a complete official fact census."
+  },
   "limitations": [
     "The checklist counts named local review questions, not all official rule atoms or a percent of Bulgarian-language knowledge. A topic can contain multiple rules, exceptions, and productive lexical instances.",
-    "Source-checked gaps point to individually reviewed authoritative pages, not complete editorial text; they are not yet canonical independently authored notes.",
+    "The ten v0.19 source-checked gaps are now explicitly addressed by scoped original notes; this closes a local review queue, not all official grammar. Publisher morphology counts, historical research and bundled descriptive data have different units.",
     "Related and uncertain entries do not warrant corrections. The current reference cannot establish correctness from a match, source label, or absence.",
     "No whole official dictionary, pronunciation archive, editorial body, official full rule inventory or unlicensed dataset is reconstructed. The actual complete authoritative fact denominator is unknown."
   ]

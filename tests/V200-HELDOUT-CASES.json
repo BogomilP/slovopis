@@ -1,0 +1,484 @@
+{
+  "status": "Frozen independently authored and source/novelty reviewed before first ranking. One close-source old positive diagnostic excluded. Separate four exact branch probes; no test-guided tuning. Target IDs mapped mechanically from selected checklist closure.",
+  "cases": [
+    {
+      "id": "v200-01",
+      "category": "new_positive",
+      "query": "В романа след алергична реакция героинята усеща, че клепачът ѝ започва да оттича. В следващата глава описвам как остатъкът от разтвора се отича през тръбичка на лабораторна колба. Как трябва да изпиша двата глагола?",
+      "expect": [
+        "orth-v200-oticham-otticham"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959"
+      ],
+      "source_reason": "Distinguishes allergic swelling of a body part from liquid moving away through laboratory equipment, using neither the original source's injured hand and canal nor the previous ankle and snowmelt contexts.",
+      "original_expect": [
+        "morpheme-spelling.03"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "orthography"
+    },
+    {
+      "id": "v200-02",
+      "category": "new_positive",
+      "query": "An illustrator is preparing a faithful Bulgarian monetary display for a historical exhibit. There is a compact numerical entry labelled „37 ст“, with no punctuation. Is ст treated like an abbreviation that requires an abbreviation dot or like a measurement symbol?",
+      "expect": [
+        "orth-v200-currency-million-abbreviations"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1993"
+      ],
+      "source_reason": "Tests the stotinka branch specifically: the graphic abbreviation ст. requires a period after the letters. The million branch is intentionally not scored by this row.",
+      "original_expect": [
+        "abbreviations.02"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "orthography"
+    },
+    {
+      "id": "v200-03",
+      "category": "new_positive",
+      "query": "Правя азбучен индекс към книга за медиите. Една позиция е „архив на ТВ интервюта“, а друга посочва конкретната телевизия с оригиналното ѝ име bTV. Може ли всички букви да се уеднаквят с главни, за да изглежда индексът по-последователно?",
+      "expect": [
+        "orth-v200-tv-abbreviation-brand"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
+      ],
+      "source_reason": "Contrasts the common adjectival abbreviation тв, normally lowercase and without a dot, with an exact television-channel name that may preserve its original graphical form.",
+      "original_expect": [
+        "abbreviations.03"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "orthography"
+    },
+    {
+      "id": "v200-04",
+      "category": "new_positive",
+      "query": "A Bulgarian newspaper calls its tourism supplement „постковид туризъм“. Another editor wants to preserve КОВИД in capitals throughout the publication. If the publication insists on using those capitals, does that also affect whether a hyphen is necessary after пост?",
+      "expect": [
+        "comp-v200-postcovid-acronym"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/sshchestvitelni-biznestsentr-i-biznes-tsentr-khram-pametnik-sms-usluga-strana-chlenka-2/2587"
+      ],
+      "source_reason": "Tests the orthographic consequence of choosing the lexicalized lowercase form or the capitalized abbreviation; these require different compound constructions.",
+      "original_expect": [
+        "prefix-and-acronym.03"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "compounds"
+    },
+    {
+      "id": "v200-05",
+      "category": "new_positive",
+      "query": "В каталог на стари фотографии има надпис „ерусалимски улици“. Името на града другаде сме изписали Йерусалим. Трябва ли да обявим старото прилагателно за правописна грешка, или може просто да препоръчаме уеднаквяване?",
+      "expect": [
+        "name-v200-jerusalem-variants"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/geografski-imena-4/2595"
+      ],
+      "source_reason": "Tests the derived-adjective branch: ерусалимски is a recognized but non-preferred counterpart of йерусалимски; editorial consistency differs from declaring it invalid.",
+      "original_expect": [
+        "foreign-name-sounds.03"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "names"
+    },
+    {
+      "id": "v200-06",
+      "category": "new_positive",
+      "query": "В рецензия разграничавам две употреби на авторитет. Едната е уважаваният учен: „За мен той е авторитет, когото бих поканил на дискусия.“ Другата е общественото признание, а не човек: „Този авторитет, когото академията придобива през годините, я отличава от останалите.“ Може ли относителното местоимение да е едно и също?",
+      "expect": [
+        "gram-v200-abstract-authority-relative"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/"
+      ],
+      "source_reason": "Minimal contrast using the same noun with genuinely different referents: an identifiable human as object permits когото, while acquired abstract prestige requires който.",
+      "original_expect": [
+        "relative-oblique.02"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v200-07",
+      "category": "new_positive",
+      "query": "A translator has written this line of Bulgarian dialogue in an intentionally pompous character’s voice: „Отново закъснях. Извинявай за което.“ Is the construction impossible under Bulgarian grammar, or is the main objection the unusual register and word order? I may keep it for characterization.",
+      "expect": [
+        "gram-v200-postposed-za-koeto"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/za-koeto/"
+      ],
+      "source_reason": "Tests the stylistic status of appended за което after a reactive expression, rather than a categorical grammatical rejection or a routine thank-you example.",
+      "original_expect": [
+        "valency-context.03"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v200-08",
+      "category": "new_positive",
+      "query": "На плакат за състезание пиша „Продължавайте по маршрута независимо колко трудно ви се струва.“ Искам да знам къде да поставя запетаята, ако независимо означава „без значение“, а след него има цяла зависима мисъл.",
+      "expect": [
+        "punct-v200-vinagi-nezavisimo-boundaries"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/1984"
+      ],
+      "source_reason": "Specifically tests независимо with an interrogative subordinate construction; the comma precedes независимо at the boundary, rather than being suppressed as though it were a qualifying word.",
+      "original_expect": [
+        "simple-and-embedded-punctuation.02"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v200-09",
+      "category": "new_positive",
+      "query": "В правилника за настолна игра пише „Играчът пропуска хода си освен, ако има специална карта“. На друго място имаме „Играчът може да размени карта“. Защо правилото за пунктуацията при може да не е достатъчно, когато се добавя изключение с освен ако?",
+      "expect": [
+        "punct-v200-osven-da-ako"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2596"
+      ],
+      "source_reason": "Tests the освен ако branch: the compound conjunction stays intact, and the comma precedes освен.",
+      "original_expect": [
+        "simple-and-embedded-punctuation.03"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "punctuation"
+    },
+    {
+      "id": "v200-10",
+      "category": "new_positive",
+      "query": "A fictional instrument-maker’s handwritten inventory refers to one „пинцет“. The modern transcription should preserve standard spelling wherever possible. Is пинцет actually admissible, even if an editor tends to prefer the form пинсета?",
+      "expect": [
+        "usage-v200-tweezers-variants"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1899"
+      ],
+      "source_reason": "Tests the tweezers branch only, establishing that пинцет and пинсета are both recognized recommended forms rather than imposing a false single-variant rule. The historical надолнище branch is intentionally not scored.",
+      "original_expect": [
+        "meaning-variants.03"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "usage"
+    },
+    {
+      "id": "v200-11",
+      "category": "old_positive",
+      "query": "В сценария на музейна аудиоинсталация са нужни „хиляди звука“, а в следващата инструкция зрителят трябва да избере „три звука“. Трябва ли една и съща форма на съществителното да стои след хиляди и след три?",
+      "expect": [
+        "gram-count-approx-noun"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/526"
+      ],
+      "source_reason": "Distinguishes quantity nouns, here хиляди, from an immediately governing cardinal numeral: the former calls for the ordinary plural звуци and the latter for звука.",
+      "original_expect": [
+        "gram-count-approx-noun"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v200-12",
+      "category": "old_positive",
+      "query": "В биографията пиша „След години Йордан се оказа единствения кандидат за мястото“. Единствения кандидат стои след глагола, но обозначава самия Йордан. Достатъчно ли е мястото след глагола, за да избера краткия член?",
+      "expect": [
+        "gram-article-copula"
+      ],
+      "source_urls": [
+        "https://beron.mon.bg/rechnik/331"
+      ],
+      "source_reason": "Tests the identifying predicative construction with оказа се, rather than treating a noun phrase after a verb as automatically being an object.",
+      "original_expect": [
+        "gram-article-copula"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v200-13",
+      "category": "old_positive",
+      "query": "В разказ за спасителна акция пиша „Полетът беше прекъснат заради внезапната мъгла“. Друг редактор предпочита „поради внезапната мъгла“. Няма намерение или чиято и да било полза, а само причина. Изисква ли езиковата норма задължително да сменим първия предлог?",
+      "expect": [
+        "usage-v130-purpose-cause"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/znachenie-i-upotreba-na-dumi-i-izrazi-1/2530"
+      ],
+      "source_reason": "No-edit test of the causal overlap between the alternatives, rather than previous questions focused on the intended beneficiary.",
+      "original_expect": [
+        "usage-v130-purpose-cause"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "usage"
+    },
+    {
+      "id": "v200-14",
+      "category": "old_positive",
+      "query": "Във филмова сцена героинята, която никога не е притежавала часовник, казва „Часовник нямала съм“. Редакторката настоява, че изобщо не може да се образува минало неопределено време от нямам без допълнителното не. Правилно ли е това общо възражение?",
+      "expect": [
+        "gram-v160-negative-perfect"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/za-formite-vne-sam-imalv-i-vnyamal-samv/"
+      ],
+      "source_reason": "Tests the validity of the negative verb itself, while leaving any independent stylistic issue with the marked dialogue word order separate.",
+      "original_expect": [
+        "gram-v160-negative-perfect"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v200-15",
+      "category": "old_positive",
+      "query": "На рецепция се работи по определени правила, но следващото изречение от професионалното описание е „Тя по-рано е работила на рецепция“. Изобщо не посочваме хотел, сграда или конкретно работно място. Нужно ли е въпреки това да добавим член?",
+      "expect": [
+        "gram-v160-reception-definiteness"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/chlenuvano-ili-nechlenuvano-blgarskata-natsionalna-televiziya-plenarnata-zala-malkite-i-srednite-predpriyatiya-7/1509"
+      ],
+      "source_reason": "No-edit control focusing on the nonspecific indefinite occupation/location branch, rather than directions to a known desk.",
+      "original_expect": [
+        "gram-v160-reception-definiteness"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v200-16",
+      "category": "old_positive",
+      "query": "В лабораторен архив са записани „осем милилитъра разтвор“. Колегата смята, че понеже е съставна дума, ъ трябва да се запази пред р по аналогия с названията на измервателни уреди. Правилно ли е да се прилага тази аналогия към единица за обем?",
+      "expect": [
+        "gram-v130-count-meter-instrument"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/dva-metra-i-dva-termometara/"
+      ],
+      "source_reason": "Tests a derived measurement unit and the erroneous transfer of an instrument-noun count-form pattern to a unit, rather than a direct meter/instrument inventory pair.",
+      "original_expect": [
+        "gram-v130-count-meter-instrument"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "grammar"
+    },
+    {
+      "id": "v200-17",
+      "category": "old_positive",
+      "query": "A Bulgarian cycling guide says „Зарядната станция се намира на изток от Плевен.“ The location has no registered or established name containing a directional suffix. A layout designer wants to rewrite the location as „Плевен-изток“ just to make the description shorter. Would that preserve the same naming information?",
+      "expect": [
+        "cap-v110-direction-suffix-location"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/nazvaniya-na-administrativni-edinitsi-institutsii-organizatsii-trgovski-obekti-10/1092"
+      ],
+      "source_reason": "Tests the opposite branch from prior named-sector examples: an ordinary geographic description is not automatically an established directional proper name.",
+      "original_expect": [
+        "cap-v110-direction-suffix-location"
+      ],
+      "novelty_headline_eligible": false,
+      "novelty_reason": "Valid source-grounded diagnostic but close to existing transportation facility direction suffix example.",
+      "group": "capitalization"
+    },
+    {
+      "id": "v200-18",
+      "category": "old_positive",
+      "query": "A Bulgarian profile describes a retired ambassador as „човек с дипломатични обноски“. A reviewer argues that a former ambassador must always be described using дипломатически instead. Here the sentence is about tact and personal conduct, not official duties. Is replacing the adjective necessary?",
+      "expect": [
+        "usage-v090-diplomatic-adjectives"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/za-katchestvenite-i-otnositelnite-prilagatelni/"
+      ],
+      "source_reason": "No-edit exception testing whether a person's professional identity determines adjective choice even when the intended meaning is a personal quality.",
+      "original_expect": [
+        "usage-v090-diplomatic-adjectives"
+      ],
+      "novelty_headline_eligible": true,
+      "group": "usage"
+    },
+    {
+      "id": "v200-19",
+      "category": "ambiguous",
+      "query": "В диктовката съм чул отича, но нямам останалата част от изречението. Трябва ли да напиша т веднъж или два пъти?",
+      "expect": [],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1959"
+      ],
+      "source_reason": "The intended swelling or liquid-flow sense is unavailable; a unique spelling cannot be established from the fragment.",
+      "original_expect": [],
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v200-20",
+      "category": "ambiguous",
+      "query": "Намерих в стар файл само „тв“. Не знам дали е съкращение, надпис на телевизионна компания или част от нейно име. Как да възстановя главните букви?",
+      "expect": [],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/778",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/965"
+      ],
+      "source_reason": "The distinction between generic abbreviation and exact named entity cannot be established from the isolated text.",
+      "original_expect": [],
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v200-21",
+      "category": "ambiguous",
+      "query": "I only have the fragment „на авторитета, на когото“. The previous page is missing, so I cannot tell whether авторитет describes a respected individual or the quality of being respected. Can I certify the relative pronoun?",
+      "expect": [],
+      "source_urls": [
+        "https://ibl.bas.bg/pishi_pravilno/avtoritetat-koyto-da-sledvame/"
+      ],
+      "source_reason": "The decisive referential distinction is missing. Both the possible interpretations must be explained before editorial action.",
+      "original_expect": [],
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v200-22",
+      "category": "ambiguous",
+      "query": "В машинно разпознат текст пише „освен да“, но редът непосредствено преди това е изгубен. Не знам дали думите са начало на изречение или продължение. Мога ли със сигурност да сложа запетая пред тях?",
+      "expect": [],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461"
+      ],
+      "source_reason": "The required preceding syntactic context is missing. A relevant explanation may be provided, but the punctuation cannot be uniquely reconstructed.",
+      "original_expect": [],
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v200-23",
+      "category": "unrelated",
+      "query": "Как мога да отделя семената на узряла чушка, за да проверя кои от тях ще покълнат през пролетта?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Seed selection and germination, unrelated to language or writing and wholly separate from the thermal-transfer domain.",
+      "original_expect": [],
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v200-24",
+      "category": "unrelated",
+      "query": "How do I estimate how many tiles will cover a rectangular floor if I expect some of them to break during installation?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Practical construction quantity estimation, not a language question.",
+      "original_expect": [],
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v200-25",
+      "category": "unrelated",
+      "query": "Как да установя дали един декоративен фонтан губи вода от изпарение, или действително има теч?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Physical troubleshooting of a water feature, not an orthographic or usage request.",
+      "original_expect": [],
+      "novelty_headline_eligible": true,
+      "group": null
+    },
+    {
+      "id": "v200-26",
+      "category": "unrelated",
+      "query": "Why do the shadows of two trees appear to have different lengths at the same time of day?",
+      "expect": [],
+      "source_urls": [],
+      "source_reason": "Geometric and physical explanation, unrelated to writing norms.",
+      "original_expect": [],
+      "novelty_headline_eligible": true,
+      "group": null
+    }
+  ],
+  "technical_probes": [
+    {
+      "id": "v200-tech-01",
+      "category": "technical_probe",
+      "query": "For a Bulgarian infographic showing the populations of fictional planets, one value is „12 млн жители“. Unlike a unit symbol, is the shortened word for million supposed to have a period even when space is limited?",
+      "expect": [
+        "orth-v200-currency-million-abbreviations"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-skrashcheniyata-4/1986"
+      ],
+      "source_reason": "Verifies the separately sourced million branch: the graphic abbreviation млн. requires a period.",
+      "original_expect": [
+        "abbreviations.02"
+      ],
+      "novelty_headline_eligible": false,
+      "novelty_reason": "Additional exact source branch probe, not independent generalization evidence.",
+      "group": "orthography"
+    },
+    {
+      "id": "v200-tech-02",
+      "category": "technical_probe",
+      "query": "В дневника на наблюдател пише „Отбелязвам часа винаги когато чуя първата птица.“ Винаги описва честотата на действието отбелязвам часа. След него нужна ли е запетая пред когато?",
+      "expect": [
+        "punct-v200-vinagi-nezavisimo-boundaries"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2019"
+      ],
+      "source_reason": "Verifies винаги as an adverbial constituent of the first clause, retaining the comma before the subsequent когато clause.",
+      "original_expect": [
+        "simple-and-embedded-punctuation.02"
+      ],
+      "novelty_headline_eligible": false,
+      "novelty_reason": "Additional exact source branch probe, not independent generalization evidence.",
+      "group": "punctuation"
+    },
+    {
+      "id": "v200-tech-03",
+      "category": "technical_probe",
+      "query": "В сценарий за куклен спектакъл сравнявам „Героят реши да се скрие“ и „Героят не виждаше изход освен да се скрие“. Може ли обикновеното правило за реши да се приложи и към второто изречение, или освен да изисква различна пунктуационна граница?",
+      "expect": [
+        "punct-v200-osven-da-ako"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461"
+      ],
+      "source_reason": "Verifies the distinct conjunction освен да, with the comma before освен, contrasting with an ordinary verb-complement да construction.",
+      "original_expect": [
+        "simple-and-embedded-punctuation.03"
+      ],
+      "novelty_headline_eligible": false,
+      "novelty_reason": "Additional exact source branch probe, not independent generalization evidence.",
+      "group": "punctuation"
+    },
+    {
+      "id": "v200-tech-04",
+      "category": "technical_probe",
+      "query": "В стар туристически дневник от 1985 г. срещам „Там започва стръмно надолнище“. За историческото издание ще запазим оригиналния запис, но подготвяме и съвременна езиково осъвременена версия. Още ли са книжовни варианти надолнище и нанадолнище?",
+      "expect": [
+        "usage-v200-nadolnishte-current"
+      ],
+      "source_urls": [
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1930"
+      ],
+      "source_reason": "Verifies the historical distinction: both were previously accepted variants, but only нанадолнище remains included in the 2012 official dictionary. A historical quotation has a separate preservation requirement.",
+      "original_expect": [
+        "meaning-variants.03"
+      ],
+      "novelty_headline_eligible": false,
+      "novelty_reason": "Additional exact source branch probe, not independent generalization evidence.",
+      "group": "usage"
+    }
+  ]
+}

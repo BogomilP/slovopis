@@ -65,7 +65,7 @@ class TestV030(unittest.TestCase):
     def test_section_subject_scopes(self):
         cards=json.loads((ROOT/'references/editorial-cards.json').read_text(encoding='utf-8'))
         ids={x['id'] for x in cards}
-        self.assertEqual(len(ids),626)
+        self.assertEqual(len(ids),637)
         allseen=set()
         for scope in ('orthography','grammar','punctuation','capitalization','compounds','names','formatting'):
             with self.subTest(scope=scope):
