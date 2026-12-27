@@ -1,0 +1,294 @@
+{
+  "version": "0.18.0",
+  "checked_date": "2026-12-27",
+  "unit_and_protocol_tests": {
+    "total": 168,
+    "passed_with_verified_optional_inputs": 168,
+    "failed": 0,
+    "skipped_optional_inputs": 0,
+    "duration_seconds_all": 114.899,
+    "new_rule_navigation_carry_tests": 4,
+    "new_editorial_inventory_tests": 2,
+    "historical_test_adaptations": "Exact SHA-pinned v0.17 historical corpus/aliases/audit preserved. Current aggregate counts and append epoch explicitly tested. No ranking or canonical data changes after freeze.",
+    "command": "python -B -m unittest discover -s tests -p test_*.py",
+    "scope": "Cloud Linux x86-64 with exact existing optional source archives and offline CPU E5 only. No external model calls.",
+    "fresh_extracted_base": {
+      "total": 168,
+      "passed": 160,
+      "skipped_optional_inputs": 8,
+      "failed": 0,
+      "duration_seconds": 67.562,
+      "pre_release_staged_tree": "291eedc25cde566a82c084d5d661852f80295643",
+      "verification": "Fresh independent archive of staged contents: integrity and all base tests passed. Only validation metadata and checksum manifest changed after this test; frozen corpus and runtime unchanged."
+    }
+  },
+  "browser": {
+    "functional_checks_passed": 104,
+    "functional_checks_total": 104,
+    "ranking_acceptance": 22,
+    "source_audit_acceptance": 29,
+    "source_crosswalk_acceptance": 21,
+    "legacy_valency": 32,
+    "exact_python_browser_ranking_parity": 1270,
+    "classic_unscoped": 551,
+    "fielded_unscoped": 551,
+    "classic_scoped": 28,
+    "fielded_scoped": 28,
+    "technical_total": 112,
+    "live_dom_probes": 116,
+    "exact_current_and_prior_correction_body_source_probes": 45,
+    "crosswalk_exact_id_and_url_modes": 92,
+    "legacy_lexicon_modes": 11,
+    "valency_cases": 13,
+    "network_requests": 0,
+    "javascript_errors": 0,
+    "resource_errors": 0,
+    "browser_version": "158.0.8127.0"
+  },
+  "pdf": {
+    "pages": 309,
+    "link_annotations": 916,
+    "distinct_uris": 617,
+    "all_card_ids_and_same_page_main_and_supporting_urls_verified": 626,
+    "authority_page": [
+      308
+    ],
+    "audit_page": [
+      296
+    ],
+    "new_note_pages": [
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290
+    ],
+    "corrected_note_pages": {
+      "tag": 5,
+      "gram-v110-article-direct-address": 227
+    },
+    "source_crosswalk_exact_urls_verified": 23,
+    "out_of_bounds_spans_or_links": 0,
+    "embedded_notices": [
+      "DejaVu-notice.txt",
+      "Project-notices.txt",
+      "BVFL-source-notice.md"
+    ],
+    "bytes": 1220895,
+    "sha256": "654b2c8e35972585b6ec0166df311787a999728983f6ff6a395c2f07a6394672",
+    "rendered_visual_sample": [
+      1,
+      5,
+      227,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      296,
+      308,
+      309
+    ]
+  },
+  "pdf_visual_inspection": "Rendered cover, two corrected cards, all seven new-note pages, audit/authority/provenance pages; typographic hierarchy and URL label verified, no text/link out of page bounds.",
+  "corpus": {
+    "original_notes": 626,
+    "prior_exact_records": 614,
+    "new_independent_original_notes": 12,
+    "structured_main_support_occurrences": 824,
+    "distinct_urls": 569,
+    "marked_descriptive": 38,
+    "source_review_distinct_urls": 23,
+    "card_scope_counts": {
+      "orthography": 79,
+      "grammar": 166,
+      "punctuation": 134,
+      "capitalization": 69,
+      "compounds": 74,
+      "names": 24,
+      "usage": 30
+    },
+    "online_topic_pointers": 31,
+    "formatting_scope_cards": 73,
+    "dialogue_scope_cards": 9,
+    "read_only_mcp_tools": 22,
+    "licensed_supplements": 9,
+    "numbered_beron_reference_metrics": {
+      "navigation": {
+        "cited": 267,
+        "observed": 339
+      },
+      "content": {
+        "cited": 263,
+        "observed": 321
+      },
+      "terminal": {
+        "cited": 246,
+        "observed": 266
+      }
+    },
+    "new_numbered_reference_ids": 0,
+    "new_individually_reviewed_official_lexical_primary": 1,
+    "new_full_navigation_count": false,
+    "last_targeted_numbered_check_edition": "0.17.0",
+    "last_independent_metadata_count_edition": "0.14.0",
+    "crosswalk_unchanged": true,
+    "full_official_data_offline": false,
+    "current_corpus_sha256": "4e9b7bfef2aa06ed0d6841d9a7095c5055e49c123eb3d07239eb4e682b16a807",
+    "historical_v170_corpus_sha256": "48614ed11835f14fa7d323abbdde1da7845a54b3a17ff209c4de158d5c741883"
+  },
+  "retrieval": {
+    "all_gates_passed": true,
+    "fixture_sha256": "25085ce2ff9a0d39b77383cc771c42e806f60772ee7e6ce39dfc065f97a079a7",
+    "protocol_sha256": "1a6aacb8166dce86aa6566e8cd4189d5a086f7e241ac84050306aac9465b0204",
+    "preoutput_freeze_sha256": "1ea945d6f47bc66a2cfa0f1dda3ed0299733d7e227a1af52f1b2e960646c430e",
+    "no_post_output_tuning": true,
+    "independent_new_positive": 11,
+    "old_positive": 8,
+    "source_close_diagnostic_excluded": 1,
+    "unrelated": 4,
+    "ambiguous": 4,
+    "new_by_mode": {
+      "classic": {
+        "top1": 7,
+        "top3": 9,
+        "top5": 10
+      },
+      "fielded": {
+        "top1": 11,
+        "top3": 11,
+        "top5": 11
+      },
+      "fused": {
+        "top1": 7,
+        "top3": 9,
+        "top5": 9
+      }
+    },
+    "union_new_top5": 11,
+    "source_close_diagnostic_top5": {
+      "classic": 1,
+      "fielded": 1,
+      "fused": 1
+    },
+    "unrelated_raw_rejected": {
+      "classic": 4,
+      "fielded": 4,
+      "fused": 4
+    },
+    "ambiguous_raw_rejected": {
+      "classic": 0,
+      "fielded": 0,
+      "fused": 0
+    },
+    "ambiguous_clarify_or_abstain": {
+      "classic": 0,
+      "fielded": 4,
+      "fused": 2
+    },
+    "old_top3_top5_before_after": {
+      "classic": {
+        "v0.17": [
+          4,
+          4
+        ],
+        "v0.18": [
+          4,
+          4
+        ]
+      },
+      "fielded": {
+        "v0.17": [
+          5,
+          5
+        ],
+        "v0.18": [
+          5,
+          5
+        ]
+      },
+      "fused": {
+        "v0.17": [
+          5,
+          5
+        ],
+        "v0.18": [
+          5,
+          5
+        ]
+      }
+    },
+    "historical_repeated_fixtures": 13,
+    "historical_net_top5_delta": {
+      "classic": -5,
+      "fielded": -1,
+      "fused": 0
+    },
+    "classic_regression_at_allowed_boundary": true,
+    "new_missed_targets_by_mode": {
+      "classic": [
+        {
+          "id": "v180-08",
+          "rank": null,
+          "targets": [
+            "gram-v180-prisvoya-imperative"
+          ]
+        }
+      ],
+      "fielded": [],
+      "fused": [
+        {
+          "id": "v180-08",
+          "rank": null,
+          "targets": [
+            "gram-v180-prisvoya-imperative"
+          ]
+        },
+        {
+          "id": "v180-12",
+          "rank": null,
+          "targets": [
+            "punct-v180-century-numerals"
+          ]
+        }
+      ]
+    },
+    "cold_cli_exact_json_matches": 44,
+    "all_context_gates_preserved": true,
+    "interpretation": "Target-specific retrieval evidence only. No automatic editing, population-wide accuracy, language-expert adjudication or universally improved ranking."
+  },
+  "optional_semantic_update": {
+    "model_revision": "953f3cbda2dea51e7e2845d697366e0f65925958",
+    "documents": 657,
+    "passage_views": 1314,
+    "vector_bytes": 2018432,
+    "vector_sha256": "4838be39bf96b8f00f74aa39d5716a22f27b36e5e8665f20c984cc997c8e6427",
+    "zip_bytes": 1863370,
+    "zip_sha256": "805925d49c85ed2f81836f8472480e47f2a6492f2fe92d187e547d464c7e988f",
+    "old_and_new_nine_files_exact": true,
+    "real_local_runtime_verified": true,
+    "windows_hardware_runtime_verified": false
+  },
+  "prior_validation_sha256": "6afe1ee4f127b135877eebc2101ace0ee5e8eda37ce56de1081395d5875f1941",
+  "reports_sha256": {
+    "tests/V180-AUDIT-BROWSER-ACCEPTANCE.json": "43135e96f9a75afc3167b5d5689b28fb3845927eb33a9c2666376d559bd2b41a",
+    "tests/V180-BODY-BROWSER-ACCEPTANCE.json": "dfdb51ed6cb3cbc9f8492f8b88378b9cb7a321cda09e18db2885772fb15501c0",
+    "tests/V180-BROWSER-ACCEPTANCE.json": "fa8c5f45179028f83de2d72ec0b53aeb84c9428ef5f5ee39b80885dae4992cd7",
+    "tests/V180-CROSSWALK-BROWSER-ACCEPTANCE.json": "765649505826e94248e558c3c88b098b34419180165d0a4e537ee6b57e7f7c80",
+    "tests/V180-BROWSER-RANKING-ACCEPTANCE.json": "d45c21b60d9cb8ee9ea183e089df69e97aedf7caa0261ffd2b783bde41adf5db",
+    "tests/V180-BROWSER-BACKEND-CASES.json": "9a7fcd04079819d7d88aee5be239d9ad3f0c391dc77baf4bd0c875b98cccfe18",
+    "tests/V180-RETRIEVAL-RESULT.json": "47c39c88a9e2dbf8044e730485e12961db8650ca54f814346f0d48a6fa01fde7",
+    "tests/V180-PDF.json": "d2f8e3251180361302e288c22a8a6c826a43624e63ad45862f68a9ef7a1c8c25",
+    "tests/V180-VECTOR-UPDATE-VERIFICATION.json": "31cbfa5d704d563af24b7e1054e42af83b3478e353d51a1c31ea765e63c151f8"
+  },
+  "scope_limits": [
+    "No wholesale protected official content or audio, only original notes and verified source links plus previously licensed supplements.",
+    "No automatic corrections, context parser or source correctness verdict.",
+    "No paid providers, network runtime, active-agent workflow or local installation changes.",
+    "No current official export; public navigation counts not factual completeness."
+  ]
+}

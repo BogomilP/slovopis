@@ -30,4 +30,8 @@ class FactCoverage(unittest.TestCase):
     self.assertEqual(allrows,ret['results'])
   a=c.call('bg_fact_coverage',query='inventory',offset=620,limit=10)['result']['structuredContent'];self.assertEqual(a['total'],626);self.assertEqual(a['items'],fact_coverage.lookup('inventory')['results'][620:]);self.assertIsNone(a['next_offset'])
   self.assertEqual(c.call('bg_fact_coverage',query='q',fetch=True)['error']['code'],-32602)
+ def test_source_checked_gap_does_not_inflate_structured_rule_citations(self):
+  gap=fact_coverage.lookup('status:source_checked_gap')['results'];self.assertEqual(len(gap),10);self.assertTrue(all(x['status']=='source_checked_gap' for x in gap))
+  url='https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-slozhnoto-izrechenie-10/2461';rows=fact_coverage.lookup(url)['results'];self.assertEqual([x['id'] for x in rows],['simple-and-embedded-punctuation.03']);self.assertEqual(rows[0]['status'],'source_checked_gap');self.assertIn(url,rows[0]['additional_source_urls']);self.assertNotIn(url,rows[0]['local_note_source_urls'])
+  nav=fact_coverage.lookup('navigation')['results'];self.assertEqual(len(nav),12);self.assertEqual(sum(r['bridge_only_terminal']for r in nav),20);self.assertEqual(sum(r['structured_navigation']for r in nav),267)
 if __name__=='__main__':unittest.main()

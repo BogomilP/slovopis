@@ -1,4 +1,4 @@
-# Optional local multilingual semantic pack — 0.18.0
+# Optional local multilingual semantic pack — 0.19.0
 
 The default retrieval engine remains fully offline and dependency-free. The optional encoder is not a universal proof of Bulgarian correctness; it is a candidate-ranking aid for a local Python 3.10+ process. No model or wheel is committed to this source repository, no online inference or API is used, and the optional setup never runs automatically as part of a query.
 
@@ -253,7 +253,7 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v160-semanti
 
 Validation: old nine pack file checksums unchanged after the offline copy, vector and immutable model bytes match the built pack. No download or provider inference by updater. Use the new pack only with this exact corpus; Windows hardware performance is not claimed. Optional E5 is never needed for dependency-free classic/fielded MCP, CLI or browser operation.
 
-## v0.18.0 vector-only update (current)
+## v0.18.0 vector-only update (current; also exact v0.19 compatibility)
 Same immutable MIT model/tokenizer and archived revision, 657 documents (626 notes + 31 pointers), 1314 passage views. Vector file: 2,018,432 bytes, SHA-256 `4838be39bf96b8f00f74aa39d5716a22f27b36e5e8665f20c984cc997c8e6427`. Separate `Slovopis-v0.18.0-E5-vector-update.zip`: 1,863,370 bytes, SHA-256 `805925d49c85ed2f81836f8472480e47f2a6492f2fe92d187e547d464c7e988f`.
 
 ```bash
@@ -261,3 +261,7 @@ python3 tools/upgrade_semantic_pack.py --from-pack "/absolute/local/v170-semanti
 ```
 
 Real offline upgrade tested: all nine old-pack hashes and all nine new-pack hashes verified. Exact independent new-card top-five is 9/11 fused, 10/11 classic, 11/11 opt-in fielded; do not claim new vectors universally beat deterministic retrieval. The base CLI, browser and MCP require no encoder. Windows hardware execution remains unverified.
+
+## v0.19.0 compatibility (no new download)
+
+The complete three-file canonical E5 corpus and immutable model files are byte-identical to v0.18. The existing verified v0.18 pack (657 documents, 1314 passage views; vector SHA-256 `4838be39bf96b8f00f74aa39d5716a22f27b36e5e8665f20c984cc997c8e6427`) is directly compatible, without vector rebuild or extra transfer. Exact legacy fused parity verified on 551 previous fixture rows and 27 replay queries. The new fact-review tool never invokes the encoder. No alternate fusion promoted. Windows hardware latency unverified.
