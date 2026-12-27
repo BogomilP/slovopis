@@ -1,0 +1,49 @@
+{
+  "pages": 309,
+  "link_annotations": 916,
+  "distinct_uris": 617,
+  "all_card_ids_and_same_page_main_and_supporting_urls_verified": 626,
+  "authority_page": [
+    308
+  ],
+  "audit_page": [
+    296
+  ],
+  "new_note_pages": [
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290
+  ],
+  "corrected_note_pages": {
+    "tag": 5,
+    "gram-v110-article-direct-address": 227
+  },
+  "source_crosswalk_exact_urls_verified": 23,
+  "out_of_bounds_spans_or_links": 0,
+  "embedded_notices": [
+    "DejaVu-notice.txt",
+    "Project-notices.txt",
+    "BVFL-source-notice.md"
+  ],
+  "bytes": 1220895,
+  "sha256": "654b2c8e35972585b6ec0166df311787a999728983f6ff6a395c2f07a6394672",
+  "rendered_visual_sample": [
+    1,
+    5,
+    227,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    296,
+    308,
+    309
+  ]
+}

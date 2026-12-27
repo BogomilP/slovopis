@@ -1,4 +1,4 @@
-# Versioned agent integration • v0.17.0
+# Versioned agent integration • v0.18.0
 
 The project is portable and local, not a hosted API. Use any client that supports an existing local subprocess via MCP stdio; no exposed port, API key, account, model download, Internet connectivity or external dependency is required to run the reference. Python 3.8+ is required for the CLI and MCP stdio server. A browser can open `START.html` without Python. A model itself may be hosted online; these tools do **not** make a hosted model offline. No universal vendor compatibility is asserted.
 
@@ -193,3 +193,6 @@ Use the new version only in a distinct validated folder or explicit existing cli
 
 ### 0.17.0 — compatible corrected reference edition
 Use the pinned new release side-by-side, not a hot swap during active editing. All 22 read-only methods and scope/assessment contracts remain; no new model providers or parser. Important `tag` correction retains inherent name capitalization after a dialogue dash; direct-address note adds head-function clarification. The correction ledger is historical provenance, not another runtime source. `bg_section` at exact ID/source returns the current record. The optional pack must be rebuilt or updated with exact v0.17 vectors in a separate directory; keep the prior working release for rollback. See the changelog and validation before migration.
+
+### 0.18.0 — append-only contextual reference edition
+All 22 existing tools, exact references and no-verdict/no-edit assessment fields retain their contracts. Keep v0.17 intact and verify the new corpus in a separate directory. New case notes expose exact official lexical/IBE/scholarly pointers and original examples; lexical evidence does not increment the numbered БЕРОН audit. `bg_ask` remains classic unless the caller deliberately chooses `ranking:"fielded"` or explicitly configures an exact local E5 pack. The current bounded test favors fielded for the new queries but historical misses remain in all modes. Do not silently change a writing pipeline’s default. To preserve rollback, update a separate semantic pack using the version-bound vector ZIP, not the old model directory or active agent. Inspect `requires_context_verification`, `normative_correctness_assessed` and `automatic_edit_authorized` in every assessment. No automatic editing, external model calls, or native parser.

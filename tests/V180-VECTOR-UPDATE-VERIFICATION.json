@@ -1,0 +1,8 @@
+{
+  "status": "copied_verified",
+  "documents": 657,
+  "model_files_reused": true,
+  "network_used": false,
+  "old_pack_unchanged": true,
+  "caution": "No hardware execution test performed by updater. Use the new pack in an explicit separate CLI/MCP registration and verify before migration."
+}

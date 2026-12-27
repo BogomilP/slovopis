@@ -45,3 +45,6 @@ The [current aggregate snapshot](references/BERON-COVERAGE.json) gives 228/339 c
 
 ### v0.17 targeted source review
 The original public navigation denominator remains dated 26 December; the targeted 27 December observation adds `/840` only, a nonterminal content node. Citation breadth is 267/339 navigation, 263/321 content and unchanged 246/266 terminal. A separate BIPM SI Brochure reference supports scientific quantity formatting only; no source body or new official dictionary export included. The two amended cards are explicitly traceable to the original versions. The sought official export and applicable reusable rights are still unconfirmed.
+
+### v0.18 follow-up factual review
+Twelve original contextual cards and 23 exact source URLs were independently reviewed, including a verified БЕРОН lexical example separate from rule navigation, IBE consultation/explainer articles and a scholarly IBE source. The dated v0.17 numbered navigation figures and v0.14 separate bridge remain unchanged, not freshly enumerated. The complete official rule text, lexical paradigms, official audio and licensed bulk export remain unresolved. Do not mistake lexical attestation or source-pointer counts for exhaustive authoritative coverage. Prioritize a verified permitted export and robust blinded retrieval/disposition validation before claiming deeper completeness.

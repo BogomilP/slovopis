@@ -1,0 +1,276 @@
+{
+  "actual_browser_body_source_checks": [
+    {
+      "id": "tag",
+      "query": "tag",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "tag",
+      "query": "https://beron.mon.bg/rechnik/3520",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "tag",
+      "query": "https://beron.mon.bg/rechnik/840",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v110-article-direct-address",
+      "query": "gram-v110-article-direct-address",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v110-article-direct-address",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-obrshcheniya-ela-malkiyat-4/341",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v110-article-direct-address",
+      "query": "https://beron.mon.bg/rechnik/331",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v110-article-direct-address",
+      "query": "https://beron.mon.bg/rechnik/300",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-candidate-percent-notation",
+      "query": "punct-candidate-percent-notation",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-candidate-percent-notation",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-znatsite-za-protsent-gradus-nomer-paragraf-i-dr-2/626",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-candidate-percent-notation",
+      "query": "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-dialogue-emphasis-particles",
+      "query": "punct-v180-dialogue-emphasis-particles",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-dialogue-emphasis-particles",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/2037",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-dialogue-emphasis-particles",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-chastitsi-6/372",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-lexical-parenthetical-contrast",
+      "query": "punct-v180-lexical-parenthetical-contrast",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-lexical-parenthetical-contrast",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2134",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-lexical-parenthetical-contrast",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2268",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-lexical-parenthetical-contrast",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2229",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-lexical-parenthetical-contrast",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/2248",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-lexical-parenthetical-contrast",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1576",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-sequence-place-contrast",
+      "query": "punct-v180-sequence-place-contrast",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-sequence-place-contrast",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/pri-vmetnati-dumi-i-izrazi-1/1647",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-prepositional-boundaries",
+      "query": "punct-v180-prepositional-boundaries",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-prepositional-boundaries",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2237",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-prepositional-boundaries",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2241",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-prepositional-boundaries",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/drugi-sluchai-6/2717",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-connector-adverbs",
+      "query": "punct-v180-connector-adverbs",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-connector-adverbs",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2024",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-connector-adverbs",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2218",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-connector-adverbs",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/obshchi-pravila-v-prostoto-izrechenie-4/2133",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v180-eto-object-article",
+      "query": "gram-v180-eto-object-article",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v180-eto-object-article",
+      "query": "https://ibl.bas.bg/pishi_pravilno/eto-go-otnovo-problema-s-palniya-i-kratkiya-tchlen/",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v180-conditional-person-agreement",
+      "query": "gram-v180-conditional-person-agreement",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v180-conditional-person-agreement",
+      "query": "https://beron.mon.bg/leksema/ef5db6d4523eec4d1bc618d27e7f2940",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v180-conditional-person-agreement",
+      "query": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=11",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v180-conditional-person-agreement",
+      "query": "https://ibl.bas.bg/pishi_pravilno/kolko-lesno-e-da-sme-utchtivi/",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v180-prisvoya-imperative",
+      "query": "gram-v180-prisvoya-imperative",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "gram-v180-prisvoya-imperative",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/pravopis-na-otdelni-dumi-i-formi-flumaster-simultanen-2/1629",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "comp-v180-nearby-distance",
+      "query": "comp-v180-nearby-distance",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "comp-v180-nearby-distance",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/narechiya-vsshchnost-dnes-utre-podrka-5/2673",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "comp-v180-endless-contrast",
+      "query": "comp-v180-endless-contrast",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "comp-v180-endless-contrast",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/chastitsi-po-i-nay-5/1990",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "usage-v180-festival-register",
+      "query": "usage-v180-festival-register",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "usage-v180-festival-register",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/stilistichna-kharakteristika-na-dumi-i-izrazi-5/1020",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-century-numerals",
+      "query": "punct-v180-century-numerals",
+      "correct_body": true,
+      "exact_source_links": true
+    },
+    {
+      "id": "punct-v180-century-numerals",
+      "query": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/371",
+      "correct_body": true,
+      "exact_source_links": true
+    }
+  ],
+  "remote": [],
+  "errors": []
+}
