@@ -3338,13 +3338,15 @@
     "title": "Къде се поставя членът в съставно бройно числително?",
     "en": "Definiteness in compound cardinal numerals",
     "group": "Граматика / Числителни",
-    "body": "Когато членуваш съставно бройно числително, членът стои върху първата му дума. Ако броят е по-голям от едно, обектът се брои според правилата за множествена или бройна форма, дори числото да завършва на един. Не пренасяй този модел автоматично върху редните числителни.",
-    "example": "Двайсетте и един доклада са приети. Сравни: Двайсет и първият доклад е приет.",
+    "body": "При съставно бройно числително, образувано чрез събиране, определителният член по правило стои върху последната числителна съставка. Изключение са числителните с последна съставка един, една или едно: книжовният вариант членува числителното за предходния клас количество, а последната съставка остава без член. Ако общият брой е по-голям от едно, обектът се брои според правилата за множествена или бройна форма, дори числото да завършва на един. Не пренасяй този модел автоматично върху редните числителни.",
+    "example": "Трийсет и шестте пакета са готови. Трийсетте и един пакета са готови. Двайсетте и един доклада са приети. Сравни: Двайсет и първият доклад е приет.",
     "tags": "членуване съставно бройно числително twenty-one definite cardinal ordinal count form",
-    "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
-    "authority": "Original practical normative note informed by the linked IBE consultation. Not the source text or an exhaustive official rule.",
+    "url": "https://ibl.bas.bg/pishi_pravilno/za-edna-osobenost-v-upotrebata-na-tchislitelnite-imena/",
+    "authority": "Original practical normative note informed by the linked IBE explainer, scholarly IBE journal corroboration and specific IBE consultation. Not the source text or an exhaustive official rule.",
     "supporting_urls": [
-      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5"
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
+      "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5",
+      "https://www.balgarskiezik.eu/1-2024/0_10_EZIKOVA%20KULTURA_str._111-113_BG.pdf#page=2"
     ]
   },
   {

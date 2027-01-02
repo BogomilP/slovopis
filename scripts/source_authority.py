@@ -49,6 +49,7 @@ def source_family(url):
         "https://slav.uni-sofia.bg/grammar/synt16.html": "su_practical_grammar_descriptive",
         "https://slav.uni-sofia.bg/wp-content/uploads/2024/06/Stilian_Stoychev_Za_Sinkretizma.pdf#page=13": "su_contrastive_linguistics_research",
         "https://slav.uni-sofia.bg/grammar/synt13.html": "su_practical_grammar_descriptive",
+        "https://www.balgarskiezik.eu/1-2024/0_10_EZIKOVA%20KULTURA_str._111-113_BG.pdf#page=2": "ibe_bulgarian_language_journal_research",
     }
     if url in reviewed_exact:
         return reviewed_exact[url]

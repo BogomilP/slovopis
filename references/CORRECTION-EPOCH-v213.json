@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "edition": "0.21.3",
+  "prior_release": "0.21.2-development-candidate",
+  "prior_release_commit": "faa8da3c0576c8621dd15bc163d99fed64a8af9c",
+  "prior_knowledge_edition": "0.21.2",
+  "source_rechecked_date": "2027-01-02",
+  "scope": "One in-place source-supported correction, pending independent exact acceptance. No new note or new numbered navigation metadata enumeration; existing Ministry/BЕРОН priority within its scope retained; no auto-edits.",
+  "prior_corpus_sha256": "6819dd60a80b88dcb60472238d64407119bb1c9a521e049efe8fb3dace4ddf9c",
+  "current_corpus_sha256": "e85fb44d0934a311216c6d22d36d431d32dfdb8300fce5cac9890f7ca4f039d2",
+  "original_record_count": 667,
+  "new_cards": 0,
+  "numbered_reference_id_delta": [],
+  "existing_numbered_source_ids": [],
+  "previous_audit_file": "references/BERON-COVERAGE-v212.json",
+  "previous_audit_sha256": "f20c8c7eede58d38cb32150d92d57606bd81674bf1f1a90eea228d801dad9465",
+  "topics_sha256": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+  "crosswalk_sha256": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
+  "retained_appended_30_sha256": "c2ce25c43eec93b787fcec93a5c882846ee46a35a07e447b90e3387e77604af4",
+  "replacements": [
+    {
+      "id": "gram-v050-cardinal-definite",
+      "index": 300,
+      "kind": "material_erratum",
+      "corrected_record": {
+        "id": "gram-v050-cardinal-definite",
+        "title": "Къде се поставя членът в съставно бройно числително?",
+        "en": "Definiteness in compound cardinal numerals",
+        "group": "Граматика / Числителни",
+        "body": "При съставно бройно числително, образувано чрез събиране, определителният член по правило стои върху последната числителна съставка. Изключение са числителните с последна съставка един, една или едно: книжовният вариант членува числителното за предходния клас количество, а последната съставка остава без член. Ако общият брой е по-голям от едно, обектът се брои според правилата за множествена или бройна форма, дори числото да завършва на един. Не пренасяй този модел автоматично върху редните числителни.",
+        "example": "Трийсет и шестте пакета са готови. Трийсетте и един пакета са готови. Двайсетте и един доклада са приети. Сравни: Двайсет и първият доклад е приет.",
+        "tags": "членуване съставно бройно числително twenty-one definite cardinal ordinal count form",
+        "url": "https://ibl.bas.bg/pishi_pravilno/za-edna-osobenost-v-upotrebata-na-tchislitelnite-imena/",
+        "authority": "Original practical normative note informed by the linked IBE explainer, scholarly IBE journal corroboration and specific IBE consultation. Not the source text or an exhaustive official rule.",
+        "supporting_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5",
+          "https://www.balgarskiezik.eu/1-2024/0_10_EZIKOVA%20KULTURA_str._111-113_BG.pdf#page=2"
+        ]
+      },
+      "primary_source": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/za-edna-osobenost-v-upotrebata-na-tchislitelnite-imena/",
+        "family": "ibe_explainer",
+        "author": "Георги Митринов",
+        "published_date": "2020-03-26",
+        "scope": "Ordinary additive compound cardinals: last numeral; final-one exception."
+      },
+      "supporting_scholarly_source": {
+        "url": "https://www.balgarskiezik.eu/1-2024/0_10_EZIKOVA%20KULTURA_str._111-113_BG.pdf#page=2",
+        "family": "ibe_bulgarian_language_journal_research",
+        "author": "Александър Георгиев",
+        "doi": "10.47810/BL.71.24.01.10",
+        "printed_page": 112,
+        "pdf_page": 2,
+        "scope": "Literary usage for final един, една, едно; previous quantity class receives definiteness, unlike ordinal model."
+      },
+      "supporting_consultation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
+        "published_date": "2020-10-14",
+        "scope": "Specific fifty-one + counted masculine noun case; not a universal first-component rule."
+      },
+      "why": "Earlier card generalized a case-specific consultation to all compound cardinals. Correct the ordinary additive construction and the final-one exception, retaining existing count-form and ordinal boundaries.",
+      "prior_record_sha256": "a9c6ae4a5d5c82352fadd1c27890e93252db63dcd53be20f4ce31618ca826821",
+      "corrected_record_sha256": "1983842503bfd3cda488dace257d40d57e31b753b8762cee00ff9efd1604e8d5",
+      "historical_record_archive": "references/HISTORICAL-RESTORE-v213.json.gz"
+    }
+  ],
+  "historical_restore_archive": {
+    "path": "references/HISTORICAL-RESTORE-v213.json.gz",
+    "sha256": "b7023d262c7013e46baac7962fb9438b83837728a9064514e9225caf0e044a64",
+    "normative_current_guidance": false,
+    "ordinary_lookup_returns_old_bodies": false
+  },
+  "fresh_numbered_navigation_source_check": false,
+  "official_factual_completeness_measured": false,
+  "automatic_edit_authorized": false
+}

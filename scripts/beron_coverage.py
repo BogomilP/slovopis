@@ -72,6 +72,8 @@ def load_audit(root=ROOT):
         raise ValueError('v0.21.1 current audit bytes differ')
     if edition == _V212_EDITION and _sha(raw_report) != _V212_AUDIT_SHA:
         raise ValueError('v0.21.2 exact source-note append audit bytes differ')
+    if edition == _V213_EDITION and _sha(raw_report) != _V213_AUDIT_SHA:
+        raise ValueError('v0.21.3 exact cardinal correction audit bytes differ')
     report = json.loads(raw_report)
     if report.get('schema_version') != 1 or report.get('edition') != edition:
         raise ValueError('Audit does not match the local edition.')
@@ -465,9 +467,121 @@ def _validate_v212_source_note_append(report, cards, topics, directory):
         raise ValueError('Invalid exact reviewed source-note append metadata') from exc
 
 
+_V213_EDITION = '0.21.3'
+_V213_LEDGER = 'CORRECTION-EPOCH-v213.json'
+_V213_LEDGER_SHA = 'a222aae9b22f5c7332c3a58a74d9352c46ea9eef917468e07711f53e158a3d98'
+_V213_HISTORICAL_ARCHIVE = 'HISTORICAL-RESTORE-v213.json.gz'
+_V213_HISTORICAL_SHA = 'b7023d262c7013e46baac7962fb9438b83837728a9064514e9225caf0e044a64'
+_V213_CORPUS_SHA = 'e85fb44d0934a311216c6d22d36d431d32dfdb8300fce5cac9890f7ca4f039d2'
+_V213_AUDIT_SHA = '19fcd76be111d5c1339bc1341e219087477fbf0f899669d189f1922efeffa7c0'
+_V213_OLD_RECORD_SHA = 'a9c6ae4a5d5c82352fadd1c27890e93252db63dcd53be20f4ce31618ca826821'
+_V213_NEW_RECORD_SHA = '1983842503bfd3cda488dace257d40d57e31b753b8762cee00ff9efd1604e8d5'
+
+def restore_v213_previous_cards(cards, directory=ROOT/'references'):
+    """Reverse only the exact reviewed in-place cardinal correction."""
+    from source_authority import source_family
+    try:
+        if (not isinstance(cards, list) or len(cards) != 667 or len({c['id'] for c in cards}) != 667
+                or _sha(_canonical(cards)) != _V213_CORPUS_SHA or _sha(_canonical(cards[637:])) != _V212_SUFFIX_SHA):
+            raise ValueError('v0.21.3 exact corrected corpus differs')
+        ledger = _pinned_json(directory, _V213_LEDGER, _V213_LEDGER_SHA)
+        if (ledger['schema_version'] != 1 or ledger['edition'] != _V213_EDITION
+                or ledger['prior_release'] != '0.21.2-development-candidate'
+                or ledger['prior_release_commit'] != 'faa8da3c0576c8621dd15bc163d99fed64a8af9c'
+                or ledger['prior_knowledge_edition'] != _V212_EDITION
+                or ledger['original_record_count'] != 667 or ledger['new_cards'] != 0
+                or ledger['prior_corpus_sha256'] != _V212_CORPUS_SHA or ledger['current_corpus_sha256'] != _V213_CORPUS_SHA
+                or ledger['retained_appended_30_sha256'] != _V212_SUFFIX_SHA
+                or ledger['numbered_reference_id_delta'] != [] or ledger['existing_numbered_source_ids'] != []
+                or ledger['previous_audit_file'] != 'references/BERON-COVERAGE-v212.json'
+                or ledger['previous_audit_sha256'] != _V212_AUDIT_SHA or ledger['topics_sha256'] != _TOPICS_SHA
+                or ledger['crosswalk_sha256'] != _CROSSWALK_SHA or ledger['fresh_numbered_navigation_source_check'] is not False
+                or ledger['official_factual_completeness_measured'] is not False or ledger['automatic_edit_authorized'] is not False):
+            raise ValueError('v0.21.3 exact correction ledger differs')
+        archive_path = 'references/' + _V213_HISTORICAL_ARCHIVE
+        if ledger['historical_restore_archive'] != {'path': archive_path, 'sha256': _V213_HISTORICAL_SHA,
+                'normative_current_guidance': False, 'ordinary_lookup_returns_old_bodies': False}:
+            raise ValueError('v0.21.3 historical restoration scope differs')
+        raw = (Path(directory) / _V213_HISTORICAL_ARCHIVE).read_bytes()
+        if _sha(raw) != _V213_HISTORICAL_SHA:
+            raise ValueError('v0.21.3 compressed historical archive differs')
+        hist = json.loads(gzip.decompress(raw))
+        replacements = ledger['replacements']
+        if (hist['schema_version'] != 1 or hist['prior_corpus_sha256'] != _V212_CORPUS_SHA
+                or len(hist['records']) != 1 or len(replacements) != 1):
+            raise ValueError('v0.21.3 historical correction count differs')
+        ent, historic = replacements[0], hist['records'][0]
+        old, new = historic['historical_record'], ent['corrected_record']
+        record_sha = lambda r: _sha(json.dumps(r, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode('utf-8'))
+        identity = 'gram-v050-cardinal-definite'
+        if (ent['index'] != 300 or historic['index'] != 300 or ent['id'] != identity or historic['id'] != identity
+                or old['id'] != identity or new['id'] != identity or cards[300] != new or 'prior_record' in ent
+                or record_sha(old) != _V213_OLD_RECORD_SHA or record_sha(new) != _V213_NEW_RECORD_SHA
+                or ent['prior_record_sha256'] != _V213_OLD_RECORD_SHA or ent['corrected_record_sha256'] != _V213_NEW_RECORD_SHA
+                or historic['record_sha256'] != _V213_OLD_RECORD_SHA or ent['historical_record_archive'] != archive_path
+                or source_family(new['url']) != 'ibe_explainer'
+                or [source_family(u) for u in new['supporting_urls']] != ['ibe_consultation', 'ibe_consultation', 'ibe_bulgarian_language_journal_research']):
+            raise ValueError('v0.21.3 reviewed record, identity or source roles differ')
+        prior = list(cards)
+        prior[300] = old
+        if (_sha(_canonical(prior)) != _V212_CORPUS_SHA or reference_ids(prior) != reference_ids(cards)
+                or reference_ids([old]) != reference_ids([new]) or len(reference_ids(prior)) != 264
+                or sum(bool(URL.fullmatch(c['url'])) for c in prior) != 385
+                or sum(bool(URL.fullmatch(c['url'])) for c in cards) != 385):
+            raise ValueError('v0.21.3 restored prior corpus or numbered references differ')
+        return prior
+    except (KeyError, TypeError, OSError) as exc:
+        raise ValueError('v0.21.3 invalid pinned correction ledger') from exc
+
+
+def _validate_v213_cardinal_correction(report, cards, topics, directory):
+    """Retain the complete prior audited history, restoring one corrected record only."""
+    try:
+        if (report.get('edition') != _V213_EDITION
+                or report.get('incremental_delta', {}).get('reviewed_cardinal_correction_epoch') is not True
+                or _sha(_canonical(report)) != _V213_AUDIT_SHA):
+            raise ValueError('Unreviewed v0.21.3 correction report')
+        prior = restore_v213_previous_cards(cards, directory)
+        oldraw = (Path(directory) / 'BERON-COVERAGE-v212.json').read_bytes()
+        if (_sha(oldraw) != _V212_AUDIT_SHA
+                or _sha((Path(directory) / 'TOPICS.json').read_bytes()) != _TOPICS_SHA
+                or _sha((Path(directory) / 'BERON-SOURCE-CROSSWALK.json').read_bytes()) != _CROSSWALK_SHA):
+            raise ValueError('v0.21.3 archived report/topic/crosswalk differs')
+        old = json.loads(oldraw)
+        expected_delta = {
+            'previous_card_count': 667, 'previous_audit_checked_utc': old['checked_utc'],
+            'previous_audit_sha256': _V212_AUDIT_SHA, 'reviewed_cardinal_correction_epoch': True,
+            'correction_ledger_file': 'references/' + _V213_LEDGER, 'correction_ledger_sha256': _V213_LEDGER_SHA,
+            'historical_restore_archive_file': 'references/' + _V213_HISTORICAL_ARCHIVE,
+            'historical_restore_archive_sha256': _V213_HISTORICAL_SHA, 'corrected_record_count': 1,
+            'new_cards': 0, 'new_reference_ids': [], 'promoted_pointer_ids': [],
+            'previous_source_check_edition': '0.17.0', 'previous_audit_was_carry_forward': False,
+            'method': 'Exact in-place source-supported correction; restore prior 667-card v0.21.2 bytes, then recursively verify the unchanged prior append audit. No fresh numbered navigation observation.',
+        }
+        expected_items = [dict(x, previous_cited_ids=x['cited_cards_or_topics_ids'], previous_delta=0)
+                          for x in old['items']]
+        expected_report = dict(old, edition=_V213_EDITION,
+            snapshot_note='One exact source-supported in-place correction to a v0.21.2 note; retain all 667 IDs, the 30-note append lineage, numbered navigation/citation counts, topic pointers and separate crosswalk. No fresh numbered navigation metadata review, new note, promotion or completeness measurement.',
+            input_sha256=dict(old['input_sha256'], **{'editorial-cards.json': _V213_CORPUS_SHA}),
+            items=expected_items, previous_edition=_V212_EDITION, previous_metrics=old['metrics'],
+            previous_audit_file='references/BERON-COVERAGE-v212.json', incremental_delta=expected_delta,
+            navigation_snapshot_validation=dict(old['navigation_snapshot_validation'], method='reviewed_cardinal_correction_navigation_unchanged'))
+        if (old['edition'] != _V212_EDITION or old['original_card_count'] != 667 or report != expected_report
+                or reference_ids(prior) | reference_ids(topics) != reference_ids(cards) | reference_ids(topics)):
+            raise ValueError('v0.21.3 inherited numbered navigation metadata differs')
+        baseline, checked = _validate_incremental(old, prior, topics, directory)
+        if baseline != old['full_navigation_baseline_edition'] or checked != old['source_navigation_snapshot_checked_utc']:
+            raise ValueError('v0.21.3 inherited historical lineage differs')
+        return baseline, checked
+    except (KeyError, TypeError, OSError) as exc:
+        raise ValueError('Invalid exact reviewed cardinal correction metadata') from exc
+
+
 def _validate_incremental(report, cards, topics, directory):
     """Verify exact cumulative increments and return the full baseline edition/date."""
     marker = report.get('incremental_delta')
+    if report.get('edition') == _V213_EDITION or (isinstance(marker, dict) and 'reviewed_cardinal_correction_epoch' in marker):
+        return _validate_v213_cardinal_correction(report, cards, topics, directory)
     if report.get('edition') == _V212_EDITION or (isinstance(marker, dict) and 'reviewed_source_note_append_epoch' in marker):
         return _validate_v212_source_note_append(report, cards, topics, directory)
     try:

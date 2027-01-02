@@ -1,5 +1,5 @@
 > [!WARNING]
-> **Development candidate — NOT INSTALLABLE.** This branch contains the ordinary draft v0.21.2 changes (667 local notes). The public installable release remains v0.21.1. Independent retrieval/release acceptance is outstanding. Do not install or update agents from this branch. The stable-edition figures, installation guide and checksum manifest below remain v0.21.1 references; this development tree is not a verified release package and the stable manifest is expected not to match it.
+> **Development candidate — NOT INSTALLABLE.** This branch contains the ordinary draft v0.21.3 cardinal erratum (667 local notes; the 30 v0.21.2 additions are retained). The public installable release remains v0.21.1. Matching E5 vector regeneration and independent retrieval/release acceptance are outstanding. Do not install or update agents from this branch. The stable-edition figures, installation guide and checksum manifest below remain v0.21.1 references; this development tree is not a verified release package and the stable manifest is expected not to match it.
 
 ![Писмен български — a portable Bulgarian writing desk](assets/writing-desk.svg)
 

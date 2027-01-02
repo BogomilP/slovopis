@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "edition": "0.21.3",
+  "previous_edition": "0.21.2",
+  "previous_matrix": "references/FACT-COVERAGE-v212.json",
+  "previous_inputs": {
+    "AUTHORITY-SOURCES-v212.json": "37fa65d1aefa52fe4143384141576e321944e88cf6a26e107acecd18e22aadf4",
+    "LANGUAGE-COVERAGE-v212.json": "f7a9bf27a26c33ff5be03bbd0440c8aeaa921aef871b2c5853d1e62273ba25e1",
+    "FACT-COVERAGE-v212.json": "45abe4cb535ab9e67f52d4be5805706a63fec6dd2c4459ece1601fd07c629a81",
+    "BERON-COVERAGE-v212.json": "f20c8c7eede58d38cb32150d92d57606bd81674bf1f1a90eea228d801dad9465",
+    "DATA-MANIFEST-v212.json": "984286fc8e1a6e0a7b02717b1574afc96b4488087842d288f6e6522566a020be"
+  },
+  "current_inputs": {
+    "editorial-cards.json": "e85fb44d0934a311216c6d22d36d431d32dfdb8300fce5cac9890f7ca4f039d2",
+    "AUTHORITY-SOURCES.json": "384319d51c0eb72ddfe2d7a1abd7fb4b06207ddd8d59428a80fe05a37f17ca89",
+    "LANGUAGE-COVERAGE.json": "2184435501902531543f7850622ef5ce0298b2a24eac4ec400666b97bff77ec9",
+    "BERON-COVERAGE.json": "19fcd76be111d5c1339bc1341e219087477fbf0f899669d189f1922efeffa7c0",
+    "data/manifest.json": "b7056fc3bdaad7509959933520b0428ba23c4025cea832dc1609f821f0d9fa0f",
+    "CORRECTION-EPOCH-v213.json": "a222aae9b22f5c7332c3a58a74d9352c46ea9eef917468e07711f53e158a3d98",
+    "HISTORICAL-RESTORE-v213.json.gz": "b7023d262c7013e46baac7962fb9438b83837728a9064514e9225caf0e044a64"
+  },
+  "expected_counts": {
+    "original_notes": 667,
+    "scoped_notes": 664,
+    "orientation_notes": 3,
+    "descriptive_notes": 68,
+    "topics": 31,
+    "themes": 34,
+    "review_checks": 102,
+    "check_statuses": {
+      "explicit_selected_fact": 75,
+      "related_only": 5,
+      "source_checked_gap": 0,
+      "uncertain": 19,
+      "external_dataset_missing": 3
+    },
+    "structured_source_occurrences": 930,
+    "distinct_structured_source_urls": 655
+  },
+  "corrected_card_id": "gram-v050-cardinal-definite",
+  "corrected_card_index": 300,
+  "new_original_notes": 0,
+  "new_review_questions": 0,
+  "new_check_closures": 0,
+  "retained_review_questions": 102,
+  "retained_historical_closures": 10,
+  "official_factual_completeness_measured": false,
+  "automatic_edit_authorized": false
+}

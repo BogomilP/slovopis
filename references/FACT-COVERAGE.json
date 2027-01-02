@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "edition": "0.21.2",
-  "baseline_edition": "0.21.1",
+  "edition": "0.21.3",
+  "baseline_edition": "0.21.2",
   "reviewed_date": "2026-12-27",
   "status": "Same finite 102 named local questions, with ten prior source-checked gaps independently addressed by eleven new original notes. Not all official rules.",
   "method": "Retains all 102 check IDs and 92 other check records byte-equivalent in canonical form; ten source-checked gap states become explicit scoped notes only after blind factual authoring, independent exact-source/overlap review, and accepted scope clarifications. Source URLs are exact locators; no whole official resource or correctness verdict.",
@@ -12,11 +12,11 @@
   "requires_context_verification": true,
   "new_numbered_navigation_source_check": false,
   "input_sha256": {
-    "editorial-cards.json": "6819dd60a80b88dcb60472238d64407119bb1c9a521e049efe8fb3dace4ddf9c",
+    "editorial-cards.json": "e85fb44d0934a311216c6d22d36d431d32dfdb8300fce5cac9890f7ca4f039d2",
     "TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
-    "LANGUAGE-COVERAGE.json": "f7a9bf27a26c33ff5be03bbd0440c8aeaa921aef871b2c5853d1e62273ba25e1",
-    "AUTHORITY-SOURCES.json": "37fa65d1aefa52fe4143384141576e321944e88cf6a26e107acecd18e22aadf4",
-    "BERON-COVERAGE.json": "f20c8c7eede58d38cb32150d92d57606bd81674bf1f1a90eea228d801dad9465",
+    "LANGUAGE-COVERAGE.json": "2184435501902531543f7850622ef5ce0298b2a24eac4ec400666b97bff77ec9",
+    "AUTHORITY-SOURCES.json": "384319d51c0eb72ddfe2d7a1abd7fb4b06207ddd8d59428a80fe05a37f17ca89",
+    "BERON-COVERAGE.json": "19fcd76be111d5c1339bc1341e219087477fbf0f899669d189f1922efeffa7c0",
     "BERON-SOURCE-CROSSWALK.json": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
     "FACT-REVIEW-CHECKS.json": "62fe9cf4ae82093919496d81431e47fc046283535b28306d8c1bbb4ea1d7b8df",
     "FACT-CLOSURE-v200.json": "0a2bd38f21428814963f3887daff40b68422942ed6d169c5e3a517c10a47e8f4",
@@ -32,7 +32,15 @@
     "REVIEWED-SOURCE-NOTE-APPEND-v212.json": "9d777894a670456eb52b76e70e6e9ca8e3e773aa8078117018d41c9a8e078348",
     "FACT-SOURCE-NOTE-APPEND-v212.json": "44b29f1e984572ed07380a3cced08bf0054c894b8bad983c79d9c4afc2349955",
     "HISTORICAL-RESTORE-v211.json.gz": "6f56a1f2c801a5619689f47fa38102753513d89b139e481c96b33b61790610d1",
-    "data/manifest.json": "984286fc8e1a6e0a7b02717b1574afc96b4488087842d288f6e6522566a020be"
+    "data/manifest.json": "b7056fc3bdaad7509959933520b0428ba23c4025cea832dc1609f821f0d9fa0f",
+    "CORRECTION-EPOCH-v213.json": "a222aae9b22f5c7332c3a58a74d9352c46ea9eef917468e07711f53e158a3d98",
+    "HISTORICAL-RESTORE-v213.json.gz": "b7023d262c7013e46baac7962fb9438b83837728a9064514e9225caf0e044a64",
+    "AUTHORITY-SOURCES-v212.json": "37fa65d1aefa52fe4143384141576e321944e88cf6a26e107acecd18e22aadf4",
+    "LANGUAGE-COVERAGE-v212.json": "f7a9bf27a26c33ff5be03bbd0440c8aeaa921aef871b2c5853d1e62273ba25e1",
+    "FACT-COVERAGE-v212.json": "45abe4cb535ab9e67f52d4be5805706a63fec6dd2c4459ece1601fd07c629a81",
+    "BERON-COVERAGE-v212.json": "f20c8c7eede58d38cb32150d92d57606bd81674bf1f1a90eea228d801dad9465",
+    "DATA-MANIFEST-v212.json": "984286fc8e1a6e0a7b02717b1574afc96b4488087842d288f6e6522566a020be",
+    "FACT-CARDINAL-CORRECTION-v213.json": "f8141ae9d4919889e72fdee4c7cba458ab0d1bc99c7cab34bde9483ac41ca998"
   },
   "status_definitions": {
     "explicit_selected_fact": "A local original note explicitly addresses this selected scoped distinction; not every exception.",
@@ -56,8 +64,8 @@
       "uncertain": 19,
       "external_dataset_missing": 3
     },
-    "structured_source_occurrences": 928,
-    "distinct_structured_source_urls": 653
+    "structured_source_occurrences": 930,
+    "distinct_structured_source_urls": 655
   },
   "navigation_summary": {
     "source": "https://beron.mon.bg/rechnik/0",
@@ -367,7 +375,7 @@
       "label_bg": "ИБЕ–БАН — Езикови справки",
       "primary_landing_url": "https://ibl.bas.bg/ezikovispravki/",
       "evidential_role": "Specialist case consultation: compare the particular context and current codified rule; not every response generalizes to all contexts.",
-      "main_card_urls": 142,
+      "main_card_urls": 141,
       "structured_citation_occurrences": 229,
       "distinct_structured_urls": 203
     },
@@ -375,9 +383,9 @@
       "label_bg": "ИБЕ–БАН — Написаното остава. Пиши правилно!",
       "primary_landing_url": "https://ibl.bas.bg/pishi_pravilno/",
       "evidential_role": "Specialist explanatory article: practical context and distinctions; separate from formal rulebook text.",
-      "main_card_urls": 95,
-      "structured_citation_occurrences": 106,
-      "distinct_structured_urls": 91
+      "main_card_urls": 96,
+      "structured_citation_occurrences": 107,
+      "distinct_structured_urls": 92
     },
     "ibe_lexical_reference": {
       "label_bg": "ИБЕ–БАН — Речник на българския език",
@@ -416,8 +424,8 @@
       "primary_landing_url": "https://www.balgarskiezik.eu/",
       "evidential_role": "Exact reviewed individual scholarly paper and page locators only, including the inherited Kuneva (2019), p.170. Research supports interpretation and is subordinate to relevant codified Ministry БЕРОН scope. Publisher restrictions: https://www.balgarskiezik.eu/about-journal.html . Cite and independently summarize facts, not copy source prose. No host-wide trust or separate normative verdict.",
       "main_card_urls": 8,
-      "structured_citation_occurrences": 15,
-      "distinct_structured_urls": 14
+      "structured_citation_occurrences": 16,
+      "distinct_structured_urls": 15
     },
     "su_practical_grammar_descriptive": {
       "label_bg": "Софийски университет — практическа граматика",
@@ -7767,10 +7775,12 @@
       "scopes": [
         "grammar"
       ],
-      "source_family": "ibe_consultation",
-      "primary_url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
+      "source_family": "ibe_explainer",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/za-edna-osobenost-v-upotrebata-na-tchislitelnite-imena/",
       "supporting_urls": [
-        "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5"
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
+        "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5",
+        "https://www.balgarskiezik.eu/1-2024/0_10_EZIKOVA%20KULTURA_str._111-113_BG.pdf#page=2"
       ],
       "descriptive_scope": false,
       "numbered_beron_reference_ids": [],
@@ -14288,6 +14298,52 @@
       "why": "Existing card incorrectly stated exclusive си for first/second-person short forms. Preserve exact historical versions, distinguish the source conflict, and avoid automatic replacement.",
       "prior_record_sha256": "9db99a4c714267a489200a53be75f0602d42c39a8bd91c43b683e7c81dee5f5b",
       "historical_record_archive": "references/HISTORICAL-RESTORE-v211.json.gz"
+    },
+    {
+      "id": "gram-v050-cardinal-definite",
+      "index": 300,
+      "kind": "material_erratum",
+      "corrected_record": {
+        "id": "gram-v050-cardinal-definite",
+        "title": "Къде се поставя членът в съставно бройно числително?",
+        "en": "Definiteness in compound cardinal numerals",
+        "group": "Граматика / Числителни",
+        "body": "При съставно бройно числително, образувано чрез събиране, определителният член по правило стои върху последната числителна съставка. Изключение са числителните с последна съставка един, една или едно: книжовният вариант членува числителното за предходния клас количество, а последната съставка остава без член. Ако общият брой е по-голям от едно, обектът се брои според правилата за множествена или бройна форма, дори числото да завършва на един. Не пренасяй този модел автоматично върху редните числителни.",
+        "example": "Трийсет и шестте пакета са готови. Трийсетте и един пакета са готови. Двайсетте и един доклада са приети. Сравни: Двайсет и първият доклад е приет.",
+        "tags": "членуване съставно бройно числително twenty-one definite cardinal ordinal count form",
+        "url": "https://ibl.bas.bg/pishi_pravilno/za-edna-osobenost-v-upotrebata-na-tchislitelnite-imena/",
+        "authority": "Original practical normative note informed by the linked IBE explainer, scholarly IBE journal corroboration and specific IBE consultation. Not the source text or an exhaustive official rule.",
+        "supporting_urls": [
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
+          "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5",
+          "https://www.balgarskiezik.eu/1-2024/0_10_EZIKOVA%20KULTURA_str._111-113_BG.pdf#page=2"
+        ]
+      },
+      "primary_source": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/za-edna-osobenost-v-upotrebata-na-tchislitelnite-imena/",
+        "family": "ibe_explainer",
+        "author": "Георги Митринов",
+        "published_date": "2020-03-26",
+        "scope": "Ordinary additive compound cardinals: last numeral; final-one exception."
+      },
+      "supporting_scholarly_source": {
+        "url": "https://www.balgarskiezik.eu/1-2024/0_10_EZIKOVA%20KULTURA_str._111-113_BG.pdf#page=2",
+        "family": "ibe_bulgarian_language_journal_research",
+        "author": "Александър Георгиев",
+        "doi": "10.47810/BL.71.24.01.10",
+        "printed_page": 112,
+        "pdf_page": 2,
+        "scope": "Literary usage for final един, една, едно; previous quantity class receives definiteness, unlike ordinal model."
+      },
+      "supporting_consultation": {
+        "url": "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
+        "published_date": "2020-10-14",
+        "scope": "Specific fifty-one + counted masculine noun case; not a universal first-component rule."
+      },
+      "why": "Earlier card generalized a case-specific consultation to all compound cardinals. Correct the ordinary additive construction and the final-one exception, retaining existing count-form and ordinal boundaries.",
+      "prior_record_sha256": "a9c6ae4a5d5c82352fadd1c27890e93252db63dcd53be20f4ce31618ca826821",
+      "corrected_record_sha256": "1983842503bfd3cda488dace257d40d57e31b753b8762cee00ff9efd1604e8d5",
+      "historical_record_archive": "references/HISTORICAL-RESTORE-v213.json.gz"
     }
   ],
   "correction_summary": {
@@ -14317,5 +14373,18 @@
     "official_factual_completeness_measured": false,
     "automatic_edit_authorized": false,
     "interpretation": "Thirty independently source-reviewed ordinary notes extend the local inventory. The 102 selected historical questions and ten historical closures are preserved without reassessment or new closure claims; the overall authoritative fact denominator remains unknown."
+  },
+  "cardinal_correction_summary": {
+    "prior_edition": "0.21.2",
+    "corrected_card_id": "gram-v050-cardinal-definite",
+    "in_place_corrections": 1,
+    "new_original_notes": 0,
+    "new_review_questions": 0,
+    "new_check_closures": 0,
+    "retained_review_questions": 102,
+    "retained_historical_closures": 10,
+    "source_role": "IBE explanatory article corroborated by scholarly and case-specific IBE consultation; not an invented official rule locator.",
+    "historical_restore_archive": "references/HISTORICAL-RESTORE-v213.json.gz",
+    "interpretation": "A single material erratum retains the same 667 note IDs, 102 selected questions and ten historical closures. No new measure of official factual completeness; prior append and correction evidence are historical."
   }
 }

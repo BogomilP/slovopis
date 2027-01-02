@@ -1,5 +1,5 @@
 {
-  "edition": "0.21.2",
+  "edition": "0.21.3",
   "status": "Independent source-linked editorial guidance, not a reconstruction or certification of official sources. The exact v0.21.1 predecessor, ten prior finite gap closures and topical inventory are retained. Thirty independently reviewed, source-linked grammar notes append in this draft; no new named checklist closures, numbered navigation metadata review or completeness measurement. Context and editorial judgment remain necessary.",
   "groups": {
     "orthography": {
@@ -884,7 +884,9 @@
         "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2128",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/1708",
+        "https://ibl.bas.bg/pishi_pravilno/za-edna-osobenost-v-upotrebata-na-tchislitelnite-imena/",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5",
+        "https://www.balgarskiezik.eu/1-2024/0_10_EZIKOVA%20KULTURA_str._111-113_BG.pdf#page=2",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/2159",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/296",
         "https://ibl.bas.bg/ezikovispravki/vaprosi/koy-ili-kogo-men-i-mene-5/672",
@@ -1337,7 +1339,9 @@
             "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2128",
             "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/2127",
             "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5/1708",
-            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5"
+            "https://ibl.bas.bg/pishi_pravilno/za-edna-osobenost-v-upotrebata-na-tchislitelnite-imena/",
+            "https://ibl.bas.bg/ezikovispravki/vaprosi/chislitelni-imena-sheyset-i-shestdeset-7-klas-7-i-klas-vii-klas-39-oto-2014-a-5",
+            "https://www.balgarskiezik.eu/1-2024/0_10_EZIKOVA%20KULTURA_str._111-113_BG.pdf#page=2"
           ],
           "gaps": [
             "Not exhaustive: all lexical numeral and count-form exceptions, fraction/decimal constructions and genre-specific retrieval remain open.",
