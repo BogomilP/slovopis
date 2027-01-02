@@ -61,10 +61,26 @@ def _validate_closure(R,d,digest,cards,checklist):
  if actual!=counts or sy['local_independent_bvfl_frame_description_rows']!=su['bvfl']['frame_description_rows'] or sy['local_independent_bvfl_source_lemma_strings']!=su['bvfl']['distinct_source_lemma_strings'] or a['complete_official_type_assignments_bundled'] or a['complete_official_paradigm_export_bundled'] or b['rights_basis']['redistributed'] or b['rights_basis']['reuse_license_verified'] or b['final_edition_inflection_type_total_verified'] is not None or c['final_2025_verb_type_total_verified'] is not None or sy['published_complete_syntax_denominator_verified'] is not None or facts['official_total_fact_denominator'] is not None or facts['official_factual_completeness_measured']:raise ValueError('Independent morphology/authority provenance differs')
  return rows,domains['domains']
 def make_matrix(root=ROOT):
- root=Path(root);edition=knowledge_edition(root);R=root/'references';corrected=edition=='0.21.1';files=FILES+((V211_LEDGER,'FACT-COVERAGE-v200.json','FACT-REVIEW-CHECKS-v200.json') if corrected else ());raw={f:(R/f).read_bytes() for f in files};digest={f:_sha(b)for f,b in raw.items()};d={f:json.loads(b)for f,b in raw.items()}
+ root=Path(root);edition=knowledge_edition(root)
+ if edition=='0.21.2':return _make_v212_fact_matrix(root)
+ return _make_legacy_matrix(root,edition)
+
+
+def _make_legacy_matrix(root,edition,historical_raw=None,historical_audit=None):
+ R=root/'references';corrected=edition=='0.21.1'
+ files=FILES+((V211_LEDGER,'FACT-COVERAGE-v200.json','FACT-REVIEW-CHECKS-v200.json') if corrected else ())
+ if historical_raw is None:
+  if historical_audit is not None:raise ValueError('Historical audit without exact historical inputs')
+  raw={f:(R/f).read_bytes() for f in files}
+ else:
+  if (edition!='0.21.1' or knowledge_edition(root)!='0.21.2' or set(historical_raw)!=set(files)
+   or historical_audit is None or historical_audit!=json.loads(historical_raw['BERON-COVERAGE.json'])
+   or _sha(historical_raw['BERON-COVERAGE.json'])!=V211_INPUTS['BERON-COVERAGE.json']):raise ValueError('Invalid exact historical fact replay inputs')
+  raw=historical_raw
+ digest={f:_sha(b)for f,b in raw.items()};d={f:json.loads(b)for f,b in raw.items()}
  current_sha=V211_CARDS_SHA if corrected else CARDS_SHA
  if edition not in ('0.20.0','0.21.1') or digest['FACT-REVIEW-CHECKS.json']!=CHECKS_SHA or digest['editorial-cards.json']!=current_sha:raise ValueError('Unreviewed fact-checklist edition or corpus; regenerate through a reviewed release.')
- cards=d['editorial-cards.json'];byid={c['id']:c for c in cards};scope=d['LANGUAGE-COVERAGE.json'];authority=d['AUTHORITY-SOURCES.json'];audit=load_audit(root);cross=d['BERON-SOURCE-CROSSWALK.json'];checklist=d['FACT-REVIEW-CHECKS.json'];m=audit['metrics']
+ cards=d['editorial-cards.json'];byid={c['id']:c for c in cards};scope=d['LANGUAGE-COVERAGE.json'];authority=d['AUTHORITY-SOURCES.json'];audit=load_audit(root) if historical_audit is None else historical_audit;cross=d['BERON-SOURCE-CROSSWALK.json'];checklist=d['FACT-REVIEW-CHECKS.json'];m=audit['metrics']
  if len(cards)!=len(byid) or len(cards)!=637 or authority['corpus_sha256']!=current_sha or authority['counts']['cards']!=637 or scope['edition']!=edition or audit['edition']!=edition or checklist['baseline_edition']!='0.19.0':raise ValueError('Coverage inputs are stale')
  prior_cards=cards;errata=[]
  if corrected:
@@ -114,7 +130,68 @@ def make_matrix(root=ROOT):
   matrix['errata']=errata
   matrix['correction_summary']={'prior_release':'0.21.0','prior_knowledge_edition':'0.20.0','in_place_corrections':len(errata),'new_original_notes':0,'new_check_closures':0,'historical_restore_archive':historical_archive,'source_precedence':'Official Ministry/БЕРОН codified rules precede consultation clarification and scholarly commentary. Conflicts are expressly identified, not normative support.','interpretation':'Two corrections retain the same 637 note IDs, 102 parent checks and ten historical closures. Not a new completeness measurement or authorization to edit text.'}
  return matrix
+# Exact draft source-note append. The final matrix hash remains unset until ordinary generation and review.
+_V212_FACT_LEDGER='FACT-SOURCE-NOTE-APPEND-v212.json'
+_V212_FACT_LEDGER_SHA='44b29f1e984572ed07380a3cced08bf0054c894b8bad983c79d9c4afc2349955'
+_V212_FACT_MATRIX_SHA='45abe4cb535ab9e67f52d4be5805706a63fec6dd2c4459ece1601fd07c629a81'
+_V212_FACT_PRIOR_MATRIX_SHA='a71301d89610fc5511f2b651754ec630d57878b871362d2fd5edb2103c0ae2c6'
+_V212_FACT_SCOPE_SHA='f7a9bf27a26c33ff5be03bbd0440c8aeaa921aef871b2c5853d1e62273ba25e1'
+_V212_FACT_AUTHORITY_SHA='37fa65d1aefa52fe4143384141576e321944e88cf6a26e107acecd18e22aadf4'
+
+
+def _make_v212_fact_matrix(root):
+ from beron_coverage import _canonical, _V212_CORPUS_SHA, _V212_SUFFIX_SHA, _V212_LEDGER_SHA, _V212_AUDIT_SHA
+ R=root/'references'
+ if knowledge_edition(root)!='0.21.2':raise ValueError('Invalid source-note fact append edition')
+ audit=load_audit(root)  # verifies exact new BERON report and unchanged recursive predecessor first
+ legacy_files=FILES+(V211_LEDGER,'FACT-COVERAGE-v200.json','FACT-REVIEW-CHECKS-v200.json')
+ archive_names={'LANGUAGE-COVERAGE.json':'LANGUAGE-COVERAGE-v211.json','AUTHORITY-SOURCES.json':'AUTHORITY-SOURCES-v211.json','BERON-COVERAGE.json':'BERON-COVERAGE-v211.json'}
+ extra=('FACT-COVERAGE-v211.json',*archive_names.values(),'REVIEWED-SOURCE-NOTE-APPEND-v212.json',_V212_FACT_LEDGER)
+ raw={f:(R/f).read_bytes() for f in legacy_files+extra};digest={f:_sha(b)for f,b in raw.items()};d={f:json.loads(b)for f,b in raw.items()}
+ ledger=d[_V212_FACT_LEDGER];cards=d['editorial-cards.json'];prior=cards[:637];suffix=cards[637:]
+ if (digest[_V212_FACT_LEDGER]!=_V212_FACT_LEDGER_SHA or ledger['edition']!='0.21.2' or ledger['previous_edition']!='0.21.1'
+  or digest['FACT-COVERAGE-v211.json']!=_V212_FACT_PRIOR_MATRIX_SHA
+  or digest['editorial-cards.json']!=_V212_CORPUS_SHA or _sha(_canonical(prior))!=V211_CARDS_SHA
+  or _sha(_canonical(suffix))!=_V212_SUFFIX_SHA or len(cards)!=667 or len({c['id']for c in cards})!=667
+  or [c['id']for c in suffix]!=ledger['appended_card_ids']
+  or digest['LANGUAGE-COVERAGE.json']!=_V212_FACT_SCOPE_SHA or digest['AUTHORITY-SOURCES.json']!=_V212_FACT_AUTHORITY_SHA
+  or digest['BERON-COVERAGE.json']!=_V212_AUDIT_SHA or digest['REVIEWED-SOURCE-NOTE-APPEND-v212.json']!=_V212_LEDGER_SHA
+  or digest['FACT-REVIEW-CHECKS.json']!=CHECKS_SHA):raise ValueError('Exact reviewed fact append pins differ')
+ for f,expected in ledger['current_inputs'].items():
+  actual=_sha((root/f).read_bytes())if f=='data/manifest.json'else digest[f]
+  if actual!=expected:raise ValueError('Fact append current input differs: '+f)
+ if any(digest[archive]!=V211_INPUTS[name]for name,archive in archive_names.items()):
+  raise ValueError('Fact append exact v0.21.1 predecessor inputs differ')
+ replay={f:raw[f]for f in legacy_files}
+ replay['editorial-cards.json']=_canonical(prior)
+ for name,archive in archive_names.items():replay[name]=raw[archive]
+ historical=_make_legacy_matrix(root,'0.21.1',replay,d['BERON-COVERAGE-v211.json'])
+ if (historical!=d['FACT-COVERAGE-v211.json'] or historical['counts']['review_checks']!=102
+  or len(historical['closure'])!=10):raise ValueError('Fact append historical matrix replay differs')
+ scope=d['LANGUAGE-COVERAGE.json'];authority=d['AUTHORITY-SOURCES.json'];byid={c['id']:c for c in cards};sc=defaultdict(list)
+ if (scope['edition']!='0.21.2' or authority['edition']!='0.21.2' or audit['edition']!='0.21.2'
+  or authority['corpus_sha256']!=_V212_CORPUS_SHA):raise ValueError('Fact append generated scope or authority stale')
+ for k,g in scope['groups'].items():
+  for ident in g['card_ids']:
+   if ident not in byid:raise ValueError('Invalid fact append scope ID')
+   sc[ident].append(k)
+ inventory=[{'kind':'original_note','id':c['id'],'title_bg':c['title'],'scopes':sc[c['id']],'source_family':source_family(c['url']),'primary_url':c['url'],'supporting_urls':c.get('supporting_urls',[]),'descriptive_scope':'descriptive' in c.get('authority','').lower(),'numbered_beron_reference_ids':sorted(reference_ids([c])),'evidence_depth':'independent_note_not_full_source'}for c in cards]
+ if (inventory[:637]!=historical['inventory'] or any(x['scopes']!=['grammar']for x in inventory[637:])
+  or any(x['source_family']=='unclassified'for x in inventory)):raise ValueError('Fact append scope or historical inventory differs')
+ urls=[u for c in cards for u in [c['url'],*c.get('supporting_urls',[])]]
+ if (authority['counts']!={'cards':667,'structured_main_and_supporting_occurrences':len(urls),'distinct_structured_urls':len(set(urls)),'cards_marked_descriptive':sum(x['descriptive_scope']for x in inventory)}
+  or any(source_family(u)=='unclassified'for u in urls)):raise ValueError('Fact append authority census differs')
+ counts=dict(historical['counts'],original_notes=len(cards),scoped_notes=sum(bool(x['scopes'])for x in inventory),orientation_notes=sum(not x['scopes']for x in inventory),descriptive_notes=authority['counts']['cards_marked_descriptive'],structured_source_occurrences=authority['counts']['structured_main_and_supporting_occurrences'],distinct_structured_source_urls=authority['counts']['distinct_structured_urls'])
+ if counts!=ledger['expected_counts']:raise ValueError('Fact append exact inventory counts differ')
+ digest[V211_HISTORICAL_ARCHIVE]=_sha((R/V211_HISTORICAL_ARCHIVE).read_bytes())
+ if digest[V211_HISTORICAL_ARCHIVE]!=V211_HISTORICAL_ARCHIVE_SHA:raise ValueError('Fact append inherited restoration archive differs')
+ digest['data/manifest.json']=ledger['current_inputs']['data/manifest.json']
+ return dict(historical,edition='0.21.2',baseline_edition='0.21.1',input_sha256=digest,counts=counts,authority_families=authority['families'],inventory=inventory,source_note_append_summary={'prior_edition':'0.21.1','source_snapshot':ledger['source_snapshot'],'new_original_notes':30,'new_review_questions':0,'new_check_closures':0,'retained_review_questions':102,'retained_historical_closures':10,'new_numbered_navigation_source_check':False,'official_factual_completeness_measured':False,'automatic_edit_authorized':False,'interpretation':'Thirty independently source-reviewed ordinary notes extend the local inventory. The 102 selected historical questions and ten historical closures are preserved without reassessment or new closure claims; the overall authoritative fact denominator remains unknown.'})
+
+
 def validate_matrix(matrix,root=ROOT):
+ if knowledge_edition(root)=='0.21.2':
+  if _V212_FACT_MATRIX_SHA is None or _sha((Path(root)/'references'/'FACT-COVERAGE.json').read_bytes())!=_V212_FACT_MATRIX_SHA:raise ValueError('Draft fact append matrix has not received its exact artifact pin')
  if matrix!=make_matrix(root):raise ValueError('Fact-coverage matrix differs from the exact reviewed inputs')
  return matrix
 @lru_cache(maxsize=1)
@@ -123,7 +200,7 @@ def load_matrix():
  # Keep the prior cached behavior, but never let a warm feature-only process
  # bypass the exact release-scope pins if any inherited input changes.
  edition=knowledge_edition(ROOT)
- if edition=='0.21.1':return validate_matrix(json.loads((ROOT/'references/FACT-COVERAGE.json').read_bytes()))
+ if edition in ('0.21.1','0.21.2'):return validate_matrix(json.loads((ROOT/'references/FACT-COVERAGE.json').read_bytes()))
  return _load_matrix_cached()
 def _norm(x):return unicodedata.normalize('NFC',x).casefold().strip().rstrip('/')
 def lookup(query=''):

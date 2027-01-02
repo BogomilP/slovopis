@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "edition": "0.21.1",
+  "edition": "0.21.2",
   "source_checks_date": "2026-12-27",
-  "corpus_sha256": "21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8",
+  "corpus_sha256": "6819dd60a80b88dcb60472238d64407119bb1c9a521e049efe8fb3dace4ddf9c",
   "counts": {
-    "cards": 637,
-    "structured_main_and_supporting_occurrences": 841,
-    "distinct_structured_urls": 585,
-    "cards_marked_descriptive": 39
+    "cards": 667,
+    "structured_main_and_supporting_occurrences": 928,
+    "distinct_structured_urls": 653,
+    "cards_marked_descriptive": 68
   },
   "families": {
     "beron_codified_reference": {
       "label_bg": "БЕРОН — кодифицирана справка",
       "primary_landing_url": "https://beron.mon.bg/rechnik/0",
       "evidential_role": "Consult the exact codified spelling/punctuation page and its conditions; a local pointer is not the official source text or applicability determination.",
-      "main_card_urls": 383,
-      "structured_citation_occurrences": 472,
+      "main_card_urls": 384,
+      "structured_citation_occurrences": 481,
       "distinct_structured_urls": 263
     },
     "beron_preface": {
@@ -31,8 +31,8 @@
       "primary_landing_url": "https://beron.mon.bg/",
       "evidential_role": "Verify the particular spelling/inflection in the official lexical entry, not through community morphology.",
       "main_card_urls": 1,
-      "structured_citation_occurrences": 3,
-      "distinct_structured_urls": 2
+      "structured_citation_occurrences": 7,
+      "distinct_structured_urls": 6
     },
     "beron_project_reference": {
       "label_bg": "БЕРОН — информация за проекта",
@@ -54,25 +54,25 @@
       "label_bg": "ИБЕ–БАН — Написаното остава. Пиши правилно!",
       "primary_landing_url": "https://ibl.bas.bg/pishi_pravilno/",
       "evidential_role": "Specialist explanatory article: practical context and distinctions; separate from formal rulebook text.",
-      "main_card_urls": 93,
-      "structured_citation_occurrences": 104,
-      "distinct_structured_urls": 89
+      "main_card_urls": 95,
+      "structured_citation_occurrences": 106,
+      "distinct_structured_urls": 91
     },
     "ibe_lexical_reference": {
       "label_bg": "ИБЕ–БАН — Речник на българския език",
       "primary_landing_url": "https://ibl.bas.bg/rbe/",
       "evidential_role": "Academic lexicography for meaning, inflection evidence and register. Its historical, dialectal and colloquial entries are not automatically contemporary norms.",
       "main_card_urls": 5,
-      "structured_citation_occurrences": 13,
-      "distinct_structured_urls": 8
+      "structured_citation_occurrences": 17,
+      "distinct_structured_urls": 12
     },
     "ibe_research_or_other": {
       "label_bg": "ИБЕ–БАН — научни публикации, наблюдения или други материали",
       "primary_landing_url": "https://ibl.bas.bg/",
       "evidential_role": "Check exact paper/edition and whether observation is descriptive; not a mandatory rule just because of institutional affiliation.",
-      "main_card_urls": 10,
-      "structured_citation_occurrences": 15,
-      "distinct_structured_urls": 15
+      "main_card_urls": 15,
+      "structured_citation_occurrences": 48,
+      "distinct_structured_urls": 46
     },
     "state_transliteration_act": {
       "label_bg": "Държавен вестник — Закон за транслитерацията",
@@ -91,10 +91,50 @@
       "distinct_structured_urls": 1
     },
     "ibe_bulgarian_language_journal_research": {
-      "label_bg": "Български език — конкретна научна справка на ИБЕ–БАН",
-      "primary_landing_url": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
-      "evidential_role": "Exact reviewed Kuneva (2019), p.170; scholarly clarification of nested agreeing modifier, subordinate to Ministry БЕРОН codified §§19.2.3.2–3. No host-wide trust or separate normative verdict.",
+      "label_bg": "Български език — конкретни научни справки на ИБЕ–БАН",
+      "primary_landing_url": "https://www.balgarskiezik.eu/",
+      "evidential_role": "Exact reviewed individual scholarly paper and page locators only, including the inherited Kuneva (2019), p.170. Research supports interpretation and is subordinate to relevant codified Ministry БЕРОН scope. Publisher restrictions: https://www.balgarskiezik.eu/about-journal.html . Cite and independently summarize facts, not copy source prose. No host-wide trust or separate normative verdict.",
+      "main_card_urls": 8,
+      "structured_citation_occurrences": 15,
+      "distinct_structured_urls": 14
+    },
+    "su_practical_grammar_descriptive": {
+      "label_bg": "Софийски университет — практическа граматика",
+      "primary_landing_url": "https://www.slav.uni-sofia.bg/grammar/",
+      "evidential_role": "Exact reviewed practical grammar teaching locators only; descriptive academic explanation, subordinate to codified БЕРОН where relevant. Citation and independently authored factual guidance only; not host-wide authority or a new reuse license.",
+      "main_card_urls": 11,
+      "structured_citation_occurrences": 17,
+      "distinct_structured_urls": 10
+    },
+    "ec_dgt_bg_translation_style_guide": {
+      "label_bg": "Европейска комисия — езиков наръчник за преводачи",
+      "primary_landing_url": "https://commission.europa.eu/document/download/468ff0a1-eb68-4d61-8bc1-c40bdff61ade_bg?filename=Bulgarian+Style+guide_0.pdf#page=31",
+      "evidential_role": "Exact Bulgarian-language DGT style guide §1.3.4.5, printed pp. 25–26 (PDF pp. 31–32; anchor begins p. 31); animate preference on the second page: professional translation guidance, not the general official Bulgarian orthographic code. Cite and independently summarize factual scope only, no host-wide classification.",
+      "main_card_urls": 1,
+      "structured_citation_occurrences": 1,
+      "distinct_structured_urls": 1
+    },
+    "bulgarian_rech_journal_research": {
+      "label_bg": "Българска реч — конкретна научна справка",
+      "primary_landing_url": "https://bgrech.eu/archiv-bg/godina-2019-xxv/broy-2-3-2019/osobenosti-na-slovoreda-pri-glagolnite-klitiki-v-mezdinnia-bulgarski-ezik",
+      "evidential_role": "Exact reviewed Banova (2019) journal article on clitic word order, descriptive scholarly evidence. Not an orthographic norm or host-wide classification; cite and independently summarize facts only.",
+      "main_card_urls": 1,
+      "structured_citation_occurrences": 1,
+      "distinct_structured_urls": 1
+    },
+    "su_contrastive_linguistics_research": {
+      "label_bg": "Софийски университет — Съпоставително езикознание",
+      "primary_landing_url": "https://slav.uni-sofia.bg/wp-content/uploads/2024/06/Stilian_Stoychev_Za_Sinkretizma.pdf#page=13",
+      "evidential_role": "Exact reviewed Stoychev (2017), printed p.17: research on Bulgarian and Czech verb syncretism, descriptive academic evidence only. No host-wide classification or reuse license inferred.",
       "main_card_urls": 0,
+      "structured_citation_occurrences": 1,
+      "distinct_structured_urls": 1
+    },
+    "azbuki_bulgarian_grammar_teaching": {
+      "label_bg": "Аз-буки — конкретно граматично учебно помагало",
+      "primary_landing_url": "https://azbuki.bg/wp-content/uploads/2025/10/gramar_bg_italy_web.pdf#page=71",
+      "evidential_role": "Exact reviewed Padeshka (2025), printed p.138/PDF p.71: educational grammar example and terminology; contextual teaching evidence, not an independently codified norm or reuse license. No host-wide classification.",
+      "main_card_urls": 1,
       "structured_citation_occurrences": 1,
       "distinct_structured_urls": 1
     }
@@ -106,6 +146,7 @@
     "If sources differ, compare edition, exact facts and conditions. When codified Ministry/БЕРОН scope and an explainer conflict, follow the codified scope and report the conflict; do not invent a resolution, automatically rewrite, or treat rank or URL family as proof of correctness. Ask for context when needed.",
     "Open corpora, lexicons, model outputs and frequency are independently licensed descriptive resources, never a normative authority by themselves.",
     "This is a count of existing local citations, not a full list of official pages, not an extract, authority score, or comprehensive coverage. The v0.14 full navigation topology and crosswalk are inherited, plus a separately checked /840 target.",
-    "For quantity notation in a document explicitly following SI, apply the exact BIPM technical guidance for percent spacing; in ordinary Bulgarian prose use the exact IBE consultation. Distinguish the convention from normative grammatical authority and do not mechanically change an existing quotation or unknown register."
+    "For quantity notation in a document explicitly following SI, apply the exact BIPM technical guidance for percent spacing; in ordinary Bulgarian prose use the exact IBE consultation. Distinguish the convention from normative grammatical authority and do not mechanically change an existing quotation or unknown register.",
+    "Additional scholarly, academic-teaching and professional-translation locators are classified only when exact independently reviewed URLs are registered. Such descriptive or scoped professional evidence cannot override applicable codified Ministry БЕРОН. A DOI that duplicates a direct reviewed paper locator may remain bibliographic metadata without an independent structured authority occurrence; an inaccessible locator remains explicitly unverified until rechecked. Do not infer copying or redistribution rights from URL classification."
   ]
 }

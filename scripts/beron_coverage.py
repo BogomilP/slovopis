@@ -70,6 +70,8 @@ def load_audit(root=ROOT):
     raw_report = (directory / 'BERON-COVERAGE.json').read_bytes()
     if edition=='0.21.1' and _sha(raw_report)!=_V211_AUDIT_SHA:
         raise ValueError('v0.21.1 current audit bytes differ')
+    if edition == _V212_EDITION and _sha(raw_report) != _V212_AUDIT_SHA:
+        raise ValueError('v0.21.2 exact source-note append audit bytes differ')
     report = json.loads(raw_report)
     if report.get('schema_version') != 1 or report.get('edition') != edition:
         raise ValueError('Audit does not match the local edition.')
@@ -367,8 +369,107 @@ def _validate_v211_epoch(report,old,cards,directory,oldraw):
         raise ValueError('v0.21.1 exact correction or inherited navigation metadata differs')
     return prior
 
+# Draft v0.21.2 source-note append epoch; exact independently reviewed artifacts only.
+_V212_EDITION = '0.21.2'
+_V212_LEDGER = 'REVIEWED-SOURCE-NOTE-APPEND-v212.json'
+_V212_LEDGER_SHA = '9d777894a670456eb52b76e70e6e9ca8e3e773aa8078117018d41c9a8e078348'
+_V212_AUDIT_SHA = 'f20c8c7eede58d38cb32150d92d57606bd81674bf1f1a90eea228d801dad9465'
+_V212_CORPUS_SHA = '6819dd60a80b88dcb60472238d64407119bb1c9a521e049efe8fb3dace4ddf9c'
+_V212_SUFFIX_SHA = 'c2ce25c43eec93b787fcec93a5c882846ee46a35a07e447b90e3387e77604af4'
+
+
+def _validate_v212_source_note_append(report, cards, topics, directory):
+    """Validate the exact source-note append and recurse into unchanged v0.21.1."""
+    from source_authority import source_family
+    try:
+        if (report.get('edition') != _V212_EDITION
+                or report.get('incremental_delta', {}).get('reviewed_source_note_append_epoch') is not True
+                or _sha(_canonical(report)) != _V212_AUDIT_SHA):
+            raise ValueError('Unreviewed source-note append edition, marker or audit')
+        ledger = _pinned_json(directory, _V212_LEDGER, _V212_LEDGER_SHA)
+        oldraw = (directory / 'BERON-COVERAGE-v211.json').read_bytes()
+        if _sha(oldraw) != _V211_AUDIT_SHA:
+            raise ValueError('Exact v0.21.1 archived audit differs')
+        old = json.loads(oldraw)
+        prior, suffix = cards[:637], cards[637:]
+        if (len(cards) != 667 or len(suffix) != 30 or len({c['id'] for c in cards}) != 667
+                or _sha(_canonical(prior)) != _V211_CORPUS_SHA
+                or _sha(_canonical(cards)) != _V212_CORPUS_SHA
+                or _sha(_canonical(suffix)) != _V212_SUFFIX_SHA):
+            raise ValueError('Exact reviewed source-note append corpus differs')
+        if (_sha((directory / 'TOPICS.json').read_bytes()) != _TOPICS_SHA
+                or _sha((directory / 'BERON-SOURCE-CROSSWALK.json').read_bytes()) != _CROSSWALK_SHA):
+            raise ValueError('Inherited topic or crosswalk bytes differ')
+        def locate(url):
+            family = source_family(url)
+            if family == 'unclassified':
+                raise ValueError('Unclassified reviewed append source')
+            return {'url': url, 'family': family}
+        refs = [{'id': c['id'], 'primary': locate(c['url']),
+                 'supporting': [locate(u) for u in c.get('supporting_urls', [])]} for c in suffix]
+        numbered = [{'card_id': c['id'], 'url': u, 'id': int(URL.fullmatch(u).group(1))}
+                    for c in suffix for u in [c['url'], *c.get('supporting_urls', [])] if URL.fullmatch(u)]
+        prior_ids, added_ids = reference_ids(prior), reference_ids(suffix)
+        prior_combined, current_combined = prior_ids | reference_ids(topics), reference_ids(cards) | reference_ids(topics)
+        direct_prior = sum(bool(URL.fullmatch(c['url'])) for c in prior)
+        direct_current = sum(bool(URL.fullmatch(c['url'])) for c in cards)
+        direct_added = [c['id'] for c in suffix if URL.fullmatch(c['url'])]
+        expected_ledger = {
+            'schema_version': 1, 'edition': _V212_EDITION, 'previous_edition': '0.21.1',
+            'reviewed_source_snapshot': '9ca63132fbd3d46ff2cfad04516545b9922ccfb3',
+            'prior_card_count': 637, 'current_card_count': 667,
+            'previous_canonical_sha256': _V211_CORPUS_SHA, 'current_canonical_sha256': _V212_CORPUS_SHA,
+            'appended_card_count': 30, 'appended_canonical_sha256': _V212_SUFFIX_SHA,
+            'appended_card_ids': [c['id'] for c in suffix], 'appended_source_locators': refs,
+            'previous_audit_file': 'references/BERON-COVERAGE-v211.json',
+            'previous_audit_sha256': _V211_AUDIT_SHA, 'topics_sha256': _TOPICS_SHA, 'crosswalk_sha256': _CROSSWALK_SHA,
+            'numbered_reference_id_delta': [], 'promoted_pointer_ids': [],
+            'existing_numbered_source_ids': sorted(added_ids), 'numbered_reference_occurrences': numbered,
+            'previous_direct_numbered_main_count': direct_prior, 'current_direct_numbered_main_count': direct_current,
+            'new_direct_numbered_main_cards': direct_added, 'fresh_numbered_navigation_source_check': False,
+            'official_factual_completeness_measured': False,
+        }
+        if (ledger != expected_ledger or len(numbered) != 9 or sorted(added_ids) != [472,491,513,1706,1725,1729,1947]
+                or not added_ids <= prior_ids or prior_ids != reference_ids(cards) or prior_combined != current_combined
+                or direct_prior != 384 or direct_current != 385 or direct_added != ['syntax-personified-count']):
+            raise ValueError('Exact reviewed source-note append source inventory differs')
+        d = report['incremental_delta']
+        expected_delta = {
+            'previous_card_count': 637, 'previous_audit_checked_utc': old['checked_utc'],
+            'previous_audit_sha256': _V211_AUDIT_SHA, 'reviewed_source_note_append_epoch': True,
+            'append_ledger_file': 'references/' + _V212_LEDGER, 'append_ledger_sha256': _V212_LEDGER_SHA,
+            'appended_card_count': 30, 'new_cards': 30, 'existing_numbered_source_ids': sorted(added_ids),
+            'method': 'Exact reviewed appended original notes; inherited numbered reference IDs and navigation metadata unchanged; verify exact v0.21.1 prefix and recursive prior audit.',
+            'new_reference_ids': [], 'promoted_pointer_ids': [], 'previous_source_check_edition': '0.17.0',
+            'previous_audit_was_carry_forward': False,
+        }
+        expected_items = [dict(x, previous_cited_ids=x['cited_cards_or_topics_ids'], previous_delta=0)
+                          for x in old['items']]
+        expected_report = dict(old, edition=_V212_EDITION,
+            snapshot_note='Thirty independently reviewed, ordinary source-linked grammar notes append to the exact v0.21.1 canonical prefix. The previously observed numbered navigation, distinct structured numbered references, topic pointers and separate crosswalk are unchanged. Nine citation occurrences refer to seven previously cited numbered references, and one added note has a direct numbered primary pointer. No fresh numbered navigation metadata review or completeness measurement.',
+            original_card_count=667, cards_with_direct_beron_main_url=385,
+            input_sha256=dict(old['input_sha256'], **{'editorial-cards.json': _V212_CORPUS_SHA}),
+            items=expected_items, previous_edition='0.21.1', previous_metrics=old['metrics'],
+            previous_audit_file='references/BERON-COVERAGE-v211.json', incremental_delta=expected_delta,
+            navigation_snapshot_validation=dict(old['navigation_snapshot_validation'], method='reviewed_source_note_append_navigation_unchanged'))
+        if (old['edition'] != '0.21.1' or old['original_card_count'] != 637 or d != expected_delta
+                or report != expected_report or len(prior_ids) != old['metrics']['cited_cards_ids']
+                or len(prior_combined) != old['metrics']['cited_cards_or_topics_ids']):
+            raise ValueError('Inherited source-note append audit metadata differs')
+        # Recurse through the original exact correction and all older archives.
+        baseline, checked = _validate_incremental(old, prior, topics, directory)
+        if baseline != old['full_navigation_baseline_edition'] or checked != old['source_navigation_snapshot_checked_utc']:
+            raise ValueError('Inherited source-note append historical lineage differs')
+        return baseline, checked
+    except (KeyError,TypeError,OSError) as exc:
+        raise ValueError('Invalid exact reviewed source-note append metadata') from exc
+
+
 def _validate_incremental(report, cards, topics, directory):
     """Verify exact cumulative increments and return the full baseline edition/date."""
+    marker = report.get('incremental_delta')
+    if report.get('edition') == _V212_EDITION or (isinstance(marker, dict) and 'reviewed_source_note_append_epoch' in marker):
+        return _validate_v212_source_note_append(report, cards, topics, directory)
     try:
         metrics = report['metrics']
         _counts(metrics)

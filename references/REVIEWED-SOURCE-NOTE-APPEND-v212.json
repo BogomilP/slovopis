@@ -1,0 +1,611 @@
+{
+  "schema_version": 1,
+  "edition": "0.21.2",
+  "previous_edition": "0.21.1",
+  "reviewed_source_snapshot": "9ca63132fbd3d46ff2cfad04516545b9922ccfb3",
+  "prior_card_count": 637,
+  "current_card_count": 667,
+  "previous_canonical_sha256": "21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8",
+  "current_canonical_sha256": "6819dd60a80b88dcb60472238d64407119bb1c9a521e049efe8fb3dace4ddf9c",
+  "appended_card_count": 30,
+  "appended_canonical_sha256": "c2ce25c43eec93b787fcec93a5c882846ee46a35a07e447b90e3387e77604af4",
+  "appended_card_ids": [
+    "gram-aorist-imperfect-same-verb",
+    "syntax-collective-subject-agreement",
+    "syntax-conditional-polite-request",
+    "syntax-da-noun-head",
+    "syntax-da-adjective-head",
+    "syntax-da-personal-to-impersonal",
+    "syntax-da-impersonal-to-personal",
+    "gram-deverbal-noun-ne-nie",
+    "gram-mythological-count",
+    "syntax-personified-count",
+    "gram-future-in-the-past-realization",
+    "gram-future-perfect-reference",
+    "gram-historical-present-narrative-anchor",
+    "syntax-initial-short-object-clitic",
+    "syntax-negated-knowledge-complement",
+    "syntax-negative-concord-ordinary",
+    "syntax-neither-polarity-word-order",
+    "syntax-negative-predicative-ambiguity",
+    "syntax-neka-exhortation",
+    "syntax-passive-indirect-object",
+    "gram-pluperfect-past-reference",
+    "gram-positive-imperative-aspect",
+    "syntax-explicit-pronominal-subject",
+    "syntax-question-li-focus",
+    "gram-relative-adjective-gradability",
+    "syntax-free-relative-subject",
+    "gram-renarrative-auxiliary",
+    "syntax-speech-report-instruction",
+    "syntax-verbless-sentences",
+    "syntax-visual-perception-complements"
+  ],
+  "appended_source_locators": [
+    {
+      "id": "gram-aorist-imperfect-same-verb",
+      "primary": {
+        "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2025/08/05_Moskova_2025_IIBE-XXXVIII_205-227.pdf#page=5",
+        "family": "ibe_research_or_other"
+      },
+      "supporting": [
+        {
+          "url": "https://www.slav.uni-sofia.bg/grammar/morf30.html",
+          "family": "su_practical_grammar_descriptive"
+        },
+        {
+          "url": "https://beron.mon.bg/leksema/dc124c19c02740916713840c35358911",
+          "family": "beron_lexical_reference"
+        },
+        {
+          "url": "https://beron.mon.bg/leksema/5330d884f0f1a4158d51ffd4753c5f2f",
+          "family": "beron_lexical_reference"
+        }
+      ]
+    },
+    {
+      "id": "syntax-collective-subject-agreement",
+      "primary": {
+        "url": "https://commission.europa.eu/document/download/468ff0a1-eb68-4d61-8bc1-c40bdff61ade_bg?filename=Bulgarian+Style+guide_0.pdf#page=31",
+        "family": "ec_dgt_bg_translation_style_guide"
+      },
+      "supporting": [
+        {
+          "url": "https://www.balgarskiezik.eu/p-2015/BE-PRILOZHENIE-2015.pdf#page=158",
+          "family": "ibe_bulgarian_language_journal_research"
+        }
+      ]
+    },
+    {
+      "id": "syntax-conditional-polite-request",
+      "primary": {
+        "url": "https://ibl.bas.bg/wp-content/uploads/2014/10/IKuneva-disertaciya.pdf#page=134",
+        "family": "ibe_research_or_other"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2019/01/IZVESTIA-IBE-XXXI-63-76-Dzhonova.pdf#page=2",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "syntax-da-noun-head",
+      "primary": {
+        "url": "https://www.balgarskiezik.eu/4-2019/5-KUNEVA_PASKALEV_BG_str.%20104-112.pdf#page=3",
+        "family": "ibe_bulgarian_language_journal_research"
+      },
+      "supporting": [
+        {
+          "url": "https://www.balgarskiezik.eu/4-2019/5-KUNEVA_PASKALEV_BG_str.%20104-112.pdf#page=5",
+          "family": "ibe_bulgarian_language_journal_research"
+        },
+        {
+          "url": "https://www.balgarskiezik.eu/4-2019/5-KUNEVA_PASKALEV_BG_str.%20104-112.pdf#page=7",
+          "family": "ibe_bulgarian_language_journal_research"
+        }
+      ]
+    },
+    {
+      "id": "syntax-da-adjective-head",
+      "primary": {
+        "url": "https://www.balgarskiezik.eu/4-2019/6-MILEN%20TOMOV_BG_str.%20113-123.pdf#page=4",
+        "family": "ibe_bulgarian_language_journal_research"
+      },
+      "supporting": [
+        {
+          "url": "https://www.balgarskiezik.eu/4-2019/6-MILEN%20TOMOV_BG_str.%20113-123.pdf#page=7",
+          "family": "ibe_bulgarian_language_journal_research"
+        }
+      ]
+    },
+    {
+      "id": "syntax-da-personal-to-impersonal",
+      "primary": {
+        "url": "https://www.balgarskiezik.eu/4-2019/3-CHARALOZOVA_BG_str.%2063-79.pdf#page=3",
+        "family": "ibe_bulgarian_language_journal_research"
+      },
+      "supporting": []
+    },
+    {
+      "id": "syntax-da-impersonal-to-personal",
+      "primary": {
+        "url": "https://www.balgarskiezik.eu/4-2019/4-TANYA_BG_str.%2080-103.pdf#page=11",
+        "family": "ibe_bulgarian_language_journal_research"
+      },
+      "supporting": [
+        {
+          "url": "https://www.balgarskiezik.eu/4-2019/4-TANYA_BG_str.%2080-103.pdf#page=13",
+          "family": "ibe_bulgarian_language_journal_research"
+        }
+      ]
+    },
+    {
+      "id": "gram-deverbal-noun-ne-nie",
+      "primary": {
+        "url": "https://slav.uni-sofia.bg/grammar/morf32.html",
+        "family": "su_practical_grammar_descriptive"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=9",
+          "family": "ibe_research_or_other"
+        },
+        {
+          "url": "https://ibl.bas.bg/rbe/%D1%80%D0%B5%D1%88%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5",
+          "family": "ibe_lexical_reference"
+        },
+        {
+          "url": "https://ibl.bas.bg/rbe/%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+          "family": "ibe_lexical_reference"
+        },
+        {
+          "url": "https://ibl.bas.bg/dictionary_portal/lang/bg/%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5/",
+          "family": "ibe_research_or_other"
+        },
+        {
+          "url": "https://ibl.bas.bg/dictionary_portal/lang/bg/%D0%B8%D1%81%D0%BA%D0%B0%D0%BD%D0%B5/",
+          "family": "ibe_research_or_other"
+        },
+        {
+          "url": "https://ibl.bas.bg/rbe/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5",
+          "family": "ibe_lexical_reference"
+        },
+        {
+          "url": "https://beron.mon.bg/leksema/634201d7c975ec0ab5db6e86c2b0df3b",
+          "family": "beron_lexical_reference"
+        }
+      ]
+    },
+    {
+      "id": "gram-mythological-count",
+      "primary": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/trima-velikani-i-tri-vampira-vlezli-v-edin-barv/",
+        "family": "ibe_explainer"
+      },
+      "supporting": [
+        {
+          "url": "https://beron.mon.bg/rechnik/472",
+          "family": "beron_codified_reference"
+        },
+        {
+          "url": "https://beron.mon.bg/rechnik/491",
+          "family": "beron_codified_reference"
+        },
+        {
+          "url": "https://beron.mon.bg/rechnik/513",
+          "family": "beron_codified_reference"
+        },
+        {
+          "url": "https://beron.mon.bg/leksema/ebe314a1a637d6403f9648a811fa7650",
+          "family": "beron_lexical_reference"
+        }
+      ]
+    },
+    {
+      "id": "syntax-personified-count",
+      "primary": {
+        "url": "https://beron.mon.bg/rechnik/472",
+        "family": "beron_codified_reference"
+      },
+      "supporting": [
+        {
+          "url": "https://beron.mon.bg/rechnik/491",
+          "family": "beron_codified_reference"
+        },
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2020/07/PROCEEDINGS_IBLCONF2020_vol1a.pdf#page=21",
+          "family": "ibe_research_or_other"
+        },
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2020/07/PROCEEDINGS_IBLCONF2020_vol1a.pdf#page=22",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "gram-future-in-the-past-realization",
+      "primary": {
+        "url": "https://slav.uni-sofia.bg/grammar/morf30.html",
+        "family": "su_practical_grammar_descriptive"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2025/12/IIBE1967kn_XV-red.pdf#page=24",
+          "family": "ibe_research_or_other"
+        },
+        {
+          "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2025/12/IIBE1967kn_XV-red.pdf#page=28",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "gram-future-perfect-reference",
+      "primary": {
+        "url": "https://slav.uni-sofia.bg/grammar/morf30.html",
+        "family": "su_practical_grammar_descriptive"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2020/08/Todor_Lazarov_Disertatsiya.pdf#page=45",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "gram-historical-present-narrative-anchor",
+      "primary": {
+        "url": "https://slav.uni-sofia.bg/grammar/morf30.html",
+        "family": "su_practical_grammar_descriptive"
+      },
+      "supporting": []
+    },
+    {
+      "id": "syntax-initial-short-object-clitic",
+      "primary": {
+        "url": "https://bgrech.eu/archiv-bg/godina-2019-xxv/broy-2-3-2019/osobenosti-na-slovoreda-pri-glagolnite-klitiki-v-mezdinnia-bulgarski-ezik",
+        "family": "bulgarian_rech_journal_research"
+      },
+      "supporting": [
+        {
+          "url": "https://www.slav.uni-sofia.bg/grammar/morf16.html",
+          "family": "su_practical_grammar_descriptive"
+        },
+        {
+          "url": "https://ibl.bas.bg/moodle/pluginfile.php/1577/mod_resource/content/1/05-%D0%B8%D0%B7%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%81%D0%BA%D0%B8%20%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%D0%B8_31102020.pdf#page=14",
+          "family": "ibe_research_or_other"
+        },
+        {
+          "url": "https://ibl.bas.bg/infolex/dictionary.php?word=%D1%8F",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "syntax-negated-knowledge-complement",
+      "primary": {
+        "url": "https://www.balgarskiezik.eu/p-2026/0_0_4_ILIYANA%20KRAPOVA_69-91_BG.pdf#page=8",
+        "family": "ibe_bulgarian_language_journal_research"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/01_DzhonovaTisheva_ConfIBL2025.pdf#page=6",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "syntax-negative-concord-ordinary",
+      "primary": {
+        "url": "https://www.balgarskiezik.eu/p-2025/0_0_19_TATYANA%20ALEXANDROVA_283-297_BG.pdf#page=8",
+        "family": "ibe_bulgarian_language_journal_research"
+      },
+      "supporting": [
+        {
+          "url": "https://slav.uni-sofia.bg/grammar/morf22.html",
+          "family": "su_practical_grammar_descriptive"
+        },
+        {
+          "url": "https://ibl.bas.bg/infolex/dictionary.php?word=%D0%BD%D0%B5",
+          "family": "ibe_research_or_other"
+        },
+        {
+          "url": "https://beron.mon.bg/rechnik/1706",
+          "family": "beron_codified_reference"
+        },
+        {
+          "url": "https://beron.mon.bg/rechnik/1725",
+          "family": "beron_codified_reference"
+        }
+      ]
+    },
+    {
+      "id": "syntax-neither-polarity-word-order",
+      "primary": {
+        "url": "https://www.balgarskiezik.eu/p-2025/0_0_19_TATYANA%20ALEXANDROVA_283-297_BG.pdf#page=9",
+        "family": "ibe_bulgarian_language_journal_research"
+      },
+      "supporting": [
+        {
+          "url": "https://www.balgarskiezik.eu/p-2025/0_0_19_TATYANA%20ALEXANDROVA_283-297_BG.pdf#page=10",
+          "family": "ibe_bulgarian_language_journal_research"
+        },
+        {
+          "url": "https://beron.mon.bg/rechnik/1947",
+          "family": "beron_codified_reference"
+        },
+        {
+          "url": "https://beron.mon.bg/rechnik/1729",
+          "family": "beron_codified_reference"
+        }
+      ]
+    },
+    {
+      "id": "syntax-negative-predicative-ambiguity",
+      "primary": {
+        "url": "https://www.balgarskiezik.eu/p-2025/0_0_19_TATYANA%20ALEXANDROVA_283-297_BG.pdf#page=10",
+        "family": "ibe_bulgarian_language_journal_research"
+      },
+      "supporting": [
+        {
+          "url": "https://slav.uni-sofia.bg/grammar/morf22.html",
+          "family": "su_practical_grammar_descriptive"
+        },
+        {
+          "url": "https://ibl.bas.bg/infolex/dictionary.php?word=%D0%BD%D0%B5",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "syntax-neka-exhortation",
+      "primary": {
+        "url": "https://slav.uni-sofia.bg/grammar/morf31.html",
+        "family": "su_practical_grammar_descriptive"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2014/10/IKuneva-disertaciya.pdf#page=121",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "syntax-passive-indirect-object",
+      "primary": {
+        "url": "https://ibl.bas.bg/pishi_pravilno/izvinyavam-se-ako-vaprosite-mi-vetche-sa-otgovoreni/",
+        "family": "ibe_explainer"
+      },
+      "supporting": [
+        {
+          "url": "https://slav.uni-sofia.bg/grammar/morf26.html",
+          "family": "su_practical_grammar_descriptive"
+        }
+      ]
+    },
+    {
+      "id": "gram-pluperfect-past-reference",
+      "primary": {
+        "url": "https://slav.uni-sofia.bg/grammar/morf30.html",
+        "family": "su_practical_grammar_descriptive"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2020/08/Todor_Lazarov_Disertatsiya.pdf#page=43",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "gram-positive-imperative-aspect",
+      "primary": {
+        "url": "https://slav.uni-sofia.bg/grammar/morf31.html",
+        "family": "su_practical_grammar_descriptive"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2014/10/IKuneva-disertaciya.pdf#page=118",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "syntax-explicit-pronominal-subject",
+      "primary": {
+        "url": "https://slav.uni-sofia.bg/grammar/synt4.html",
+        "family": "su_practical_grammar_descriptive"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2020/07/PROCEEDINGS_IBLCONF2020_vol1.pdf#page=87",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "syntax-question-li-focus",
+      "primary": {
+        "url": "https://azbuki.bg/wp-content/uploads/2025/10/gramar_bg_italy_web.pdf#page=71",
+        "family": "azbuki_bulgarian_grammar_teaching"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=66",
+          "family": "ibe_research_or_other"
+        },
+        {
+          "url": "https://ibl.bas.bg/infolex/dictionary.php?word=%D0%BB%D0%B8",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "gram-relative-adjective-gradability",
+      "primary": {
+        "url": "https://ibl.bas.bg/wp-content/uploads/2020/07/PROCEEDINGS_IBLCONF2020_vol1.pdf#page=93",
+        "family": "ibe_research_or_other"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/rbe/lang/en/%D0%B4%D1%8A%D1%80%D0%B2%D0%B5%D0%BD",
+          "family": "ibe_lexical_reference"
+        }
+      ]
+    },
+    {
+      "id": "syntax-free-relative-subject",
+      "primary": {
+        "url": "https://slav.uni-sofia.bg/grammar/synt16.html",
+        "family": "su_practical_grammar_descriptive"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/infolex/dictionary.php?word=%D0%BA%D0%BE%D0%B9%D1%82%D0%BE",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "gram-renarrative-auxiliary",
+      "primary": {
+        "url": "https://slav.uni-sofia.bg/grammar/morf31.html",
+        "family": "su_practical_grammar_descriptive"
+      },
+      "supporting": [
+        {
+          "url": "https://slav.uni-sofia.bg/grammar/morf30.html",
+          "family": "su_practical_grammar_descriptive"
+        },
+        {
+          "url": "https://slav.uni-sofia.bg/wp-content/uploads/2024/06/Stilian_Stoychev_Za_Sinkretizma.pdf#page=13",
+          "family": "su_contrastive_linguistics_research"
+        },
+        {
+          "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2019/11/IZVESTIA-IBE-XXXII-200-216-Marovska-1.pdf#page=12",
+          "family": "ibe_research_or_other"
+        },
+        {
+          "url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2019/11/IZVESTIA-IBE-XXXII-200-216-Marovska-1.pdf#page=13",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "syntax-speech-report-instruction",
+      "primary": {
+        "url": "https://ibl.bas.bg/wp-content/uploads/2025/06/01_DzhonovaTisheva_ConfIBL2025.pdf#page=6",
+        "family": "ibe_research_or_other"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2019/06/Sbornik-s-dokladi-IBE2019.pdf#page=61",
+          "family": "ibe_research_or_other"
+        },
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2019/06/Sbornik-s-dokladi-IBE2019.pdf#page=65",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "syntax-verbless-sentences",
+      "primary": {
+        "url": "https://slav.uni-sofia.bg/grammar/synt13.html",
+        "family": "su_practical_grammar_descriptive"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2014/10/IKuneva-disertaciya.pdf#page=104",
+          "family": "ibe_research_or_other"
+        },
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2014/10/IKuneva-disertaciya.pdf#page=132",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    },
+    {
+      "id": "syntax-visual-perception-complements",
+      "primary": {
+        "url": "https://ibl.bas.bg/wp-content/uploads/2022/05/Proceedings-CONFIBL2022.pdf#page=251",
+        "family": "ibe_research_or_other"
+      },
+      "supporting": [
+        {
+          "url": "https://ibl.bas.bg/wp-content/uploads/2019/06/Sbornik-s-dokladi-IBE2019.pdf#page=66",
+          "family": "ibe_research_or_other"
+        }
+      ]
+    }
+  ],
+  "previous_audit_file": "references/BERON-COVERAGE-v211.json",
+  "previous_audit_sha256": "242fdbadcdbc60b0662e014d7ac8716ee0787e67289681ae7e2fae232e7be644",
+  "topics_sha256": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
+  "crosswalk_sha256": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
+  "numbered_reference_id_delta": [],
+  "promoted_pointer_ids": [],
+  "existing_numbered_source_ids": [
+    472,
+    491,
+    513,
+    1706,
+    1725,
+    1729,
+    1947
+  ],
+  "numbered_reference_occurrences": [
+    {
+      "card_id": "gram-mythological-count",
+      "url": "https://beron.mon.bg/rechnik/472",
+      "id": 472
+    },
+    {
+      "card_id": "gram-mythological-count",
+      "url": "https://beron.mon.bg/rechnik/491",
+      "id": 491
+    },
+    {
+      "card_id": "gram-mythological-count",
+      "url": "https://beron.mon.bg/rechnik/513",
+      "id": 513
+    },
+    {
+      "card_id": "syntax-personified-count",
+      "url": "https://beron.mon.bg/rechnik/472",
+      "id": 472
+    },
+    {
+      "card_id": "syntax-personified-count",
+      "url": "https://beron.mon.bg/rechnik/491",
+      "id": 491
+    },
+    {
+      "card_id": "syntax-negative-concord-ordinary",
+      "url": "https://beron.mon.bg/rechnik/1706",
+      "id": 1706
+    },
+    {
+      "card_id": "syntax-negative-concord-ordinary",
+      "url": "https://beron.mon.bg/rechnik/1725",
+      "id": 1725
+    },
+    {
+      "card_id": "syntax-neither-polarity-word-order",
+      "url": "https://beron.mon.bg/rechnik/1947",
+      "id": 1947
+    },
+    {
+      "card_id": "syntax-neither-polarity-word-order",
+      "url": "https://beron.mon.bg/rechnik/1729",
+      "id": 1729
+    }
+  ],
+  "previous_direct_numbered_main_count": 384,
+  "current_direct_numbered_main_count": 385,
+  "new_direct_numbered_main_cards": [
+    "syntax-personified-count"
+  ],
+  "fresh_numbered_navigation_source_check": false,
+  "official_factual_completeness_measured": false
+}

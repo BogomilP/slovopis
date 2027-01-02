@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "edition": "0.21.1",
-  "baseline_edition": "0.20.0",
+  "edition": "0.21.2",
+  "baseline_edition": "0.21.1",
   "reviewed_date": "2026-12-27",
   "status": "Same finite 102 named local questions, with ten prior source-checked gaps independently addressed by eleven new original notes. Not all official rules.",
   "method": "Retains all 102 check IDs and 92 other check records byte-equivalent in canonical form; ten source-checked gap states become explicit scoped notes only after blind factual authoring, independent exact-source/overlap review, and accepted scope clarifications. Source URLs are exact locators; no whole official resource or correctness verdict.",
@@ -12,11 +12,11 @@
   "requires_context_verification": true,
   "new_numbered_navigation_source_check": false,
   "input_sha256": {
-    "editorial-cards.json": "21dc0b8e02818ecfbb347f20b6202251c27da64bbbcf8e2de236b24eac5ef7f8",
+    "editorial-cards.json": "6819dd60a80b88dcb60472238d64407119bb1c9a521e049efe8fb3dace4ddf9c",
     "TOPICS.json": "377ad711beb6ae9c26098ca282b53ee00c595311db2f4debb312fd479cb0592e",
-    "LANGUAGE-COVERAGE.json": "4ac48e21085488b0be685163d7b05c4a8e3f4c9dab3b0fcaa2a47bc95e2cf409",
-    "AUTHORITY-SOURCES.json": "b565c9efc0cad2244899b5390cec36b8982c5e070009936cb2eb13e43aeaeba7",
-    "BERON-COVERAGE.json": "242fdbadcdbc60b0662e014d7ac8716ee0787e67289681ae7e2fae232e7be644",
+    "LANGUAGE-COVERAGE.json": "f7a9bf27a26c33ff5be03bbd0440c8aeaa921aef871b2c5853d1e62273ba25e1",
+    "AUTHORITY-SOURCES.json": "37fa65d1aefa52fe4143384141576e321944e88cf6a26e107acecd18e22aadf4",
+    "BERON-COVERAGE.json": "f20c8c7eede58d38cb32150d92d57606bd81674bf1f1a90eea228d801dad9465",
     "BERON-SOURCE-CROSSWALK.json": "31baa03cd00172fc9875c1b060a36f79b49849f02509029232d2fde039436f05",
     "FACT-REVIEW-CHECKS.json": "62fe9cf4ae82093919496d81431e47fc046283535b28306d8c1bbb4ea1d7b8df",
     "FACT-CLOSURE-v200.json": "0a2bd38f21428814963f3887daff40b68422942ed6d169c5e3a517c10a47e8f4",
@@ -25,7 +25,14 @@
     "CORRECTION-EPOCH-v211.json": "25664af6d3227f644461b9b262b5329dbebc20845cbbf18b2d7c325587eb568d",
     "FACT-COVERAGE-v200.json": "e293acb534ce8ba1538375e2706604b6f3aeb4007a73d5fb84541aa677583deb",
     "FACT-REVIEW-CHECKS-v200.json": "62fe9cf4ae82093919496d81431e47fc046283535b28306d8c1bbb4ea1d7b8df",
-    "HISTORICAL-RESTORE-v211.json.gz": "6f56a1f2c801a5619689f47fa38102753513d89b139e481c96b33b61790610d1"
+    "FACT-COVERAGE-v211.json": "a71301d89610fc5511f2b651754ec630d57878b871362d2fd5edb2103c0ae2c6",
+    "LANGUAGE-COVERAGE-v211.json": "4ac48e21085488b0be685163d7b05c4a8e3f4c9dab3b0fcaa2a47bc95e2cf409",
+    "AUTHORITY-SOURCES-v211.json": "b565c9efc0cad2244899b5390cec36b8982c5e070009936cb2eb13e43aeaeba7",
+    "BERON-COVERAGE-v211.json": "242fdbadcdbc60b0662e014d7ac8716ee0787e67289681ae7e2fae232e7be644",
+    "REVIEWED-SOURCE-NOTE-APPEND-v212.json": "9d777894a670456eb52b76e70e6e9ca8e3e773aa8078117018d41c9a8e078348",
+    "FACT-SOURCE-NOTE-APPEND-v212.json": "44b29f1e984572ed07380a3cced08bf0054c894b8bad983c79d9c4afc2349955",
+    "HISTORICAL-RESTORE-v211.json.gz": "6f56a1f2c801a5619689f47fa38102753513d89b139e481c96b33b61790610d1",
+    "data/manifest.json": "984286fc8e1a6e0a7b02717b1574afc96b4488087842d288f6e6522566a020be"
   },
   "status_definitions": {
     "explicit_selected_fact": "A local original note explicitly addresses this selected scoped distinction; not every exception.",
@@ -35,10 +42,10 @@
     "external_dataset_missing": "Required official bulk resource is not bundled or established reusable; separate from individual rule coverage."
   },
   "counts": {
-    "original_notes": 637,
-    "scoped_notes": 634,
+    "original_notes": 667,
+    "scoped_notes": 664,
     "orientation_notes": 3,
-    "descriptive_notes": 39,
+    "descriptive_notes": 68,
     "topics": 31,
     "themes": 34,
     "review_checks": 102,
@@ -49,8 +56,8 @@
       "uncertain": 19,
       "external_dataset_missing": 3
     },
-    "structured_source_occurrences": 841,
-    "distinct_structured_source_urls": 585
+    "structured_source_occurrences": 928,
+    "distinct_structured_source_urls": 653
   },
   "navigation_summary": {
     "source": "https://beron.mon.bg/rechnik/0",
@@ -328,8 +335,8 @@
       "label_bg": "БЕРОН — кодифицирана справка",
       "primary_landing_url": "https://beron.mon.bg/rechnik/0",
       "evidential_role": "Consult the exact codified spelling/punctuation page and its conditions; a local pointer is not the official source text or applicability determination.",
-      "main_card_urls": 383,
-      "structured_citation_occurrences": 472,
+      "main_card_urls": 384,
+      "structured_citation_occurrences": 481,
       "distinct_structured_urls": 263
     },
     "beron_preface": {
@@ -345,8 +352,8 @@
       "primary_landing_url": "https://beron.mon.bg/",
       "evidential_role": "Verify the particular spelling/inflection in the official lexical entry, not through community morphology.",
       "main_card_urls": 1,
-      "structured_citation_occurrences": 3,
-      "distinct_structured_urls": 2
+      "structured_citation_occurrences": 7,
+      "distinct_structured_urls": 6
     },
     "beron_project_reference": {
       "label_bg": "БЕРОН — информация за проекта",
@@ -368,25 +375,25 @@
       "label_bg": "ИБЕ–БАН — Написаното остава. Пиши правилно!",
       "primary_landing_url": "https://ibl.bas.bg/pishi_pravilno/",
       "evidential_role": "Specialist explanatory article: practical context and distinctions; separate from formal rulebook text.",
-      "main_card_urls": 93,
-      "structured_citation_occurrences": 104,
-      "distinct_structured_urls": 89
+      "main_card_urls": 95,
+      "structured_citation_occurrences": 106,
+      "distinct_structured_urls": 91
     },
     "ibe_lexical_reference": {
       "label_bg": "ИБЕ–БАН — Речник на българския език",
       "primary_landing_url": "https://ibl.bas.bg/rbe/",
       "evidential_role": "Academic lexicography for meaning, inflection evidence and register. Its historical, dialectal and colloquial entries are not automatically contemporary norms.",
       "main_card_urls": 5,
-      "structured_citation_occurrences": 13,
-      "distinct_structured_urls": 8
+      "structured_citation_occurrences": 17,
+      "distinct_structured_urls": 12
     },
     "ibe_research_or_other": {
       "label_bg": "ИБЕ–БАН — научни публикации, наблюдения или други материали",
       "primary_landing_url": "https://ibl.bas.bg/",
       "evidential_role": "Check exact paper/edition and whether observation is descriptive; not a mandatory rule just because of institutional affiliation.",
-      "main_card_urls": 10,
-      "structured_citation_occurrences": 15,
-      "distinct_structured_urls": 15
+      "main_card_urls": 15,
+      "structured_citation_occurrences": 48,
+      "distinct_structured_urls": 46
     },
     "state_transliteration_act": {
       "label_bg": "Държавен вестник — Закон за транслитерацията",
@@ -405,10 +412,50 @@
       "distinct_structured_urls": 1
     },
     "ibe_bulgarian_language_journal_research": {
-      "label_bg": "Български език — конкретна научна справка на ИБЕ–БАН",
-      "primary_landing_url": "https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2",
-      "evidential_role": "Exact reviewed Kuneva (2019), p.170; scholarly clarification of nested agreeing modifier, subordinate to Ministry БЕРОН codified §§19.2.3.2–3. No host-wide trust or separate normative verdict.",
+      "label_bg": "Български език — конкретни научни справки на ИБЕ–БАН",
+      "primary_landing_url": "https://www.balgarskiezik.eu/",
+      "evidential_role": "Exact reviewed individual scholarly paper and page locators only, including the inherited Kuneva (2019), p.170. Research supports interpretation and is subordinate to relevant codified Ministry БЕРОН scope. Publisher restrictions: https://www.balgarskiezik.eu/about-journal.html . Cite and independently summarize facts, not copy source prose. No host-wide trust or separate normative verdict.",
+      "main_card_urls": 8,
+      "structured_citation_occurrences": 15,
+      "distinct_structured_urls": 14
+    },
+    "su_practical_grammar_descriptive": {
+      "label_bg": "Софийски университет — практическа граматика",
+      "primary_landing_url": "https://www.slav.uni-sofia.bg/grammar/",
+      "evidential_role": "Exact reviewed practical grammar teaching locators only; descriptive academic explanation, subordinate to codified БЕРОН where relevant. Citation and independently authored factual guidance only; not host-wide authority or a new reuse license.",
+      "main_card_urls": 11,
+      "structured_citation_occurrences": 17,
+      "distinct_structured_urls": 10
+    },
+    "ec_dgt_bg_translation_style_guide": {
+      "label_bg": "Европейска комисия — езиков наръчник за преводачи",
+      "primary_landing_url": "https://commission.europa.eu/document/download/468ff0a1-eb68-4d61-8bc1-c40bdff61ade_bg?filename=Bulgarian+Style+guide_0.pdf#page=31",
+      "evidential_role": "Exact Bulgarian-language DGT style guide §1.3.4.5, printed pp. 25–26 (PDF pp. 31–32; anchor begins p. 31); animate preference on the second page: professional translation guidance, not the general official Bulgarian orthographic code. Cite and independently summarize factual scope only, no host-wide classification.",
+      "main_card_urls": 1,
+      "structured_citation_occurrences": 1,
+      "distinct_structured_urls": 1
+    },
+    "bulgarian_rech_journal_research": {
+      "label_bg": "Българска реч — конкретна научна справка",
+      "primary_landing_url": "https://bgrech.eu/archiv-bg/godina-2019-xxv/broy-2-3-2019/osobenosti-na-slovoreda-pri-glagolnite-klitiki-v-mezdinnia-bulgarski-ezik",
+      "evidential_role": "Exact reviewed Banova (2019) journal article on clitic word order, descriptive scholarly evidence. Not an orthographic norm or host-wide classification; cite and independently summarize facts only.",
+      "main_card_urls": 1,
+      "structured_citation_occurrences": 1,
+      "distinct_structured_urls": 1
+    },
+    "su_contrastive_linguistics_research": {
+      "label_bg": "Софийски университет — Съпоставително езикознание",
+      "primary_landing_url": "https://slav.uni-sofia.bg/wp-content/uploads/2024/06/Stilian_Stoychev_Za_Sinkretizma.pdf#page=13",
+      "evidential_role": "Exact reviewed Stoychev (2017), printed p.17: research on Bulgarian and Czech verb syncretism, descriptive academic evidence only. No host-wide classification or reuse license inferred.",
       "main_card_urls": 0,
+      "structured_citation_occurrences": 1,
+      "distinct_structured_urls": 1
+    },
+    "azbuki_bulgarian_grammar_teaching": {
+      "label_bg": "Аз-буки — конкретно граматично учебно помагало",
+      "primary_landing_url": "https://azbuki.bg/wp-content/uploads/2025/10/gramar_bg_italy_web.pdf#page=71",
+      "evidential_role": "Exact reviewed Padeshka (2025), printed p.138/PDF p.71: educational grammar example and terminology; contextual teaching evidence, not an independently codified norm or reuse license. No host-wide classification.",
+      "main_card_urls": 1,
       "structured_citation_occurrences": 1,
       "distinct_structured_urls": 1
     }
@@ -13110,6 +13157,524 @@
       "descriptive_scope": false,
       "numbered_beron_reference_ids": [],
       "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-aorist-imperfect-same-verb",
+      "title_bg": "Минало свършено време не означава непременно свършен вид",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_research_or_other",
+      "primary_url": "https://ibl.bas.bg/izvestiya/wp-content/uploads/2025/08/05_Moskova_2025_IIBE-XXXVIII_205-227.pdf#page=5",
+      "supporting_urls": [
+        "https://www.slav.uni-sofia.bg/grammar/morf30.html",
+        "https://beron.mon.bg/leksema/dc124c19c02740916713840c35358911",
+        "https://beron.mon.bg/leksema/5330d884f0f1a4158d51ffd4753c5f2f"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-collective-subject-agreement",
+      "title_bg": "Група доброволци пристигна или пристигнаха?",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ec_dgt_bg_translation_style_guide",
+      "primary_url": "https://commission.europa.eu/document/download/468ff0a1-eb68-4d61-8bc1-c40bdff61ade_bg?filename=Bulgarian+Style+guide_0.pdf#page=31",
+      "supporting_urls": [
+        "https://www.balgarskiezik.eu/p-2015/BE-PRILOZHENIE-2015.pdf#page=158"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-conditional-polite-request",
+      "title_bg": "Условно наклонение при учтиви молби",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_research_or_other",
+      "primary_url": "https://ibl.bas.bg/wp-content/uploads/2014/10/IKuneva-disertaciya.pdf#page=134",
+      "supporting_urls": [
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2019/01/IZVESTIA-IBE-XXXI-63-76-Dzhonova.pdf#page=2"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-da-noun-head",
+      "title_bg": "Съществително име като главен член",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_bulgarian_language_journal_research",
+      "primary_url": "https://www.balgarskiezik.eu/4-2019/5-KUNEVA_PASKALEV_BG_str.%20104-112.pdf#page=3",
+      "supporting_urls": [
+        "https://www.balgarskiezik.eu/4-2019/5-KUNEVA_PASKALEV_BG_str.%20104-112.pdf#page=5",
+        "https://www.balgarskiezik.eu/4-2019/5-KUNEVA_PASKALEV_BG_str.%20104-112.pdf#page=7"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-da-adjective-head",
+      "title_bg": "Прилагателно име като главен член",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_bulgarian_language_journal_research",
+      "primary_url": "https://www.balgarskiezik.eu/4-2019/6-MILEN%20TOMOV_BG_str.%20113-123.pdf#page=4",
+      "supporting_urls": [
+        "https://www.balgarskiezik.eu/4-2019/6-MILEN%20TOMOV_BG_str.%20113-123.pdf#page=7"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-da-personal-to-impersonal",
+      "title_bg": "Личен главен глагол и безлична да-конструкция",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_bulgarian_language_journal_research",
+      "primary_url": "https://www.balgarskiezik.eu/4-2019/3-CHARALOZOVA_BG_str.%2063-79.pdf#page=3",
+      "supporting_urls": [],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-da-impersonal-to-personal",
+      "title_bg": "Безличен главен глагол и лична да-конструкция",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_bulgarian_language_journal_research",
+      "primary_url": "https://www.balgarskiezik.eu/4-2019/4-TANYA_BG_str.%2080-103.pdf#page=11",
+      "supporting_urls": [
+        "https://www.balgarskiezik.eu/4-2019/4-TANYA_BG_str.%2080-103.pdf#page=13"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-deverbal-noun-ne-nie",
+      "title_bg": "Дейност, резултат и самостоятелно значение",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "su_practical_grammar_descriptive",
+      "primary_url": "https://slav.uni-sofia.bg/grammar/morf32.html",
+      "supporting_urls": [
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2024/09/01_Stancheva_2024_IIBE-XXXVII_7-56.pdf#page=9",
+        "https://ibl.bas.bg/rbe/%D1%80%D0%B5%D1%88%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5",
+        "https://ibl.bas.bg/rbe/%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+        "https://ibl.bas.bg/dictionary_portal/lang/bg/%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5/",
+        "https://ibl.bas.bg/dictionary_portal/lang/bg/%D0%B8%D1%81%D0%BA%D0%B0%D0%BD%D0%B5/",
+        "https://ibl.bas.bg/rbe/%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5",
+        "https://beron.mon.bg/leksema/634201d7c975ec0ab5db6e86c2b0df3b"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-mythological-count",
+      "title_bg": "Великани, вампири и други митологични създания",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_explainer",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/trima-velikani-i-tri-vampira-vlezli-v-edin-barv/",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/472",
+        "https://beron.mon.bg/rechnik/491",
+        "https://beron.mon.bg/rechnik/513",
+        "https://beron.mon.bg/leksema/ebe314a1a637d6403f9648a811fa7650"
+      ],
+      "descriptive_scope": false,
+      "numbered_beron_reference_ids": [
+        472,
+        491,
+        513
+      ],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-personified-count",
+      "title_bg": "Олицетворение и избор на числително в художествен текст",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "beron_codified_reference",
+      "primary_url": "https://beron.mon.bg/rechnik/472",
+      "supporting_urls": [
+        "https://beron.mon.bg/rechnik/491",
+        "https://ibl.bas.bg/wp-content/uploads/2020/07/PROCEEDINGS_IBLCONF2020_vol1a.pdf#page=21",
+        "https://ibl.bas.bg/wp-content/uploads/2020/07/PROCEEDINGS_IBLCONF2020_vol1a.pdf#page=22"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [
+        472,
+        491
+      ],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-future-in-the-past-realization",
+      "title_bg": "Бъдеще време в миналото и осъществяване на действието",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "su_practical_grammar_descriptive",
+      "primary_url": "https://slav.uni-sofia.bg/grammar/morf30.html",
+      "supporting_urls": [
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2025/12/IIBE1967kn_XV-red.pdf#page=24",
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2025/12/IIBE1967kn_XV-red.pdf#page=28"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-future-perfect-reference",
+      "title_bg": "Действие спрямо бъдещ ориентационен момент",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "su_practical_grammar_descriptive",
+      "primary_url": "https://slav.uni-sofia.bg/grammar/morf30.html",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2020/08/Todor_Lazarov_Disertatsiya.pdf#page=45"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-historical-present-narrative-anchor",
+      "title_bg": "Сегашно историческо време",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "su_practical_grammar_descriptive",
+      "primary_url": "https://slav.uni-sofia.bg/grammar/morf30.html",
+      "supporting_urls": [],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-initial-short-object-clitic",
+      "title_bg": "Прибрах ги или ги прибрах?",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "bulgarian_rech_journal_research",
+      "primary_url": "https://bgrech.eu/archiv-bg/godina-2019-xxv/broy-2-3-2019/osobenosti-na-slovoreda-pri-glagolnite-klitiki-v-mezdinnia-bulgarski-ezik",
+      "supporting_urls": [
+        "https://www.slav.uni-sofia.bg/grammar/morf16.html",
+        "https://ibl.bas.bg/moodle/pluginfile.php/1577/mod_resource/content/1/05-%D0%B8%D0%B7%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%81%D0%BA%D0%B8%20%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%D0%B8_31102020.pdf#page=14",
+        "https://ibl.bas.bg/infolex/dictionary.php?word=%D1%8F"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-negated-knowledge-complement",
+      "title_bg": "Липса на знание и знание за отрицателен факт",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_bulgarian_language_journal_research",
+      "primary_url": "https://www.balgarskiezik.eu/p-2026/0_0_4_ILIYANA%20KRAPOVA_69-91_BG.pdf#page=8",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2025/06/01_DzhonovaTisheva_ConfIBL2025.pdf#page=6"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-negative-concord-ordinary",
+      "title_bg": "Обикновено отрицателно съгласуване",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_bulgarian_language_journal_research",
+      "primary_url": "https://www.balgarskiezik.eu/p-2025/0_0_19_TATYANA%20ALEXANDROVA_283-297_BG.pdf#page=8",
+      "supporting_urls": [
+        "https://slav.uni-sofia.bg/grammar/morf22.html",
+        "https://ibl.bas.bg/infolex/dictionary.php?word=%D0%BD%D0%B5",
+        "https://beron.mon.bg/rechnik/1706",
+        "https://beron.mon.bg/rechnik/1725"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [
+        1706,
+        1725
+      ],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-neither-polarity-word-order",
+      "title_bg": "Нито…нито и словоредът",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_bulgarian_language_journal_research",
+      "primary_url": "https://www.balgarskiezik.eu/p-2025/0_0_19_TATYANA%20ALEXANDROVA_283-297_BG.pdf#page=9",
+      "supporting_urls": [
+        "https://www.balgarskiezik.eu/p-2025/0_0_19_TATYANA%20ALEXANDROVA_283-297_BG.pdf#page=10",
+        "https://beron.mon.bg/rechnik/1947",
+        "https://beron.mon.bg/rechnik/1729"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [
+        1729,
+        1947
+      ],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-negative-predicative-ambiguity",
+      "title_bg": "Отрицателно местоимение в сказуемна функция",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_bulgarian_language_journal_research",
+      "primary_url": "https://www.balgarskiezik.eu/p-2025/0_0_19_TATYANA%20ALEXANDROVA_283-297_BG.pdf#page=10",
+      "supporting_urls": [
+        "https://slav.uni-sofia.bg/grammar/morf22.html",
+        "https://ibl.bas.bg/infolex/dictionary.php?word=%D0%BD%D0%B5"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-neka-exhortation",
+      "title_bg": "Подкана, общо предложение или искане на позволение",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "su_practical_grammar_descriptive",
+      "primary_url": "https://slav.uni-sofia.bg/grammar/morf31.html",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2014/10/IKuneva-disertaciya.pdf#page=121"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-passive-indirect-object",
+      "title_bg": "Личен и безличен страдателен залог при непряко допълнение",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_explainer",
+      "primary_url": "https://ibl.bas.bg/pishi_pravilno/izvinyavam-se-ako-vaprosite-mi-vetche-sa-otgovoreni/",
+      "supporting_urls": [
+        "https://slav.uni-sofia.bg/grammar/morf26.html"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-pluperfect-past-reference",
+      "title_bg": "Минало предварително време и предходно действие в разказа",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "su_practical_grammar_descriptive",
+      "primary_url": "https://slav.uni-sofia.bg/grammar/morf30.html",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2020/08/Todor_Lazarov_Disertatsiya.pdf#page=43"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-positive-imperative-aspect",
+      "title_bg": "Употреба на глаголните видове в положителните повелителни форми",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "su_practical_grammar_descriptive",
+      "primary_url": "https://slav.uni-sofia.bg/grammar/morf31.html",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2014/10/IKuneva-disertaciya.pdf#page=118"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-explicit-pronominal-subject",
+      "title_bg": "Изразяване на личното местоимение като подлог",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "su_practical_grammar_descriptive",
+      "primary_url": "https://slav.uni-sofia.bg/grammar/synt4.html",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2020/07/PROCEEDINGS_IBLCONF2020_vol1.pdf#page=87"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-question-li-focus",
+      "title_bg": "Иван ли, ключа ли, на масата ли?",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "azbuki_bulgarian_grammar_teaching",
+      "primary_url": "https://azbuki.bg/wp-content/uploads/2025/10/gramar_bg_italy_web.pdf#page=71",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2021/06/Sbornik_s_dokladi_CONFIBL2021_tom_2_FINAL.pdf#page=66",
+        "https://ibl.bas.bg/infolex/dictionary.php?word=%D0%BB%D0%B8"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-relative-adjective-gradability",
+      "title_bg": "Степенуване на относителни прилагателни при качествено значение",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_research_or_other",
+      "primary_url": "https://ibl.bas.bg/wp-content/uploads/2020/07/PROCEEDINGS_IBLCONF2020_vol1.pdf#page=93",
+      "supporting_urls": [
+        "https://ibl.bas.bg/rbe/lang/en/%D0%B4%D1%8A%D1%80%D0%B2%D0%B5%D0%BD"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-free-relative-subject",
+      "title_bg": "Относителни подложни изречения със свободни релативи",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "su_practical_grammar_descriptive",
+      "primary_url": "https://slav.uni-sofia.bg/grammar/synt16.html",
+      "supporting_urls": [
+        "https://ibl.bas.bg/infolex/dictionary.php?word=%D0%BA%D0%BE%D0%B9%D1%82%D0%BE"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "gram-renarrative-auxiliary",
+      "title_bg": "Преизказване и спомагателният глагол съм",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "su_practical_grammar_descriptive",
+      "primary_url": "https://slav.uni-sofia.bg/grammar/morf31.html",
+      "supporting_urls": [
+        "https://slav.uni-sofia.bg/grammar/morf30.html",
+        "https://slav.uni-sofia.bg/wp-content/uploads/2024/06/Stilian_Stoychev_Za_Sinkretizma.pdf#page=13",
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2019/11/IZVESTIA-IBE-XXXII-200-216-Marovska-1.pdf#page=12",
+        "https://ibl.bas.bg/izvestiya/wp-content/uploads/2019/11/IZVESTIA-IBE-XXXII-200-216-Marovska-1.pdf#page=13"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-speech-report-instruction",
+      "title_bg": "Предаване на съобщение и предаване на указание",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_research_or_other",
+      "primary_url": "https://ibl.bas.bg/wp-content/uploads/2025/06/01_DzhonovaTisheva_ConfIBL2025.pdf#page=6",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2019/06/Sbornik-s-dokladi-IBE2019.pdf#page=61",
+        "https://ibl.bas.bg/wp-content/uploads/2019/06/Sbornik-s-dokladi-IBE2019.pdf#page=65"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-verbless-sentences",
+      "title_bg": "Безглаголни изречения в описанието, възклицанието и подканата",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "su_practical_grammar_descriptive",
+      "primary_url": "https://slav.uni-sofia.bg/grammar/synt13.html",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2014/10/IKuneva-disertaciya.pdf#page=104",
+        "https://ibl.bas.bg/wp-content/uploads/2014/10/IKuneva-disertaciya.pdf#page=132"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
+    },
+    {
+      "kind": "original_note",
+      "id": "syntax-visual-perception-complements",
+      "title_bg": "Възприет факт или наблюдавано действие",
+      "scopes": [
+        "grammar"
+      ],
+      "source_family": "ibe_research_or_other",
+      "primary_url": "https://ibl.bas.bg/wp-content/uploads/2022/05/Proceedings-CONFIBL2022.pdf#page=251",
+      "supporting_urls": [
+        "https://ibl.bas.bg/wp-content/uploads/2019/06/Sbornik-s-dokladi-IBE2019.pdf#page=66"
+      ],
+      "descriptive_scope": true,
+      "numbered_beron_reference_ids": [],
+      "evidence_depth": "independent_note_not_full_source"
     }
   ],
   "closure": [
@@ -13739,5 +14304,18 @@
     },
     "source_precedence": "Official Ministry/БЕРОН codified rules precede consultation clarification and scholarly commentary. Conflicts are expressly identified, not normative support.",
     "interpretation": "Two corrections retain the same 637 note IDs, 102 parent checks and ten historical closures. Not a new completeness measurement or authorization to edit text."
+  },
+  "source_note_append_summary": {
+    "prior_edition": "0.21.1",
+    "source_snapshot": "9ca63132fbd3d46ff2cfad04516545b9922ccfb3",
+    "new_original_notes": 30,
+    "new_review_questions": 0,
+    "new_check_closures": 0,
+    "retained_review_questions": 102,
+    "retained_historical_closures": 10,
+    "new_numbered_navigation_source_check": false,
+    "official_factual_completeness_measured": false,
+    "automatic_edit_authorized": false,
+    "interpretation": "Thirty independently source-reviewed ordinary notes extend the local inventory. The 102 selected historical questions and ten historical closures are preserved without reassessment or new closure claims; the overall authoritative fact denominator remains unknown."
   }
 }

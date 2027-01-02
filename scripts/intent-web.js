@@ -31,6 +31,37 @@ function iSourceFamily(url){
  if(typeof url!=='string'||!url||/[\x00-\x20\x7f\\]/.test(url))return 'unclassified';
  if(url==='https://www.bipm.org/documents/20126/41483022/SI-Brochure-9.pdf')return 'bipm_si_quantity_standard';
  if(url==='https://www.balgarskiezik.eu/4-2019/10-Ez-kultura_BG_str.%20169-171.pdf#page=2')return 'ibe_bulgarian_language_journal_research';
+ // Exact independently reviewed metadata locators only; no host-wide classification.
+ const reviewedExact=new Map([
+  ["https://www.slav.uni-sofia.bg/grammar/morf30.html","su_practical_grammar_descriptive"],
+  ["https://commission.europa.eu/document/download/468ff0a1-eb68-4d61-8bc1-c40bdff61ade_bg?filename=Bulgarian+Style+guide_0.pdf#page=31","ec_dgt_bg_translation_style_guide"],
+  ["https://www.balgarskiezik.eu/p-2015/BE-PRILOZHENIE-2015.pdf#page=158","ibe_bulgarian_language_journal_research"],
+  ["https://www.balgarskiezik.eu/4-2019/5-KUNEVA_PASKALEV_BG_str.%20104-112.pdf#page=3","ibe_bulgarian_language_journal_research"],
+  ["https://www.balgarskiezik.eu/4-2019/5-KUNEVA_PASKALEV_BG_str.%20104-112.pdf#page=5","ibe_bulgarian_language_journal_research"],
+  ["https://www.balgarskiezik.eu/4-2019/5-KUNEVA_PASKALEV_BG_str.%20104-112.pdf#page=7","ibe_bulgarian_language_journal_research"],
+  ["https://www.balgarskiezik.eu/4-2019/6-MILEN%20TOMOV_BG_str.%20113-123.pdf#page=4","ibe_bulgarian_language_journal_research"],
+  ["https://www.balgarskiezik.eu/4-2019/6-MILEN%20TOMOV_BG_str.%20113-123.pdf#page=7","ibe_bulgarian_language_journal_research"],
+  ["https://www.balgarskiezik.eu/4-2019/3-CHARALOZOVA_BG_str.%2063-79.pdf#page=3","ibe_bulgarian_language_journal_research"],
+  ["https://www.balgarskiezik.eu/4-2019/4-TANYA_BG_str.%2080-103.pdf#page=11","ibe_bulgarian_language_journal_research"],
+  ["https://www.balgarskiezik.eu/4-2019/4-TANYA_BG_str.%2080-103.pdf#page=13","ibe_bulgarian_language_journal_research"],
+  ["https://slav.uni-sofia.bg/grammar/morf32.html","su_practical_grammar_descriptive"],
+  ["https://slav.uni-sofia.bg/grammar/morf30.html","su_practical_grammar_descriptive"],
+  ["https://bgrech.eu/archiv-bg/godina-2019-xxv/broy-2-3-2019/osobenosti-na-slovoreda-pri-glagolnite-klitiki-v-mezdinnia-bulgarski-ezik","bulgarian_rech_journal_research"],
+  ["https://www.slav.uni-sofia.bg/grammar/morf16.html","su_practical_grammar_descriptive"],
+  ["https://www.balgarskiezik.eu/p-2026/0_0_4_ILIYANA%20KRAPOVA_69-91_BG.pdf#page=8","ibe_bulgarian_language_journal_research"],
+  ["https://www.balgarskiezik.eu/p-2025/0_0_19_TATYANA%20ALEXANDROVA_283-297_BG.pdf#page=8","ibe_bulgarian_language_journal_research"],
+  ["https://slav.uni-sofia.bg/grammar/morf22.html","su_practical_grammar_descriptive"],
+  ["https://www.balgarskiezik.eu/p-2025/0_0_19_TATYANA%20ALEXANDROVA_283-297_BG.pdf#page=9","ibe_bulgarian_language_journal_research"],
+  ["https://www.balgarskiezik.eu/p-2025/0_0_19_TATYANA%20ALEXANDROVA_283-297_BG.pdf#page=10","ibe_bulgarian_language_journal_research"],
+  ["https://slav.uni-sofia.bg/grammar/morf31.html","su_practical_grammar_descriptive"],
+  ["https://slav.uni-sofia.bg/grammar/morf26.html","su_practical_grammar_descriptive"],
+  ["https://slav.uni-sofia.bg/grammar/synt4.html","su_practical_grammar_descriptive"],
+  ["https://azbuki.bg/wp-content/uploads/2025/10/gramar_bg_italy_web.pdf#page=71","azbuki_bulgarian_grammar_teaching"],
+  ["https://slav.uni-sofia.bg/grammar/synt16.html","su_practical_grammar_descriptive"],
+  ["https://slav.uni-sofia.bg/wp-content/uploads/2024/06/Stilian_Stoychev_Za_Sinkretizma.pdf#page=13","su_contrastive_linguistics_research"],
+  ["https://slav.uni-sofia.bg/grammar/synt13.html","su_practical_grammar_descriptive"],
+ ]);
+ if(reviewedExact.has(url))return reviewedExact.get(url);
  const m=/^https:\/\/(beron\.mon\.bg|ibl\.bas\.bg|dv\.parliament\.bg)(\/[^?#]*)?(?:\?[^#]*)?(?:#[^\n]*)?$/.exec(url);
  if(!m)return 'unclassified';
  const host=m[1],path=m[2]||'/';
